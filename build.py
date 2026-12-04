@@ -16,11 +16,11 @@ TOPICS = {"ai": ("AI", "人工智能"), "tech": ("Tech", "科技"), "crypto": ("
 TEMPLATE = (ROOT / "templates" / "page.html").read_text()
 T = {  # UI strings
     "en": dict(archive="Archive", share="Share", indepth="In depth", briefs="Briefs", items="items", curated="curated", auto="auto",
-               readat="Read at {src} →", share_page="Share today's brief", share_item="Share this story", wechat="WeChat", wechat_hint="Scan in WeChat, or copy the link and paste it into a chat",
+               readat="Read at {src}", share_page="Share today's brief", share_item="Share this story", wechat="WeChat", wechat_hint="Scan in WeChat, or copy the link and paste it into a chat",
                copy="Copy link", copied="Copied", copytext="Copy text", native="More…", other_lang="中文", intro_auto="Automatic pick of top feed items. No curated digest has been written for this day yet.",
                site_title="Daily Brief", desc_suffix="", wx_guide_title="Share from WeChat's own menu", wx_guide_text="Tap the ··· button in the top-right corner and choose Send to Chat. WeChat builds the card from this page.", wx_guide_tap="Tap anywhere to close", moments="Moments", moments_title="Share to Moments", moments_text="Tap the ··· button in the top-right corner and choose Share to Moments. WeChat builds the card from this page; tapping the card opens it.", moments_qr="Scan with WeChat to open this page there, then tap ··· in the top-right and choose Share to Moments. The link is also copied."),
     "zh": dict(archive="往期", share="分享", indepth="深度", briefs="简讯", items="条", curated="AI 精选", auto="自动",
-               readat="阅读原文（{src}）→", share_page="分享今日简报", share_item="分享这条新闻", wechat="微信", wechat_hint="用微信扫一扫，或复制链接后粘贴到聊天中",
+               readat="阅读原文（{src}）", share_page="分享今日简报", share_item="分享这条新闻", wechat="微信", wechat_hint="用微信扫一扫，或复制链接后粘贴到聊天中",
                copy="复制链接", copied="已复制", copytext="复制文字", native="更多…", other_lang="EN", intro_auto="自动挑选的热门条目，标题和摘要为机器翻译，本日尚未由 AI 整理。",
                site_title="Daily Brief 每日简报", desc_suffix="", wx_guide_title="请用微信右上角菜单分享", wx_guide_text="点击右上角的 ··· 按钮，选择“发送给朋友”，微信会自动生成本页的卡片。", wx_guide_tap="点击任意位置关闭", moments="朋友圈", moments_title="分享到朋友圈", moments_text="点击右上角的 ··· 按钮，选择“分享到朋友圈”。微信会自动生成本页卡片，点击卡片即可打开。", moments_qr="用微信扫码打开本页，再点右上角 ··· 选择“分享到朋友圈”。链接也已复制。"),
 }
@@ -95,10 +95,10 @@ def render_long(it, i, lang, page_url):
     body = "".join(f"<p>{esc(p.strip())}</p>" for p in pick(it, "summary", lang).split("\n\n") if p.strip())
     why = f'<p class="why">{esc(pick(it, "why", lang))}</p>' if it.get("why_en") or it.get("why_zh") else ""
     return f'''<article class="long" id="{esc(it["id"])}">
-  {img}
+  <h2><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(title)}</a></h2>
   <div class="meta"><span class="num">{i:02d}</span><span class="tag {esc(it["topic"])}">{tag}</span><span class="src">{esc(it["source"])}</span>
     <button class="share-btn small" {share_attrs(title, item_url)} data-share-qr="{esc(it['id'])}" aria-label="{s['share_item']}">{ICON_SHARE}</button></div>
-  <h2><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(title)}</a></h2>
+  {img}
   <div class="body">{body}</div>
   {why}
   <p class="more"><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(s["readat"].format(src=it["source"]))}</a></p>
@@ -112,14 +112,14 @@ def render_short(it, lang):
     return f'''<article class="short" id="{esc(it["id"])}">
   {img}
   <div class="sbody">
-    <div class="meta"><span class="tag {esc(it["topic"])}">{tag}</span><span class="src">{esc(it["source"])}</span></div>
     <h3><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(pick(it, "title", lang))}</a></h3>
+    <div class="meta"><span class="tag {esc(it["topic"])}">{tag}</span><span class="src">{esc(it["source"])}</span></div>
     {f'<p class="sum">{esc(pick(it, "summary", lang))}</p>' if pick(it, "summary", lang) else ""}
   </div>
 </article>'''
 
 
-ICON_SHARE = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>'
+ICON_SHARE = '<svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v13"/></svg>'
 
 
 def render_page(d, dates, curated, lang):
@@ -137,8 +137,9 @@ def render_page(d, dates, curated, lang):
         sections.append(f'<section id="briefs"><h3 class="topic">{s["briefs"]}<small>{len(shorts)}</small></h3><div class="shorts">' +
                         "".join(render_short(it, lang) for it in shorts) + "</div></section>")
     idx = dates.index(date)
-    prev = f'<a href="{page_name(dates[idx+1], lang)}">&larr; {dates[idx+1]}</a>' if idx + 1 < len(dates) else "<span></span>"
-    nxt = f'<a href="{page_name(dates[idx-1], lang)}">{dates[idx-1]} &rarr;</a>' if idx > 0 else "<span></span>"
+    earlier, later = ("Earlier", "Later") if lang == "en" else ("前一天", "后一天")
+    prev = f'<a rel="prev" href="{page_name(dates[idx+1], lang)}"><small>{earlier}</small>{dates[idx+1]}</a>' if idx + 1 < len(dates) else "<span></span>"
+    nxt = f'<a rel="next" href="{page_name(dates[idx-1], lang)}"><small>{later}</small>{dates[idx-1]}</a>' if idx > 0 else "<span></span>"
     day = dt.date.fromisoformat(date)
     label = date_label(day, lang)
     badge = f'<span class="badge {"ok" if curated else "auto"}">{s["curated"] if curated else s["auto"]}</span>'
@@ -169,13 +170,13 @@ def render_page(d, dates, curated, lang):
 
 
 def render_archive(dates, curated):
-    rows = "".join(f'<li><span class="d">{d}</span> <a href="{page_name(d, "en")}">English</a> · <a href="{page_name(d, "zh")}">中文</a>'
+    rows = "".join(f'<li><span class="d">{d}</span> <a href="{page_name(d, "en")}">English</a> <a href="{page_name(d, "zh")}" lang="zh">中文</a>'
                    f'{" <span class=badge-sm>curated</span>" if d in curated else ""}</li>' for d in dates)
     out, _ = render_page({"date": dates[0], "items": [], "intro_en": "", "intro_zh": ""}, dates, True, "en")
     # crude but effective: swap the body of the latest page for the archive list
     out = out.replace('<section id="depth">', "").replace("</section>", "")
     start, end = out.index('<h1 class="date">'), out.index('<div class="pager">')
-    return out[:start] + f'<h1 class="date">Archive · 往期</h1><ul class="archive">{rows}</ul>' + out[end:]
+    return out[:start] + f'<h1 class="date">Archive <span lang="zh">往期</span></h1><ul class="archive">{rows}</ul>' + out[end:]
 
 
 def main():

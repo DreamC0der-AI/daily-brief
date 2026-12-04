@@ -1,0 +1,3 @@
+Zilla Slab (Mozilla Foundation / Typotheque) and Spectral (Production Type) are
+self-hosted here as Latin subsets from Google Fonts. Both are licensed under the
+SIL Open Font License 1.1: https://openfontlicense.org

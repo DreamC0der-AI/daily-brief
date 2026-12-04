@@ -122,4 +122,4 @@ def qr_svg(url):
     img = q.make_image(image_factory=qrcode.image.svg.SvgPathImage)
     buf = io.BytesIO(); img.save(buf)
     svg = buf.getvalue().decode()
-    return svg[svg.index("<svg"):]
+    return svg[svg.index("<svg"):].replace("<svg", '<svg role="img" aria-label="QR code"', 1)
