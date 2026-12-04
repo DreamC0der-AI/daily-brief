@@ -37,6 +37,14 @@ jobs:
           git commit -m "collect: $(TZ=Asia/Tokyo date +%F)" || echo "nothing to commit"
           git push
       - run: python build.py
+      - name: Save new Chinese translations for the auto pages
+        run: |
+          git add data/translations
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "news-bot"
+          git config user.email "news-bot@users.noreply.github.com"
+          git commit -m "translate: $(TZ=Asia/Tokyo date +%F)"
+          git pull -q --rebase origin main && git push || echo "could not push translation cache; it will be redone next run"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
