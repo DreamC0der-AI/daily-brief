@@ -52,34 +52,54 @@ def paras(it, lang):
     return [p.strip() for p in (v if isinstance(v, list) else v.split("\n\n")) if p and p.strip()]
 
 
-def para_html(p):
-    """A short line without closing punctuation is a subheading in the source article."""
-    if len(p) < 70 and not re.search(r"[.!?:;,。！？：；，…”\"')）]$", p):
-        return f'<h4 class="subhead">{esc(p)}</h4>'
-    return f"<p>{esc(p)}</p>"
+SUBHEAD = re.compile(r"[.!?:;,。！？：；，…”\"')）]$")
 
 
-def body_html(ps, lang, keep):
-    """The first `keep` paragraphs open, the rest behind a "continue reading" fold."""
+def blocks_for(it, lang):
+    """[(kind, value)] in `lang`. Articles files carry structured blocks; older data carries paragraphs, where a
+    short line without closing punctuation is taken as a subheading."""
+    other = "en" if lang == "zh" else "zh"
+    if it.get("blocks"):
+        return [(b["k"], b.get(lang) or b.get(other)) for b in it["blocks"]]
+    return [("h" if len(p) < 70 and not SUBHEAD.search(p) else "p", p) for p in paras(it, lang)]
+
+
+def block_html(k, v):
+    if k == "h":
+        return f'<h4 class="subhead">{esc(v)}</h4>'
+    if k == "quote":
+        return f"<blockquote><p>{esc(v)}</p></blockquote>"
+    if k == "code":
+        return f'<pre class="code" translate="no"><code>{esc(v)}</code></pre>'
+    if k in ("ul", "ol"):
+        return f"<{k}>" + "".join(f"<li>{esc(x)}</li>" for x in v) + f"</{k}>"
+    if k == "table":
+        rows = "".join("<tr>" + "".join(f"<td>{esc(c)}</td>" for c in r) + "</tr>" for r in v)
+        return f'<div class="tbl"><table>{rows}</table></div>'
+    return f"<p>{esc(v)}</p>"
+
+
+def body_html(blocks, lang, keep):
+    """The first `keep` prose paragraphs open (with anything before them), the rest behind a "continue reading" fold."""
     s = T[lang]
-    cut, seen = len(ps), 0  # keep `keep` real paragraphs open; subheadings ride along
-    for i, p in enumerate(ps):
-        if not para_html(p).startswith("<h4"):
+    cut, seen = len(blocks), 0
+    for i, (k, _) in enumerate(blocks):
+        if k in ("p", "quote"):
             seen += 1
             if seen == keep:
                 cut = i + 1
                 break
-    head = "".join(para_html(p) for p in ps[:cut])
-    if len(ps) <= cut:
+    head = "".join(block_html(k, v) for k, v in blocks[:cut])
+    if len(blocks) <= cut:
         return head
-    rest = "".join(para_html(p) for p in ps[cut:])
+    rest = "".join(block_html(k, v) for k, v in blocks[cut:])
     return (head + f'<details class="rest"><summary><span class="open">{s["more_paras"]}</span><span class="shut">{s["fold"]}</span>'
-            f'<small>+{len(ps) - cut}</small></summary>{rest}</details>')
+            f'<small>+{len(blocks) - cut}</small></summary>{rest}</details>')
 
 
 def source_link(it, lang):
     s = T[lang]
-    translated = it.get("paras_en") and it.get("lang") != lang  # articles file: the text was machine-translated
+    translated = (it.get("blocks") or it.get("paras_en")) and it.get("lang") != lang  # articles file: the text was machine-translated
     label = (s["readat_tr"] if translated else s["readat"]).format(src=it["source"])
     return f'<p class="more"><a href="{esc(it["url"])}" target="_blank" rel="noopener">{esc(label)} ↗</a></p>'
 
@@ -96,7 +116,7 @@ def clean_excerpt(text, limit):
 def articles_digest(art):
     """data/articles/DATE.json -> the digest shape the renderer takes; paragraphs stay as lists."""
     return {"date": art["date"], "intro_en": "", "intro_zh": "", "items": [
-        {**it, "summary_en": it["paras_en"], "summary_zh": it["paras_zh"]} for it in art["items"]]}
+        {**it, "summary_en": it.get("paras_en", ""), "summary_zh": it.get("paras_zh", "")} for it in art["items"]]}
 
 
 def auto_digest(cand, tr):
@@ -132,7 +152,7 @@ def render_long(it, i, lang, page_url):
     title = pick(it, "title", lang)
     item_url = f"{page_url}#{it['id']}"
     img = f'<figure class="hero"><img src="{esc(it["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>' if it.get("image") else ""
-    body = body_html(paras(it, lang), lang, keep=3 if i == 1 else 2)
+    body = body_html(blocks_for(it, lang), lang, keep=3 if i == 1 else 2)
     why = f'<p class="why">{esc(pick(it, "why", lang))}</p>' if it.get("why_en") or it.get("why_zh") else ""
     return f'''<article class="long t-{esc(it["topic"])}" id="{esc(it["id"])}">
   <h2><a href="#{esc(it["id"])}">{esc(title)}</a></h2>
@@ -149,13 +169,12 @@ def render_long(it, i, lang, page_url):
 def render_short(it, lang):
     tag = TOPICS.get(it["topic"], (it["topic"], it["topic"]))[0 if lang == "en" else 1]
     img = f'<figure class="thumb"><img src="{esc(it["image"])}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></figure>' if it.get("image") else ""
-    ps = paras(it, lang)
     return f'''<article class="short t-{esc(it["topic"])}" id="{esc(it["id"])}">
   {img}
   <div class="sbody">
     <h3><a href="#{esc(it["id"])}">{esc(pick(it, "title", lang))}</a></h3>
     <div class="meta"><span class="tag {esc(it["topic"])}">{tag}</span><span class="src">{esc(it["source"])}</span></div>
-    <div class="sum">{body_html(ps, lang, keep=1)}</div>
+    <div class="sum">{body_html(blocks_for(it, lang), lang, keep=1)}</div>
     {source_link(it, lang)}
   </div>
 </article>'''
@@ -171,13 +190,20 @@ def render_page(d, dates, lang):
     items = d["items"]
     longs = [it for it in items if it.get("kind") == "long"]
     shorts = [it for it in items if it.get("kind") != "long"]
-    sections = []
+    panels = []  # In depth and Briefs as two tabs; each opens with a full-width numbered contents list
     if longs:
-        sections.append(f'<section id="depth"><h3 class="topic">{s["indepth"]}<small>{len(longs)}</small></h3>' +
-                        "".join(render_long(it, i, lang, page_url) for i, it in enumerate(longs, 1)) + "</section>")
+        panels.append(("depth", s["indepth"], longs, "".join(render_long(it, i, lang, page_url) for i, it in enumerate(longs, 1))))
     if shorts:
-        sections.append(f'<section id="briefs"><h3 class="topic">{s["briefs"]}<small>{len(shorts)}</small></h3><div class="shorts">' +
-                        "".join(render_short(it, lang) for it in shorts) + "</div></section>")
+        panels.append(("briefs", s["briefs"], shorts, '<div class="shorts">' + "".join(render_short(it, lang) for it in shorts) + "</div>"))
+    sections = []
+    if panels:
+        tabs = "".join(f'<button type="button" role="tab" id="tab-{k}" aria-controls="{k}" aria-selected="{"true" if n == 0 else "false"}" '
+                       f'data-tab="{k}">{label}<small>{len(its)}</small></button>' for n, (k, label, its, _) in enumerate(panels))
+        sections.append(f'<div class="tabs" role="tablist">{tabs}</div>')
+        for k, label, its, body in panels:
+            toc = '<ol class="toc">' + "".join(f'<li><a href="#{esc(it["id"])}"><b>{n:02d}</b><span>{esc(pick(it, "title", lang))}</span></a></li>'
+                                               for n, it in enumerate(its, 1)) + "</ol>"
+            sections.append(f'<section id="{k}" class="panel" role="tabpanel" aria-labelledby="tab-{k}">{toc}{body}</section>')
     idx = dates.index(date)
     earlier, later = ("Earlier", "Later") if lang == "en" else ("前一天", "后一天")
     prev = f'<a rel="prev" href="{page_name(dates[idx+1], lang)}"><small>{earlier}</small>{dates[idx+1]}</a>' if idx + 1 < len(dates) else "<span></span>"
