@@ -103,7 +103,7 @@ def extract(url):
         return []
     paras, total = [], 0
     for p in (re.sub(r"\s+", " ", x).strip() for x in text.split("\n")):
-        if len(p) < 2 or NOISE.search(p[:60]) and len(p) < 200:
+        if len(p) < 2 or NOISE.search(p) and len(p) < 200:
             continue
         if total + len(p) > MAX_CHARS and paras:
             break
