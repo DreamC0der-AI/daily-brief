@@ -37,7 +37,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
       "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8"}
 QUOTA = {"ai": 6, "tech": 6, "crypto": 4, "bio": 4}  # 20 stories a day
 LONG = 10            # the top-scoring stories with full text run as "In depth"; the rest as briefs
-MAX_CHARS = 9000     # article text kept per story (about 1,500 English words), cut at a paragraph
+MAX_CHARS = 20000    # article text kept per story (about 3,000 English words), cut at a block
 MAX_CODE = 3000     # characters kept per code block
 MIN_CHARS = 400      # less than this counts as "no article text"
 HN_BOILERPLATE = re.compile(r"(Article URL|Comments URL):\s*\S+|Points:\s*\d+|#\s*Comments:\s*\d+")
