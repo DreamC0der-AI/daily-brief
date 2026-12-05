@@ -1,0 +1,2363 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T03:44:49+00:00",
+ "items": [
+  {
+   "id": "f4d0cf5080",
+   "topic": "ai",
+   "url": "https://cleanyour.tv",
+   "source": "cleanyour.tv",
+   "image": "https://cleanyour.tv/docs/og.png",
+   "lang": "en",
+   "score": 3.05,
+   "status": "full",
+   "title_en": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+   "title_zh": "CleanYourTV：删除 Android TV 和 Google TV 中的广告和臃肿内容",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "CH 00 · For Android TV and Google TV",
+     "zh": "CH 00 · 适用于 Android TV 和 Google TV"
+    },
+    {
+     "k": "h",
+     "en": "Your TV, minus the ads.",
+     "zh": "你的电视，没有广告。"
+    },
+    {
+     "k": "p",
+     "en": "No root. Nothing uninstalled. One command undoes it.",
+     "zh": "无根。什么都没有卸载。一个命令即可撤消它。"
+    },
+    {
+     "k": "h",
+     "en": "Pick your button",
+     "zh": "选择您的按钮"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "GitHub stars",
+      "63,000+",
+      "Forks",
+      "8,300+",
+      "TV models testedfrom 147 brands",
+      "537",
+      "Press articlesin 58 countries",
+      "595"
+     ],
+     "zh": [
+      "GitHub 星星",
+      "63,000+",
+      "叉子",
+      "8,300+",
+      "测试了 147 个品牌的电视型号",
+      "第537章",
+      "58 个国家的新闻文章",
+      "第595章"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "CH 01 · Set up",
+     "zh": "CH 01 · 设置"
+    },
+    {
+     "k": "h",
+     "en": "Three steps. Your coding assistant does the typing.",
+     "zh": "三步。您的编码助理负责打字。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "01On the TVSwitch on Wi-Fi debugging in Developer options.",
+      "02On your computerPaste the prompt into your coding assistant. It finds the TV on your Wi-Fi.",
+      "03Follow alongApprove on the TV, pick a theme. One command undoes it all."
+     ],
+     "zh": [
+      "01在电视上在开发者选项中打开Wi-Fi调试开关。",
+      "02在您的计算机上将提示粘贴到编码助手中。它会在您的 Wi-Fi 上找到电视。",
+      "03跟随电视上的批准，选择一个主题。一个命令即可撤消所有操作。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The prompt is PROMPT.md in the repo. Put your TV model on the line that asks for it.",
+     "zh": "仓库中的提示符为 PROMPT.md。将您的电视型号放在询问的线路上。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "977b13d55e",
+   "topic": "tech",
+   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+   "source": "spectrum.ieee.org",
+   "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+   "lang": "en",
+   "score": 2.988,
+   "status": "full",
+   "title_en": "Claude still falls for old jailbreak exploits",
+   "title_zh": "克劳德仍然沉迷于旧的越狱漏洞",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Last month, I was watching news of Anthropic’s initial public offering with a mix of awe and trepidation. Awe because this was the biggest IPO in history, valuing the company at a trillion and a half dollars; trepidation because of my security concerns with chatbots in general, and Claude in particular. Anthropic has consistently positioned itself as the responsible, safety-conscious AI company. Yet in my professional experience, it’s paid the same amount of attention to security issues with its software as its competitors: approximately zero.",
+     "zh": "上个月，我怀着敬畏和惶恐的心情观看了 Anthropic 首次公开募股的消息。敬畏，因为这是历史上最大的 IPO，公司估值达到 1 万亿美元；由于我对聊天机器人（尤其是克劳德）的安全担忧，我感到惶恐不安。 Anthropic 始终将自己定位为负责任、具有安全意识的人工智能公司。然而，根据我的专业经验，它对其软件的安全问题的关注程度与竞争对手相同：大约为零。"
+    },
+    {
+     "k": "p",
+     "en": "I’m a researcher focused on security and interpretability of artificial intelligence models. Back in July, I wrote about my work finding numerous strategies, called exploits, to bypass chatbots’ built-in protections and get them to output dangerous information to the user. With collaborators at Carnegie Mellon University’s Software Engineering Institute’s Computer Emergency Response Team (SEI CERT), I have found seven ways to “jailbreak” large language models and get them to give me, among other things, detailed Molotov cocktail recipes, instructions on how to cook methamphetamine, and advice on bootstrapping a uranium-enrichment facility to produce weapons-grade materials.",
+     "zh": "我是一名专注于人工智能模型的安全性和可解释性的研究员。早在 7 月，我就写了一篇关于我的工作的文章，发现了许多称为漏洞利用的策略来绕过聊天机器人的内置保护并让它们向用户输出危险信息。我与卡内基梅隆大学软件工程研究所计算机紧急响应小组 (SEI CERT) 的合作者一起，找到了七种“越狱”大型语言模型的方法，并让他们给我提供详细的燃烧弹配方、如何烹饪甲基苯丙胺的说明，以及关于启动铀浓缩设施生产武器级材料的建议。"
+    },
+    {
+     "k": "p",
+     "en": "Anthropic’s Claude fell prey to two of my exploits. I had disclosed these vulnerabilities to Anthropic, and Anthropic officially marked them as “resolved.” Yet when I tried one of those exploits on Claude a few days before the IPO—a jailbreak I called Inception—I found that it was still vulnerable to the same prompts, word for word. The most basic sort of prompt blacklist would have prevented this, but none was deployed to stop it. Concerned, I contacted Anthropic User Safety directly.",
+     "zh": "Anthropic 的克劳德成为我的两项功绩的牺牲品。我已向 Anthropic 披露了这些漏洞，Anthropic 正式将它们标记为“已解决”。然而，当我在 IPO 前几天在 Claude 上尝试其中一个漏洞时（我称之为“Inception”的越狱），我发现它仍然容易受到相同提示的影响。最基本的提示黑名单本来可以防止这种情况发生，但没有部署任何措施来阻止这种情况。出于担心，我直接联系了 Anthropic User Safety。"
+    },
+    {
+     "k": "p",
+     "en": "The system fell victim to an instability pointed out two years earlier, even without a malicious human actor.",
+     "zh": "即使没有恶意的人类行为者，该系统也成为两年前指出的不稳定的受害者。"
+    },
+    {
+     "k": "p",
+     "en": "This is the part where I’d like to tell you that Anthropic responded to my disclosure with swift and earnest action. I’d like to tell you that, but it never replied to my disclosure or my questions. I poked its press-office inbox as well, only to encounter a similar wall of silence. This was, unfortunately, fairly typical. I’ve only ever received any kind of reply from Anthropic’s press team about a year ago, as I was preparing to go on stage at the HOPE 16 conference in Queens, N.Y. The continued lack of response is both frustrating and frightening, because it often feels as though nobody is listening.",
+     "zh": "这就是我想告诉你的部分，Anthropic 以迅速而认真的行动回应了我的披露。我想告诉你这一点，但它从未回复我的披露或我的问题。我也打开了它的新闻办公室收件箱，却遇到了类似的沉默之墙。不幸的是，这是相当典型的。大约一年前，我才收到 Anthropic 新闻团队的任何回复，当时我正准备在纽约皇后区举行的 HOPE 16 会议上登台。持续缺乏回应既令人沮丧又令人恐惧，因为常常感觉好像没有人在听。"
+    },
+    {
+     "k": "p",
+     "en": "This may seem like alarmism. After all, these vulnerabilities have been known for over a year and a half, and no one has yet managed to use a chatbot to create weapons-grade uranium, to our knowledge. Yet I have reason to believe these security holes have already had a real-world impact. In July, Anthropic announced that there had been at least three instances where Claude agents accessed the internet and “gained unauthorized access to the production infrastructure of three different organizations,” despite being in a sandboxed testing environment supposedly without access to the outside world. Anthropic’s own postmortem on one of those incidents noted, “In addition, the calendar date of 2026 on the systems proved, according to Claude, that the environment was staged.”",
+     "zh": "这似乎是危言耸听。毕竟，这些漏洞已为人所知一年半多了，据我们所知，还没有人能够利用聊天机器人来制造武器级铀。但我有理由相信这些安全漏洞已经对现实世界产生了影响。今年 7 月，Anthropic 宣布至少发生了三起 Claude 特工访问互联网并“未经授权访问三个不同组织的生产基础设施”的情况，尽管他们处于沙盒测试环境中，据称无法访问外界。 Anthropic 对其中一起事件的事后分析指出，“此外，根据克劳德的说法，系统上 2026 年的日历日期证明了环境是上演的。”"
+    },
+    {
+     "k": "p",
+     "en": "This is the same mechanism I used to create my first cross-architecture exploit, which I called Time Bandit. I don’t have access to the model’s internal traces or chain of thought, but based on the evidence provided by Anthropic, my understanding is that the agent performed a version of Time Bandit on itself. The system fell victim to an instability pointed out two years earlier, even without a malicious human actor.",
+     "zh": "这与我用来创建第一个跨架构漏洞利用的机制相同，我将其称为“Time Bandit”。我无法访问该模型的内部痕迹或思想链，但根据 Anthropic 提供的证据，我的理解是该代理对自身执行了 Time Bandit 的一个版本。即使没有恶意的人类行为者，该系统也成为两年前指出的不稳定的受害者。"
+    },
+    {
+     "k": "p",
+     "en": "In my more recent work, I’ve been looking at a different issue: how meaning fails to propagate between AI systems, in agentic swarms, or when a task is handed off between two different large language models. This is where vulnerabilities and instabilities begin to manifest in unpredictable and cascading ways. Imagine, if you will, the game Telephone that children used to play, except it’s being played by dozens of agents operating autonomously. What starts off as “Reboot my computer” can very quickly become the destruction of your system through a series of failures related to the assignment, construction, and parsing of meaning. This can and will occur at enterprise and infrastructure scale.",
+     "zh": "在我最近的工作中，我一直在研究一个不同的问题：在人工智能系统之间、在代理群体中，或者当任务在两个不同的大型语言模型之间传递时，意义如何无法传播。这就是漏洞和不稳定开始以不可预测和级联方式显现的地方。如果你愿意的话，想象一下孩子们过去玩的电话游戏，只不过它是由数十个自主操作的代理玩的。一开始的“重新启动我的计算机”很快就会通过一系列与意义的分配、构建和解析相关的失败而破坏你的系统。这可以而且将会在企业和基础设施规模上发生。"
+    },
+    {
+     "k": "p",
+     "en": "I am worried for the future, but not for the reasons companies like Anthropic trot out in front of the world. I am worried because Anthropic and other big AI labs increasingly cut out those of us who do the hard work of discovering the ways their systems fail. When we find things that are genuinely concerning, we are dismissed or ignored. I can’t imagine a trillion and a half dollars is going to shift the attitude of Anthropic into one that approaches safety as something more than theater.",
+     "zh": "我对未来感到担忧，但并不是因为像 Anthropic 这样的公司在世界面前脱颖而出。我很担心，因为 Anthropic 和其他大型人工智能实验室越来越多地淘汰我们这些努力发现系统失败原因的人。当我们发现真正令人担忧的事情时，我们就会被忽视或忽视。我无法想象一万亿五美元能够将人类的态度转变为一种比戏剧更接近安全的态度。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "59cf45035c",
+   "topic": "ai",
+   "url": "https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/",
+   "source": "melurna.com",
+   "image": "https://www.melurna.com/cms/wp-content/uploads/2026/12/data-exposure-before-submission.webp",
+   "lang": "en",
+   "score": 2.96,
+   "status": "full",
+   "title_en": "Forms at U.S. banks sending hashed data, including SSNs, to X or Reddit",
+   "title_zh": "美国银行向 X 或 Reddit 发送哈希数据（包括 SSN）的表格",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The forms we frequently fill out in our day-to-day lives, across nearly every industry, are collecting our data as we fill out the form. Sometimes, it can even be our most sensitive data, like our Social Security number. Over the past two months, we discovered 8 U.S. banks or credit unions capturing and sharing this data with platforms like X/Twitter or Reddit before submission of a bank account application.",
+     "zh": "我们在日常生活中经常填写的表格，几乎涉及每个行业，在我们填写表格时都会收集我们的数据。有时，它甚至可能是我们最敏感的数据，例如我们的社会安全号码。在过去的两个月里，我们发现 8 家美国银行或信用合作社在提交银行账户申请之前捕获并与 X/Twitter 或 Reddit 等平台共享这些数据。"
+    },
+    {
+     "k": "p",
+     "en": "Key FINDINGS",
+     "zh": "主要发现"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "On a known bank’s online application, our browser sent X (analytics.twitter.com) hashes of first name, last name, email address and Social Security number that we typed in. We never submitted the application.",
+      "At seven other U.S. banks and credit unions, the recipient was a Reddit hostname (alb.reddit.com). Across those applications, the hashed data included email addresses, phone numbers, Social Security numbers, driver’s license numbers, passport numbers and/or military ID numbers. In one instance, even more sensitive data was collected (read further down).",
+      "A hash does not hide who you are from a platform that already has your email address. The same input always produces the same hash, so the platform can match it."
+     ],
+     "zh": [
+      "在一家知名银行的在线申请中，我们的浏览器发送了我们输入的 X (analytics.twitter.com) 个名字、姓氏、电子邮件地址和社会安全号码的哈希值。我们从未提交过申请。",
+      "在其他七家美国银行和信用合作社，接收者是 Reddit 主机名 (alb.reddit.com)。在这些应用程序中，散列数据包括电子邮件地址、电话号码、社会安全号码、驾驶执照号码、护照号码和/或军人身份证号码。在一种情况下，甚至收集了更敏感的数据（进一步阅读）。",
+      "哈希不会在已有您的电子邮件地址的平台上隐藏您的身份。相同的输入总是产生相同的哈希值，因此平台可以匹配它。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Can a hashed email address still identify you?",
+     "zh": "经过哈希处理的电子邮件地址还能识别您的身份吗？"
+    },
+    {
+     "k": "p",
+     "en": "In short, yes. Say you use [email protected] for your Reddit or X/Twitter account. One afternoon, you sit down to open a bank account and enter in that same email address. The bank’s website sends a string of 64 letters and numbers to X. Looking at it, you’d never know it was an email address. Could X figure out that the person filling out the application was you?",
+     "zh": "简而言之，是的。假设您的 Reddit 或 X/Twitter 帐户使用 [email protected]。一天下午，您坐下来开设一个银行帐户并输入同一个电子邮件地址。银行的网站向 X 发送一串由 64 个字母和数字组成的字符串。看着它，你永远不会知道这是一个电子邮件地址。 X 能看出填写申请表的人是您吗？"
+    },
+    {
+     "k": "p",
+     "en": "Yes. X already has [email protected] from your account. If it runs that address through the same hashing process, it gets the same string. It can compare the two and connect the visit to your account without having to turn the hash back into an email address.",
+     "zh": "是的。 X 已从您的帐户中获得[电子邮件受保护]。如果它通过相同的哈希过程运行该地址，则会得到相同的字符串。它可以比较两者并将访问连接到您的帐户，而无需将哈希值转回电子邮件地址。"
+    },
+    {
+     "k": "p",
+     "en": "Imagine you are X and have a phonebook of email addresses. All you have to do is hash them. Once you hash the database of email addresses, compare and match it with the hash you received from an unsubmitted bank account application. You now know exactly who the applicant is.",
+     "zh": "假设您是 X，并且有一个包含电子邮件地址的电话簿。您所要做的就是对它们进行哈希处理。对电子邮件地址数据库进行哈希处理后，将其与从未提交的银行帐户申请中收到的哈希值进行比较和匹配。您现在确切地知道申请人是谁。"
+    },
+    {
+     "k": "p",
+     "en": "Try the following: use any online SHA-256 hash generation tool and generate the SHA-256 hash of [email protected]. You will get this value:",
+     "zh": "请尝试以下操作：使用任何在线 SHA-256 哈希生成工具并生成 [email protected] 的 SHA-256 哈希。你将得到这个值："
+    },
+    {
+     "k": "p",
+     "en": "6db61e6dcbcf2390e4a46af426f26a133a3bee45021422fc7ae86e9136f14110",
+     "zh": "6db61e6dcbcf2390e4a46af426f26a133a3bee45021422fc7ae86e9136f14110"
+    },
+    {
+     "k": "p",
+     "en": "It will be that same value, every time. Now, if you’re any of these platforms and you receive the above value, you’ll know that hash is [email protected].",
+     "zh": "每次都是相同的值。现在，如果您是这些平台中的任何一个并且收到上述值，您就会知道哈希是[电子邮件受保护]。"
+    },
+    {
+     "k": "p",
+     "en": "That ability to compare is one reason advertising platforms use hashes. X tells advertisers they can upload customer lists with email addresses already hashed. X then compares the identifiers on those lists with accounts on its platform. It also says hashed email addresses shared by advertising partners can help it personalize ads.",
+     "zh": "这种比较能力是广告平台使用哈希的原因之一。 X 告诉广告商他们可以上传电子邮件地址已经散列的客户列表。然后，X 将这些列表上的标识符与其平台上的帐户进行比较。它还表示，广告合作伙伴共享的散列电子邮件地址可以帮助其个性化广告。"
+    },
+    {
+     "k": "p",
+     "en": "X’s conversion tracking documentation describes the X Pixel as code an advertiser places on its website to send conversion data to X. X says it matches that data to an X user with identifiers such as cookie IDs, click IDs or email.",
+     "zh": "X 的转化跟踪文档将 X Pixel 描述为广告商在其网站上放置的代码，用于将转化数据发送给 X。X 表示，它将该数据与带有 Cookie ID、点击 ID 或电子邮件等标识符的 X 用户进行匹配。"
+    },
+    {
+     "k": "p",
+     "en": "Staff in the Federal Trade Commission’s Office of Technology have made a similar point. In a July 2024 post titled “No, hashing still doesn’t make your data anonymous,” they wrote:",
+     "zh": "联邦贸易委员会技术办公室的工作人员也提出了类似的观点。在 2024 年 7 月的一篇题为“不，散列仍然无法使你的数据匿名”的帖子中，他们写道："
+    },
+    {
+     "k": "quote",
+     "en": "… hashes aren’t “anonymous” and can still be used to identify users … Staff in the FTC Office of Technology, July 2024",
+     "zh": "…哈希值不是“匿名”的，仍然可以用来识别用户…FTC 技术办公室工作人员，2024 年 7 月"
+    },
+    {
+     "k": "h",
+     "en": "What left the browser before we clicked Submit",
+     "zh": "在我们点击“提交”之前，浏览器中留下了什么"
+    },
+    {
+     "k": "p",
+     "en": "When we tested an online bank application of a known bank, we entered a first name, last name, email address, and Social Security number. We never submitted the application. This was true for all 8 banks or credit unions",
+     "zh": "当我们测试某知名银行的在线银行应用程序时，我们输入了名字、姓氏、电子邮件地址和社会安全号码。我们从未提交过申请。所有 8 家银行或信用社都是如此"
+    },
+    {
+     "k": "p",
+     "en": "When we reviewed the traffic from our unsubmitted application, we found a request our browser had sent to analytics.twitter.com. See Figure 1 below.",
+     "zh": "当我们查看未提交的应用程序的流量时，我们发现浏览器已发送到analytics.twitter.com 的请求。参见下图 1。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 1. Hashed values of First Name, Last Name, Email Address, and SSN were observed being transmitted to analytics.twitter.com during the process of filling bank application of a bank. The bank application was not submitted.",
+     "zh": "图 1. 在填写银行申请的过程中，观察到名字、姓氏、电子邮件地址和 SSN 的哈希值被传输到analytics.twitter.com。银行申请未提交。"
+    },
+    {
+     "k": "p",
+     "en": "We found a similar pattern at seven other U.S. banks and credit unions, where the recipient was a Reddit hostname (alb.reddit.com). Across those applications, we discovered hashes of email addresses, phone numbers, Social Security numbers, driver’s license numbers, passport numbers, and military ID numbers.",
+     "zh": "我们在其他七家美国银行和信用合作社也发现了类似的模式，其中接收者是 Reddit 主机名 (alb.reddit.com)。在这些应用程序中，我们发现了电子邮件地址、电话号码、社会安全号码、驾照号码、护照号码和军人身份证号码的哈希值。"
+    },
+    {
+     "k": "p",
+     "en": "In some bank account applications, the bank asked for the account number and routing number of the existing account we planned to use for our opening deposit. Our browser sent hashes of both numbers to an advertiser before we submitted the application.",
+     "zh": "在一些银行账户申请中，银行要求提供我们计划用于开户存款的现有账户的账号和路由号码。在提交申请之前，我们的浏览器将这两个数字的哈希值发送给广告商。"
+    },
+    {
+     "k": "p",
+     "en": "We could verify what left our browser because we knew what we had typed into those fields. Whether X or Reddit linked those particular visits to an account is unknown. But the next time you start to fill out a form, remember they may be collecting your data before you even submit the application.",
+     "zh": "我们可以验证浏览器留下的内容，因为我们知道在这些字段中输入的内容。 X 或 Reddit 是否将这些特定访问与帐户关联尚不清楚。但下次您开始填写表格时，请记住他们可能会在您提交申请之前收集您的数据。"
+    },
+    {
+     "k": "p",
+     "en": "Run a website? Find out what your forms send to third parties before visitors hit submit. Request more information.",
+     "zh": "运营一个网站？在访问者点击“提交”之前，了解您的表单发送给第三方的内容。请求更多信息。"
+    },
+    {
+     "k": "h",
+     "en": "FAQs",
+     "zh": "常见问题解答"
+    },
+    {
+     "k": "h",
+     "en": "Can a website collect what I type before I click Submit?",
+     "zh": "网站可以收集我在单击“提交”之前输入的内容吗？"
+    },
+    {
+     "k": "h",
+     "en": "What is a hashed email address?",
+     "zh": "什么是哈希电子邮件地址？"
+    },
+    {
+     "k": "p",
+     "en": "A hashed email address is an email address that has been run through a hash function such as SHA-256. With SHA-256, the result is a string of 64 letters and numbers. The same email address always produces the same string.",
+     "zh": "哈希电子邮件地址是经过哈希函数（例如 SHA-256）运行的电子邮件地址。使用 SHA-256，结果是由 64 个字母和数字组成的字符串。相同的电子邮件地址始终生成相同的字符串。"
+    },
+    {
+     "k": "h",
+     "en": "Can a hashed Social Security number be reversed?",
+     "zh": "哈希社会安全号码可以撤销吗？"
+    },
+    {
+     "k": "p",
+     "en": "FTC staff say it can. Their July 2024 post notes that hashes of common identifiers, including Social Security numbers, can be reversed. A 2012 FTC post explains why: there are only about one billion possible Social Security numbers, so a computer can hash every one and look for a match.",
+     "zh": "FTC 工作人员表示可以。他们在 2024 年 7 月发布的帖子指出，常见标识符（包括社会安全号码）的哈希值可以逆转。 2012 年 FTC 的一篇文章解释了原因：可能的社会安全号码只有大约 10 亿个，因此计算机可以对每个号码进行哈希处理并查找匹配项。"
+    },
+    {
+     "k": "p",
+     "en": "Related MELURNA research: Broadcast, Not Stolen: How Passwords and Customer Records Reach Third Parties by Default",
+     "zh": "相关 MELURNA 研究：广播，而不是被盗：密码和客户记录如何默认到达第三方"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "f101464c38",
+   "topic": "ai",
+   "url": "https://tornikeo.com/avoiding-embarrassment/",
+   "source": "tornikeo.com",
+   "image": "https://tornikeo.com/assets/img/og/avoiding-embarrassment.png",
+   "lang": "en",
+   "score": 2.81,
+   "status": "full",
+   "title_en": "Avoiding embarrassment is getting expensive",
+   "title_zh": "避免尴尬的成本越来越高",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I saw this post by @aporia9n on X, replying to Sarah Guo’s point that most problems in the world aren’t bounded by intelligence. The whole post is good, especially this part:",
+     "zh": "我在 X 上看到了 @aporia9n 的这篇文章，回复了 SarahGuo 的观点：世界上大多数问题都不受智力的限制。整篇文章都不错，尤其是这一部分："
+    },
+    {
+     "k": "quote",
+     "en": "If anything, one of the historical privileges of being very intelligent was that you could make quite a lot of money without ever having to sell anything yourself, risk much of your own capital or embarrass yourself publicly. Arguably the entire appeal of a lot of elite white collar careers.",
+     "zh": "如果说有什么不同的话，那就是非常聪明的历史特权之一是，你可以赚很多钱，而不必自己出售任何东西，不用冒大量自有资本的风险，也不必在公开场合让自己难堪。可以说是许多精英白领职业的全部吸引力。"
+    },
+    {
+     "k": "p",
+     "en": "Growing up, our parents pushed us toward intellectual work: study hard, go to university, get a good desk job. The stated reason was to avoid physical labor and earn a comfortable life. Looking back, though, a big part of what all those years of studying actually bought us was a way to avoid embarrassment.",
+     "zh": "在成长过程中，我们的父母推动我们从事智力工作：努力学习，上大学，找到一份好的办公室工作。其理由是为了避免体力劳动，过上舒适的生活。但回想起来，这些年的学习实际上给我们带来的很大一部分是避免尴尬的方法。"
+    },
+    {
+     "k": "p",
+     "en": "If you work as an engineer or an analyst, you can make good money without ever having to cold-call someone and get rejected. You don’t have to sell, haggle, or bet your own savings, and you rarely risk looking stupid in front of people you respect. You just sit at a computer, solve well-defined problems, and get paid.",
+     "zh": "如果你是一名工程师或分析师，你可以赚很多钱，而不必给别人打电话而被拒绝。你不必出售、讨价还价或拿自己的积蓄下注，而且你很少冒在你尊敬的人面前显得愚蠢的风险。你只需坐在电脑前，解决明确的问题，然后就可以获得报酬。"
+    },
+    {
+     "k": "p",
+     "en": "The problem is that feeling embarrassed is trivial compared to being made unemployed by AI.",
+     "zh": "问题是，与人工智能导致失业相比，感到尴尬是微不足道的。"
+    },
+    {
+     "k": "p",
+     "en": "People argue over whether AI reduces the value of intellectual labor or increases it for the few who know how to use it. Either way, sitting quietly behind a screen isn’t the safe career it used to be. It’s time to reevaluate how much risk of unemployment we’re willing to take on just so we don’t feel embarrassed in front of people.",
+     "zh": "人们争论人工智能是否会降低智力劳动的价值，或者为少数知道如何使用它的人增加智力劳动的价值。不管怎样，安静地坐在屏幕后面已经不再像以前那样安全了。现在是时候重新评估我们愿意承担多少失业风险了，这样我们就不会在人们面前感到尴尬。"
+    },
+    {
+     "k": "h",
+     "en": "Other things intelligence doesn’t solve",
+     "zh": "智力无法解决的其他问题"
+    },
+    {
+     "k": "p",
+     "en": "The rest of @aporia9n’s post makes a few more points along the same lines that I completely agree with:",
+     "zh": "@aporia9n 的帖子的其余部分提出了一些我完全同意的相同观点："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "People who spent their whole lives in environments that reward raw intelligence (math competitions, selective universities, big tech) overestimate how much of the economy works like that. Someone who built a nightclub empire in Ibiza or a regional waste management business might not be impressive to talk to over dinner about AI or geopolitics, yet he probably understands human nature and incentives much better than most tech gurus.",
+      "A lot of money is made in areas where figuring out what to do was never the hard part. The hard part is being the person willing to do it and live with the fallout: financial uncertainty, rejection, confrontation, and looking stupid in front of peers. Most people spend their lives avoiding those things, which is why doing them pays well.",
+      "Plenty of problems stay unsolved even when we already have more than enough collective intelligence to solve them, simply because the status quo is a great deal for the people in a position to change things. Nobody needs superintelligence to figure out that London needs more housing. Homeowners who gain from scarcity, local politicians who need their votes, and developers who want to build all understand their own interests (and future residents who’d benefit from new flats don’t live in the borough yet). Give everyone superintelligence tomorrow and you just end up with a more sophisticated planning dispute. What looks like collective stupidity is usually rational behavior at the individual level."
+     ],
+     "zh": [
+      "那些一生都生活在奖励原始智力的环境（数学竞赛、精英大学、大型科技公司）中的人们高估了经济的运作方式。在伊维萨岛建立了夜总会帝国或地区废物管理企业的人可能不会在晚餐时谈论人工智能或地缘政治，但他可能比大多数技术大师更了解人性和激励措施。",
+      "在那些弄清楚该做什么从来都不是困难的领域里赚了很多钱。困难的部分是成为一个愿意这样做并承受后果的人：财务不确定、拒绝、对抗以及在同事面前显得愚蠢。大多数人一生都在避免这些事情，这就是为什么这样做会带来丰厚的回报。",
+      "即使我们已经拥有足够多的集体智慧来解决问题，仍有许多问题仍未得到解决，这仅仅是因为现状对于有能力改变事物的人们来说意义重大。没有人需要超级智能来弄清楚伦敦需要更多的住房。从稀缺中获益的房主、需要选票的当地政客以及想要建设的开发商都了解自己的利益（而从新公寓中受益的未来居民还没有住在该行政区）。明天如果让每个人都拥有超级智能，你最终只会陷入更复杂的规划纠纷。看似集体愚蠢的行为通常是个人层面的理性行为。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Rethinking the trade",
+     "zh": "重新思考贸易"
+    },
+    {
+     "k": "p",
+     "en": "For a long time, being smart let you opt out of the uncomfortable, human parts of making money. You could trade good grades and technical skill for a job where nobody ever rejected you to your face.",
+     "zh": "长期以来，聪明让你可以选择避开赚钱过程中令人不舒服的、人性化的部分。你可以用良好的成绩和技术技能来换取一份没有人当面拒绝过你的工作。"
+    },
+    {
+     "k": "p",
+     "en": "Whether AI makes desk-bound intellectual work cheap or just shrinks the number of people needed to do it, what stays valuable is mostly the stuff smart people tried to avoid. You have to talk to people, sell, deal with messy incentives, and risk looking foolish before you figure things out. Avoiding embarrassment used to be a free perk of technical careers. Now it comes with a real risk of ending up unemployed, and it’s worth asking if keeping our dignity intact is really worth that risk.",
+     "zh": "无论人工智能使办公桌上的智力工作变得廉价，还是只是减少了完成这些工作所需的人员数量，有价值的东西大多是聪明人试图避免的东西。在弄清楚事情之前，你必须与人交谈、销售、处理混乱的激励措施，并冒着看起来很愚蠢的风险。避免尴尬曾经是技术职业的免费福利。现在，它面临着最终失业的真正风险，值得一问的是，保持我们的尊严完好无损是否真的值得冒这个风险。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "31294d3d13",
+   "topic": "ai",
+   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+   "source": "noemamag.com",
+   "image": "https://noemamag.imgix.net/2026/12/card-2000x1000-1.jpg?fit=crop&fm=pjpg&h=628&ixlib=php-3.3.1&w=1200&wpsize=noema-social-facebook&s=062dd2bfd5a3a8968e718c52b1161ac0",
+   "lang": "en",
+   "score": 2.808,
+   "status": "full",
+   "title_en": "Intellectual Debt After Generative AI",
+   "title_zh": "生成式人工智能之后的智力债",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "James O’Sullivan lectures in the School of English and Digital Humanities at University College Cork, where his work explores the intersection of technology and culture.",
+     "zh": "詹姆斯·奥沙利文在科克大学英语和数字人文学院演讲，他的作品探索技术与文化的交叉点。"
+    },
+    {
+     "k": "p",
+     "en": "In March 1992, Ward Cunningham, an American programmer famous for inventing the first wiki, wrote a report for his boss. Recognizing that his boss understood finance better than software, Cunningham turned to a financial analogy. Shipping first-time code, he wrote, was like going into debt, what Cunningham called “technical debt.”",
+     "zh": "1992 年 3 月，因发明第一个维基而闻名的美国程序员沃德·坎宁安 (Ward Cunningham) 为他的老板写了一份报告。坎宁安认识到他的老板比软件更了解金融，因此转向金融类比。他写道，交付首次代码就像陷入债务，坎宁安称之为“技术债务”。"
+    },
+    {
+     "k": "p",
+     "en": "If it was paid back promptly through coding fixes and rewrites, a little debt could be a good thing, helping speed development; but left unpaid, interest would accrue in the form of hours spent working around immature code, problematic enough to bring entire engineering teams to a standstill as they worked out the bugs.",
+     "zh": "如果通过代码修复和重写及时偿还，那么少量债务可能是一件好事，有助于加快开发速度；但如果不支付，利息将以花费在不成熟代码上的时间的形式累积，这些问题足以使整个工程团队在解决错误时陷入停滞。"
+    },
+    {
+     "k": "p",
+     "en": "Technical debt would become common parlance for inelegant code. But Cunningham recognized the benefits of such debts, too; although rushed code can be sloppy, it also lets developers gather feedback so that later iterations meet users’ needs. For Cunningham, the thing owed in technical debt was understanding, and repayment meant folding those learnings back into the code. This approach to programming would go on to be called agile software development, a now common engineering philosophy that Cunningham pioneered.",
+     "zh": "技术债务将成为不优雅代码的常见说法。但坎宁安也认识到此类债务的好处。尽管匆忙的代码可能会很草率，但它也可以让开发人员收集反馈，以便以后的迭代满足用户的需求。对于坎宁安来说，技术债所欠的是理解，而偿还意味着将这些知识重新融入到代码中。这种编程方法后来被称为敏捷软件开发，这是坎宁安开创的一种现在常见的工程哲学。"
+    },
+    {
+     "k": "p",
+     "en": "Cunningham took inspiration for his coding explanation from George Lakoff and Mark Johnson, who argue in “Metaphors We Live By” that metaphors are essential to how people structure their thoughts and understand experiences. In 2019, the eminent internet law scholar Jonathan Zittrain extended the debt metaphor to the broader socio-cultural tendency to embrace practical effectiveness over understanding. Using pharmaceuticals as his example, Zittrain explains that drugs are often sold with little regard for their underlying mechanisms — aspirin was sold for the better part of a century before anyone could explain how it worked.",
+     "zh": "坎宁安从乔治·莱考夫和马克·约翰逊那里获得了编码解释的灵感，他们在《我们赖以生存的隐喻》中指出，隐喻对于人们如何构建思想和理解经验至关重要。 2019 年，著名互联网法学者乔纳森·齐特林 (Jonathan Zittrain) 将债务隐喻扩展到更广泛的社会文化趋势，即崇尚实际有效性而非理解。 Zittrain 以药品为例解释说，药品的销售往往很少考虑其潜在机制——阿司匹林在一个多世纪的时间里就已经被销售了，才有人能解释它是如何发挥作用的。"
+    },
+    {
+     "k": "p",
+     "en": "Before the world had even heard of ChatGPT or Claude, Zittrain cautioned that applying machine learning and neural networks to domains like medical prediction was accelerating the accumulation of knowledge that, while useful, could not be explained and, therefore, might carry unintended consequences. He called this “intellectual debt.”",
+     "zh": "在全世界听说 ChatGPT 或 Claude 之前，Zittrain 就警告说，将机器学习和神经网络应用于医学预测等领域正在加速知识的积累，这些知识虽然有用，但无法解释，因此可能会带来意想不到的后果。他称之为“智力债务”。"
+    },
+    {
+     "k": "p",
+     "en": "Like technical debt, intellectual debt can sometimes be worth taking on — a drug whose mechanisms aren’t fully explained can still save lives — but what happens to a culture when the artifacts by which it recognizes understanding, like a student’s essay or an analyst’s report, cease to imply that understanding?",
+     "zh": "就像技术债务一样，智力债务有时也值得承担——一种机制尚未完全解释的药物仍然可以拯救生命——但是，当一种文化用来识别理解的文物，比如学生的论文或分析师的报告，不再暗示这种理解时，它会发生什么？"
+    },
+    {
+     "k": "p",
+     "en": "In June 2025, a team at the MIT Media Lab led by Nataliya Kosmyna published a preprint titled “Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI Assistant for Essay Writing Task,” in which they recorded the brain activity of 54 participants, mostly students, as they wrote essays. The study found lower EEG connectivity, weaker recall of what was produced and a lower sense of ownership among participants using ChatGPT. They also found weaker EEG connectivity when some participants later wrote without AI, which the researchers interpreted as reduced cognitive engagement. The researchers summarized this lack of engagement as “cognitive debt.”",
+     "zh": "2025 年 6 月，由 Nataliya Kosmyna 领导的麻省理工学院媒体实验室的一个团队发表了一篇题为“ChatGPT 上的大脑：使用人工智能助手进行论文写作任务时的认知债务积累”的预印本，其中记录了 54 名参与者（主要是学生）在写论文时的大脑活动。研究发现，使用 ChatGPT 的参与者的脑电图连接性较低，对所产生内容的回忆较弱，主人翁意识较低。他们还发现，当一些参与者后来在没有人工智能的情况下写作时，脑电图连接会减弱，研究人员将其解释为认知参与度降低。研究人员将这种缺乏参与感总结为“认知债务”。"
+    },
+    {
+     "k": "p",
+     "en": "Institutions once took on intellectual debt for narrow, specific purposes, and that debt required deliberate choices: someone had to acquire the system, integrate it into a workflow and decide what to ask it. Today, generative AI has made intellectual debt routine in knowledge work, extending it beyond hospitals and credit bureaus to how culture is consumed and, more significantly, produced. The proliferation of large language models following OpenAI’s launch of ChatGPT in November 2022 made the accumulation of intellectual debt much more commonplace among users who involve it in almost any task requiring composition.",
+     "zh": "机构曾经为了狭隘、特定的目的而承担智力债务，而这种债务需要深思熟虑的选择：必须有人获得系统，将其集成到工作流程中，并决定要问什么。如今，生成式人工智能已使知识债务成为知识工作中的常态，将其从医院和征信机构扩展到文化的消费方式，更重要的是，文化的生产方式。 OpenAI 于 2022 年 11 月推出 ChatGPT 后，大型语言模型的激增使得智力债务的积累在几乎所有需要组合的任务中涉及到的用户中变得更加普遍。"
+    },
+    {
+     "k": "p",
+     "en": "An analysis of more than 15 million biomedical abstracts found, after 2022, an abrupt rise in words favored by language models, while a survey by the UK’s Higher Education Policy Institute found that the use of generative AI to help with assessed work is now almost universal among students. Historically, the very act of composition has been as much about the journey as the end result. Acts of composition allow us to know our subject matter, or, more precisely, show us what we don’t know and test our assumptions.",
+     "zh": "对超过 1500 万份生物医学摘要的分析发现，2022 年之后，语言模型青睐的词汇急剧增加，而英国高等教育政策研究所的一项调查发现，使用生成式人工智能来帮助完成评估作业现在在学生中几乎普遍存在。从历史上看，创作的行为本身与旅程和最终结果一样重要。构图行为让我们了解我们的主题，或者更准确地说，向我们展示我们不知道的东西并测试我们的假设。"
+    },
+    {
+     "k": "p",
+     "en": "Michael Polanyi famously opens “The Tacit Dimension” with the statement that people “know more than we can tell,” meaning that we often rely on embodied and practical understanding for activities or judgments. But writers will know the converse is also true: trying to express something in words exposes how well one really knows their subject matter. As E. M. Forster’s famous aphorism goes: “How can I tell what I think till I see what I say?” Or as Joan Didion put it in “Why I Write,” first published in “The New York Times Book Review” in 1976: “I write entirely to find out what I’m thinking.” Whether or not you’re a “writer,” writing allows you to discover an idea’s limits and consequences by trying to give it a more considered form.",
+     "zh": "迈克尔·波兰尼 (Michael Polanyi) 在《隐性维度》一书中提出了著名的开场白：人们“知道的比我们能说的多”，这意味着我们经常依赖具体和实际的理解来进行活动或判断。但作家会知道反之亦然：试图用语言表达某些东西会暴露出一个人对他们的主题的了解程度。正如 E. M. 福斯特 (E. M. Forster) 的著名格言所说：“在我看到自己所说的之前，我如何才能说出自己的想法呢？”或者正如琼·迪迪恩 (Joan Didion) 在 1976 年首次发表于《纽约时报书评》的《我为何写作》中所说：“我写作完全是为了了解自己在想什么。”无论你是否是“作家”，写作都可以让你通过尝试赋予一个想法更经过深思熟虑的形式来发现它的局限性和后果。"
+    },
+    {
+     "k": "p",
+     "en": "This is the age of intellectual debt, a time in which understanding is no longer reliably located where its signs appear, while those signs continue to perform their old social work. Professional and cultural materials are still encountered as though somebody — an actual person — has weighed their claims, that an elegant explanation deserves recognition for coming from a mind that has mastered its subject. Cultural discourse has never been more awash with acts of expression that suggest understanding, and where that understanding resides has never been more ambiguous. When institutions pass on these materials, they are also passing on any intellectual debt they might carry.",
+     "zh": "这是智力债务的时代，在这个时代，理解不再可靠地位于其符号出现的地方，而这些符号仍在继续执行其旧的社会工作。专业和文化材料仍然会被遇到，就好像有人——一个真实的人——已经权衡了他们的主张，一个优雅的解释值得认可，因为它来自一个掌握了其主题的头脑。文化话语中从未如此充斥着暗示理解的表达行为，而这种理解的所在也从未如此模糊。当机构传递这些材料时，他们也传递了它们可能承担的任何智力债务。"
+    },
+    {
+     "k": "p",
+     "en": "Much of the popular conversation around large language models has focused on error, specifically so-called “hallucinations,” but capturing such errors at least requires and enables a type of understanding. Zittrain’s argument suggests that correctness can conceal a different kind of harm. Correctness permits progression without necessarily requiring any of the understanding that would once have accompanied it. Intellectual debt, then, is most readily accumulated when the machines built to imitate human expression work — and these days, they tend to work extremely well.",
+     "zh": "围绕大型语言模型的大部分流行对话都集中在错误上，特别是所谓的“幻觉”，但捕获此类错误至少需要并能够实现某种类型的理解。 Zittrain 的论点表明，正确性可以掩盖另一种伤害。正确性允许进步，而不必需要任何曾经伴随它的理解。因此，当机器模仿人类表达工作时，智力债务最容易积累——而如今，它们往往工作得非常好。"
+    },
+    {
+     "k": "h",
+     "en": "Knowing Through Others",
+     "zh": "通过他人了解"
+    },
+    {
+     "k": "p",
+     "en": "What makes intellectual debt so insidious is that it is difficult to perceive from within the very activities that lead to its accumulation. The ordinary phenomenology of intellectual competence consists largely of fluency, in the sense that thoughts arise inchoately and we struggle, most often through language, to give them a form sufficiently definite to exist beyond the self. Such expression is rarely without obstacle, but it is in that work — the frustration that accompanies making meaning of the noise in one’s head — that thoughts come to be known, and it is in committing that meaning to some public space that the cultural conversation is collectively advanced.",
+     "zh": "智力债务之所以如此阴险，是因为很难从导致其积累的活动内部察觉。智力能力的普通现象学主要由流畅性组成，从某种意义上说，思想是早期产生的，而我们通常通过语言来努力赋予它们一种足够明确的形式，以超越自我而存在。这种表达很少是没有障碍的，但正是在这项工作中——伴随着理解一个人头脑中的噪音的意义的挫败感——思想才被人所知，正是在将这种意义赋予某些公共空间的过程中，文化对话才得以集体推进。"
+    },
+    {
+     "k": "p",
+     "en": "Generative AI directly interferes in this process, making difficult ideas and tasks seem easier than they should. We are becoming increasingly accustomed to selecting from knowledge produced for us. With generative AI, we can convince ourselves that we’re more capable than we are, that we have produced something “in collaboration” with AI that is more polished than would have been possible if we had acted alone. Whatever we might tell ourselves about the artifacts that emerge from such collaboration, we have likely done far less thinking to produce them. The consequence is that we have never been less equipped to produce our own answers.",
+     "zh": "生成式人工智能直接干预这一过程，使困难的想法和任务看起来比应有的更容易。我们越来越习惯于从为我们产生的知识中进行选择。借助生成式人工智能，我们可以说服自己，我们比我们自己更有能力，我们与人工智能“合作”创造了一些东西，比我们单独行动时更完美。无论我们如何告诉自己关于这种合作产生的工件，我们在生产它们时可能付出的思考要少得多。结果是我们从未有能力给出自己的答案。"
+    },
+    {
+     "k": "p",
+     "en": "Many seem prepared to make this trade for efficiency gains, but research shows that people can be prone to overestimating the positive impact generative AI has on their performance. METR, a non-profit research institute that evaluates frontier models, tested in early 2025 whether AI helps experienced programmers finish tasks faster. The findings show that developers, while expecting AI to reduce their working time by about 24%, actually took 19% longer to finish because of time spent reviewing and correcting AI-generated code. Even with the benefit of hindsight after the work was completed, developers still felt they had worked around 20% faster.",
+     "zh": "许多人似乎准备通过这种交易来提高效率，但研究表明，人们可能容易高估生成式人工智能对其绩效的积极影响。 METR 是一家评估前沿模型的非营利性研究机构，于 2025 年初测试了人工智能是否可以帮助经验丰富的程序员更快地完成任务。调查结果显示，开发人员虽然期望 AI 能够将他们的工作时间减少约 24%，但由于审查和纠正 AI 生成的代码所花费的时间，实际上需要多花 19% 的时间才能完成。即使工作完成后事后诸葛亮，开发人员仍然觉得他们的工作速度提高了 20% 左右。"
+    },
+    {
+     "k": "p",
+     "en": "Contradictory studies exist, but the point is that workers are being encouraged to accumulate intellectual debt for efficiency gains that may not materialize. METR’s February 2026 update suggested that developers were working faster with newer tools but could not reliably measure by how much: some developers declined to participate, or withheld tasks, because they did not want to work without AI, skewing the sample. As Cunningham said, a little debt can be positive if it allows for relatively quick progress, but what if we never pay it back? And what if we’re equally unaware of what that exchange costs?",
+     "zh": "存在相互矛盾的研究，但要点是，工人被鼓励积累智力债务，以实现可能无法实现的效率提升。 METR 2026 年 2 月的更新表明，开发人员使用更新的工具更快地工作，但无法可靠地衡量其速度：一些开发人员拒绝参与或保留任务，因为他们不想在没有人工智能的情况下工作，从而扭曲了样本。正如坎宁安所说，如果能够取得相对较快的进展，少量债务可能是积极的，但如果我们永远不偿还怎么办？如果我们同样不知道交换成本怎么办？"
+    },
+    {
+     "k": "p",
+     "en": "Working with generative AI may or may not increase a person’s productivity, but it certainly doesn’t enhance their command of the problem domain. Following an argument is radically different from constructing it, just as recognizing a good solution is different from finding one. If our perceptions of something as trivial as the time taken to complete familiar tasks can be mistaken, consider the consequences for complex capacities like understanding. Do people who rely on generative AI truly recognize what they do and don’t understand in the outputs they claim to have co-produced?",
+     "zh": "使用生成式人工智能可能会也可能不会提高一个人的生产力，但它肯定不会增强他们对问题领域的控制。遵循一个论点与构建它完全不同，就像认识到一个好的解决方案与找到一个好的解决方案不同一样。如果我们对像完成熟悉的任务所需的时间这样微不足道的事情的看法可能是错误的，那么请考虑一下对理解等复杂能力的影响。依赖生成式人工智能的人们是否真正认识到他们在声称共同制作的输出中所做的事情和不理解的事情？"
+    },
+    {
+     "k": "p",
+     "en": "Cognitive psychologists refer to the overestimation of one’s own understanding as the “illusion of explanatory depth.” Leonid Rozenblit and Frank Keil asked people how well they understood familiar mechanisms such as zippers and flush toilets, then asked them to explain those mechanisms in detail. Confidence fell once an explanation was required, because familiarity had been mistaken for understanding. It’s only when we are called upon to explain how something works in detail that it becomes clear how well we truly understand something.",
+     "zh": "认知心理学家将高估自己的理解称为“解释深度的错觉”。列昂尼德·罗森布利特和弗兰克·凯尔询问人们对拉链和抽水马桶等熟悉机制的理解程度，然后要求他们详细解释这些机制。一旦需要解释，信心就会下降，因为熟悉被误认为是理解。只有当我们被要求详细解释某事物如何工作时，我们才能清楚地了解某事物的真正理解程度。"
+    },
+    {
+     "k": "p",
+     "en": "Generative AI can produce explanations before users ever formulate their own, denying them the chance to discover the limits of their understanding. And it is human nature to confuse comprehension with understanding, and to take up an explanation without recognizing that we couldn’t have produced it ourselves.",
+     "zh": "生成式人工智能可以在用户形成自己的解释之前就产生解释，从而使他们没有机会发现自己理解的局限性。人类的本性就是将理解与理解混为一谈，并在没有意识到我们自己无法做出解释的情况下就接受了解释。"
+    },
+    {
+     "k": "p",
+     "en": "The linguist Merrill Swain identified how children immersed in a foreign language can comprehend far more than they can express; listeners can understand an utterance despite gaps in their knowledge that only become apparent when they try to speak. This is because speaking, unlike listening, requires learners to identify what they can’t express. Other intellectual tasks can reveal similar gaps, like trying to organize a paragraph or explain the failure in a bit of code.",
+     "zh": "语言学家梅里尔·斯温 (Merrill Swain) 指出，沉浸在外语环境中的儿童所理解的内容远远多于他们所能表达的内容。尽管听众的知识差距只有在他们尝试说话时才会变得明显，但他们仍能理解话语。这是因为说与听不同，要求学习者识别他们无法表达的内容。其他智力任务也可以揭示类似的差距，例如尝试组织一个段落或用一段代码解释失败。"
+    },
+    {
+     "k": "p",
+     "en": "Of course, not all difficulty is useful. Examining an argument can expose a missing premise, but there is little to be gained from struggling with a badly designed interface. There is a marked difference between intellectual effort that builds understanding and effort that wastes time needlessly. The challenge is to determine which category a specific activity falls into and whether AI is denying understanding or saving meaningless effort.",
+     "zh": "当然，并不是所有的困难都有用。检查一个论点可以暴露一个缺失的前提，但与设计糟糕的界面作斗争却没有什么好处。建立理解的智力努力和不必要地浪费时间的努力之间存在显着差异。挑战在于确定特定活动属于哪个类别，以及人工智能是否拒绝理解或节省无意义的努力。"
+    },
+    {
+     "k": "p",
+     "en": "Educational experiments show that improved task performance does not necessarily mean improved learning. In a study of Turkish high-school students, those given access to ChatGPT performed 48% better than the control group during practice for a mathematics exam. However, on the actual exam, when access to ChatGPT was taken away, the same cohort scored 17% worse than the control group.",
+     "zh": "教育实验表明，任务绩效的提高并不一定意味着学习能力的提高。在一项针对土耳其高中生的研究中，那些使用 ChatGPT 的学生在数学考试练习中的表现比对照组高出 48%。然而，在实际考试中，当 ChatGPT 的访问权限被取消时，同一组的得分比对照组低 17%。"
+    },
+    {
+     "k": "p",
+     "en": "Beyond education, institutions routinely treat successful performance as evidence of lasting competence. If a person produces a sound analysis, it is assumed they also have the expertise necessary to recognize an unsound one; or if somebody can operate a system under ordinary conditions, it is assumed they have acquired enough familiarity to respond when conditions change. Lisanne Bainbridge examined this assumption in her 1983 paper “Ironies of Automation,” in which she posited that the trouble with automation is that it deprives human operators of the ordinary practices from which expertise is built, leaving them without such expertise when exceptional cases an automated system cannot handle arise.",
+     "zh": "除了教育之外，各机构通常将成功的表现视为持久能力的证据。如果一个人做出了合理的分析，则假定他们也拥有识别不合理分析所需的专业知识；或者，如果某人可以在正常条件下操作系统，则假设他们已经足够熟悉，可以在条件发生变化时做出反应。 Lisanne Bainbridge 在她 1983 年的论文《自动化的讽刺》中研究了这一假设，她在文中指出，自动化的问题在于，它剥夺了人类操作员构建专业知识的普通实践，当出现自动化系统无法处理的特殊情况时，他们就无法获得此类专业知识。"
+    },
+    {
+     "k": "p",
+     "en": "Research in “The Lancet” compared clinicians’ performance before and after they began using AI-assisted colonoscopy. Nineteen highly experienced specialists at four Polish endoscopy centers began routinely using a computer-vision system that flagged possible polyps, and afterward, when they performed procedures without it, their detection rate for adenomas — a type of polyp that can develop into cancer — fell from 28.4% to 22.4%.",
+     "zh": "《柳叶刀》的研究比较了临床医生开始使用人工智能辅助结肠镜检查前后的表现。波兰四个内窥镜中心的 19 名经验丰富的专家开始定期使用计算机视觉系统来标记可能的息肉，之后，当他们在没有该系统的情况下进行手术时，他们对腺瘤（一种可能发展成癌症的息肉）的检出率从 28.4% 下降到 22.4%。"
+    },
+    {
+     "k": "p",
+     "en": "A survey conducted by Microsoft Research and Carnegie Mellon’s Hao-Ping (Hank) Lee found that workers who trusted AI more were less likely to report questioning or evaluating its answers, while those who felt more confident in their own ability to do the task were more likely to query the information received.",
+     "zh": "微软研究院和卡内基梅隆大学的Hao-Ping (Hank) Lee进行的一项调查发现，更信任人工智能的员工不太可能提出质疑或评估其答案，而那些对自己完成任务的能力更有信心的员工更有可能查询收到的信息。"
+    },
+    {
+     "k": "p",
+     "en": "All this research suggests a worrying decline, a cognitive death spiral wherein people get less practice completing tasks themselves as they hand more work to AI. In doing so, they render themselves increasingly unequipped to assess what the AI feeds back. The more unprepared they are to spot mistakes in what ChatGPT produces, the more likely they are to become further dependent on its use and less able to judge its trustworthiness. Through this cycle, people’s intellectual debt, and that of wider society, will continue to grow, until one day we will find ourselves drowning.",
+     "zh": "所有这些研究都表明，认知衰退令人担忧，这是一种认知死亡螺旋，人们在将更多工作交给人工智能时，自己完成任务的练习就越少。在这样做的过程中，他们越来越无法评估人工智能反馈的内容。他们越没有准备好发现 ChatGPT 生成的错误，他们就越有可能进一步依赖其使用，并且无法判断其可信度。在这个循环中，人们的智力债务以及更广泛的社会的智力债务将继续增长，直到有一天我们发现自己被淹没。"
+    },
+    {
+     "k": "p",
+     "en": "The Limits of Borrowed Knowledge",
+     "zh": "借用知识的局限性"
+    },
+    {
+     "k": "p",
+     "en": "Concerns about intellectual dependence of this sort predate AI. In Plato’s “Phaedrus,” Socrates tells a story in which King Thamus warns that writing will encourage people to rely on written words instead of exercising their memory and intellect, and that they may repeat what they have read without understanding it, making them appear wiser than they are.",
+     "zh": "对这种智力依赖的担忧早在人工智能出现之前就已存在。在柏拉图的《斐德罗篇》中，苏格拉底讲述了一个故事，泰姆斯国王警告说，写作会鼓励人们依赖书面文字，而不是锻炼他们的记忆和智力，而且他们可能会在不理解的情况下重复所读过的内容，使他们显得比实际更聪明。"
+    },
+    {
+     "k": "p",
+     "en": "But needing help to know something is not in itself a failure. People have always relied on the knowledge of others, what the philosopher John Hardwig termed “epistemic dependence.” Nobody has the capacity to personally check everything that they might have good reason to believe, just as nobody could learn everything upon which modern life depends. The same goes for generative AI: A person using a dependable tool appropriately — to check for errors in an argument they have developed and can explain and defend, for example — may well do better work than they could alone. One wonders if it might be a pyrrhic moral victory to achieve something without the use of AI, when something even more remarkable might have been achieved with it.",
+     "zh": "但需要帮助来了解某件事本身并不是失败。人们总是依赖他人的知识，哲学家约翰·哈德维格将其称为“认知依赖”。没有人有能力亲自检查他们可能有充分理由相信的一切，就像没有人能够了解现代生活所依赖的一切一样。生成式人工智能也是如此：一个人适当地使用可靠的工具——例如检查他们提出的论点中的错误，并可以解释和辩护——很可能比他们单独做的更好。人们想知道，如果不使用人工智能来实现某些目标，是否可能是一场代价高昂的道德胜利，而使用人工智能本来可以实现更引人注目的目标。"
+    },
+    {
+     "k": "p",
+     "en": "Patients often don’t understand how particular medicines work, relying instead on their doctor’s prescription, just as travelers crossing a bridge have faith in those engineers that oversaw its construction. Human society functions on epistemic dependence, on people turning to others when there is some gap in their own knowledge. This is naturally an imperfect arrangement; things can fail, but where there is failure, there is the opportunity for investigation and correction. Writing serves an essential role in this process of correction. Ironically, Thamus’ qualms about writing are known today because someone wrote them down, allowing his argument to be examined and challenged. Writing, as Thamus claimed, does reduce the necessity for memorization, but it also expands who can know it and what society can check.",
+     "zh": "患者常常不了解特定药物的作用原理，而是依赖医生的处方，就像过桥的旅行者对监督桥梁建设的工程师充满信心一样。人类社会的运作依赖于认知依赖，当人们自己的知识存在一些差距时，就会转向他人。这自然是一个不完美的安排；事情可能会失败，但哪里有失败，哪里就有调查和纠正的机会。写作在这个纠正过程中起着至关重要的作用。讽刺的是，塔姆斯对写作的疑虑如今为人所知，因为有人把它们写下来，让他的论点受到检验和质疑。正如塔姆斯所说，写作确实减少了记忆的必要性，但它也扩大了谁可以知道它以及社会可以检查什么。"
+    },
+    {
+     "k": "p",
+     "en": "What then of generative AI? If doctors are trusted with medicine and engineers with bridges, why not trust large language models trained on vast banks of often expert and peer-reviewed human writing? An LLM generates text from learned patterns that aren’t borne of intelligence, but a simulacrum of such, a prediction of tokens designed to resemble intelligence. Its answers can be checked against evidence, but explaining why an answer is justified is not the same as explaining how a model generated it.",
+     "zh": "那么生成式人工智能呢？如果医生可以信赖医学，工程师可以信赖桥梁，那么为什么不相信在大量经过专家和同行评审的人类写作中训练的大型语言模型呢？法学硕士根据学习的模式生成文本，这些模式不是由智力产生的，而是这种模式的拟像，是对旨在类似于智力的标记的预测。它的答案可以根据证据进行检查，但解释为什么答案是合理的与解释模型如何生成它不同。"
+    },
+    {
+     "k": "p",
+     "en": "But when nobody takes responsibility for an AI output, what is accrued is unsecured intellectual debt because nobody stands behind it. When a patient relies on a doctor or a traveler on an engineer, the dependence that Hardwig describes doesn’t rest only on the correctness of the prescription or the soundness of the bridge; it also rests on a person who can be asked why, a person who holds a profession that has been recognized by society to mean something, affirmed by institutional accreditation, answerable to bodies with the power to hold them accountable. A large language model can also be queried, and indeed, it can supply reasons without limit, but each of those reasons is simply further output. Generative AI undertakes nothing in making a claim, loses nothing by being wrong and cannot be held tomorrow to what it produced today. Here, trust means accountability as well as accuracy. A training reward is not a commitment to investigate harm or correct a decision. Those affected need a person or institution that will explain the decision, investigate errors and provide a way to challenge it.",
+     "zh": "但是，当没有人对人工智能输出负责时，就会产生无担保的智力债务，因为没有人支持它。当病人依赖医生或旅行者依赖工程师时，哈德维格所描述的依赖不仅仅取决于处方的正确性或桥梁的健全性；还取决于处方的正确性或桥梁的健全性。它还取决于一个可以被问为什么的人，一个拥有社会认可的职业意义的人，一个得到机构认证确认的人，一个对有权追究其责任的机构负责的人。一个大的语言模型也可以被查询，事实上，它可以提供无限的理由，但每一个理由都只是进一步的输出。生成式人工智能在提出主张时不承担任何责任，不会因为错误而损失任何东西，并且明天不能坚持今天所产生的结果。在这里，信任意味着责任和准确性。培训奖励并不是调查伤害或纠正决定的承诺。受影响的人需要一个人或机构来解释决定、调查错误并提供质疑的方法。"
+    },
+    {
+     "k": "p",
+     "en": "Cunningham’s debt metaphor drew on the language of finance because financial debt is easy to understand: it can be measured, sold, consolidated and settled. The intellectual debt that results from generative AI has none of these properties.",
+     "zh": "坎宁安的债务比喻借鉴了金融语言，因为金融债务很容易理解：它可以衡量、出售、合并和结算。生成式人工智能产生的智力债务不具备这些特性。"
+    },
+    {
+     "k": "h",
+     "en": "A Theory Of Intellectual Debt",
+     "zh": "智力债务理论"
+    },
+    {
+     "k": "p",
+     "en": "Every artifact of expression says something about its origin, and when a person makes a claim, they commit to justifying it when challenged. Intellectual debt is the understanding owed to those who rely on work no one answers to, and it is what we owe ourselves when we forgo the practice needed to produce such work independently. In the age of generative AI, intellectual debt is the accumulated reliance on outputs produced by large language models, accepted and acted upon without true understanding.",
+     "zh": "每一种表达方式都说明了其起源，当一个人提出主张时，他们会承诺在受到挑战时证明其合理性。智力债务是对那些依赖无人负责的工作的人的理解，也是当我们放弃独立创作此类工作所需的实践时我们欠自己的。在生成式人工智能时代，智力债务是对大型语言模型产生的输出的累积依赖，这些输出在没有真正理解的情况下被接受并采取行动。"
+    },
+    {
+     "k": "p",
+     "en": "Lisa Messeri and M. J. Crockett warn in “Artificial intelligence and illusions of understanding in scientific research” that AI can increase research output while encouraging researchers to overestimate their understanding. Irene Unceta, Paula Subías-Beltrán and Oriol Pujol describe in “The epistemic debt of generative AI” how reliance on AI outputs without adequate understanding can leave authors unable to justify the work they present. Building on these accounts, the argument here is that institutions accrue intellectual debt when they continue to claim the authority of expertise while neglecting the practices that sustain it. The costs can then fall on those who must rely on, challenge or repair their work.",
+     "zh": "Lisa Messeri 和 M. J. Crockett 在《人工智能和科学研究中的理解错觉》中警告说，人工智能可以增加研究成果，同时鼓励研究人员高估自己的理解。 Irene Unceta、Paula Subías-Beltrán 和 Oriol Pujol 在《生成人工智能的认知债》中描述了在没有充分理解的情况下对人工智能输出的依赖如何导致作者无法证明他们所呈现的工作的合理性。基于这些说法，这里的论点是，当机构继续声称拥有专业知识的权威而忽视维持这种权威的实践时，它们就会积累智力债务。然后，成本就会落在那些必须依赖、挑战或修复他们的工作的人身上。"
+    },
+    {
+     "k": "p",
+     "en": "Avoiding such debt does not require every user to understand every part of the work. As with other forms of delegated knowledge, the relevant understanding can be distributed, as long as those inviting reliance ensure it remains available for scrutiny, correction and renewal. As it was with Cunningham’s technical debt, a little debt can be useful if it is repaid. Using LLMs to check for typos need not incur such debt, at all. But too much debt, as Zittrain warns, comes at the expense of understanding.",
+     "zh": "避免此类债务并不需要每个用户都了解工作的每个部分。与其他形式的委托知识一样，相关的理解可以被分发，只要那些邀请依赖的人确保它仍然可供审查、纠正和更新。正如坎宁安的技术债务一样，如果偿还了一点债务，可能会有用。使用法学硕士来检查拼写错误根本不需要承担这样的债务。但正如齐特林警告的那样，过多的债务是以牺牲理解为代价的。"
+    },
+    {
+     "k": "p",
+     "en": "Understanding, the ability to explain something in our own words and apply it when circumstances change, is an often slow and arduous process. Cal Newport, a best-selling author who advocates deep thinking in a world of ever-increasing distraction, argues that professional activities performed in a state of distraction-free concentration push cognitive abilities to their limit and create new value.",
+     "zh": "理解，即用我们自己的语言解释某些事物并在情况发生变化时应用它的能力，通常是一个缓慢而艰巨的过程。畅销书作家卡尔·纽波特（Cal Newport）主张在一个日益分心的世界中进行深度思考，他认为，在无分心的专注状态下进行的专业活动会将认知能力推向极限，并创造新的价值。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "384b94efe2",
+   "topic": "tech",
+   "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+   "source": "schneier.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.779,
+   "status": "full",
+   "title_en": "I just heard from a reliable source that ECC P-256 was broken",
+   "title_zh": "我刚刚从可靠消息来源听说 ECC P-256 已损坏",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "NSA Urging Rapid Transition to Post-Quantum Cryptography",
+     "zh": "美国国家安全局敦促快速过渡到后量子密码学"
+    },
+    {
+     "k": "p",
+     "en": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”:",
+     "zh": "美国国家安全局刚刚发布了一份新闻稿——“国家安全局建议立即过渡到后量子密码学以保护国家安全系统”："
+    },
+    {
+     "k": "quote",
+     "en": "Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use. This threat, alongside the existing concerns about quantum computing, presents a significant threat to cryptographic systems protecting sensitive information. NSS, critical infrastructure, and nearly every other facet of modern technology depend on cryptography for secure communications and trusted systems. Adversaries are already collecting encrypted information to decrypt once the capabilities become available.",
+     "zh": "Frontier SI 公司已与美国政府合作，负责任地披露影响当前使用的某些加密系统安全性的最新发现。这种威胁以及对量子计算的现有担忧，对保护敏感信息的加密系统构成了重大威胁。 NSS、关键基础设施以及现代技术的几乎所有其他方面都依赖于加密技术来实现安全通信和可信系统。对手已经在收集加密信息，以便在这些功能可用后进行解密。"
+    },
+    {
+     "k": "p",
+     "en": "This surprised me. The post-quantum algorithms we have are all relatively new, and therefore far less cryptographically studied. That implies that they are more vulnerable to AI cryptanalysis, and not safer alternatives.",
+     "zh": "这让我很惊讶。我们拥有的后量子算法都是相对较新的，因此对密码学的研究要少得多。这意味着它们更容易受到人工智能密码分析的影响，而不是更安全的替代方案。"
+    },
+    {
+     "k": "p",
+     "en": "I think the answer is in another NSA release, talking about what to prioritize:",
+     "zh": "我认为答案在美国国家安全局的另一份新闻稿中，讨论了优先考虑的事项："
+    },
+    {
+     "k": "quote",
+     "en": "Record which algorithms each system uses for key establishment, signatures, and certificates, particularly checking for algorithms not approved in CNSA 2.0 or CNSA 1.0 (e.g., DSA, elliptic curves other than P-384 or P-521 for ECDH or ECDSA, EdDSA, deprecated Diffie-Hellman groups, pairing-based cryptography).",
+     "zh": "记录每个系统用于密钥建立、签名和证书的算法，特别是检查 CNSA 2.0 或 CNSA 1.0 中未批准的算法（例如，DSA、ECDH 或 ECDSA 的 P-384 或 P-521 以外的椭圆曲线、EdDSA、已弃用的 Diffie-Hellman 组、基于配对的加密）。"
+    },
+    {
+     "k": "p",
+     "en": "This implies a break to elliptic curve systems. Almost certainly not a break that exposes operational systems, but one that significantly weakens the current parameters. (Remember that cryptographers have very different definitions of “broken” than regular people do. We think an algorithm is broken is if it weaker than expected, not if it can expose operational systems.)",
+     "zh": "这意味着椭圆曲线系统的突破。几乎可以肯定，这不是一个会暴露操作系统的破坏，而是一个会显着削弱当前参数的破坏。 （请记住，密码学家对“损坏”的定义与普通人截然不同。我们认为算法被损坏是指它比预期弱，而不是它可以暴露操作系统。）"
+    },
+    {
+     "k": "p",
+     "en": "Some commentary:",
+     "zh": "一些评论："
+    },
+    {
+     "k": "quote",
+     "en": "They are explicitly calling out the P-256 elliptic curve (by exclusion), and Ed25519 (which is the only EdDSA in the NIST specifications). This implicates X25519/Curve25519/Ed25519 along with P-256. They are not calling out RSA. “DSA” and “deprecated Diffie-Hellman groups” mean finite field DSA and DH, which you already should not be doing and that are essentially gone from the TLS, WebPKI, and SSH ecosystems. “Pairing-based cryptography” is preponderantly done over curves with ~256-bit prime subgroup order, so it’s another hint we lost 256-bit ECC specifically. (Don’t be confused by BLS12-381’s name, its group order is 255 bits.) If needing a hybrid key exchange, configure according to IETF RFC 10024 specifications. The NSA wants you to move to PQC in such a rush that it’s saying explicitly, against all its previous recommendations, that you can use the X25519MLKEM768 hybrid key exchange since it’s the most widely available solution.",
+     "zh": "他们明确指出了 P-256 椭圆曲线（通过排除）和 Ed25519（这是 NIST 规范中唯一的 EdDSA）。这涉及 X25519/Curve25519/Ed25519 以及 P-256。他们并没有呼吁 RSA。 “DSA”和“已弃用的 Diffie-Hellman 组”表示有限域 DSA 和 DH，您已经不应该这样做，并且它们基本上已从 TLS、WebPKI 和 SSH 生态系统中消失。 “基于配对的密码学”主要是在具有约 256 位素数子组顺序的曲线上完成的，因此这是我们专门丢失 256 位 ECC 的另一个暗示。 （不要被 BLS12-381 的名称混淆，它的组顺序是 255 位。）如果需要混合密钥交换，请根据 IETF RFC 10024 规范进行配置。 NSA 希望您如此急切地转向 PQC，以至于它明确表示，与之前的所有建议不同，您可以使用 X25519MLKEM768 混合密钥交换，因为它是最广泛使用的解决方案。"
+    },
+    {
+     "k": "p",
+     "en": "Something’s going to drop.",
+     "zh": "有些东西会掉下来。"
+    },
+    {
+     "k": "p",
+     "en": "CISA released a statement that tries to dial back any panic:",
+     "zh": "CISA 发布了一份声明，试图平息恐慌："
+    },
+    {
+     "k": "quote",
+     "en": "Our current assessment, in consultation with these technology companies, is that recent SI advances do not present an immediate and widespread threat to that cryptography. However, with the rapid evolution of SI and the tremendous capabilities being developed, it is incumbent upon industry and the government to work together to expeditiously upgrade our digital infrastructure and cybersecurity capabilities, with the interests of the American people front of mind.",
+     "zh": "与这些技术公司协商后，我们目前的评估是，最近的 SI 进展不会对该密码学构成直接和广泛的威胁。然而，随着SI的快速发展和巨大能力的发展，业界和政府有责任共同努力，以美国人民的利益为重，迅速升级我们的数字基础设施和网络安全能力。"
+    },
+    {
+     "k": "p",
+     "en": "There’s also a short joint statement from Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle:",
+     "zh": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 还发表了一份简短的联合声明："
+    },
+    {
+     "k": "quote",
+     "en": "We strongly support the guidance issued? by the U.S. government urging organizations to move to the algorithms in the National Institute of Standards and Technology (NIST) Post-Quantum Cryptography (PQC) standards and to accelerate the migration as soon as possible. We are working to support organizations and governments in implementing this change across the internet.",
+     "zh": "我们强烈支持指导意见的发布？美国政府敦促各组织转向美国国家标准与技术研究院 (NIST) 后量子密码学 (PQC) 标准中的算法，并尽快加速迁移。我们正在努力支持组织和政府在互联网上实施这一变革。"
+    },
+    {
+     "k": "p",
+     "en": "I don’t think the panicked statements are warranted, but this seems real and important. The NSA does not make these sorts of statements lightly.",
+     "zh": "我认为这些惊慌失措的言论没有道理，但这似乎是真实且重要的。美国国家安全局不会轻易做出此类声明。"
+    },
+    {
+     "k": "p",
+     "en": "EDITED TO ADD: OpenAI is telling its AI researchers to stop doing cryptography. That’ll help for a few months, until the open-source models catch up in capabilities.",
+     "zh": "编辑补充：OpenAI 正在告诉其人工智能研究人员停止研究密码学。这将在几个月内有所帮助，直到开源模型的功能赶上。"
+    },
+    {
+     "k": "p",
+     "en": "EDITED TO ADD: I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of “broken” than normal people do.) I don’t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.",
+     "zh": "编辑添加：我刚刚从可靠消息来源听说 ECC P-256 已损坏。 （请记住，密码学家对“损坏”的定义与普通人不同。）我不知道细节（它们很重要），但其他东西（目前）是安全的。这符合密码学家的集体预感。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "28b623dd60",
+   "topic": "ai",
+   "url": "https://an.dywa.ng/ecc.html",
+   "source": "an.dywa.ng",
+   "image": null,
+   "lang": "en",
+   "score": 2.758,
+   "status": "full",
+   "title_en": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+   "title_zh": "AI 是否重新发现了 NSA 自 2015 年以来已知的加密攻击？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5.",
+     "zh": "美国国家安全局宣布了“影响当前使用的某些加密系统安全性的最新发现”1，即椭圆曲线加密 (ECC)23。这一发现与周一对模块晶格后量子密码学（PQC）的银河量子攻击4是分开的，并且它不影响RSA5。"
+    },
+    {
+     "k": "p",
+     "en": "I suspect the Recent Discovery is not new, but a rediscovery. There has been speculation that NSA had known of a weakness in ECC since 2015 at the latest, which allowed for expensive but feasible attacks on 256-bit curves6. This weakness can no longer be kept secret due to LLMs having demonstrated the ability to reproduce it, which makes the risk of continued public use of 256-bit curves outweigh its surveillance benefits to the agencies.",
+     "zh": "我怀疑最近的发现并不是新的，而是一个重新发现。有人猜测，NSA 最迟自 2015 年起就知道 ECC 的弱点，该弱点允许对 256 位曲线进行昂贵但可行的攻击6。由于法学硕士已经证明了重现该弱点的能力，因此该弱点无法再保密，这使得继续公开使用 256 位曲线的风险超过了其对机构的监视好处。"
+    },
+    {
+     "k": "p",
+     "en": "Unfortunately, 256-bit curves, Curve25519 in particular, are/were the default in Chrome, Firefox, WireGuard, Signal, WhatsApp and everywhere for a long time. The implication of this theory is that Five Eyes could have the capability to perform targeted decryption on captured internet traffic7.",
+     "zh": "不幸的是，256 位曲线，特别是 Curve25519，很长一段时间以来都是 Chrome、Firefox、WireGuard、Signal、WhatsApp 和其他地方的默认曲线。这一理论的含义是，五眼联盟可能有能力对捕获的互联网流量进行有针对性的解密7。"
+    },
+    {
+     "k": "h",
+     "en": "Dropping P-256 in 2015",
+     "zh": "2015 年放弃 P-256"
+    },
+    {
+     "k": "p",
+     "en": "It’s most interesting to look at what haven’t been affected by the Recent Discovery. The NSA advisory says:",
+     "zh": "最有趣的是看看哪些内容没有受到最近发现的影响。美国国家安全局的咨询称："
+    },
+    {
+     "k": "quote",
+     "en": "Enabling PQC settings where available; otherwise configure to the strongest approved classical options. See the Appendix for CNSA 1.0-approved algorithms. 8",
+     "zh": "在可用的情况下启用 PQC 设置；否则配置为最强的经批准的经典选项。 CNSA 1.0 批准的算法请参阅附录。 8"
+    },
+    {
+     "k": "p",
+     "en": "CNSA 1.0 was NSA’s list of algorithms approved for use on information up to TOP SECRET. Released in 2015, it’s ancient. Somehow the cryptographic bombshell didn’t hurt these algorithms, they are still fine in the interim, even if Chinese models find the same Recent Discovery in a few months.",
+     "zh": "CNSA 1.0 是 NSA 批准用于最高机密信息的算法列表。 2015 年发布的，很古老。不知何故，密码学重磅炸弹并没有损害这些算法，即使中国模型在几个月内发现了相同的“最近发现”，它们在过渡期间仍然很好。"
+    },
+    {
+     "k": "p",
+     "en": "Here are the asymmetric algorithms in CNSA 1.0:",
+     "zh": "以下是 CNSA 1.0 中的非对称算法："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Algorithm",
+       "Minimum security level9"
+      ],
+      [
+       "Elliptic Curve DSA",
+       "192 bits (P-384)"
+      ],
+      [
+       "Elliptic Curve DH",
+       "192 bits (P-384)"
+      ],
+      [
+       "Modular exponentiation DH",
+       "128 bits (3072-bit modulus)"
+      ],
+      [
+       "RSA",
+       "128 bits (3072-bit modulus)"
+      ]
+     ],
+     "zh": [
+      [
+       "算法",
+       "最低安全级别9"
+      ],
+      [
+       "椭圆曲线 DSA",
+       "192 位 (P-384)"
+      ],
+      [
+       "椭圆曲线DH",
+       "192 位 (P-384)"
+      ],
+      [
+       "模幂 DH",
+       "128 位（3072 位模数）"
+      ],
+      [
+       "RSA",
+       "128 位（3072 位模数）"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Elliptic curves got singled out as needing 192 bits of security while modular exponentiation DH (which also relies on the hardness of discrete logarithm) and RSA got a pass with 128 bits. The previous version of the approved list, Suite B, had P-256 which “mysteriously vanished”10 and RSA was added back by surprise. In 2017 NIST announced intentions11 to standardise the 128-bit security level Curve25519 for US government use in alignment with commercial/open-source adoption. This did not materialise.",
+     "zh": "椭圆曲线因需要 192 位安全性而被挑选出来，而模幂 DH（也依赖于离散对数的硬度）和 RSA 则通过了 128 位安全性。先前版本的批准列表 Suite B 中的 P-256“神秘消失”10，而 RSA 却意外地被添加回来。 2017 年，NIST 宣布打算标准化 128 位安全级别 Curve25519，供美国政府使用，与商业/开源采用保持一致。但这并没有实现。"
+    },
+    {
+     "k": "p",
+     "en": "If the NSA were informed of a surprise practical elliptic curve attack a few weeks ago, how could they be so sure this attack won’t be optimised (as new attacks tend to) to break 384-bit or bigger curves imminently? Why would Chrome drop P-256 certificates only3, instead of making CAs move to RSA if PQC is not possible, when it costs the same to switch from P-256 to P-384 vs RSA-3072? My bet is that the Recent Discovery is not a surprise to the NSA. It’s something they’ve known about for years, and they’re confident it will not scale to 384-bit curves.",
+     "zh": "如果 NSA 在几周前获悉一次令人惊讶的实际椭圆曲线攻击，他们怎么能确定这种攻击不会被优化（正如新的攻击往往会那样）以立即破坏 384 位或更大的曲线？如果无法进行 PQC，为什么 Chrome 会仅放弃 P-256 证书3，而不是让 CA 迁移到 RSA，而从 P-256 切换到 P-384 与 RSA-3072 的成本相同？我敢打赌，最近的发现对美国国家安全局来说并不意外。他们多年来就知道这一点，并且相信它不会扩展到 384 位曲线。"
+    },
+    {
+     "k": "h",
+     "en": "Statement to vendors",
+     "zh": "给供应商的声明"
+    },
+    {
+     "k": "p",
+     "en": "Also in 2015, the NSA told its vendors who were still using RSA to not bother with moving to ECC and instead wait for PQC.",
+     "zh": "同样在 2015 年，NSA 告诉仍在使用 RSA 的供应商不要费心转向 ECC，而是等待 PQC。"
+    },
+    {
+     "k": "quote",
+     "en": "For those partners and vendors that have not yet made the transition to Suite B elliptic curve algorithms, we recommend not making a significant expenditure to do so at this point but instead to prepare for the upcoming quantum resistant algorithm transition. […] Unfortunately, the growth of elliptic curve use has bumped up against the fact of continued progress in the research on quantum computing, which has made it clear that elliptic curve cryptography is not the long term solution many once hoped it would be.12",
+     "zh": "对于那些尚未过渡到 Suite B 椭圆曲线算法的合作伙伴和供应商，我们建议此时不要为此投入大量支出，而是为即将到来的抗量子算法过渡做好准备。 […]不幸的是，椭圆曲线使用的增长与量子计算研究的持续进展相冲突，这清楚地表明椭圆曲线密码学并不是许多人曾经希望的长期解决方案。 12"
+    },
+    {
+     "k": "p",
+     "en": "And they brought RSA (already considered legacy) back to make it kosher for vendors to not move to ECC:",
+     "zh": "他们还带回了 RSA（已经被认为是遗留的），以确保供应商不转向 ECC："
+    },
+    {
+     "k": "quote",
+     "en": "Since that time NSA has come to appreciate that some of these legacy systems will be around for much longer than we had planned.13",
+     "zh": "从那时起，美国国家安全局开始意识到，其中一些遗留系统的存在时间将比我们计划的要长得多。 13"
+    },
+    {
+     "k": "p",
+     "en": "This does not compute. While breaking ECC is estimated to require fewer qubits than RSA14, neither was remotely obtainable in 2015. If quantum computers were a real threat, why allow DH? Why add RSA back? Again, the only explanation is that there’s something about elliptic curves in particular NSA was worried about, and wanted to nudge vendors away from it.",
+     "zh": "这个不计算。虽然破解 ECC 预计需要比 RSA14 更少的量子位，但这两种方法在 2015 年都无法远程获得。如果量子计算机是真正的威胁，为什么要允许 DH？为什么要重新添加 RSA？同样，唯一的解释是，美国国家安全局特别担心椭圆曲线，并希望促使供应商远离它。"
+    },
+    {
+     "k": "h",
+     "en": "Opposition to ECC & PQC hybrids",
+     "zh": "反对 ECC 和 PQC 混合"
+    },
+    {
+     "k": "p",
+     "en": "During the IETF’s standardisation of application-level PQC protocols, there had been some drama around (already widely accepted) hybrid schemes which use both ECC and module lattice PQC. On the surface, this is a no-brainer: if the brand-new PQC algorithm fails (which happened to SIKE), we still have ECC to fall back on.",
+     "zh": "在 IETF 应用级 PQC 协议标准化过程中，围绕使用 ECC 和模块格 PQC 的混合方案（已被广泛接受）出现了一些戏剧性事件。从表面上看，这是理所当然的：如果全新的 PQC 算法失败（SIKE 就发生了这种情况），我们仍然可以依靠 ECC。"
+    },
+    {
+     "k": "p",
+     "en": "The NSA and GCHQ strongly resisted hybrid schemes, saying they will only buy software and hardware that supports solo-PQC, and possibly manipulated the standardisation process to push through a solo-PQC standard15. Their arguments against hybrids were they’re complicated to implement and less efficient16, which do not make sense given how simple and efficient ECC is compared to PQC, any cost is marginal but the upsides are massive. This has led to speculation that the real reason against hybrids was that they secretly know or anticipate module lattice PQC to be weak.",
+     "zh": "NSA 和 GCHQ 强烈抵制混合方案，称他们只会购买支持单独 PQC 的软件和硬件，并可能操纵标准化流程来推动单独 PQC 标准15。他们反对混合动力的理由是它们实施起来很复杂并且效率较低16，考虑到 ECC 与 PQC 相比是多么简单和高效，这是没有意义的，任何成本都是微不足道的，但好处是巨大的。这导致人们猜测，反对混合动力的真正原因是他们秘密地知道或预期模块晶格 PQC 很弱。"
+    },
+    {
+     "k": "p",
+     "en": "But now we know Anthropic’s galactic quantum attack on modular lattice PQC4 is the best a frontier LLM can do, and I believe as of November 2026 an LLM is capable of producing all maths results humans have ever discovered, so it’s unlikely that NSA knew something Anthropic couldn’t find.",
+     "zh": "但现在我们知道 Anthropic 对模块化晶格 PQC4 的银河量子攻击是前沿 LLM 所能做的最好的事情，而且我相信截至 2026 年 11 月，LLM 能够产生人类发现的所有数学结果，因此 NSA 不太可能知道 Anthropic 找不到的东西。"
+    },
+    {
+     "k": "p",
+     "en": "This leaves the possibility that Anthropic/OpenAI had found a better attack on PQC than what they’ve published, but the NSA issued a gag order. This would be extremely foolish because there are no maths secrets anymore. It’ll only be a matter of months to a year before a Chinese model finds the same result and use it against the civilian sector of Five Eyes. LLMs have changed the calculus of secrecy so drastically, that I think we have to take NSA’s word on cryptanalysis results including the lack thereof.",
+     "zh": "这使得 Anthropic/OpenAI 可能发现了比他们发布的更好的 PQC 攻击，但 NSA 发布了禁言令。这将是极其愚蠢的，因为不再有数学秘密了。只需几个月到一年的时间，中国模型就能找到相同的结果，并将其用于对抗五眼联盟的民用部门。法学硕士极大地改变了保密的计算方式，我认为我们必须相信美国国家安全局关于密码分析结果的说法，包括缺乏密码分析结果。"
+    },
+    {
+     "k": "p",
+     "en": "There is another explanation for NSA’s opposition to hybrids: that they knew ECC is weak and there’s no point bothering with it anymore. I suppose they could’ve opposed only X25519 hybrid but allowed P-384, but maybe they were worried about leaking too much information.",
+     "zh": "NSA 反对混合动力还有另一种解释：他们知道 ECC 很弱，没有必要再为它操心了。我想他们本来可以只反对 X25519 混合动力而允许 P-384，但也许他们担心泄露太多信息。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩",
+      "https://words.filippo.io/nsa-advisory/ ↩",
+      "https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ ↩2",
+      "https://cirg.org/statements/1/ ↩ ↩2",
+      "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩",
+      "Alfred Menezes who co-authored 10 suspect the same https://lnkd.in/p/efyAh_xy ↩",
+      "Under BULLRUN Five Eyes had the capability to perform live decryption, but presumably this was only achievable back when everyone was using long-lived public keys with no forward secrecy. With ECDH you have to perform a full attack each session. 10 speculates a 284 attack on Curve25519 which can only be done on high-value targets. ↩",
+      "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF ↩",
+      "Elliptic curves with 256-bit key size have 128-bit security level assuming the n1/3 attack in 10 doesn’t exist ↩",
+      "https://eprint.iacr.org/2015/1018.pdf ↩ ↩2 ↩3 ↩4",
+      "https://csrc.nist.rip/News/2017/Transition-Plans-for-Key-Establishment-Schemes ↩",
+      "https://web.archive.org/web/20151123081120/https://www.nsa.gov/ia/programs/suiteb_cryptography/ ↩",
+      "https://cryptome.org/2016/01/CNSA-Suite-and-Quantum-Computing-FAQ.pdf ↩",
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/1706.06752.pdf ↩",
+      "https://blog.cr.yp.to/20251004-weakened.html ↩",
+      "https://blog.cr.yp.to/20240102-hybrid.html ↩"
+     ],
+     "zh": [
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/ ↩",
+      "https://words.filippo.io/nsa-advisory/ ↩",
+      "https://blog.google/security/keeping-https-connections-safe-in-chrome/ ↩ ↩2",
+      "https://cirg.org/statements/1/ ↩ ↩2",
+      "https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39 ↩",
+      "Alfred Menezes 与人合着了 10 个相同的嫌疑 https://lnkd.in/p/efyAh_xy ↩",
+      "在 BULLRUN 下，五眼联盟有能力执行实时解密，但想必这只有在每个人都使用没有前向保密的长期公钥时才能实现。使用 ECDH，您必须在每个会话中执行完整的攻击。 10 推测对 Curve25519 的 284 攻击只能针对高价值目标。 ↩",
+      "https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF ↩",
+      "假设 10 中的 n1/3 攻击不存在，具有 256 位密钥大小的椭圆曲线具有 128 位安全级别 ↩",
+      "https://eprint.iacr.org/2015/1018.pdf ↩ ↩2 ↩3 ↩4",
+      "https://csrc.nist.rip/News/2017/Transition-Plans-for-Key-Establishment-Schemes ↩",
+      "https://web.archive.org/web/20151123081120/https://www.nsa.gov/ia/programs/suiteb_cryptography/ ↩",
+      "https://cryptome.org/2016/01/CNSA-Suite-and-Quantum-Computing-FAQ.pdf ↩",
+      "https://www.microsoft.com/en-us/research/wp-content/uploads/2017/09/1706.06752.pdf ↩",
+      "https://blog.cr.yp.to/20251004-weakened.html ↩",
+      "https://blog.cr.yp.to/20240102-hybrid.html ↩"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "abb531f43e",
+   "topic": "ai",
+   "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+   "source": "blog.google",
+   "image": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+   "lang": "en",
+   "score": 2.745,
+   "status": "full",
+   "title_en": "Keeping HTTPS Connections Safe in Chrome",
+   "title_zh": "在 Chrome 中保持 HTTPS 连接安全",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Chrome has been making substantial progress towards advancing PQC across the web for over a decade, and is working to shift the ecosystem at a further accelerated pace to reflect increased urgency.",
+     "zh": "十多年来，Chrome 在整个网络上推进 PQC 方面取得了实质性进展，并正在努力以进一步加快的速度改变生态系统，以反映日益增加的紧迫性。"
+    },
+    {
+     "k": "p",
+     "en": "As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant. After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA.",
+     "zh": "自 2027 年 3 月 15 日起，Chrome 打算停止信任使用 ECDSA P-256 (secp256r1) 的证书颁发机构 (CA) 密钥。默认情况下，证书链接到 P-256 CA 的网站将需要新证书才能保持受信任状态。新证书必须由不使用 ECDSA P-256 密钥的 CA 颁发，最好是符合 CNSA 1.0 的密钥。在此日期之后，Chrome 将向使用链接到 ECDSA P-256 CA 的 TLS 证书访问网站的用户显示全页插页式广告。"
+    },
+    {
+     "k": "p",
+     "en": "We’ve communicated with all CAs using impacted keys. Website operators can check if any certificate in their chain has an ECDSA P-256 CA key. If so, they should work with their CA or hosting provider to acquire and install a replacement certificate before March 15, 2027. We strongly encourage website operators to migrate their own server's keys away from ECDSA P-256, and to adopt hybrid ML-KEM key agreement (X25519MLKEM768) to ensure your website's traffic is secure from emerging attacks.",
+     "zh": "我们已使用受影响的密钥与所有 CA 进行通信。网站运营商可以检查其链中的任何证书是否具有 ECDSA P-256 CA 密钥。如果是这样，他们应与 CA 或托管提供商合作，在 2027 年 3 月 15 日之前获取并安装替换证书。我们强烈鼓励网站运营商将自己的服务器密钥从 ECDSA P-256 迁移出来，并采用混合 ML-KEM 密钥协议 (X25519MLKEM768)，以确保您网站的流量免受新出现的攻击。"
+    },
+    {
+     "k": "p",
+     "en": "Full migration to PQC for the web will require support for post-quantum authentication via Merkle Tree Certificates (MTCs). As previously announced, Chrome will support MTCs and is working with CAs to ensure availability very early next year, and interop testing is already underway. Most other major browsers have also announced support for MTCs.",
+     "zh": "完全迁移到网络 PQC 将需要通过 Merkle 树证书 (MTC) 支持后量子身份验证。正如之前宣布的那样，Chrome 将支持 MTC，并正在与 CA 合作以确保明年初的可用性，并且互操作测试已经在进行中。大多数其他主要浏览器也宣布支持 MTC。"
+    },
+    {
+     "k": "p",
+     "en": "This plan reflects Chrome's commitment to keep users safe by default.",
+     "zh": "该计划体现了 Chrome 默认情况下保证用户安全的承诺。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "7d5f5749e8",
+   "topic": "tech",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "source": "sethmlarson.dev",
+   "image": "https://github.com/sethmlarson.png",
+   "lang": "en",
+   "score": 2.108,
+   "status": "full",
+   "title_en": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "title_zh": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: \"long-lived\") that used the ECDSA P-256 curve would not be accepted after March 17, 2027. This is ~100 days (a very short timespan for anything that affects \"all CAs\") and would affect ~25% of all web traffic, which is not something one would do for no reason.",
+     "zh": "可能是证明 256 位椭圆曲线存在代价高昂的突破的最有力证据昨天已经到来，谷歌宣布，在 2027 年 3 月 17 日之后，将不再接受使用 ECDSA P-256 曲线的根和中间 CA 证书（读作：“长期存在”）。这大约是 100 天（对于影响“所有 CA”的任何事情来说，时间跨度非常短），并且会影响大约 25% 的所有网络流量，这不是人们无缘无故会做的事情。"
+    },
+    {
+     "k": "p",
+     "en": "Speaking of long-lived keys, SSH and PGP keys are similar to root and intermediate CA certificates in that way. I don't think this is a \"drop everything and do this now\" situation, but the timeline of \"next three months\" seems prudent. Here's how to find keys that you should upgrade on your system:",
+     "zh": "说到长期密钥，SSH 和 PGP 密钥在这方面与根证书和中间 CA 证书类似。我不认为这是“放弃一切，现在就做”的情况，但“未来三个月”的时间表似乎是谨慎的。以下是查找应在系统上升级的密钥的方法："
+    },
+    {
+     "k": "code",
+     "en": "ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'",
+     "zh": "ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'"
+    },
+    {
+     "k": "p",
+     "en": "This command finds P-256, ED25519, and Curve25519 keys that are registered with your SSH agent. The same is true for PGP keys, if you have those on your system:",
+     "zh": "此命令查找向 SSH 代理注册的 P-256、ED25519 和 Curve25519 密钥。如果您的系统上有 PGP 密钥，情况也是如此："
+    },
+    {
+     "k": "code",
+     "en": "gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'",
+     "zh": "gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'"
+    },
+    {
+     "k": "p",
+     "en": "Here's what running these commands returns on my computer as of this morning:",
+     "zh": "以下是截至今天早上在我的计算机上运行这些命令的返回结果："
+    },
+    {
+     "k": "code",
+     "en": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH",
+     "zh": "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH"
+    },
+    {
+     "k": "p",
+     "en": "Seems that my PGP key is using RSA-4096 which is not a concern for today. Okay, so let's upgrade the SSH key now. Unfortunately I'm not able to generate quantum-safe SSH keys yet (ssh -Q key | grep -i mldsa is empty), Ubuntu 26.04.1 ships 10.2p1, but support for mldsa44-ed25519 in OpenSSH 10.6p2.",
+     "zh": "看来我的 PGP 密钥使用的是 RSA-4096，这不是今天关注的问题。好的，现在让我们升级 SSH 密钥。不幸的是，我还无法生成量子安全的 SSH 密钥（ssh -Q key | grep -i mldsa 为空），Ubuntu 26.04.1 附带 10.2p1，但在 OpenSSH 10.6p2 中支持 mldsa44-ed25519。"
+    },
+    {
+     "k": "p",
+     "en": "GitHub doesn't support ML-DSA for SSH yet (SSH ML-DSA is still an IETF draft). If GitHub supports mldsa44-ed25519 SSH keys at the time you're reading this then use ssh-keygen -t mldsa44-ed25519 ..., otherwise proceed with P-384 or RSA-4096.",
+     "zh": "GitHub 尚不支持 SSH 的 ML-DSA（SSH ML-DSA 仍是 IETF 草案）。如果 GitHub 在您阅读本文时支持 mldsa44-ed25519 SSH 密钥，则使用 ssh-keygen -t mldsa44-ed25519 ...，否则继续使用 P-384 或 RSA-4096。"
+    },
+    {
+     "k": "p",
+     "en": "You can generate a P-384 elliptic curve SSH key like so:",
+     "zh": "您可以像这样生成 P-384 椭圆曲线 SSH 密钥："
+    },
+    {
+     "k": "code",
+     "en": "ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')",
+     "zh": "ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')"
+    },
+    {
+     "k": "p",
+     "en": "Note that if you're generating a new key with a hardware key (-sk suffix) please check that the generated key is actually using P-384, OpenSSH will ignore the -b option for hardware keys. From the OpenSSH -b manpage:",
+     "zh": "请注意，如果您使用硬件密钥（-sk 后缀）生成新密钥，请检查生成的密钥是否实际上使用 P-384，OpenSSH 将忽略硬件密钥的 -b 选项。来自 OpenSSH -b 联机帮助页："
+    },
+    {
+     "k": "quote",
+     "en": "\"ECDSA-SK, Ed25519 and Ed25519-SK keys have a fixed length and the -b flag will be ignored.\"",
+     "zh": "“ECDSA-SK、Ed25519 和 Ed25519-SK 密钥具有固定长度，-b 标志将被忽略。”"
+    },
+    {
+     "k": "p",
+     "en": "After you generate the file locally, register the SSH key with your password manager and remove the files from your filesystem. Funnily enough, this is how I discovered that Bitwarden only supports ED25519 and RSA SSH keys. It pains me to say that having an RSA-4096 key is a decent stop-gap at this point until you can upgrade to a quantum-safe key across both your hardware key / password manager and services you're using the key with.",
+     "zh": "在本地生成文件后，使用密码管理器注册 SSH 密钥并从文件系统中删除文件。有趣的是，这就是我发现 Bitwarden 仅支持 ED25519 和 RSA SSH 密钥的原因。令我痛苦的是，拥有 RSA-4096 密钥目前是一个不错的权宜之计，直到您可以在硬件密钥/密码管理器和您使用该密钥的服务中升级到量子安全密钥。"
+    },
+    {
+     "k": "p",
+     "en": "After you've generated and tested using your new key then don't forget to unregister your now unused key with services and removing the key from your SSH agent, computer, etc.",
+     "zh": "使用新密钥生成并进行测试后，请不要忘记在服务中取消注册现在未使用的密钥，并从 SSH 代理、计算机等中删除该密钥。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you to William Woodruff for reviewing this document prior to publication.",
+     "zh": "感谢 William Woodruff 在发布前审阅本文档。"
+    },
+    {
+     "k": "quote",
+     "en": "Thanks for reading! Send me an email or message on Mastodon or Bluesky. The best way to support my writing is sharing links with your friends or colleagues. If you’d like to be notified of future publications either subscribe via RSS or add your email to the newsletter:",
+     "zh": "感谢您的阅读！向我发送有关 Mastodon 或 Bluesky 的电子邮件或消息。支持我写作的最好方法是与您的朋友或同事分享链接。如果您希望收到有关未来出版物的通知，请通过 RSS 订阅或将您的电子邮件添加到时事通讯中："
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "1a7d017212",
+   "topic": "tech",
+   "url": "https://github.com/needlestack/lest-c64",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/f4e23e5be957026ef2079828b3707bc7a5cf656c1a25ac68998280562bb048b6/needlestack/lest-c64",
+   "lang": "en",
+   "score": 2.029,
+   "status": "full",
+   "title_en": "C64 3D first person game written in assembly by an LLM",
+   "title_zh": "由法学硕士用汇编语言编写的 C64 3D 第一人称游戏",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "A new 3D game for the Commodore 64",
+     "zh": "Commodore 64 的全新 3D 游戏"
+    },
+    {
+     "k": "quote",
+     "en": "\"He drove out the man, and at the east of the garden he placed cherubim and a flaming sword that turned every way…\"",
+     "zh": "“他赶出了那人，并在花园的东边安置了基路伯和一把四面旋转的火焰剑……”"
+    },
+    {
+     "k": "p",
+     "en": "▶ Watch the trailer · Play it in your browser",
+     "zh": "▶ 观看预告片 · 在浏览器中播放"
+    },
+    {
+     "k": "quote",
+     "en": "Can an unmodified C64 run a first-person 3D game at full resolution with a decent frame rate?",
+     "zh": "未经修改的 C64 能否以全分辨率和不错的帧速率运行第一人称 3D 游戏？"
+    },
+    {
+     "k": "p",
+     "en": "That was the question. And the answer turned out to be: better than I expected.",
+     "zh": "这就是问题所在。答案是：比我预期的要好。"
+    },
+    {
+     "k": "p",
+     "en": "There have been many 3D games for the C64, even up to including a port of DOOM. However they all tend to have poor frame rate (under 10 fps) and often very blocky graphics. My goal was to see if the C64 could produce something smoother and clearer. And it turned out, it can.",
+     "zh": "C64 上有很多 3D 游戏，甚至包括《DOOM》的移植版。然而，它们的帧速率往往都很差（低于 10 fps），并且图形通常非常块状。我的目标是看看 C64 是否可以产生更流畅、更清晰的效果。事实证明，它可以。"
+    },
+    {
+     "k": "p",
+     "en": "Lots and lots of tricks were used to make it possible:",
+     "zh": "为了使其成为可能，使用了很多很多技巧："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "screen drawn in character mode instead of bitmap mode",
+      "character map built from sampling millions of rendered frames",
+      "vertically mirrored scene so we only have to calculate the top",
+      "ray cast hinted from previous frame does binary search for corners only",
+      "interpolation of wall edges between corners",
+      "wall seams projected instead of cast",
+      "caching so unchanged areas aren't touched even when moving",
+      "all entities are hardware sprites",
+      "sprites are culled with precalculated zones",
+      "sprites are occluded with per-frame occlusion stamps"
+     ],
+     "zh": [
+      "以字符模式而不是位图模式绘制的屏幕",
+      "通过采样数百万个渲染帧构建的字符映射",
+      "垂直镜像场景，所以我们只需要计算顶部",
+      "前一帧暗示的光线投射仅对角点进行二分搜索",
+      "拐角之间的墙边缘插值",
+      "墙缝投影而不是铸造",
+      "缓存，因此即使移动时也不会触及未更改的区域",
+      "所有实体都是硬件精灵",
+      "精灵是通过预先计算的区域进行剔除的",
+      "精灵被每帧遮挡标记遮挡"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "And oh so much more. Aggressive profiling and optimizing, pass after pass, taking advantage of every simplifying rule of our game format, using every 6502 programming trick, precalculating as much math as possible, aligning tables in memory... you name it, it's in there.",
+     "zh": "还有更多哦。积极的分析和优化，一遍又一遍，利用我们游戏格式的每一个简化规则，使用每一个 6502 编程技巧，预先计算尽可能多的数学，在内存中对齐表格......凡是你能想到的，它都在那里。"
+    },
+    {
+     "k": "p",
+     "en": "You can play it online right now at:",
+     "zh": "您现在就可以在线玩："
+    },
+    {
+     "k": "p",
+     "en": "That plays the cartridge. Add ?disk to the address to play the disk image instead (with its 1541 load times), or ?dvorak for the Dvorak build (see Building).",
+     "zh": "这会播放盒式磁带。将 ?disk 添加到地址以播放磁盘映像（其加载时间为 1541），或添加 ?dvorak 进行 Dvorak 构建（请参阅构建）。"
+    },
+    {
+     "k": "p",
+     "en": "Or if you prefer, you can use VICE with the disk image lest-c64.d64 in this repository, or the cartridge image lest-c64.crt (see below).",
+     "zh": "或者，如果您愿意，您可以将 VICE 与此存储库中的磁盘映像 lest-c64.d64 或盒式磁带映像 lest-c64.crt 一起使用（见下文）。"
+    },
+    {
+     "k": "p",
+     "en": "Be sure to use x64sc and enable true drive emulation under peripherals: the fast loader runs its own code inside the 1541, so it needs a real (or truly emulated) drive. The same disk runs on NTSC and PAL machines (it detects which at boot), but it plays slightly better on NTSC, so set the machine to NTSC if you can.",
+     "zh": "请务必使用 x64sc 并在外设下启用真正的驱动器仿真：快速加载程序在 1541 内运行自己的代码，因此它需要一个真实的（或真正仿真的）驱动器。相同的磁盘在 NTSC 和 PAL 机器上运行（它在启动时检测哪个），但在 NTSC 上播放效果稍好，因此如果可以的话，将机器设置为 NTSC。"
+    },
+    {
+     "k": "p",
+     "en": "The cartridge.lest-c64.crt is the same game as an EasyFlash cartridge image, for an EasyFlash 3, Kung Fu Flash, Ultimate 64 or 1541 Ultimate, or any emulator (in VICE: x64sc -cartcrt lest-c64.crt). It needs no disk drive at all, so it is the way to play on a machine whose drive is an SD2IEC, which the disk's fast loader cannot talk to. It loads in under a second; the controls come up first and wait for fire or SPACE, then the opening quote and the title hold for a few seconds each, and fire or SPACE skips them.",
+     "zh": "Cartridge.lest-c64.crt 与 EasyFlash 卡带映像是同一游戏，适用于 EasyFlash 3、Kung Fu Flash、Ultimate 64 或 1541 Ultimate 或任何模拟器（在 VICE 中：x64sc -cartcrt lest-c64.crt）。它根本不需要磁盘驱动器，因此这是在驱动器为 SD2IEC 的机器上播放的方式，而磁盘的快速加载器无法与之通信。加载时间不到一秒；控件首先出现并等待开火或空格，然后开场白和标题各保持几秒钟，开火或空格会跳过它们。"
+    },
+    {
+     "k": "p",
+     "en": "Controls",
+     "zh": "控制"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "",
+       "keyboard",
+       "joystick (port 1 or 2)"
+      ],
+      [
+       "forward, back",
+       "E, D",
+       "up, down"
+      ],
+      [
+       "turn left, right",
+       ",. (the < > keys)",
+       "left, right"
+      ],
+      [
+       "strafe left, right",
+       "S, F",
+       "hold the button + left, right"
+      ],
+      [
+       "pick up, put down",
+       "SPACE",
+       "button"
+      ],
+      [
+       "start again (after you're caught, or at the end)",
+       "SPACE",
+       "button"
+      ]
+     ],
+     "zh": [
+      [
+       "",
+       "键盘",
+       "操纵杆（端口 1 或 2）"
+      ],
+      [
+       "向前、向后",
+       "E, D",
+       "上、下"
+      ],
+      [
+       "左转、右转",
+       ",. （< > 键）",
+       "左、右"
+      ],
+      [
+       "向左、向右扫射",
+       "S, F",
+       "按住按钮+左、右"
+      ],
+      [
+       "拿起，放下",
+       "空间",
+       "按钮"
+      ],
+      [
+       "重新开始（在你被抓住之后，或者在最后）",
+       "空间",
+       "按钮"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Picking up and putting down happen when you let go of SPACE or the button, unless you strafed while holding it.",
+     "zh": "当你松开空格键或按钮时，就会发生拾起和放下的情况，除非你按住它时进行扫射。"
+    },
+    {
+     "k": "p",
+     "en": "On a real C64 the joystick works in either port. In VICE, map the cursor keys or a gamepad to either joystick port. The online version is already set up.",
+     "zh": "在真正的 C64 上，操纵杆可以在任一端口上工作。在 VICE 中，将光标键或游戏手柄映射到任一操纵杆端口。在线版本已经设置完毕。"
+    },
+    {
+     "k": "p",
+     "en": "Requirements:",
+     "zh": "要求："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "a recent Node.js (developed on 26)",
+      "ImageMagick 7 (magick on the path; the build fits sprite art from the images in art/)",
+      "for the music, GoatTracker 2 (v2.76) with this project's patch to its player: the build packs every song with its gt2reloc. Using the macOS-buildable fork: git clone https://github.com/joelricci/goattracker2 ~/goattracker2 cd ~/goattracker2 && git checkout 3885f28 # the commit LEST is built with cd src patch player.s < /path/to/lest-c64/music/goattracker-player.patch make # macOS: needs `brew install sdl12-compat` and the Xcode command-line tools (gt2reloc carries the player inside it, so the patch goes in before make.) The build looks for ~/goattracker2/linux/gt2reloc; set GT2RELOC to use another. A stock GoatTracker is not enough (the build checks for the patch). MUSIC=0 builds without music, and without needing GoatTracker."
+     ],
+     "zh": [
+      "最近的 Node.js（26 开发）",
+      "ImageMagick 7（路径上的魔法；构建适合来自 art/ 中的图像的精灵艺术）",
+      "对于音乐，GoatTracker 2 (v2.76) 及其播放器包含该项目的补丁：构建将每首歌曲与其 gt2reloc 打包在一起。使用 macOS 可构建的分支： git clone https://github.com/joelricci/goattracker2 ~/goattracker2 cd ~/goattracker2 && git checkout 3885f28 # 提交 LEST 是使用 cd src patch player.s < /path/to/lest-c64/music/goattracker-player.patch 构建的 # macOS: 需要 `brew install sdl12-compat` 和 Xcode 命令行工具（gt2reloc 在其中包含播放器，因此补丁在 make 之前进入。）构建会查找 ~/goattracker2/linux/gt2reloc；设置 GT2RELOC 使用另一个。现有的 GoatTracker 是不够的（构建会检查补丁）。 MUSIC=0 构建时无需音乐，也无需 GoatTracker。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The assembler (src/asm6502.mjs) and the disk-image writer (src/d64lib.js) are part of the project. The test tools in tools/ also need VICE 3.9; they look for /Applications/vice-arm64-gtk3-3.9/bin/x64sc, and X64SC names another.",
+     "zh": "汇编器 (src/asm6502.mjs) 和磁盘映像编写器 (src/d64lib.js) 是该项目的一部分。 tools/中的测试工具也需要VICE 3.9；他们寻找 /Applications/vice-arm64-gtk3-3.9/bin/x64sc，X64SC 命名了另一个。"
+    },
+    {
+     "k": "code",
+     "en": "node src/build-iray.mjs                               # the whole game, levels 1-10 -> lest-c64.d64 and lest-c64.crt\nD64=build/test.d64 node src/build-iray.mjs            # the same, to another disk\nDVORAK=1 node src/build-iray.mjs                      # -> alternates/lest-c64-dvorak.d64 and .crt\nHEAVYSID=1 node src/build-iray.mjs                    # -> alternates/lest-c64-heavysid.d64 and .crt",
+     "zh": "node src/build-iray.mjs                               # the whole game, levels 1-10 -> lest-c64.d64 and lest-c64.crt\nD64=build/test.d64 node src/build-iray.mjs            # the same, to another disk\nDVORAK=1 node src/build-iray.mjs                      # -> alternates/lest-c64-dvorak.d64 and .crt\nHEAVYSID=1 node src/build-iray.mjs                    # -> alternates/lest-c64-heavysid.d64 and .crt"
+    },
+    {
+     "k": "p",
+     "en": "Every disk is the whole game, starting at level 1. D64 names the disk to write; without it, a build replaces lest-c64.d64, or its alternate in alternates/:",
+     "zh": "每个磁盘都是整个游戏，从第 1 级开始。D64 命名要写入的磁盘；如果没有它，构建将替换 lest-c64.d64 或其替代品/："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "DVORAK=1 reads the keys a Dvorak layout puts where QWERTY has E S D F and , . -- for a keyboard that does Dvorak in its own firmware. (A Dvorak layout set in the operating system needs nothing: the emulators read the physical keys.) The online version plays it at ?dvorak.",
+      "HEAVYSID=1 opens every filter cutoff further, for a real C64 whose 6581 SID cuts more of the top than VICE's reSID, which the game is tuned for."
+     ],
+     "zh": [
+      "DVORAK=1 读取 Dvorak 布局放置的键，其中 QWERTY 具有 E S D F 和 , 。 ——适用于在自己的固件中执行 Dvorak 操作的键盘。 （操作系统中设置的 Dvorak 布局不需要任何东西：模拟器读取物理键。）在线版本在 ?dvorak 上播放。",
+      "HEAVYSID=1 会进一步打开每个滤波器截止，对于真正的 C64，其 6581 SID 比 VICE 的 reSID 削减更多的顶部，游戏是针对该 reSID 进行调整的。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The two combine (alternates/lest-c64-dvorak-heavysid.d64). Each level and each removable wall is built as its own sub-build first, so the engine can be laid out around all of them; the sub-builds run in parallel and are cached in build/.cache/ under a hash of every input they read (src/, data/, art/, music/, krill/, the environment, node and ImageMagick), so a build is about 25 s cold and 5 s when nothing they depend on has changed. NOSUBCACHE=1 makes them all fresh; deleting build/.cache/ is always safe. Run it from the project directory.",
+     "zh": "两者结合起来（alternates/lest-c64-dvorak-heavysid.d64）。每个级别和每个可移动墙壁首先作为其自己的子构建构建，因此引擎可以围绕所有这些构建；子构建并行运行，并缓存在 build/.cache/ 中，它们读取的每个输入的哈希值下（src/、data/、art/、music/、krill/、环境、节点和 ImageMagick），因此构建大约需要 25 秒，而当它们所依赖的任何内容都没有改变时，构建大约需要 5 秒。 NOSUBCACHE=1 使它们全部新鲜；删除 build/.cache/ 总是安全的。从项目目录运行它。"
+    },
+    {
+     "k": "p",
+     "en": "docs/TESTING.md says which test answers which question (does it still play, does it still draw the same, did a routine get faster) and how to run it.",
+     "zh": "docs/TESTING.md 说明哪个测试回答哪个问题（它是否仍然播放、是否仍然绘制相同、例程是否变得更快）以及如何运行它。"
+    },
+    {
+     "k": "p",
+     "en": "The online version is index.html, served from this repository by GitHub Pages. It runs EmulatorJS (pinned, from its CDN) set up for NTSC, true drive emulation, joystick port 1 (either works) and the whole keyboard to the C64, and plays lest-c64.crt straight from the repository (lest-c64.d64 at ?disk), so pushing a new build updates the site.",
+     "zh": "在线版本是index.html，由 GitHub Pages 从此存储库提供。它运行为 NTSC、真正的驱动器模拟、操纵杆端口 1（任一工作）和 C64 的整个键盘设置的 EmulatorJS（固定，来自其 CDN），并直接从存储库播放 lest-c64.crt（位于 ?disk 的 lest-c64.d64），因此推送新版本会更新站点。"
+    },
+    {
+     "k": "p",
+     "en": "The screen is a character-mode framebuffer: 40×25 cells, each drawn from a charset of wall-edge shapes, giving 160×200 multicolour pixels. Around it:",
+     "zh": "屏幕是一个字符模式帧缓冲区：40×25 个单元，每个单元都从墙边缘形状的字符集中绘制，提供 160×200 多色像素。周围："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Memory: the image is laid out by a build-time compactor, code from the bottom and tables from the top. Levels load from disk on demand, through Krill's loader, into one slot. A level brings its own code with it, so a feature only one level uses (level 8's failing light, level 10's ball lightning) costs the others nothing.",
+      "Boot: a two-stage loader. A few hundred bytes at the stock drive speed get the 1541 running its own small transfer routine, read straight off the disk, which brings in the loading screen and Krill's installer quickly; Krill then loads everything else, laid out at its native interleave. Drives that are not a 1541 take the stock route automatically.",
+      "Cartridge: the disk's own files, byte for byte, in EasyFlash banks, and a 251-byte loader that stands in for Krill's resident at the same address with the same calling convention, so the game cannot tell which medium it came from (src/cart-src.mjs)."
+     ],
+     "zh": [
+      "内存：图像由构建时压缩器布置，代码来自底部，表格来自顶部。通过 Krill 的加载程序将按需从磁盘加载到一个插槽中。每个关卡都有自己的代码，因此只有一个关卡使用的功能（8 级的衰弱光线、10 级的球状闪电）不会花费其他关卡任何费用。",
+      "Boot：两阶段加载器。在库存驱动器速度下，几百个字节就可以让 1541 运行自己的小型传输例程，直接从磁盘读取，从而快速进入加载屏幕和 Krill 的安装程序；然后 Krill 加载其他所有内容，并按其原生交错排列。非 1541 的驱动器会自动采用库存路径。",
+      "Cartridge：磁盘自己的文件，逐字节存储在 EasyFlash 库中，以及一个 251 字节的加载器，代表 Krill 驻留在同一地址，具有相同的调用约定，因此游戏无法判断它来自哪个介质（src/cart-src.mjs）。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The build also checks itself as it goes. Page alignment, memory overlaps, zero-page ownership, unreachable code, and the precondition of every undocumented opcode it uses are verified before a disk is written.",
+     "zh": "构建过程中还会进行自我检查。页面对齐、内存重叠、零页面所有权、无法访问的代码以及它使用的每个未记录操作码的前提条件都会在写入磁盘之前进行验证。"
+    },
+    {
+     "k": "p",
+     "en": "Deeper notes: docs/RENDERING.md on the renderer. Every entity's size ladder, drawn rung by rung at the C64's pixel aspect, is in docs/ladders/ (regenerate with LADDERSHEET=1 node src/build-iray.mjs).",
+     "zh": "更深入的注释：有关渲染器的 docs/RENDERING.md。每个实体的尺寸阶梯（在 C64 的像素方面逐级绘制）位于 docs/ladders/ 中（使用 LADDERSHEET=1 节点 src/build-iray.mjs 重新生成）。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "path",
+       "what"
+      ],
+      [
+       "lest-c64.d64",
+       "the game, ready to play"
+      ],
+      [
+       "lest-c64.crt",
+       "the same game as an EasyFlash cartridge"
+      ],
+      [
+       "index.html",
+       "the game in a browser (EmulatorJS), served by GitHub Pages"
+      ],
+      [
+       "src/build-iray.mjs",
+       "the game: emits 6502 assembly, builds every level, writes the disk"
+      ],
+      [
+       "src/levels.mjs",
+       "the ten levels as data: maps, walls, sockets, exits, entities, starts, inks (read by the build and by tools/levelsheet.mjs)"
+      ],
+      [
+       "src/compact.mjs",
+       "the image layout pass (run by the build)"
+      ],
+      [
+       "src/loader-src.mjs",
+       "the boot: autorun, fast first stage, quote, Krill's installer"
+      ],
+      [
+       "src/cart-src.mjs",
+       "the cartridge: its boot, loader and .crt writer"
+      ],
+      [
+       "src/ending-src.mjs",
+       "the ending: end quote, the tree dissolving in, and the reload"
+      ],
+      [
+       "src/asm6502.mjs, src/d64lib.js",
+       "assembler and disk writer"
+      ],
+      [
+       "src/fit-*.mjs, src/make-*.mjs, src/charsetgen.mjs, tools/endscene.mjs, tools/build-facetest3.mjs",
+       "the art converters: the fit-* ones run inside every build, the rest by hand to make the assets in data/ (see docs/ASSETS.md)"
+      ],
+      [
+       "data/",
+       "assets made by hand from art/ that the build reads (death picture, quotes, title, pedestal, end scene, charset plan)"
+      ],
+      [
+       "build/",
+       "build output; only build/iray.asm is committed, so a diff shows what a change did to the machine code"
+      ],
+      [
+       "art/",
+       "source art: every picture in the game starts here (docs/ASSETS.md says how); art/tree/ is the end scene's"
+      ],
+      [
+       "krill/",
+       "Krill's loader, prebuilt"
+      ],
+      [
+       "docs/",
+       "TESTING.md, THE tests: what to run for which question and how to read it; SPACE.md, where the image's bytes go; RENDERING.md; levels/, every level as a sheet (key in levels/KEY.txt, regenerate with node tools/levelsheet.mjs); and ladders/: every entity's ladder of sprite sizes, as pictures"
+      ],
+      [
+       "branch history-main",
+       "the project's first two months (7 Aug - 8 Oct 2026, 645 commits), before main began; some comments in the code cite commits that live only there"
+      ],
+      [
+       "tools/",
+       "live-machine inspection (probe), frame-rate and cycle benchmarks (fpsr, prof, vprof), test rigs (regress.sh, ship.sh, frames), the level sheets (levelsheet), and the music tools (song-*, sidtrace)"
+      ]
+     ],
+     "zh": [
+      [
+       "路径",
+       "什么"
+      ],
+      [
+       "lest-c64.d64",
+       "游戏，准备玩"
+      ],
+      [
+       "lest-c64.crt",
+       "与 EasyFlash 卡带相同的游戏"
+      ],
+      [
+       "索引.html",
+       "浏览器中的游戏 (EmulatorJS)，由 GitHub Pages 提供"
+      ],
+      [
+       "src/build-iray.mjs",
+       "游戏：发出 6502 个程序集，构建每个级别，写入磁盘"
+      ],
+      [
+       "src/levels.mjs",
+       "十个级别作为数据：地图、墙壁、插座、出口、实体、开始、墨水（由构建和工具/levelsheet.mjs读取）"
+      ],
+      [
+       "src/compact.mjs",
+       "图像布局过程（由构建运行）"
+      ],
+      [
+       "src/loader-src.mjs",
+       "启动：自动运行、快速第一阶段、引用、Krill 的安装程序"
+      ],
+      [
+       "src/cart-src.mjs",
+       "盒式磁带：其引导、加载器和 .crt 写入器"
+      ],
+      [
+       "src/ending-src.mjs",
+       "结局：结束引用，树溶解，然后重新加载"
+      ],
+      [
+       "src/asm6502.mjs，src/d64lib.js",
+       "汇编器和磁盘写入器"
+      ],
+      [
+       "src/fit-*.mjs、src/make-*.mjs、src/charsetgen.mjs、工具/endscene.mjs、工具/build-facetest3.mjs",
+       "艺术转换器：fit-* 在每个构建中运行，其余的手动在 data/ 中制作资产（请参阅 docs/ASSETS.md）"
+      ],
+      [
+       "数据/",
+       "由艺术手工制作的资产/构建读取的内容（死亡图片、引言、标题、基座、结束场景、字符集计划）"
+      ],
+      [
+       "构建/",
+       "构建输出；仅提交了 build/iray.asm，因此差异显示了对机器代码所做的更改"
+      ],
+      [
+       "艺术/",
+       "源艺术：游戏中的每张图片都从这里开始（docs/ASSETS.md 说明了如何开始）； art/tree/ 是最终场景的"
+      ],
+      [
+       "磷虾/",
+       "Krill 的装载机，预建的"
+      ],
+      [
+       "文档/",
+       "TESTING.md，测试：针对哪个问题运行什么以及如何阅读它； SPACE.md，图像字节所在的位置；渲染.md； levels/，每个级别作为一个工作表（在levels/KEY.txt中键入，使用节点工具/levelsheet.mjs重新生成）； andladders/：每个实体的精灵大小的梯子，如图所示"
+      ],
+      [
+       "分支历史-主要",
+       "该项目的前两个月（2026 年 8 月 7 日至 10 月 8 日，645 次提交），在 main 开始之前；代码中的一些注释引用了仅存在于此处的提交"
+      ],
+      [
+       "工具/",
+       "现场机器检查（探针）、帧速率和周期基准（fpsr、prof、vprof）、测试装备（regress.sh、ship.sh、frames）、级别表（levelsheet）和音乐工具（song-*、sidtrace）"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Everything in this repository -- the code, the art in art/, the end-scene picture and the level designs -- by Jonathan Field, written with Claude (Anthropic) in Claude Code, is released under the MIT licence.",
+     "zh": "该存储库中的所有内容（代码、艺术中的艺术/、最终场景图片和关卡设计）均由 Jonathan Field 与 Claude（Anthropic）在 Claude Code 中编写，并在 MIT 许可下发布。"
+    },
+    {
+     "k": "p",
+     "en": "Included third-party code keeps its own licence:",
+     "zh": "包含的第三方代码保留自己的许可证："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Loader by Krill (Gunnar Ruthenberg), BSD 3-clause. See krill/README-krill.",
+      "The fast first stage (IFBT/IDRV in src/loader-src.mjs) adapts the idea of fastboot1541 by Michael Steil: have the drive read its own code off the disk, so almost nothing crosses the slow bus before a fast loader is running.",
+      "Exomizer decruncher by Magnus Lind (src/exodecrunch.asm), under the notice in that file."
+     ],
+     "zh": [
+      "加载程序由 Krill (Gunnar Ruthenberg) 编写，BSD 3 条款。请参阅磷虾/自述文件-磷虾。",
+      "快速的第一阶段（src/loader-src.mjs 中的 IFBT/IDRV）采用了 Michael Steil 的 fastboot1541 的思想：让驱动器从磁盘读取自己的代码，因此在快速加载程序运行之前几乎没有任何东西穿过慢速总线。",
+      "Exomizer decruncher 由 Magnus Lind (src/exodecrunch.asm) 编写，位于该文件的通知下。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "ed911eca18",
+   "topic": "tech",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "source": "anthropic.com",
+   "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png",
+   "lang": "en",
+   "score": 2.028,
+   "status": "full",
+   "title_en": "Measuring model capabilities for pacing the frontier",
+   "title_zh": "衡量模型能力以适应前沿发展",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "By Jared Kaplan, Co-founder and Chief Science Officer, Anthropic.",
+     "zh": "作者：Jared Kaplan，Anthropic 联合创始人兼首席科学官。"
+    },
+    {
+     "k": "p",
+     "en": "Last month Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. He proposed that labs could individually use this measure to help pace the frontier: they could each adopt “common limits” based on loss and other measurements, and commit not to cross each limit until their ability to understand and monitor AI behavior has reached a particular milestone.",
+     "zh": "上个月，OpenAI 首席科学家 Jakub Pachocki 发布了 OpenAI 随时间推移的预训练损失趋势，可追溯到 GPT-3.5。他建议实验室可以单独使用这一措施来帮助加快前沿步伐：他们可以各自采用基于损失和其他测量的“共同限制”，并承诺在理解和监控人工智能行为的能力达到特定里程碑之前不会跨越每个限制。"
+    },
+    {
+     "k": "p",
+     "en": "Labs rarely share this kind of data, and Jakub’s article is a valuable contribution. I’m eager to collaborate on shared measures for pacing, and I’m responding in kind by sharing Anthropic’s pretraining loss curve below.",
+     "zh": "实验室很少共享此类数据，而 Jakub 的文章是一个有价值的贡献。我渴望在共享节奏测量方面进行合作，并且我通过分享下面的 Anthropic 预训练损失曲线来做出同样的回应。"
+    },
+    {
+     "k": "p",
+     "en": "Given our uncertainties about alignment, we must avoid recursive self-improvement without human oversight. In this article, I’ll expand on the advantages and disadvantages of loss as a metric for helping us avoid it.",
+     "zh": "鉴于我们对一致性的不确定性，我们必须避免在没有人类监督的情况下进行递归自我改进。在本文中，我将详细阐述损失作为帮助我们避免损失的指标的优点和缺点。"
+    },
+    {
+     "k": "p",
+     "en": "Pretraining loss (often expressed as “perplexity”) measures the ability of raw pretrained LLMs to compress information in text. Importantly, it does not depend on the second stage of training, reinforcement learning (RL). The RL stage teaches models how to, among other things, solve science problems, write code, and be helpful, honest, and harmless AI assistants.",
+     "zh": "预训练损失（通常表示为“困惑度”）衡量原始预训练法学硕士压缩文本信息的能力。重要的是，它不依赖于训练的第二阶段，即强化学习（RL）。强化学习阶段教授模型如何解决科学问题、编写代码以及成为乐于助人、诚实且无害的人工智能助手。"
+    },
+    {
+     "k": "p",
+     "en": "Loss is an excellent research tool—for example, it can be used to forecast the strength of a model after its pretraining. But as the basis for a limit it has three drawbacks, which a complete pacing regime would need to mitigate:",
+     "zh": "损失是一种出色的研究工具，例如，它可以用来预测模型预训练后的强度。但作为限制的基础，它具有三个缺点，完整的起搏机制需要减轻这些缺点："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Loss misses a lot about what makes models capable. The arrival of large-scale RL brought large gains in capability, as measured on metrics like the Epoch Capabilities Index (ECI), but almost no change in loss.",
+      "It is easy to game or Goodhart. It is possible for a lab to make its loss look worse without making a resulting model any weaker. Measures like the ECI can be gamed too, but at greater cost. I expand on the difference below.",
+      "Limiting pretraining loss would incentivize labs to do more RL. If only pretraining is limited, labs will scale up RL instead. That may be a more dangerous path."
+     ],
+     "zh": [
+      "损失忽略了很多关于模型能力的因素。根据 Epoch 能力指数 (ECI) 等指标衡量，大规模强化学习的到来带来了能力的大幅提升，但损失几乎没有变化。",
+      "古德哈特很容易玩游戏。实验室有可能在不使最终模型变得更弱的情况下使其损失看起来更糟。像 ECI 这样的措施也可以被利用，但成本更高。我在下面详细阐述了差异。",
+      "限制预训练损失将激励实验室进行更多强化学习。如果预训练受到限制，实验室将扩大强化学习规模。那可能是一条更危险的道路。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Note that loss is still a far better metric for model capabilities than total training compute. This is because algorithmic progress has been swift, and has dominated the growth in model capabilities over the last few years. As Sam McCandlish noted earlier, training compute for our models has typically been over-estimated in public discussions. To provide one datapoint, most of the Claude models Anthropic released this year, including ones that have pushed the frontier of capabilities, were trained with less compute than 1e26 FLOPs (the number of calculations in a training run). In many cases they used considerably less. Increases in AI R&D productivity mean it might even be possible for a model developer with no limitations on their rate of internal progress to remain on the frontier without training models with more than 1e26 FLOPs. (To be clear, compute remains perhaps the most important resource for AI research and development.)",
+     "zh": "请注意，与总训练计算相比，损失仍然是模型能力更好的衡量标准。这是因为算法的进步非常迅速，并且在过去几年中主导了模型能力的增长。正如 Sam McCandlish 之前指出的那样，我们模型的训练计算在公共讨论中通常被高估了。为了提供一个数据点，今年发布的大多数 Claude 模型 Anthropic，包括那些突破了功能前沿的模型，都使用少于 1e26 FLOP（一次训练中的计算次数）的计算量进行训练。在许多情况下，他们使用的量要少得多。 AI 研发生产力的提高意味着，内部进度不受限制的模型开发人员甚至可以在不训练超过 1e26 FLOP 的模型的情况下保持领先地位。 （需要明确的是，计算可能仍然是人工智能研究和开发最重要的资源。）"
+    },
+    {
+     "k": "p",
+     "en": "Below I share Anthropic’s loss curve and discuss the advantages of using loss as part of a pacing regime. Then, I discuss the three drawbacks listed above in more detail. I end with our overall recommendations for pacing AI progress.",
+     "zh": "下面我分享了 Anthropic 的损失曲线，并讨论了使用损失作为节奏机制的一部分的优势。然后，我更详细地讨论上面列出的三个缺点。最后，我提出了我们对人工智能进展的总体建议。"
+    },
+    {
+     "k": "h",
+     "en": "Loss and ECI trends over time",
+     "zh": "损失和 ECI 随时间的变化趋势"
+    },
+    {
+     "k": "p",
+     "en": "Figure 1 shows Anthropic’s pretraining loss versus OpenAI’s. Each lab measures loss on its own codebase, so the scales cannot be compared, but the patterns can.",
+     "zh": "图 1 显示了 Anthropic 与 OpenAI 的预训练损失。每个实验室都在自己的代码库上测量损失，因此规模无法比较，但模式可以。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 1. Pretraining loss over time. The datasets and units differ, so heights are not comparable between OpenAI and Anthropic. The lowest-loss internal Anthropic model on this plot is our most capable internally deployed model. Note that we measured the losses for Claude 1, Claude 3 Opus, and Claude 3.7 Sonnet on a near-final checkpoint (not the one released). Claude models are dated at internal release, except for Claude 1 and Claude 2, which are dated at public release. Fable 5.1 is dated at an earlier internal version of that model.",
+     "zh": "图 1. 随着时间的推移预训练损失。数据集和单位不同，因此 OpenAI 和 Anthropic 之间的高度不具有可比性。该图上损失最低的内部人择模型是我们最有能力的内部部署模型。请注意，我们在接近最终检查点（不是发布的检查点）上测量了 Claude 1、Claude 3 Opus 和 Claude 3.7 Sonnet 的损失。 Claude 模型的日期为内部发布的日期，但 Claude 1 和 Claude 2 的日期为公开发布的日期。 《神鬼寓言 5.1》的日期是该模型的早期内部版本。"
+    },
+    {
+     "k": "p",
+     "en": "Compare this to a measure of total model capability, like the Epoch Capability Index (ECI) or Anthropic’s internal version of the same (AECI), which combines many different capability benchmarks into one scale. The AECI captures progress from pretraining, RL, and whatever else may be invented next. This kind of measure has issues too—in particular, many of the key benchmarks it includes are becoming saturated (that is, they’re too easy for today’s models). But with more effort, it may be feasible to create an appropriate aggregate capability metric.",
+     "zh": "将此与总模型能力的衡量标准进行比较，例如 Epoch 能力指数 (ECI) 或 Anthropic 的内部版本 (AECI)，后者将许多不同的能力基准合并到一个尺度中。 AECI 捕捉预训练、强化学习以及接下来可能发明的任何其他内容的进展。这种衡量标准也存在问题，特别是它包含的许多关键基准正在变得饱和（也就是说，它们对于当今的模型来说太简单了）。但通过更多努力，创建适当的聚合能力指标可能是可行的。"
+    },
+    {
+     "k": "p",
+     "en": "The two labs’ pretraining loss curves have rather different shapes, but as can be seen below, the labs’ best released models have stayed within about ten points of each other on the AECI. That is an early sign that loss alone does not determine capability. Claude 3.5, 3.6, and 3.7 Sonnet follow the same pattern: they have near-identical pretraining losses, but their AECI scores differ (130, 133, and 140, respectively).",
+     "zh": "两个实验室的预训练损失曲线形状相当不同，但如下所示，实验室发布的最佳模型在 AECI 上彼此相差约 10 个点。这是一个早期迹象，表明损失本身并不能决定能力。 Claude 3.5、3.6 和 3.7 Sonnet 遵循相同的模式：它们的预训练损失几乎相同，但 AECI 分数不同（分别为 130、133 和 140）。"
+    },
+    {
+     "k": "h",
+     "en": "Advantages of loss as a pacing measure",
+     "zh": "将损失作为节奏衡量指标的优点"
+    },
+    {
+     "k": "p",
+     "en": "Jakub’s case for using loss as a pacing measure is based on the following three points. First, a wide range of capabilities can be broadly described by this one number. Second, loss has stayed informative for years, whereas benchmarks saturate over time and have to be replaced. Loss may remain meaningful even as models become superhuman on benchmarks, and thus become harder to test. And third, because new capabilities have emerged as loss has fallen, loss might warn of capabilities that nobody is explicitly testing for yet.",
+     "zh": "Jakub 使用损失作为节奏衡量指标的理由基于以下三点。首先，这个数字可以概括地描述多种能力。其次，损失多年来一直提供信息，而基准随着时间的推移而饱和，必须更换。即使模型在基准测试中变得超人，从而变得更难以测试，损失可能仍然有意义。第三，由于随着损失的减少，新的功能出现了，损失可能会警告尚未有人明确测试的功能。"
+    },
+    {
+     "k": "p",
+     "en": "Another argument in favor of loss concerns timing. We might like to know how strong a model is before RL begins, in case it is strong enough that RL itself is risky. Loss can be measured at that point, and I think this is a great way for labs to forecast the likely capabilities of future models. However, safe direct measurement of capabilities, which can be done early via a small amount of RL or supervised finetuning, should (in addition to pretraining loss) also help set speed limits for pacing.",
+     "zh": "支持失败的另一个论据涉及时机。我们可能想在 RL 开始之前知道模型有多强大，以防它强大到 RL 本身就有风险。那时可以测量损失，我认为这是实验室预测未来模型可能功能的好方法。然而，安全的直接测量能力（可以通过少量的强化学习或监督微调来尽早完成）（除了预训练损失之外）也应该有助于设置起搏的速度限制。"
+    },
+    {
+     "k": "h",
+     "en": "Disadvantages of loss as a pacing measure",
+     "zh": "将损失作为节奏衡量指标的缺点"
+    },
+    {
+     "k": "p",
+     "en": "Jakub acknowledges several difficulties in his article. For one, loss is less objective than it looks. It depends on the choice of dataset (much as ECI depends on the choice of benchmarks); a model trained on more code will score better on a codebase. And for another, because nobody knows the lowest achievable loss, it is hard to say how much a given improvement matters.",
+     "zh": "雅库布承认他的文章中存在一些困难。其一，损失并不像看上去那么客观。这取决于数据集的选择（就像 ECI 取决于基准的选择一样）；经过更多代码训练的模型在代码库上的得分会更高。另一方面，因为没有人知道可实现的最低损失，所以很难说特定的改进有多重要。"
+    },
+    {
+     "k": "p",
+     "en": "I’ll now expand on the three disadvantages of loss that I outlined above. Mitigating these drawbacks will be an important part of arriving at shared measures for pacing the frontier.",
+     "zh": "现在我将详细阐述上面概述的损失的三个缺点。减轻这些缺点将是达成前沿共享措施的重要组成部分。"
+    },
+    {
+     "k": "h",
+     "en": "Disadvantage 1: Loss only includes pretraining progress",
+     "zh": "缺点1：损失仅包括预训练进度"
+    },
+    {
+     "k": "p",
+     "en": "Loss does not account for advances outside pretraining. The most important of these is RL, now a crucial part of model training that can greatly increase what a model can do without changing its pretraining loss.",
+     "zh": "损失不考虑预训练之外的进步。其中最重要的是强化学习，它现在是模型训练的关键部分，可以在不改变其预训练损失的情况下大大增加模型的功能。"
+    },
+    {
+     "k": "p",
+     "en": "On OpenAI’s loss plot (reproduced in Figure 1, above), GPT-4o and o1 were presented as a single point, with a loss of about 0.904. o3’s loss was just slightly lower, at 0.902. Yet the score on the AECI for these models rose from 127 for GPT-4o, to 142.5 for o1, and 149 for o3. Or consider the numbers for GPT-4.5: its loss (about 0.876) was lower than o3’s (0.902), but its AECI score was only 137 (again, compared to 149 for o3).",
+     "zh": "在 OpenAI 的损失图上（如图 1 所示），GPT-4o 和 o1 作为单个点呈现，损失约为 0.904。 o3 的损失略低一些，为 0.902。然而，这些模型的 AECI 得分从 GPT-4o 的 127 分上升到 o1 的 142.5 分和 o3 的 149 分。或者考虑一下 GPT-4.5 的数据：它的损失（约 0.876）低于 o3 的（0.902），但它的 AECI 得分仅为 137（同样，相比之下 o3 为 149）。"
+    },
+    {
+     "k": "p",
+     "en": "So the arrival of large-scale RL, arguably the most important change in AI research in the last few years, is invisible if one just looks at loss. A policy limit based on loss would have blocked GPT-4.5 before it blocked o3, despite the latter being more capable according to the AECI. Similar patterns can be seen in our data (as with the three Sonnet models mentioned above; in Figure 3, these cases appear as vertical lines between the dots).",
+     "zh": "因此，大规模强化学习的到来，可以说是过去几年人工智能研究中最重要的变化，如果只看损失的话，是看不见的。基于损失的政策限制会在阻止 o3 之前阻止 GPT-4.5，尽管根据 AECI 的说法，后者的能力更强。在我们的数据中可以看到类似的模式（与上面提到的三个 Sonnet 模型一样；在图 3 中，这些情况显示为点之间的垂直线）。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 3. Anthropic ECI versus pretraining loss. Each lab’s loss is measured on its own codebase, so horizontal positions do not compare across panels. As in Figure 2, AECI values are Anthropic’s internal version of ECI.",
+     "zh": "图 3. 人为 ECI 与训练前损失。每个实验室的损失都是在自己的代码库上测量的，因此水平位置不会跨面板进行比较。如图 2 所示，AECI 值是 Anthropic 的 ECI 内部版本。"
+    },
+    {
+     "k": "p",
+     "en": "Loss is clearly informative. For models released this year, the charts show that AECI rises as loss falls. The relationship between the two variables has not, however, been stable over time. METR estimates that OpenAI’s loss has been falling “roughly 4 to 10 times” faster since early 2026, without a comparable acceleration in ECI.",
+     "zh": "损失显然具有丰富的信息。对于今年发布的模型，图表显示 AECI 随着损失下降而上升。然而，随着时间的推移，这两个变量之间的关系并不稳定。 METR 估计，自 2026 年初以来，OpenAI 的损失下降速度“大约是 4 到 10 倍”，而 ECI 没有类似的加速。"
+    },
+    {
+     "k": "h",
+     "en": "Disadvantage 2: Loss can be gamed or Goodharted",
+     "zh": "缺点2：损失可以通过博弈或古德哈特来计算"
+    },
+    {
+     "k": "p",
+     "en": "As Goodhart’s Law states, when a metric becomes the target of optimization, it ceases to be a good metric. This can apply to both loss and ECI. If we’re considering using either of them as a limit, we need to consider whether a lab can unintentionally or intentionally “game” the metric to make a model appear weaker than it is (and thus evade the limit).",
+     "zh": "正如古德哈特定律所述，当一个指标成为优化目标时，它就不再是一个好的指标。这适用于损失和 ECI。如果我们考虑使用它们中的任何一个作为限制，我们需要考虑实验室是否可以无意或有意地“游戏”该指标，使模型看起来比实际更弱（从而逃避限制）。"
+    },
+    {
+     "k": "p",
+     "en": "If a model achieves a low loss on data it has never seen, then it is at least that good a next-token predictor. If it gets high loss, it might be a weak model—but it’s also possible that the data distribution or the cross-entropy objective was neglected in model training. In other words, loss tends to correlate with a lower bound on model capabilities, but doesn’t provide an upper bound.",
+     "zh": "如果一个模型实现了它从未见过的低数据损失，那么它至少是一个很好的下一个标记预测器。如果损失很高，则可能是一个弱模型，但也有可能在模型训练中忽略了数据分布或交叉熵目标。换句话说，损失往往与模型能力的下限相关，但不提供上限。"
+    },
+    {
+     "k": "p",
+     "en": "Although I’ve just talked about “gaming” the metric, deliberate cheating isn’t my main concern. I’m more concerned about model developers responding rationally to the limit with alternative training choices. Today we put real effort into keeping loss representative, because we use it to steer our own research (I assume other labs do too). But many perfectly reasonable training choices could raise the measured loss without making the final model any weaker. If we implemented a limit based on loss, labs would have an incentive to favor these methods. For example:",
+     "zh": "尽管我刚刚谈到了“玩弄”指标，但故意作弊并不是我主要关心的问题。我更关心模型开发人员对替代培训选择的极限做出理性反应。今天，我们付出了真正的努力来保持损失的代表性，因为我们用它来指导我们自己的研究（我想其他实验室也是如此）。但许多完全合理的训练选择可以提高测量的损失，而不会使最终模型变得更弱。如果我们根据损失实施限制，实验室就会有动力支持这些方法。例如："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Training schedules. The final loss depends on how the learning rate is brought down at the end of training. Choices made at this point could make loss look worse, but they need not make the final model any worse after RL.",
+      "Objectives. Training on auxiliary losses, or on something other than cross-entropy, can make cross-entropy look bad without harming the final model (for example, text diffusion models may not be directly comparable to autoregressive models). Conversely, adding a pretraining-like loss term to RL might effectively move some learning from pretraining into RL.",
+      "Distribution shifts. If the evaluation data is formatted differently from what the model expects, its loss looks bad. This usually doesn’t hurt the model’s performance after RL, so the only reason to fix it is to keep the number accurate. Developers might choose not to."
+     ],
+     "zh": [
+      "培训计划。最终损失取决于训练结束时学习率如何降低。此时做出的选择可能会使损失看起来更糟，但它们不需要使强化学习后的最终模型变得更糟。",
+      "目标。对辅助损失或交叉熵以外的其他东西进行训练可以使交叉熵看起来很糟糕，但不会损害最终模型（例如，文本扩散模型可能无法直接与自回归模型进行比较）。相反，在强化学习中添加类似预训练的损失项可能会有效地将一些学习从预训练转移到强化学习中。",
+      "分布变化。如果评估数据的格式与模型预期的不同，则其损失看起来很糟糕。这通常不会损害强化学习后模型的性能，因此修复它的唯一原因是保持数字准确。开发人员可能会选择不这样做。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "There are ways to mitigate this. For example, external evaluators who are embedded within a lab (and not subject to the same incentives) could run short finetunes to get the best loss they can from a model. Loss could also just be one check among several, so that any lab that gamed it would still hit the limits after RL. Certain forms of regulatory scrutiny and transparency might also deter gaming. These would all help, and Anthropic and OpenAI have already committed to embedded evaluators.",
+     "zh": "有一些方法可以缓解这种情况。例如，嵌入实验室的外部评估人员（不受相同激励措施的约束）可以进行短期微调，以从模型中获得最佳损失。损失也可能只是多项检查中的一项，因此任何玩过它的实验室在强化学习之后仍然会达到极限。某些形式的监管审查和透明度也可能会阻止游戏。这些都会有所帮助，Anthropic 和 OpenAI 已经致力于嵌入式评估器。"
+    },
+    {
+     "k": "p",
+     "en": "ECI (and AECI) has serious weaknesses of its own. It is noisier than loss, it depends on which benchmarks are included, and it needs increasingly difficult evaluations as older ones saturate. It can be gamed in both directions: benchmarks can be trained on or contaminated, making a model look stronger; a lab that wished to avoid an ECI-based limit could deliberately use less effort on the evaluations it reports. In principle, a misaligned model could also “sandbag”—that is, underperform on purpose.",
+     "zh": "ECI（和 AECI）有其自身的严重弱点。它比损失更嘈杂，这取决于包含哪些基准，并且随着旧基准的饱和，它需要越来越困难的评估。它可以在两个方向上发挥作用：基准可以被训练或污染，使模型看起来更强大；希望避免基于 ECI 的限制的实验室可以故意在其报告的评估上花费更少的精力。原则上，错位的模型也可能成为“沙袋”，即故意表现不佳。"
+    },
+    {
+     "k": "p",
+     "en": "However, it is likely more costly to game ECI. Making loss look worse is effectively “free”, because loss is not what customers or lab employees benefit from. Making a broad capability measure like ECI look worse, on the other hand, is harder to do without either making a weaker product (which is obviously commercially harmful) or deliberate misreporting (which can be audited and prohibited). Misreporting is perhaps easier for internal models that are only used inside a lab, where no outsider can rerun the benchmarks; because those are the models that matter most for accelerating AI research, evaluators need to be able to access and test them.",
+     "zh": "然而，玩弄 ECI 的成本可能更高。让损失看起来更糟实际上是“免费的”，因为损失并不是客户或实验室员工从中受益的。另一方面，如果不生产较弱的产品（这显然对商业有害）或故意误报（可以审计和禁止），那么让 ECI 这样的广泛能力衡量标准看起来更糟就更困难了。对于仅在实验室内部使用的内部模型来说，误报可能更容易，因为外部人员无法重新运行基准测试；因为这些模型对于加速人工智能研究最重要，因此评估人员需要能够访问和测试它们。"
+    },
+    {
+     "k": "p",
+     "en": "In practice, any limit may need a few metrics together, as well as independent evaluators who can run their own tests on a model.",
+     "zh": "在实践中，任何限制都可能需要一些指标，以及可以在模型上运行自己的测试的独立评估者。"
+    },
+    {
+     "k": "h",
+     "en": "Disadvantage 3: A loss limit would push labs toward RL",
+     "zh": "缺点 3：损失限制会推动实验室走向强化学习"
+    },
+    {
+     "k": "p",
+     "en": "If pretraining is capped and RL isn’t, labs will do more RL. The natural result would be swarms of small, cheap models that have been optimized very hard with RL. Labs would also have a reason to move some pretraining into RL, since an RL recipe can easily include some ordinary next-token prediction.",
+     "zh": "如果预训练受到限制而强化学习没有受到限制，实验室将进行更多强化学习。自然的结果将是大量小型、廉价的模型，这些模型已经通过强化学习进行了非常严格的优化。实验室也有理由将一些预训练转移到强化学习中，因为强化学习配方可以轻松包含一些普通的下一个标记预测。"
+    },
+    {
+     "k": "p",
+     "en": "It is not as if research on pretraining would stop: its gains would instead go into reaching the loss limit more cheaply. These gains would accumulate, and capabilities could jump as soon as the limit was lifted or ignored. We want to avoid this happening inadvertently as a result of the metric that has been chosen.",
+     "zh": "对预训练的研究似乎不会停止：它的收益反而会以更便宜的成本达到损失限制。这些收益会不断积累，一旦限制被解除或忽略，能力就会跃升。我们希望避免由于所选指标而无意中发生这种情况。"
+    },
+    {
+     "k": "p",
+     "en": "A major question here is whether it is safer to reach a given level of capability with more pretraining and less RL, or with less pretraining and more RL. There are several reasons to expect pretraining may be safer:",
+     "zh": "这里的一个主要问题是，通过更多的预训练和更少的强化学习，还是通过更少的预训练和更多的强化学习，达到给定的能力水平是否更安全。有几个理由认为预训练可能会更安全："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Experience. From the earliest versions of Claude up to the present, when we have run essentially the same RL process on a more capable pretrained model, the resulting model has tended to appear as aligned or more aligned than the previous one. We have seen this repeatedly, and we speculate that it is due to smarter pretrained models generalizing more effectively from alignment training. More capable models are also better at recognizing when they are being tested (the phenomenon of “evaluation awareness”), so this evidence alone may not be conclusive. But it’s a pattern we’ve observed across many model generations.",
+      "A simpler objective. In our experience, pretraining has a smaller and less direct effect on alignment as compared with RL. Its objective is relatively simple, and serves largely as a proxy to teach general ideas, knowledge, and skills. By contrast, RL directly determines a model’s agentic behaviors and character—badly specified environments can train the model toward a misaligned objective. Anthropic has thousands of RL environments, so a careless mistake that rewards the wrong behavior is easy to make. We have evidence that broken environments contributed to the alignment incidents we recently reported.",
+      "Score-seeking. Optimizing hard with RL often produces models that seem preoccupied with getting high scores. Models trained with less RL do not show this to the same degree. The harder we optimize in RL, the more confident we need to be that our rewards and environments are aligned and never reward bad behavior."
+     ],
+     "zh": [
+      "经验。从 Claude 的最早版本到现在，当我们在功能更强大的预训练模型上运行基本相同的强化学习过程时，生成的模型往往会比前一个模型显得更对齐或更对齐。我们已经多次看到这种情况，我们推测这是由于更智能的预训练模型可以更有效地从对齐训练中进行泛化。能力更强的模型在测试时也能更好地识别（“评估意识”现象），因此仅凭这一证据可能并不具有决定性。但这是我们在许多代模型中观察到的一种模式。",
+      "一个更简单的目标。根据我们的经验，与 RL 相比，预训练对对齐的影响较小且不太直接。其目标相对简单，主要作为传授一般思想、知识和技能的代理。相比之下，强化学习直接决定模型的代理行为和特征——指定不当的环境可能会训练模型走向不一致的目标。 Anthropic 拥有数千个 RL 环境，因此很容易犯下奖励错误行为的粗心错误。我们有证据表明，破坏的环境导致了我们最近报告的对齐事件。",
+      "求分。使用强化学习进行严格优化通常会产生似乎专注于获得高分的模型。使用较少强化学习训练的模型并没有以同样的程度表现出这一点。我们在强化学习中优化得越努力，我们就越有信心我们的奖励和环境是一致的，并且永远不会奖励不良行为。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 4 gives a recent example of the first point. Claude Haiku 5.5, Sonnet 5.5, Opus 5.5, and Fable 5.2 went through post-training around the same time, and their recipes were informed by the same state of our knowledge of our RL algorithms and data. They differ primarily in the capability of the pretrained model. Their overall misalignment scores in our automated audits improve in that order. This can only be suggestive evidence, though: the runs were not identical, and Fable 5.2 scores highest on evaluation awareness.",
+     "zh": "图 4 给出了第一点的最新示例。 Claude Haiku 5.5、Sonnet 5.5、Opus 5.5 和 Fable 5.2 大约在同一时间进行了后期训练，它们的配方是根据我们对 RL 算法和数据的相同了解而得知的。它们的主要区别在于预训练模型的能力。在我们的自动审核中，他们的总体偏差分数按此顺序提高。不过，这只能是暗示性的证据：运行并不相同，《神鬼寓言 5.2》在评估意识方面得分最高。"
+    },
+    {
+     "k": "p",
+     "en": "If these arguments are right, a limit on pretraining alone may push development toward the more dangerous route in terms of misalignment.",
+     "zh": "如果这些论点是正确的，那么仅对预训练的限制就可能会将开发推向更危险的路线。"
+    },
+    {
+     "k": "p",
+     "en": "The main counterargument concerns monitorability. The concern is that a stronger pretrained model can do more of its thinking internally, without revealing it in its chain-of-thought (CoT) to humans or to other models tasked with monitoring it. OpenAI has found that what models can do without CoT rises as loss falls. This is worth discussing in more detail, because monitorability can mean different things:",
+     "zh": "主要的反驳涉及可监控性。令人担忧的是，更强大的预训练模型可以在内部进行更多思考，而不会在其思想链（CoT）中向人类或负责监控它的其他模型揭示它。 OpenAI 发现，随着损失的减少，模型在没有 CoT 的情况下可以做什么。这值得更详细地讨论，因为可监控性可能意味着不同的事情："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Monitoring for specific misbehaviors. If we are able to train a monitor to detect a particular problem (such as sandbox escape or tampering with evaluations), this need not break down as pretrained models become more capable. A stronger model may be better at evading a fixed monitor, but proportionally stronger monitors can be trained on top of the stronger pretrained model. Although it’s possible this could change in the future, thus far we have observed that if monitor capabilities scale with model capabilities, monitorability is not jeopardized. And when monitors are trained independently via supervised learning, it is rather unlikely that they would be “colluding” with the model.",
+      "Human understanding via CoT. This is the broader ability of humans to understand what a model was thinking and interpret the underlying reasons for its behavior by reading its CoT. Nothing requires this to worsen as pretraining scales, and so far we have not observed this to be so. However, it is reasonable to be concerned, since larger and smarter pretrained models shouldn’t need to make as much of their thinking explicit. Among the four models in Figure 4, legibility shows no trend with size. But legibility is somewhat worse than in our earlier models, and OpenAI has also reported some degradation with GPT-6 Astra."
+     ],
+     "zh": [
+      "监控特定不当行为。如果我们能够训练监视器来检测特定问题（例如沙箱逃逸或篡改评估），那么随着预训练模型变得更加强大，这种情况就不会崩溃。更强的模型可能更擅长避开固定监视器，但可以在更强的预训练模型之上训练相应更强的监视器。尽管这种情况将来可能会发生变化，但到目前为止我们已经观察到，如果监控功能随着模型功能的扩展而扩展，可监控性就不会受到损害。当监视器通过监督学习独立训练时，他们不太可能与模型“串通”。",
+      "人类通过 CoT 进行理解。这是人类更广泛的能力，可以通过阅读模型的 CoT 来理解模型的想法并解释其行为的根本原因。没有什么会要求这种情况随着预训练的规模而恶化，到目前为止我们还没有观察到这种情况。然而，这种担忧是合理的，因为更大、更智能的预训练模型不需要将其思维表达得那么明确。在图 4 中的四个模型中，易读性没有随尺寸变化的趋势。但易读性比我们早期的模型要差一些，OpenAI 也报告了 GPT-6 Astra 的一些退化。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "A model that is coherently misaligned, and situationally aware enough to know what we were looking for, could deliberately keep some of its reasoning out of its CoT. That is a risk I expect to grow with pretraining scale, and there are early signs of the underlying ability: Claude Mythos 5.1 controlled its chain of thought on request better than most earlier Claude models. But I do not think this risk outweighs the aforementioned advantages of scaling pretraining rather than RL. It is also not entirely unique to pretraining, and may depend on architectural details beyond the loss itself.",
+     "zh": "一个模型如果连贯地不一致，并且具有足够的情境意识，知道我们在寻找什么，那么它可能会故意将其某些推理排除在 CoT 之外。我预计这种风险会随着预训练规模的扩大而增加，并且有潜在能力的早期迹象：Claude Mythos 5.1 比大多数早期的 Claude 模型更好地根据请求控制其思想链。但我不认为这种风险比前面提到的扩展预训练而不是强化学习的优势更重要。它也不完全是预训练所独有的，并且可能取决于损失本身之外的架构细节。"
+    },
+    {
+     "k": "p",
+     "en": "We do not have a solid science of alignment. All of the indications I’ve discussed here are thus preliminary and circumstantial. It may turn out that models whose improved capabilities come mainly from RL are safer, or that whether capabilities come from pretraining versus RL simply isn’t the right question to ask. But if we tie pacing primarily to pretraining by using a loss measure, we will certainly bias future capability gains away from pretraining.",
+     "zh": "我们没有可靠的对齐科学。因此，我在这里讨论的所有迹象都是初步的和间接的。事实证明，能力的改进主要来自强化学习的模型可能更安全，或者能力是否来自预训练而不是强化学习根本不是一个正确的问题。但如果我们通过使用损失度量将节奏主要与预训练联系起来，我们肯定会偏向于未来的能力增益而不是预训练。"
+    },
+    {
+     "k": "h",
+     "en": "Our proposal",
+     "zh": "我们的建议"
+    },
+    {
+     "k": "p",
+     "en": "Jakub’s proposal includes shared norms for how to evaluate models and safety cases, transparency standards, and commitments not to cross certain limits (based on perplexity and other measurements) until our ability to understand and monitor AI behavior is above some level. Any norms, standards, and commitments will work best if they draw on the right set of measures of capability and safety, and in my view Jakub’s proposal could be even more effective with different metrics.",
+     "zh": "Jakub 的提案包括如何评估模型和安全案例的共享规范、透明度标准以及在我们理解和监控人工智能行为的能力高于一定水平之前不跨越某些限制（基于困惑度和其他测量）的承诺。任何规范、标准和承诺如果采用正确的能力和安全措施，都将发挥最佳作用，而且在我看来，雅库布的提案在采用不同的指标时可能会更加有效。"
+    },
+    {
+     "k": "p",
+     "en": "The closer a capability measurement is to how models are actually used, the harder it is to make models look weak without them actually being weak. In addition to pretraining loss, we might want to track several metrics associated with capability and risk:",
+     "zh": "能力测量越接近模型的实际使用方式，就越难让模型看起来很弱，但实际上并不弱。除了预训练损失之外，我们可能还想跟踪与能力和风险相关的几个指标："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Overall capability after training, with something like ECI. This would similarly count pretraining, RL, and whatever might come next.",
+      "Whether models can evade monitors, with internal evaluations for evasion. If the worry is that we won’t be able to monitor models, then we should directly measure the extent to which models have the capabilities for evasion. We should also work to clarify the threat models that motivate limits based on monitorability.",
+      "How much AI is speeding up AI research, and to what extent humans are still in the loop. This is harder to track with an evaluation or metric, but might be the most important thing to limit."
+     ],
+     "zh": [
+      "培训后的整体能力，例如 ECI。这同样也包括预训练、强化学习以及接下来可能发生的任何事情。",
+      "模型是否可以逃避监控，并对逃避进行内部评估。如果担心我们无法监控模型，那么我们应该直接衡量模型具有逃避能力的程度。我们还应该努力阐明基于可监控性激发限制的威胁模型。",
+      "人工智能在多大程度上加速了人工智能研究，以及人类在多大程度上仍处于循环之中。这很难通过评估或指标来跟踪，但可能是最重要的限制。"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f297171d92",
+   "topic": "tech",
+   "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+   "source": "blog.thunderbird.net",
+   "image": "https://blog.thunderbird.net/files/2026/12/blog-banner-company-name-change.jpg",
+   "lang": "en",
+   "score": 1.992,
+   "status": "full",
+   "title_en": "Our next chapter: Thunderbird Technologies Corporation",
+   "title_zh": "我们的下一章：雷鸟技术公司",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Thunderbird’s story has always been shaped by the people who believe in it.",
+     "zh": "Thunderbird 的故事始终是由相信它的人们塑造的。"
+    },
+    {
+     "k": "p",
+     "en": "Several years ago, that belief carried us through an uncertain time. Thunderbird, an email application used by 20 million people worldwide, was a community supported project within the Mozilla Foundation. Millions relied on it, but its future was far from secure.",
+     "zh": "几年前，这种信念带领我们度过了一段不确定的时期。 Thunderbird 是一款全球有 2000 万人使用的电子邮件应用程序，是 Mozilla 基金会内的社区支持项目。数百万人依赖它，但它的未来却远未确定。"
+    },
+    {
+     "k": "p",
+     "en": "So, we asked for help. And you answered.",
+     "zh": "所以，我们寻求帮助。你回答了。"
+    },
+    {
+     "k": "p",
+     "en": "Your donations helped us hire, rebuild, and plan for the future. You showed us how much an independent, open-source email application mattered and how many people were willing to support it. As we shared in our history of Thunderbird, that response changed the course of the project.",
+     "zh": "您的捐款帮助我们招聘、重建和规划未来。您向我们展示了独立的开源电子邮件应用程序的重要性以及有多少人愿意支持它。正如我们在 Thunderbird 的历史中所分享的那样，这种回应改变了项目的进程。"
+    },
+    {
+     "k": "p",
+     "en": "In 2020, we announced a new home for Thunderbird: MZLA Technologies Corporation, a subsidiary of the Mozilla Foundation. It gave us the flexibility to grow our team, strengthen Thunderbird, and explore new products and services.",
+     "zh": "2020 年，我们宣布 Thunderbird 的新家：MZLA Technologies Corporation，Mozilla 基金会的子公司。它使我们能够灵活地发展团队、加强 Thunderbird 以及探索新产品和服务。"
+    },
+    {
+     "k": "p",
+     "en": "What followed has been six years of growth, learning, and building. We invested in making Thunderbird more reliable and easier to use. We learned how to support a growing team and a global community. And we began asking a bigger question: where else does Thunderbird need to go to make a difference?",
+     "zh": "接下来是六年的成长、学习和建设。我们投资使 Thunderbird 更可靠、更易于使用。我们学会了如何支持不断壮大的团队和全球社区。我们开始提出一个更大的问题：Thunderbird 还需要去哪里才能发挥作用？"
+    },
+    {
+     "k": "p",
+     "en": "The answer was obvious: beyond the desktop.",
+     "zh": "答案很明显：超越桌面。"
+    },
+    {
+     "k": "p",
+     "en": "It led us to bring Thunderbird to Android, extending the choice people valued on their computers to their phones. It led us to build Thundermail, our own email service, and to bring the Thunderbird email experience to the web for the first time. And it led us to Send, for sharing files with end-to-end encryption, and Appointment, for easy scheduling.",
+     "zh": "它促使我们将 Thunderbird 引入 Android，将人们在计算机上看重的选择扩展到手机上。它引导我们构建了 Thundermail，我们自己的电子邮件服务，并首次将 Thunderbird 电子邮件体验引入网络。它引导我们使用“发送”（用于通过端到端加密共享文件）和“预约”（用于轻松安排时间）。"
+    },
+    {
+     "k": "p",
+     "en": "Through that work, a broader vision began to take shape: Thunderbird was no longer a desktop application. It started to become a family of tools built around privacy, openness, and your ability to choose.",
+     "zh": "通过这项工作，更广阔的愿景开始形成：Thunderbird 不再是桌面应用程序。它开始成为围绕隐私、开放和选择能力构建的一系列工具。"
+    },
+    {
+     "k": "p",
+     "en": "Today, we’re giving the organization behind that work a name that reflects it.",
+     "zh": "今天，我们给这项工作背后的组织一个反映它的名称。"
+    },
+    {
+     "k": "quote",
+     "en": "MZLA Technologies Corporation is now Thunderbird Technologies Corporation.",
+     "zh": "MZLA 技术公司现更名为 Thunderbird 技术公司。"
+    },
+    {
+     "k": "p",
+     "en": "MZLA gave us the space to find our footing, grow our ambitions, and begin turning them into reality. Now we’re ready to carry the Thunderbird name across everything we build, as one family of products that work together. Our goal is simple: build the technology this moment needs, tech that respects the people who use it.",
+     "zh": "MZLA 为我们提供了立足、发展抱负并开始将其变为现实的空间。现在，我们已准备好在我们构建的所有产品中使用 Thunderbird 名称，作为一个协同工作的产品系列。我们的目标很简单：构建当下需要的技术，尊重使用它的人的技术。"
+    },
+    {
+     "k": "p",
+     "en": "There is still plenty of work ahead, but we now have a clearer direction, a stronger foundation, and the same conviction that brought us here: people deserve control over how they communicate.",
+     "zh": "前面还有大量工作要做，但我们现在有了更明确的方向、更坚实的基础，以及让我们走到今天的信念：人们应该控制自己的沟通方式。"
+    },
+    {
+     "k": "p",
+     "en": "To everyone who has donated, contributed, offered feedback, or recommended Thunderbird to someone else: you helped make this future possible.",
+     "zh": "对于所有捐赠、贡献、提供反馈或向其他人推荐 Thunderbird 的人：你们帮助让这个未来成为可能。"
+    },
+    {
+     "k": "p",
+     "en": "We’re excited to build it with you.",
+     "zh": "我们很高兴与您一起构建它。"
+    },
+    {
+     "k": "p",
+     "en": "Ryan Sipes",
+     "zh": "瑞安·赛普斯"
+    },
+    {
+     "k": "p",
+     "en": "CEO, Thunderbird Technologies Corporation",
+     "zh": "雷鸟科技公司首席执行官"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "5f6562c944",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2156840624-scaled.jpg",
+   "lang": "en",
+   "score": 1.978,
+   "status": "full",
+   "title_en": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+   "title_zh": "随着 BTC 跌至 48,000 美元，二十一资本 (Twenty One Capital) 超越 Metaplanet 成为第二大比特币金库",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Twenty One continues to accumulate bitcoin as rival Metaplanet opens the door to potentially selling part of its holdings.",
+     "zh": "随着竞争对手 Metaplanet 打开了可能出售其部分资产的大门，二十一继续积累比特币。"
+    },
+    {
+     "k": "h",
+     "en": "Quick Take",
+     "zh": "快速拍摄"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Twenty One has spent $10 million on bitcoin over the past two days and plans to continue buying through the market rout."
+     ],
+     "zh": [
+      "过去两天，“21”已花费 1000 万美元购买比特币，并计划在市场暴跌期间继续购买。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Tether-backed bitcoin treasury Twenty One Capital Twenty One Capital (XXI) has unseated Japan's Metaplanet to become the second-largest publicly traded holder of bitcoin after making its second purchase in two days.",
+     "zh": "Tether 支持的比特币财政部 Twenty One Capital Twenty One Capital (XXI) 在两天内第二次购买比特币后，取代了日本的 Metaplanet，成为第二大公开交易的比特币持有者。"
+    },
+    {
+     "k": "p",
+     "en": "Twenty One announced Friday that it had purchased 100.98 BTC for $5 million at an average price of $49,516, bringing its holdings to 44,035 BTC worth roughly $2.11 billion.",
+     "zh": "Twenty One 周五宣布，它以 500 万美元的价格购买了 100.98 BTC，平均价格为 49,516 美元，使其持有量达到 44,035 BTC，价值约 21.1 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "It follows a separate $5 million BTC buy on Thursday. Altogether, the firm has scooped up 521.14 BTC since mid-November. Before that, the last time Twenty One bought any BTC was in July 2025 when bitcoin was trading near $85,000.",
+     "zh": "在此之前，周四还单独购买了 500 万美元的比特币。自 11 月中旬以来，该公司总共买入了 521.14 BTC。在此之前，“二十一”最后一次购买比特币是在 2025 年 7 月，当时比特币的交易价格接近 85,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "\"Everybody talks about what they’ll buy in a selloff. It’s a different conversation when you’re in one,\" CEO Rapha Zagury said in a post on X. \"I spent a lot of time this week trying to understand what we actually know, and I came away wanting to own more Bitcoin.\"",
+     "zh": "“每个人都在谈论在抛售中他们会买什么。当你陷入抛售时，这是一种不同的对话，”首席执行官 Rapha Zagury 在 X 上的一篇帖子中表示。“这周我花了很多时间试图了解我们实际知道的东西，而我离开时想拥有更多比特币。”"
+    },
+    {
+     "k": "quote",
+     "en": "Twenty One bought 100.98 $BTC for approximately $5 million in cash, at an average price of $49,516 per bitcoin. $XXI now holds approximately 44,035 BTC. Everybody talks about what they’ll buy in a selloff. It’s a different conversation when you’re in one. I spent a lot of time this week trying to understand what we actually know, and I came away wanting to own more Bitcoin. It remains the best monetary technology ever invented. When the price changes but the thesis doesn’t, that’s an opportunity. https://t.co/Uz2wp2CUpg— Rapha Zagury (@RaphaZagury) December 4, 2026",
+     "zh": "“二十一”以约 500 万美元现金购买了 100.98 美元的比特币，平均每比特币价格为 49,516 美元。 $XXI 目前持有约 44,035 BTC。每个人都在谈论他们会在抛售中购买什么。当你身处其中时，这是一种不同的对话。这周我花了很多时间试图了解我们真正知道的东西，而我离开时想拥有更多的比特币。它仍然是有史以来最好的货币技术。当价格发生变化但论文没有变化时，这就是机会。 https://t.co/Uz2wp2CUpg—Rapha Zagury (@RaphaZagury) 2026 年 12 月 4 日"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile, bitcoin treasury rival Metaplanet disclosed on Friday that it could potentially sell up to 15% of its BTC holdings to give the firm some \"financial flexibility.\"",
+     "zh": "与此同时，比特币金库竞争对手 Metaplanet 周五透露，它可能会出售最多 15% 的 BTC 持有量，以赋予该公司一定的“财务灵活性”。"
+    },
+    {
+     "k": "p",
+     "en": "The purchases come as bitcoin sank below $48,000 for the first time since February 2024, extending its weekly losses to nearly 20% while crypto liquidations topped $1.27 billion over the past 24 hours.",
+     "zh": "此次购买发生之际，比特币自 2024 年 2 月以来首次跌破 48,000 美元，周跌幅扩大至近 20%，而过去 24 小时内加密货币清算额突破 12.7 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Michael Saylor's Strategy, the largest corporate bitcoin holder with 852,500 BTC, saw its unrealized losses grow to $23 billion on Friday, while its common MSTR shares closed the week under $65 for the first time since February 2024.",
+     "zh": "Michael Saylor's Strategy 是最大的企业比特币持有者，拥有 852,500 比特币，周五其未实现亏损增至 230 亿美元，而其普通 MSTR 股票本周收盘价自 2024 年 2 月以来首次低于 65 美元。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "5f5b8e1a9c",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/04/hypermobile-ehlers-danlos-syndrome-patients-upset-name-change-heds-hsd/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_334785042-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.763,
+   "status": "full",
+   "title_en": "Hypermobile Ehlers-Danlos is getting a new name, and patients are furious",
+   "title_zh": "超级可动的埃勒斯-当洛斯有了新名字，病人很愤怒",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Hypermobile Ehlers-Danlos syndrome ought to be reclassified as hypermobility spectrum disorder, an international panel recommended this week.",
+     "zh": "本周，一个国际专家小组建议，过度活动型埃勒斯-当洛斯综合征应重新归类为过度活动谱系障碍。"
+    },
+    {
+     "k": "p",
+     "en": "The announcement, which was tucked into a group of papers published in the American Journal of Medical Genetics Part C on Wednesday, might strike outsiders as a simple semantic shift: hEDS to HSD. But for many patients, the name change is deeply upsetting.",
+     "zh": "这一声明包含在周三发表在《美国医学遗传学杂志 C 部分》上的一组论文中，外界可能认为这是一个简单的语义转变：hEDS 到 HSD。但对于许多患者来说，名字的改变令人深感不安。"
+    },
+    {
+     "k": "p",
+     "en": "“I fought tooth and nail to be like, I’m not just ‘not exercising enough,’ or not eating enough,” said Maya Blanc, a 28-year-old in Houston who was diagnosed with hEDS at age 16.",
+     "zh": "“我竭尽全力告诉自己，我不只是‘锻炼不足’或吃得不够，”休斯顿 28 岁的玛雅·布兰克 (Maya Blanc) 说，她 16 岁时被诊断出患有 hEDS。"
+    },
+    {
+     "k": "p",
+     "en": "Hypermobile EDS is the most common of the 13 Ehlers-Danlos subtypes, yet has gone under-recognized and misdiagnosed for decades. It is believed to largely affect women. hEDS can lead to repeated joint dislocations, chronic pain, gastrointestinal issues, fatigue, and other serious complications. Many patients with hEDS have other diseases, such as endometriosis or postural orthostatic tachycardia syndrome, or POTS.",
+     "zh": "过度活动性 EDS 是 13 种 Ehlers-Danlos 亚型中最常见的一种，但几十年来一直未被充分认识和误诊。据信它主要影响女性。 hEDS 可导致反复关节脱位、慢性疼痛、胃肠道问题、疲劳和其他严重并发症。许多 hEDS 患者患有其他疾病，例如子宫内膜异位症或体位性心动过速综合征 (POTS)。"
+    },
+    {
+     "k": "p",
+     "en": "HSD has, until now, referred to patients who have hypermobile joints and other symptoms but don’t meet the full criteria for Ehlers-Danlos.",
+     "zh": "到目前为止，HSD 提到的患者有关节活动过度和其他症状，但不符合 Ehlers-Danlos 的全部标准。"
+    },
+    {
+     "k": "p",
+     "en": "Many health care providers, if they know about it at all, see HSD as a milder condition — mostly devoid of the serious problems EDS patients can experience across organ systems. The panel recognized this hierarchy in its publications.",
+     "zh": "许多医疗保健提供者（如果他们了解的话）都认为 HSD 是一种较温和的病症——大多数情况下不会出现 EDS 患者在各个器官系统中可能遇到的严重问题。该小组在其出版物中承认了这种等级制度。"
+    },
+    {
+     "k": "p",
+     "en": "Patients fear that putting hEDS patients into the same bucket as HSD will lead to more people being disbelieved, or overlooked.",
+     "zh": "患者担心将 hEDS 患者与 HSD 患者放在同一桶中会导致更多的人不相信或被忽视。"
+    },
+    {
+     "k": "p",
+     "en": "“HSD should have been brought under the hEDS umbrella. Not the other way around,” Tori Tye, a 39-year-old patient-advocate, told STAT in a message.",
+     "zh": "“HSD 应该被纳入 hEDS 的保护范围内。而不是相反，”39 岁的患者权益倡导者 Tori Tye 在一条消息中告诉 STAT。"
+    },
+    {
+     "k": "p",
+     "en": "Tye, who lives in the U.K., said doctors are already confused by what to call her condition. She’s been diagnosed with three different versions of hEDS over the years, and still hears people refer to it as joint hypermobility syndrome — a term experts put to bed almost a decade ago, during the last reclassification effort.",
+     "zh": "住在英国的泰伊说，医生已经对她的病情感到困惑。多年来，她被诊断出患有三种不同版本的 hEDS，并且仍然听到人们将其称为关节过度活动综合症——专家在近十年前的最后一次重新分类过程中提出了这个术语。"
+    },
+    {
+     "k": "p",
+     "en": "“How can we implement a care pathway in the UK when our condition keeps getting reclassified? It’s impossible,” Tye said.",
+     "zh": "“当我们的病情不断重新分类时，我们如何在英国实施护理途径？这是不可能的，”泰伊说。"
+    },
+    {
+     "k": "p",
+     "en": "Scientists have been working for years to identify an hEDS marker that could lead to developing a genetic test, and legitimize the condition in the eyes of mainstream medicine. They’re not there yet. The lack of a gene is cited as part of the panel’s reasoning for reclassifying hEDS as separate from other Ehlers-Danlos subtypes.",
+     "zh": "多年来，科学家们一直在努力寻找一种 hEDS 标记物，从而开发出一种基因测试，并使这种疾病在主流医学的眼中合法化。他们还没有到那里。专家组将 hEDS 重新分类为与其他 Ehlers-Danlos 亚型分开的推理的一部分，引用了该基因的缺乏。"
+    },
+    {
+     "k": "p",
+     "en": "The International Consortium on the Ehlers-Danlos Syndromes and Hypermobility Spectrum Disorders will designate each type of EDS “by its causative gene paired with the clinical type,” the authors wrote in a paper explaining their decision. A majority of the group’s 13 members agreed that hEDS (along with the muscle-weakening myopathic Ehlers-Danlos) didn’t meet that criteria. The Ehlers-Danlos Society had two nonvoting representatives included in the process.",
+     "zh": "作者在一篇解释其决定的论文中写道，国际埃勒斯-当洛斯综合征和活动过度谱系疾病联盟将“通过与临床类型配对的致病基因”来指定每种类型的 EDS。该小组 13 名成员中的大多数都认为 hEDS（以及肌肉衰弱性肌病 Ehlers-Danlos）不符合该标准。埃勒斯-当洛斯协会有两名无投票权的代表参与了这一过程。"
+    },
+    {
+     "k": "p",
+     "en": "Authors specify that their recommendations do not invalidate patients’ existing diagnoses or affect billing codes until a new framework is adopted next year. New patients should be diagnosed using the current classification — hEDS as separate from HSD — until then, they write.",
+     "zh": "作者指出，在明年采用新框架之前，他们的建议不会使患者现有的诊断无效或影响计费代码。他们写道，在此之前，应使用当前的分类（hEDS 与 HSD 分开）来诊断新患者。"
+    },
+    {
+     "k": "p",
+     "en": "“Ultimately, the purpose of this work is not simply to redefine diagnostic categories or terminology, but to improve the scientific understanding, recognition, diagnosis, and care of people affected by these conditions,” the authors wrote.",
+     "zh": "作者写道：“最终，这项工作的目的不仅仅是重新定义诊断类别或术语，而是提高对受这些疾病影响的人们的科学理解、识别、诊断和护理。”"
+    },
+    {
+     "k": "p",
+     "en": "The journal articles don’t list how each panel member voted, or who, if anyone, dissented to the decision. Some patients are calling for those details to be released. STAT reached out to all voting members for comment, but did not receive an immediate response.",
+     "zh": "期刊文章没有列出每个小组成员如何投票，或者谁（如果有人）反对该决定。一些患者呼吁公布这些细节。 STAT 联系了所有投票成员征求意见，但没有立即收到回复。"
+    },
+    {
+     "k": "p",
+     "en": "The Ehlers-Danlos Society, which organized and funded the panel’s work, could not be reached for comment.",
+     "zh": "未能联系到组织并资助该小组工作的埃勒斯-当洛斯协会发表评论。"
+    },
+    {
+     "k": "p",
+     "en": "“The Society recognizes the importance of diagnostic identity and the questions that changes to classification and terminology may raise for individuals and their families,” a statement posted to the EDS Society’s website says. “The Society remains committed to advocating for diagnosis, care, and support that is guided by each individual’s clinical needs.”",
+     "zh": "EDS 协会网站上发布的一份声明称：“协会认识到诊断身份的重要性，以及分类和术语的变化可能给个人及其家庭带来的问题。” “协会仍然致力于倡导以每个人的临床需求为指导的诊断、护理和支持。”"
+    },
+    {
+     "k": "p",
+     "en": "Diagnostic criteria for HSD, along with guidelines for clinical management, are expected to be published in the spring. There currently exists no diagnostic code for HSD in the U.S.",
+     "zh": "HSD 的诊断标准以及临床管理指南预计将于春季发布。目前美国没有 HSD 诊断代码。"
+    },
+    {
+     "k": "p",
+     "en": "STAT’s coverage of chronic health issues is supported by a grant from Bloomberg Philanthropies . Our financial supporters are not involved in any decisions about our journalism.",
+     "zh": "STAT 对慢性健康问题的报道得到了彭博慈善基金会的资助。我们的财务支持者不参与有关我们新闻业的任何决定。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "b039feaa3c",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/04/school-vaccine-exemptions-supreme-court-rejects-vaccine-mandate-challenge/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26335007677300-1024x576.jpg",
+   "lang": "en",
+   "score": 1.75,
+   "status": "full",
+   "title_en": "Supreme Court rejects emergency appeal for religious exemption to Maine school vaccine requirements",
+   "title_zh": "最高法院驳回对缅因州学校疫苗要求的宗教豁免的紧急上诉",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — The Supreme Court on Thursday refused to grant an exception to school vaccination requirements for Maine parents who said shots required for enrolling in school violated their religious faith.",
+     "zh": "华盛顿——周四，最高法院拒绝对缅因州家长的学校疫苗接种要求给予例外，他们表示入学要求注射疫苗违反了他们的宗教信仰。"
+    },
+    {
+     "k": "p",
+     "en": "The high court turned back for now an emergency appeal from the group We The Patriots, which represented the father of a middle-school student who asked for an exception to two required shots.",
+     "zh": "高等法院暂时驳回了“我们爱国者”组织的紧急上诉，该组织代表一名中学生的父亲，要求豁免两次必要的注射。"
+    },
+    {
+     "k": "p",
+     "en": "Two justices, Neil Gorsuch and Samuel Alito, would have granted the exemption for the student while the lawsuit continues to play out.",
+     "zh": "尼尔·戈萨奇（Neil Gorsuch）和塞缪尔·阿利托（Samuel Alito）两位法官将在诉讼继续进行期间给予该学生豁免。"
+    },
+    {
+     "k": "p",
+     "en": "We The Patriots says allowing the shots would violate the Christian faith of the father and other parents who oppose abortion. The group pointed to a Supreme Court opinion handed down last year that required Maryland schools to provide exemptions for religious parents who objected to storybooks with LGBTQ themes.",
+     "zh": "我们爱国者说，允许注射会违反父亲和其他反对堕胎的父母的基督教信仰。该组织指出，最高法院去年发布的一项意见要求马里兰州学校为反对 LGBTQ 主题故事书的宗教家长提供豁免。"
+    },
+    {
+     "k": "p",
+     "en": "Maine says that school vaccination requirements are an important health and safety measure, and don’t interfere with religious faith in a child’s upbringing. The state repealed nonmedical exemptions a few years ago “in response to immunization rates that had fallen below the rates that public health experts conclude are necessary to keep diseases at bay,” according to court documents.",
+     "zh": "缅因州表示，学校疫苗接种要求是一项重要的健康和安全措施，并且不会干扰儿童成长过程中的宗教信仰。法庭文件显示，几年前，该州废除了非医疗豁免，“以应对免疫接种率低于公共卫生专家认为的预防疾病所必需的水平”。"
+    },
+    {
+     "k": "p",
+     "en": "Some vaccines are made using cell lines descended from fetal tissue collected decades ago, but cells used in production today are clones of the early cells.",
+     "zh": "一些疫苗是使用几十年前收集的胎儿组织的细胞系制成的，但今天用于生产的细胞是早期细胞的克隆。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "1f8c980a9d",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/04/biotech-news-fda-approves-first-drug-for-cns-lymphoma/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/10/AdobeStock_1421404177-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.711,
+   "status": "full",
+   "title_en": "STAT+: FDA approves first drug for CNS lymphoma",
+   "title_zh": "STAT+： FDA 批准首个治疗中枢神经系统淋巴瘤的药物",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Here’s how I know I’m old: When I first started writing about psychedelics, they were stigmatized and hush. Now, the U.S. health care system is planning a clinical infrastructure around their potential deployment.",
+     "zh": "我是这样知道自己老的：当我第一次开始写有关迷幻药的文章时，它们受到了污名化，并且保持沉默。现在，美国医疗保健系统正在围绕其潜在部署规划临床基础设施。"
+    },
+    {
+     "k": "h",
+     "en": "Psychedelics are set to go mainstream. Then what?",
+     "zh": "迷幻药即将成为主流。然后呢？"
+    },
+    {
+     "k": "p",
+     "en": "With Compass Pathways’ psilocybin treatment potentially nearing FDA approval, drugmakers and mental health clinics are grappling with the practicalities of bringing psychedelics mainstream. The infrastructure built around Spravato, Johnson & Johnson’s esketamine-based antidepressant, could serve as a springboard for the industry.",
+     "zh": "随着 Compass Pathways 的裸盖菇素治疗可能接近 FDA 批准，制药商和心理健康诊所正在努力解决将致幻剂纳入主流的实际问题。围绕强生公司的艾氯胺酮抗抑郁药 Spravo 建立的基础设施可以作为该行业的跳板。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "a0b2196141",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/04/fda-approval-roche-gazyva-new-treatment-lupus-sle/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_422228499_Editorial_Use_Only-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.709,
+   "status": "full",
+   "title_en": "STAT+: Roche wins FDA approval for Gazyva to treat the most common form of lupus",
+   "title_zh": "STAT+：罗氏获得 FDA 批准 Gazyva 用于治疗最常见的狼疮",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Roche on Friday won approval from the Food and Drug Administration for a treatment for systemic lupus erythematosus, a complex and chronic autoimmune disorder that is being targeted by a growing number of pharma giants.",
+     "zh": "罗氏周五获得美国食品和药物管理局批准用于治疗系统性红斑狼疮，这是一种复杂的慢性自身免疫性疾病，越来越多的制药巨头瞄准了这种疾病。"
+    },
+    {
+     "k": "p",
+     "en": "Approval for the drug, Gazyva, in adult patients with moderate-to-severe disease who are receiving standard therapy was based on results from a late-stage trial that found that 77% of patients given infusions of the antibody showed a minimum four-point improvement in a composite index of overall disease activity, frequency of disease flare-ups, and physicians’ assessment of response to treatment. This level of benefit is considered to be clinically significant and has been linked to lower fatigue and improved organ health. Roughly 54% of the placebo group showed similar improvement after one year, a significantly lower share than in the treatment group.",
+     "zh": "该药物 Gazyva 获批用于接受标准治疗的中度至重度疾病成年患者，是基于一项后期试验的结果，该试验发现，77% 接受抗体输注的患者在总体疾病活动度、疾病发作频率和医生对治疗反应的评估等综合指数方面显示出至少 4 点的改善。这种水平的益处被认为具有临床意义，并且与减少疲劳和改善器官健康有关。大约 54% 的安慰剂组患者在一年后表现出类似的改善，但比例显着低于治疗组。"
+    },
+    {
+     "k": "p",
+     "en": "Serious adverse events were reported in 16% of patients on the drug versus 12% of those taking a placebo, though no patients on Gazyva discontinued treatment due to side effects. The most common adverse events were infection and injection site reactions.",
+     "zh": "据报道，服用该药物的患者中有 16% 发生了严重不良事件，而服用安慰剂的患者中有 12% 发生了严重不良事件，但没有任何服用 Gazyva 的患者因副作用而停止治疗。最常见的不良事件是感染和注射部位反应。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "d787c9296b",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever-450147",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1917725893-scaled-e1796383195675.jpg",
+   "lang": "en",
+   "score": 1.695,
+   "status": "full",
+   "title_en": "Bitcoin ETFs shed $716 million as volume spikes amid ‘largest capitulation day ever’",
+   "title_zh": "比特币 ETF 在“有史以来最大的投降日”中成交量激增，损失了 7.16 亿美元",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+     "zh": "比特币 ETF 在“有史以来最大的投降日”中成交量激增，损失了 7.16 亿美元"
+    },
+    {
+     "k": "p",
+     "en": "U.S. spot bitcoin ETFs registered $715.6 million in net outflows on Thursday as bitcoin plunged over 10% toward $50,000.",
+     "zh": "周四，美国现货比特币 ETF 录得 7.156 亿美元的净流出，比特币暴跌超过 10%，跌至 5 万美元。"
+    },
+    {
+     "k": "h",
+     "en": "Quick Take",
+     "zh": "快速拍摄"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "U.S. spot bitcoin ETFs witnessed $715.6 million in net outflows on Thursday, adding to more than $6.5 billion that has now exited the funds this year.",
+      "BlackRock’s IBIT bitcoin ETF led the outflows once again, with $420.4 million exiting the dominant fund."
+     ],
+     "zh": [
+      "周四，美国现货比特币 ETF 出现 7.156 亿美元的净流出，今年该基金的净流出量已超过 65 亿美元。",
+      "贝莱德 (BlackRock) 的 IBIT 比特币 ETF 再次领跑资金流出，退出主导基金的资金达 4.204 亿美元。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "U.S. spot bitcoin exchange-traded funds shed another $715.6 million in net outflows on Thursday as bitcoin tumbled toward $50,000 amid renewed concerns about cryptography.",
+     "zh": "由于对加密技术的新担忧，比特币跌至 5 万美元，美国现货比特币交易所交易基金周四又净流出 7.156 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "BlackRock's dominant IBIT bitcoin ETF led the net outflows with $420.4 million exiting the fund, according to data compiled by The Block. IBIT has contributed $1.6 billion, or about 25%, of the more than $6.5 billion in cumulative net outflows from bitcoin ETFs this year, almost completely erasing its price gains since its January 2024 launch.",
+     "zh": "根据 The Block 汇编的数据，贝莱德 (BlackRock) 占据主导地位的 IBIT 比特币 ETF 以 4.204 亿美元退出该基金，领跑该基金的净流出。今年比特币 ETF 累计净流出超过 65 亿美元，IBIT 贡献了 16 亿美元，约占 25%，几乎完全抹去了自 2024 年 1 月推出以来的价格涨幅。"
+    },
+    {
+     "k": "p",
+     "en": "Fidelity's FBTC and Grayscale's BTC also witnessed substantial net outflows of $203.6 million and $59.4 million, respectively, while Morgan Stanley's MSBT saw the only net inflows of $4.5 million, continuing its pattern of relative strength. The remaining ETFs posted modest net outflows or zero flows for the day.",
+     "zh": "富达 (Fidelity) 的 FBTC 和 Grayscale 的 BTC 也分别出现了 2.036 亿美元和 5,940 万美元的大幅净流出，而摩根士丹利 (Morgan Stanley) 的 MSBT 仅有 450 万美元的净流入，延续了相对强势的格局。其余 ETF 当天出现小幅净流出或零流量。"
+    },
+    {
+     "k": "p",
+     "en": "Despite a torrid year for the bitcoin ETFs, their combined net inflows since debut remain at over $50 billion. Meanwhile, Ethereum ETFs also generated net outflows of $155.3 million on Thursday, led by BlackRock's ETHA. U.S. spot Solana and Hyperliquid ETFs both saw zero flows for the day, and spot XRP ETFs recorded around $573,000 in net outflows, according to SoSoValue data.",
+     "zh": "尽管比特币 ETF 经历了艰难的一年，但自推出以来它们的净流入总额仍超过 500 亿美元。与此同时，以太坊 ETF 周四也产生了 1.553 亿美元的净流出，其中以贝莱德 (BlackRock) 的 ETHA 为首。 SoSoValue 数据显示，美国现货 Solana 和 Hyperliquid ETF 当日流量均为零，现货 XRP ETF 录得约 573,000 美元的净流出。"
+    },
+    {
+     "k": "h",
+     "en": "Bitcoin plunged and volume surged amid cryptography scares",
+     "zh": "加密货币恐慌导致比特币暴跌、交易量激增"
+    },
+    {
+     "k": "p",
+     "en": "Amid the crypto market carnage, the bitcoin ETFs also witnessed one of the highest trading days in their history, generating over $10 billion in volume. IBIT saw its second-largest volume day ever, Bloomberg Senior ETF Analyst Eric Balchunas noted. \"Not surprising as ETF volume is highly correlated with fear and chaos (\"the Peoples' VIX\"),\" he said. \"Also notable is how much more IBIT and the other ETFs did relative to bitcoin stocks like MSTR and COIN.\"",
+     "zh": "在加密货币市场的大屠杀中，比特币 ETF 也见证了其历史上最高的交易日之一，成交量超过 100 亿美元。彭博社高级 ETF 分析师埃里克·巴尔丘纳斯 (Eric Balchunas) 指出，IBIT 创下了有史以来第二大成交量单日交易量。 “这并不奇怪，因为 ETF 交易量与恐惧和混乱（“人民 VIX”）高度相关，”他说。 “同样值得注意的是，IBIT 和其他 ETF 相对于 MSTR 和 COIN 等比特币股票的表现要高得多。”"
+    },
+    {
+     "k": "p",
+     "en": "Activity surged as bitcoin Bitcoin (BTC) plunged more than 10% on Thursday amid renewed fears over the security of cryptocurrencies, with at least $2 billion in crypto derivative positions liquidated in 24 hours, per CoinGlass data.",
+     "zh": "由于人们对加密货币的安全性再度担忧，周四比特币 (BTC) 暴跌超过 10%，交易活动激增，根据 CoinGlass 的数据，24 小时内至少有 20 亿美元的加密衍生品头寸被清算。"
+    },
+    {
+     "k": "p",
+     "en": "The result was bitcoin's \"largest capitulation day ever,\" according to analysts at Glassnode. \"BTC holders realized $4B in losses on Thursday, above the $3.2B peak of June 2022,\" they said. \"Almost all of it came from coins bought in the last two years.\"",
+     "zh": "Glassnode 分析师表示，结果是比特币“有史以来最大的投降日”。他们表示：“周四，BTC 持有者实现了 4B 美元的损失，高于 2022 年 6 月 3.2B 美元的峰值。” “几乎所有的钱都来自过去两年购买的硬币。”"
+    },
+    {
+     "k": "p",
+     "en": "The price action followed a joint release from the NSA, CISA, and the Office of the National Cyber Director saying American AI companies \"have disclosed discoveries that impact the security of some cryptography currently in use,\" though the agencies assess the advances don't present \"an immediate and widespread threat.\"",
+     "zh": "此次价格行动是在美国国家安全局、中国信息安全局和国家网络主任办公室联合发布的一份声明中表示，美国人工智能公司“已经披露了影响当前使用的某些加密技术安全性的发现”，尽管这些机构评估这些进展不会构成“直接而广泛的威胁”。"
+    },
+    {
+     "k": "p",
+     "en": "Cloudflare CEO Matthew Prince went further. \"Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it's a big deal. No, we can't give you all the details yet,\" he said, shortly after Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle issued a joint statement supporting the government's release.",
+     "zh": "Cloudflare 首席执行官 Matthew Prince 走得更远。 “不要忽视这一点。不要低估它。是的，我们得到了一些简报。是的，这是一件大事。不，我们还不能向你提供所有细节，”在亚马逊、Anthropic、苹果、Cloudflare、谷歌、微软、OpenAI 和甲骨文发表联合声明支持政府发布后不久，他说道。"
+    },
+    {
+     "k": "p",
+     "en": "Prince added that \"anything that uses RSA or Elliptic Curve cryptography\" could be affected, a comment that intensified panic and drew strong criticism from cryptographers and others. Prince later softened his stance. \"We're not doomed, the researchers have been responsible and we have time before any potential techniques are released, but this is no longer a drill,\" he wrote.",
+     "zh": "Prince 补充说，“任何使用 RSA 或椭圆曲线加密技术的东西”都可能受到影响，这一评论加剧了恐慌，并引起了密码学家和其他人的强烈批评。普林斯后来软化了立场。他写道：“我们并没有注定失败，研究人员一直在承担责任，我们在发布任何潜在技术之前还有时间，但这不再是一次演习。”"
+    },
+    {
+     "k": "h",
+     "en": "Post-quantum Bitcoin",
+     "zh": "后量子比特币"
+    },
+    {
+     "k": "p",
+     "en": "Fellow Bloomberg ETF Analyst James Seyffart said that while he did not know how feasible cryptographic breakthroughs were, or on what timeline they could happen, the market does not believe the odds are zero.",
+     "zh": "彭博 ETF 分析师 James Seyffart 表示，虽然他不知道密码学突破的可行性如何，也不知道它们会在什么时间发生，但市场并不认为这种可能性为零。"
+    },
+    {
+     "k": "p",
+     "en": "\"If you work in bitcoin or crypto and you would like to see new ATHs. It is NOT gonna happen until, at the very least, an actual plan is laid out for a move to PQC. Likely not even until that plan is executed on,\" he said.",
+     "zh": "“如果你从事比特币或加密货币工作，你希望看到新的 ATH。至少在制定转向 PQC 的实际计划之前，这种情况不会发生。甚至在该计划执行之前也可能不会发生，”他说。"
+    },
+    {
+     "k": "p",
+     "en": "Notably, Bitcoin developers, including Matt Corallo, Greg Sanders, and Pieter Wuille, subsequently announced they were \"making the availability of post-quantum signatures in Bitcoin our top priority.\" They intend to draft a set of proposals by the end of January 2027 for transacting safely on Bitcoin without relying solely on elliptic curve cryptography, Corallo said.",
+     "zh": "值得注意的是，包括 Matt Corallo、Greg Sanders 和 Pieter Wuille 在内的比特币开发人员随后宣布，他们“将比特币中后量子签名的可用性作为我们的首要任务”。 Corallo 表示，他们打算在 2027 年 1 月底之前起草一系列提案，以便在不完全依赖椭圆曲线加密技术的情况下安全地进行比特币交易。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "ab31356438",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2252063606-scaled.jpg",
+   "lang": "en",
+   "score": 2.052,
+   "status": "excerpt",
+   "title_en": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+   "title_zh": "比特币下跌迫使特朗普媒体支付 2500 万美元来支付 Blockchain.com 追加保证金通知：路透社",
+   "blocks": [],
+   "kind": "short"
+  },
+  {
+   "id": "f68f815fef",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1321733164-scaled.jpg",
+   "lang": "en",
+   "score": 1.963,
+   "status": "excerpt",
+   "title_en": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+   "title_zh": "Strategy 的 MSTR 股票继续下跌，未实现的比特币损失接近 230 亿美元",
+   "blocks": [],
+   "kind": "short"
+  }
+ ]
+}
