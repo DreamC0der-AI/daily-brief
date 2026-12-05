@@ -52,13 +52,20 @@ def paras(it, lang):
     return [p.strip() for p in (v if isinstance(v, list) else v.split("\n\n")) if p and p.strip()]
 
 
+def para_html(p):
+    """A short line without closing punctuation is a subheading in the source article."""
+    if len(p) < 70 and not re.search(r"[.!?:;,。！？：；，…”\"')）]$", p):
+        return f'<h4 class="subhead">{esc(p)}</h4>'
+    return f"<p>{esc(p)}</p>"
+
+
 def body_html(ps, lang, keep):
     """The first `keep` paragraphs open, the rest behind a "continue reading" fold."""
     s = T[lang]
-    head = "".join(f"<p>{esc(p)}</p>" for p in ps[:keep])
+    head = "".join(para_html(p) for p in ps[:keep])
     if len(ps) <= keep:
         return head
-    rest = "".join(f"<p>{esc(p)}</p>" for p in ps[keep:])
+    rest = "".join(para_html(p) for p in ps[keep:])
     return (head + f'<details class="rest"><summary><span class="open">{s["more_paras"]}</span><span class="shut">{s["fold"]}</span>'
             f'<small>+{len(ps) - keep}</small></summary>{rest}</details>')
 

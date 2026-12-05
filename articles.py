@@ -34,7 +34,11 @@ LONG = 10            # the top-scoring stories with full text run as "In depth";
 MAX_CHARS = 9000     # article text kept per story (about 1,500 English words), cut at a paragraph
 MIN_CHARS = 400      # less than this counts as "no article text"
 HN_BOILERPLATE = re.compile(r"(Article URL|Comments URL):\s*\S+|Points:\s*\d+|#\s*Comments:\s*\d+")
-NOISE = re.compile(r"^(advertisement|subscribe|sign up|related:|read more|share this|image:|photo:|credit:)|newsletter|all rights reserved|cookie", re.I)
+NOISE = re.compile(r"^(advertisement|subscribe|sign up|related:|read more|share this|image:|photo:|credit:|access options)|newsletter|all rights reserved|cookie"
+                   r"|thank you for visiting|browser version with limited support|turn off compatibility mode|without styles and javascript", re.I)
+PAYWALL = re.compile(r"access options|subscribe to (this journal|continue|read)|buy this article|this content is for subscribers|"
+                     r"already a subscriber|get nature\+|to continue reading", re.I)
+TRIES = 3  # per open slot: how many candidates to try before giving up on full text for it
 
 
 def clean_excerpt(text):
@@ -43,15 +47,42 @@ def clean_excerpt(text):
     return re.sub(r"\s+", " ", text).strip()
 
 
-def pick_items(cand):
-    """The day's 20 stories: the best-scored per topic, by the quota above."""
+def ranked_by_topic(cand):
     by_topic = {}
     for it in cand["items"]:
         by_topic.setdefault(it["topic"], []).append(it)
-    picked = []
+    return {t: sorted(by_topic.get(t, []), key=lambda x: -x["score"]) for t in QUOTA}
+
+
+def pick_items(cand):
+    """The day's 20 stories by score and topic quota (headline-only fallback; articles.py prefers stories with text)."""
+    return [it for t, q in QUOTA.items() for it in ranked_by_topic(cand)[t][:q]]
+
+
+def pick_with_text(cand):
+    """Like pick_items, but a story whose page gives no text and whose feed has no excerpt is replaced by the
+    next-best story of its topic, a few tries per slot. Returns [(item, paragraphs or [])]."""
+    ranked = ranked_by_topic(cand)
+    chosen = {t: [] for t in QUOTA}
+    pos = {t: 0 for t in QUOTA}
+    with cf.ThreadPoolExecutor(8) as ex:
+        for _ in range(TRIES):
+            jobs = []
+            for t, q in QUOTA.items():
+                good = sum(1 for it, ps in chosen[t] if ps or clean_excerpt(it.get("excerpt")))
+                need = q - good
+                jobs += ranked[t][pos[t]:pos[t] + need]
+                pos[t] += need
+            if not jobs:
+                break
+            for it, ps in zip(jobs, ex.map(lambda it: extract(it["url"]), jobs)):
+                chosen[it["topic"]].append((it, ps))
+    out = []
     for t, q in QUOTA.items():
-        picked += sorted(by_topic.get(t, []), key=lambda x: -x["score"])[:q]
-    return picked
+        rows = chosen[t]
+        ok = [r for r in rows if r[1] or clean_excerpt(r[0].get("excerpt"))]
+        out += (ok + [r for r in rows if r not in ok])[:q]  # top up with headline-only stories if nothing better
+    return out
 
 
 def extract(url):
@@ -60,10 +91,12 @@ def extract(url):
         r = requests.get(url, headers=UA, timeout=25)
         if r.status_code >= 400 or "html" not in r.headers.get("content-type", "html"):
             return []
-        text = trafilatura.extract(r.text, url=url, include_comments=False, include_tables=False,
+        text = trafilatura.extract(r.content, url=url, include_comments=False, include_tables=False,
                                    include_images=False, favor_precision=True, deduplicate=True) or ""
     except Exception as e:
         print(f"  fetch failed {url[:80]}: {type(e).__name__}", file=sys.stderr)
+        return []
+    if PAYWALL.search(text):  # a teaser behind a paywall notice counts as no text
         return []
     paras, total = [], 0
     for p in (re.sub(r"\s+", " ", x).strip() for x in text.split("\n")):
@@ -82,13 +115,11 @@ def build_day(date, force=False):
         print(f"{out} exists; use --force to redo it")
         return
     cand = json.loads((CANDS / f"{date}.json").read_text())
-    picked = pick_items(cand)
-    with cf.ThreadPoolExecutor(8) as ex:
-        bodies = list(ex.map(lambda it: extract(it["url"]), picked))
+    rows = pick_with_text(cand)
     titles = Translator()                                   # shared, committed cache
     texts = Translator(cache=None, max_requests=600)        # bodies: stored in the articles file instead
     items = []
-    for it, paras in zip(picked, bodies):
+    for it, paras in rows:
         status = "full" if paras else "excerpt"
         if not paras:
             ex_ = clean_excerpt(it.get("excerpt"))
