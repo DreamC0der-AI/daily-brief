@@ -1,6 +1,6 @@
 {
  "date": "2026-12-04",
- "generated_at": "2026-12-05T00:54:13+00:00",
+ "generated_at": "2026-12-05T00:57:16+00:00",
  "items": [
   {
    "id": "d7c31a9336",
@@ -54,7 +54,7 @@
      "zh": [
       "高效的模型架构设计：Qwen4 架构建立在线性注意力和稀疏注意力的混合之上，在长序列场景中提供出色的效率 - 推理速度更快，缓存占用空间大幅减少，从而实现原生 1,000,000 个令牌上下文窗口。该架构与 n-gram 嵌入相结合，可以提高模型质量，而无需额外的计算或加速器内存开销。",
       "显着增强的长期代理能力：现实世界的生产力几乎涵盖每个行业和职业。在Qwen4的开发过程中，我们深入知识工作流程，不断拓展模型的知识和能力边界，在需要持续、长期任务交付的场景上取得了实质性进展，目标是成为真正得力的工作助手。 Qwen4 还在视觉和创意可交付成果的编码方面提供了更强的性能，例如前端开发、3D 建模以及使用专业软件和工具进行游戏开发。",
-      "提高代币效率：Qwen4 大幅降低了任务完成的总体成本。任务需要更少的交互轮次，并且在每一轮中，所有努力级别的思维都明显更加简洁，并且现在各个级别之间的分离明显更好。与推理效率方面的架构收益相结合，任务可以更快、成本更低地完成。"
+      "提高代币效率：Qwen4 大幅降低了任务完成的总体成本。任务需要更少的交互轮次，并且在每一轮中，所有努力级别的思维都明显更加简洁，并且现在各个级别之间的分离明显更好。与推理效率的架构收益相结合，任务可以更快、更低成本地完成。"
      ]
     },
     {
@@ -216,6 +216,88 @@
      "k": "p",
      "en": "Before starting, make sure it is installed and the API key and the API base URL is configured, e.g.:",
      "zh": "在开始之前，请确保已安装它并配置了 API 密钥和 API 基本 URL，例如："
+    },
+    {
+     "k": "code",
+     "en": "pip install -U openai\n# Set the following accordingly\nexport OPENAI_BASE_URL=\"http://localhost:8000/v1\"\nexport OPENAI_API_KEY=\"EMPTY\"",
+     "zh": "pip install -U openai\n# Set the following accordingly\nexport OPENAI_BASE_URL=\"http://localhost:8000/v1\"\nexport OPENAI_API_KEY=\"EMPTY\""
+    },
+    {
+     "k": "code",
+     "en": "from openai import OpenAI\n# Configured by environment variables\nclient = OpenAI()\n\n# Text-only Input\nmessages = [\n    {\"role\": \"user\", \"content\": \"Write a Python function to merge two sorted linked lists.\"},\n]\n# Image Input\n# messages = [\n#     {\n#         \"role\": \"user\",\n#         \"content\": [\n#             {\n#                 \"type\": \"image_url\",\n#                 \"image_url\": {\n#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg\"\n#                 }\n#             },\n#             {\n#                 \"type\": \"text\",\n#                 \"text\": \"The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\\nChoices:\\n(A) $\\\\frac{2}{9}$\\n(B) $\\\\sqrt{5}$\\n(C) $0.8 \\\\cdot \\\\pi$\\n(D) 2.5\\n(E) $1+\\\\sqrt{2}$\"\n#             }\n#         ]\n#     }\n# ]\n\n# Video Input\n# messages = [\n#     {\n#         \"role\": \"user\",\n#         \"content\": [\n#             {\n#                 \"type\": \"video_url\",\n#                 \"video_url\": {\n#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4\"\n#                 }\n#             },\n#             {\n#                 \"type\": \"text\",\n#                 \"text\": \"How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?\"\n#             }\n#         ]\n#     }\n# ]\n\ncompletion = client.chat.completions.create(\n    model=\"Qwen/Qwen4-35B-A3B\",\n    messages=messages,\n    extra_body={\n        \"chat_template_kwargs\": {\n            \"preserve_thinking\": True,  # on by default\n            \"reasoning_effort\": \"high\",  # optional; supported levels: \"xhigh\", \"high\", \"low\", \"off\" (default: high)\n        },\n    },\n    stream=True,\n    stream_options={\"include_usage\": True},\n)\n\nreasoning_content = \"\"\nanswer_content = \"\"\nis_answering = False\nprint(\"\\n\" + \"=\" * 20 + \"Reasoning\" + \"=\" * 20 + \"\\n\")\n\nfor chunk in completion:\n    if not chunk.choices:\n        print(\"\\nUsage:\")\n        print(chunk.usage)\n        continue\n\n    delta = chunk.choices[0].delta\n\n    if hasattr(delta, \"reasoning_content\") and delta.reasoning_content is not None:\n        if not is_answering:\n            print(delta.reasoning_content, end=\"\", flush=True)\n        reasoning_content += delta.reasoning_content\n    elif hasattr(delta, \"reasoning\") and delta.reasoning is not None:\n        if not is_answering:\n            print(delta.reasoning, end=\"\", flush=True)\n        reasoning_content += delta.reasoning\n\n    if hasattr(delta, \"content\") and delta.content:\n        if not is_answering:\n            print(\"\\n\" + \"=\" * 20 + \"Answer\" + \"=\" * 20 + \"\\n\")\n            is_answering = True\n        print(delta.content, end=\"\", flush=True)\n        answer_content += delta.content\n\nmessages.append({\n    \"role\": \"assistant\",\n    \"content\": answ",
+     "zh": "from openai import OpenAI\n# Configured by environment variables\nclient = OpenAI()\n\n# Text-only Input\nmessages = [\n    {\"role\": \"user\", \"content\": \"Write a Python function to merge two sorted linked lists.\"},\n]\n# Image Input\n# messages = [\n#     {\n#         \"role\": \"user\",\n#         \"content\": [\n#             {\n#                 \"type\": \"image_url\",\n#                 \"image_url\": {\n#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/CI_Demo/mathv-1327.jpg\"\n#                 }\n#             },\n#             {\n#                 \"type\": \"text\",\n#                 \"text\": \"The centres of the four illustrated circles are in the corners of the square. The two big circles touch each other and also the two little circles. With which factor do you have to multiply the radii of the little circles to obtain the radius of the big circles?\\nChoices:\\n(A) $\\\\frac{2}{9}$\\n(B) $\\\\sqrt{5}$\\n(C) $0.8 \\\\cdot \\\\pi$\\n(D) 2.5\\n(E) $1+\\\\sqrt{2}$\"\n#             }\n#         ]\n#     }\n# ]\n\n# Video Input\n# messages = [\n#     {\n#         \"role\": \"user\",\n#         \"content\": [\n#             {\n#                 \"type\": \"video_url\",\n#                 \"video_url\": {\n#                     \"url\": \"https://qianwen-res.oss-accelerate.aliyuncs.com/Qwen3.5/demo/video/N1cdUjctpG8.mp4\"\n#                 }\n#             },\n#             {\n#                 \"type\": \"text\",\n#                 \"text\": \"How many porcelain jars were discovered in the niches located in the primary chamber of the tomb?\"\n#             }\n#         ]\n#     }\n# ]\n\ncompletion = client.chat.completions.create(\n    model=\"Qwen/Qwen4-35B-A3B\",\n    messages=messages,\n    extra_body={\n        \"chat_template_kwargs\": {\n            \"preserve_thinking\": True,  # on by default\n            \"reasoning_effort\": \"high\",  # optional; supported levels: \"xhigh\", \"high\", \"low\", \"off\" (default: high)\n        },\n    },\n    stream=True,\n    stream_options={\"include_usage\": True},\n)\n\nreasoning_content = \"\"\nanswer_content = \"\"\nis_answering = False\nprint(\"\\n\" + \"=\" * 20 + \"Reasoning\" + \"=\" * 20 + \"\\n\")\n\nfor chunk in completion:\n    if not chunk.choices:\n        print(\"\\nUsage:\")\n        print(chunk.usage)\n        continue\n\n    delta = chunk.choices[0].delta\n\n    if hasattr(delta, \"reasoning_content\") and delta.reasoning_content is not None:\n        if not is_answering:\n            print(delta.reasoning_content, end=\"\", flush=True)\n        reasoning_content += delta.reasoning_content\n    elif hasattr(delta, \"reasoning\") and delta.reasoning is not None:\n        if not is_answering:\n            print(delta.reasoning, end=\"\", flush=True)\n        reasoning_content += delta.reasoning\n\n    if hasattr(delta, \"content\") and delta.content:\n        if not is_answering:\n            print(\"\\n\" + \"=\" * 20 + \"Answer\" + \"=\" * 20 + \"\\n\")\n            is_answering = True\n        print(delta.content, end=\"\", flush=True)\n        answer_content += delta.content\n\nmessages.append({\n    \"role\": \"assistant\",\n    \"content\": answ"
+    },
+    {
+     "k": "p",
+     "en": "To achieve optimal performance, we recommend the following settings:",
+     "zh": "为了获得最佳性能，我们建议进行以下设置："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Sampling Parameters: We suggest using the following sets of sampling parameters: Thinking Mode: temperature=1.0, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0, repetition_penalty=1.0 Non-thinking Mode: temperature=0.7, top_p=0.80, top_k=20, min_p=0.0, presence_penalty=1.5, repetition_penalty=1.0 For supported frameworks, you can adjust the presence_penalty parameter between 0 and 2 to reduce endless repetition. However, using a higher value may occasionally result in language mixing and a slight decrease in model performance.",
+      "Thinking Mode: temperature=1.0, top_p=0.95, top_k=20, min_p=0.0, presence_penalty=0.0, repetition_penalty=1.0",
+      "Non-thinking Mode: temperature=0.7, top_p=0.80, top_k=20, min_p=0.0, presence_penalty=1.5, repetition_penalty=1.0",
+      "Adequate Output Length: To optimize performance on agentic tasks, we recommend allocating sufficient output length to allow the model to generate detailed and comprehensive responses. For frameworks that support separate token limits for internal reasoning and final outputs, we suggest the following configuration within the 1M context length: Reasoning Content: Set the maximum output length to 262,144 tokens. Final Response: Set the maximum output length to 131,072 tokens. These settings provide the necessary capacity for complex reasoning while ensuring ample space for high-quality final deliverables.",
+      "Reasoning Content: Set the maximum output length to 262,144 tokens.",
+      "Final Response: Set the maximum output length to 131,072 tokens.",
+      "Long Video Understanding: To optimize inference efficiency for plain text and images, the size parameter in the released video_preprocessor_config.json is conservatively configured. It is recommended to set the longest_edge parameter in the video_preprocessor_config file to 469,762,048 (corresponding to 224k video tokens) to enable higher frame-rate sampling for hour-scale videos and thereby achieve superior performance. For example, {\"longest_edge\": 469762048, \"shortest_edge\": 4096} Alternatively, override the default values via engine startup parameters. For implementation details, refer to: vLLM / SGLang.",
+      "Video Frame Sampling: When vLLM is launched with --media-io-kwargs '{\"video\": {\"num_frames\": -1}}', video frame sampling can be configured via extra_body (e.g., by setting fps). This feature is currently supported only in vLLM. By default, fps=2 and do_sample_frames=True. # With `do_sample_frames=True`, you can customize the `fps` value to set your desired video sampling rate. chat_response = client.chat.completions.create( model=\"Qwen/Qwen4-35B-A3B\", messages=messages, extra_body={ \"mm_processor_kwargs\": {\"fps\": 2, \"do_sample_frames\": True}, }, )"
+     ],
+     "zh": [
+      "采样参数：我们建议使用以下几组采样参数： 思考模式：温度=1.0，top_p=0.95，top_k=20，min_p=0.0，presence_penalty=0.0，repetition_penalty=1.0 非思考模式：温度=0.7，top_p=0.80，top_k=20，min_p=0.0，presence_penalty=1.5， repetition_penalty=1.0 对于支持的框架，您可以在 0 到 2 之间调整 Presence_penalty 参数以减少无休止的重复。但是，使用较高的值有时可能会导致语言混合和模型性能略有下降。",
+      "思维模式：温度=1.0，top_p=0​​.95，top_k=20，min_p=0.0，presence_penalty=0.0，repetition_penalty=1.0",
+      "非思考模式：温度=0.7，top_p=0.80，top_k=20，min_p=0.0，presence_penalty=1.5，repetition_penalty=1.0",
+      "足够的输出长度：为了优化代理任务的性能，我们建议分配足够的输出长度，以允许模型生成详细且全面的响应。对于支持内部推理和最终输出的单独令牌限制的框架，我们建议在 1M 上下文长度内进行以下配置： 推理内容：将最大输出长度设置为 262,144 个令牌。最终响应：将最大输出长度设置为 131,072 个令牌。这些设置为复杂推理提供了必要的能力，同时确保了高质量最终交付成果的充足空间。",
+      "推理内容：设置最大输出长度为262,144个token。",
+      "最终响应：将最大输出长度设置为 131,072 个令牌。",
+      "长视频理解：为了优化纯文本和图像的推理效率，发布的video_preprocessor_config.json中的size参数进行了保守配置。建议将video_preprocessor_config文件中的longest_edge参数设置为469,762,048（对应224k视频令牌），以便为小时级视频提供更高的帧率采样，从而获得优越的性能。例如，{\"longest_edge\": 469762048, \"shortest_edge\": 4096} 或者，通过引擎启动参数覆盖默认值。有关实现细节，请参阅：vLLM / SGLang。",
+      "视频帧采样：当使用 --media-io-kwargs '{\"video\": {\"num_frames\": -1}}' 启动 vLLM 时，可以通过 extra_body 配置视频帧采样（例如，通过设置 fps）。目前仅 vLLM 支持此功能。默认情况下，fps=2 且 do_sample_frames=True。 # 使用`do_sample_frames=True`，您可以自定义`fps`值来设置您想要的视频采样率。 chat_response = client.chat.completions.create( model=\"Qwen/Qwen4-35B-A3B\", messages=messages, extra_body={ \"mm_processor_kwargs\": {\"fps\": 2, \"do_sample_frames\": True}, }, )"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "If you find our work helpful, feel free to give us a cite.",
+     "zh": "如果您发现我们的工作有帮助，请随时给我们一个引用。"
+    },
+    {
+     "k": "code",
+     "en": "@techreport{qwen2026design,\n    title       = {On the Design of {Qwen3.8-Next} Architecture: Evaluation, Efficiency, and Training Stability},\n    author      = {{Qwen Team}},\n    institution = {Alibaba Group},\n    month       = {August},\n    year        = {2026}\n}\n\n@misc{qwen4-35ba3b,\n    title  = {{Qwen4-35B-A3B}},\n    author = {{Qwen Team}},\n    month  = {December},\n    year   = {2026},\n    url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}\n}",
+     "zh": "@techreport{qwen2026design,\n    title       = {On the Design of {Qwen3.8-Next} Architecture: Evaluation, Efficiency, and Training Stability},\n    author      = {{Qwen Team}},\n    institution = {Alibaba Group},\n    month       = {August},\n    year        = {2026}\n}\n\n@misc{qwen4-35ba3b,\n    title  = {{Qwen4-35B-A3B}},\n    author = {{Qwen Team}},\n    month  = {December},\n    year   = {2026},\n    url    = {https://huggingface.co/Qwen/Qwen4-35B-A3B}\n}"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Downloads last month",
+      "33,535"
+     ],
+     "zh": [
+      "上个月的下载量",
+      "33,535"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Spaces using Qwen/Qwen4-35B-A3B 11",
+     "zh": "使用 Qwen/Qwen4-35B-A3B 的空间 11"
+    },
+    {
+     "k": "h",
+     "en": "Collection including Qwen/Qwen4-35B-A3B",
+     "zh": "系列包括 Qwen/Qwen4-35B-A3B"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "datacurve/deep-swe · Deep Swe View evaluation results leaderboard",
+      "Idavidrein/gpqa · Diamond View evaluation results leaderboard 86.9*",
+      "harborframework/terminal-bench · Terminalbench 4 1 View evaluation results source leaderboard"
+     ],
+     "zh": [
+      "datacurve/deep-swe · Deep Swe 查看评测结果排行榜",
+      "Idavidrein/gpqa·钻石查看评测结果排行榜86.9*",
+      "harborframework/terminal-bench · Terminalbench 4 1 查看评测结果源码排行榜"
+     ]
     }
    ],
    "kind": "long"
@@ -285,7 +367,7 @@
     {
      "k": "p",
      "en": "I have never thought harder for longer and it was exhausting in a way I had not felt since early in my career. I had to learn to pace myself. The ease of building encourages casual planning, but I quickly found that without rigid constraints the agents will build similar functions in multiple places leaving me to debug and align them each one by one. I had to build systems to document and enforce each decision across the more than a thousand sessions it took to build the program.",
-     "zh": "我从来没有这么长时间地思考过，这是我职业生涯早期以来从未有过的疲惫感。我必须学会调整自己的节奏。构建的简易性鼓励随意规划，但我很快发现，如果没有严格的约束，代理将在多个地方构建类似的功能，让我对它们进行逐一调试和调整。我必须构建系统来记录和执行构建该程序所需的一千多次会议中的每个决定。"
+     "zh": "我从来没有这么长时间地思考过，这让我感到筋疲力尽，这是我职业生涯早期以来从未有过的感觉。我必须学会调整自己的节奏。构建的简易性鼓励随意规划，但我很快发现，如果没有严格的约束，代理将在多个地方构建类似的功能，让我对它们进行逐一调试和调整。我必须构建系统来记录和执行构建该程序所需的一千多次会议中的每个决定。"
     },
     {
      "k": "p",
@@ -376,6 +458,31 @@
      "k": "h",
      "en": "This transition will have problems — every transition has them",
      "zh": "这种转变会出现问题——每次转变都会有问题"
+    },
+    {
+     "k": "p",
+     "en": "Some jobs, companies and even industries will be displaced, and new ones will be created that more than fill the void. AI will surprise us in ways I won't pretend to predict. What I do trust is human ambition and our insatiable need to refine and optimize everything we touch. AI may soon match the baseline of some jobs as they exist today, but I expect most roles to evolve and end up more rewarding. The doomers and the hype crowd should both take a deep breath, calm down, and rechannel their enthusiasm into building practical solutions that can make our lives better today.",
+     "zh": "一些工作岗位、公司甚至行业将被取代，而新的工作岗位、公司甚至行业将会被创造出来，以填补这一空白。人工智能将以我不会假装预测的方式给我们带来惊喜。我真正相信的是人类的野心和我们对完善和优化我们所接触的一切的永不满足的需求。人工智能可能很快就会与当今某些工作的基线相匹配，但我预计大多数角色都会发展并最终获得更多回报。悲观者和炒作者都应该深吸一口气，冷静下来，重新投入热情，打造切实可行的解决方案，让我们今天的生活变得更美好。"
+    },
+    {
+     "k": "p",
+     "en": "The app I built is still early, but it works — and real engineering teams are already testing it. It is the realization of what I pictured, built by one person in five grueling months. The conventional path to building something of this scale would have been going back to school, raising a large amount of money, and hiring a software engineering team. And a few years ago even that team could not have built it, because the experience it delivers only became possible with AI inside the product, not just in the tools that built it. Whatever happens next, I'm extremely grateful that I took the leap to build a vision and am excited to soon find out if it resonates with anyone else.",
+     "zh": "我构建的应用程序还处于早期阶段，但它可以工作——并且真正的工程团队已经在测试它。这是我所想象的实现，由一个人在五个月的辛苦时间里建造而成。建造这种规模的东西的传统途径是回到学校，筹集大量资金，并雇用一个软件工程团队。几年前，即使是这个团队也无法构建它，因为它提供的体验只有通过产品内部的人工智能才能实现，而不仅仅是构建它的工具。无论接下来发生什么，我都非常感激我迈出了一步来建立一个愿景，并且很高兴很快就能发现它是否会引起其他人的共鸣。"
+    },
+    {
+     "k": "p",
+     "en": "If you're curious about my app, the reference library at drawsolve.com is live and free to explore — no installation, login, or credit card required.",
+     "zh": "如果您对我的应用程序感到好奇，drawsolve.com 上的参考库是实时的，可以免费探索 — 无需安装、登录或信用卡。"
+    },
+    {
+     "k": "h",
+     "en": "Get the next note",
+     "zh": "获取下一个注释"
+    },
+    {
+     "k": "p",
+     "en": "In Process: deleting ~100k lines of code and collapsing a pipeline from 89 → 15 steps due to model advancement",
+     "zh": "处理中：由于模型进步，删除了约 10 万行代码，并将管道从 89 → 15 个步骤折叠起来"
     }
    ],
    "kind": "long"
@@ -497,7 +604,7 @@
     {
      "k": "p",
      "en": "Now, the user will have to go through a scary looking flow requiring 9 clicks to grant the permission. First, the general warning:",
-     "zh": "现在，用户必须经历一个看起来可怕的流程，需要点击 9 次才能授予权限。首先，一般警告："
+     "zh": "现在，用户必须经历一个看起来很可怕的流程，需要点击 9 次才能授予权限。首先，一般警告："
     },
     {
      "k": "p",
@@ -688,6 +795,11 @@
      "k": "p",
      "en": "Psst! If you want to boost your productivity, check out this app.",
      "zh": "嘘！如果您想提高工作效率，请查看此应用程序。"
+    },
+    {
+     "k": "p",
+     "en": "Snippety gives you instant access to your favorite text snippets in any app. Press ⌘⇧Space to search and insert a snippet in seconds, or assign custom keywords to expand snippets automatically as you type. Faster workflows, fewer interruptions.",
+     "zh": "Snippety 可让您在任何应用程序中即时访问您最喜爱的文本片段。按 ⌘⇧Space 在几秒钟内搜索并插入片段，或指定自定义关键字以在您键入时自动扩展片段。更快的工作流程，更少的干扰。"
     }
    ],
    "kind": "long"
@@ -712,7 +824,7 @@
     {
      "k": "p",
      "en": "For the recorded run, we asked DeepSeek to draw an animated SVG of a pelican riding a bicycle with an RTX 4090 strapped to its back. It generated 6,862 output tokens in 91.61 seconds, averaging 78.76 tokens per second during decode and 74.91 tokens per second end to end, including the 4.50-second wait for the first token.",
-     "zh": "对于录制的跑步，我们要求 DeepSeek 绘制一个动画 SVG，其中一只鹈鹕骑着自行车，背上绑着 RTX 4090。它在 91.61 秒内生成了 6,862 个输出令牌，解码期间平均每秒 78.76 个令牌，端到端每秒生成 74.91 个令牌，包括等待第一个令牌的 4.50 秒。"
+     "zh": "对于录制的跑步，我们要求 DeepSeek 绘制一个动画 SVG，其中一只鹈鹕骑着自行车，背上绑着 RTX 4090。它在 91.61 秒内生成了 6,862 个输出令牌，解码期间平均每秒 78.76 个令牌，端到端每秒 74.91 个令牌，包括等待第一个令牌的 4.50 秒。"
     },
     {
      "k": "h",
@@ -745,7 +857,7 @@
       "图形处理器",
       "一台活跃的 NVIDIA GeForce RTX 4090。拍摄的仪表板显示 24.0 GiB 的 VRAM 中有 22.7 正在使用中。其他三个安装的 GPU 显示每个 1 MiB，利用率为零。",
       "主持人",
-      "1 个 AMD EPYC 9534 插槽。引擎进程显示 468.1 GiB 的驻留主机内存和 0 B 的交换区。",
+      "1 个 AMD EPYC 9534 插槽。引擎进程显示 468.1 GiB 的驻留主机内存和 0 B 的交换空间。",
       "输出",
       "91.61 秒内提交了 6,862 个代币。这会计算交付给客户端的令牌。",
       "第一个令牌的时间",
@@ -854,7 +966,7 @@
     {
      "k": "p",
      "en": "An idea you set aside six months ago can become worth pursuing because of a conversation you had this morning. You might never think to put the two in the same prompt. We started Mynd because we wanted an intelligence that could make that connection, understand why the idea mattered to you in the first place, and help you act on it.",
-     "zh": "由于今天早上的一次谈话，你六个月前搁置的一个想法可能变得值得追求。您可能永远不会想到将两者放在同一个提示中。我们创立 Mynd 是因为我们想要一种智能，能够建立这种联系，理解为什么这个想法首先对你很重要，并帮助你采取行动。"
+     "zh": "由于今天早上的一次谈话，你六个月前搁置的一个想法可能变得值得追求。您可能永远不会想到将两者放在同一个提示符中。我们创立 Mynd 是因为我们想要一种智能，能够建立这种联系，理解为什么这个想法首先对你很重要，并帮助你采取行动。"
     },
     {
      "k": "p",
@@ -1123,7 +1235,7 @@
     {
      "k": "p",
      "en": "An analysis of more than 15 million biomedical abstracts found, after 2022, an abrupt rise in words favored by language models, while a survey by the UK’s Higher Education Policy Institute found that the use of generative AI to help with assessed work is now almost universal among students. Historically, the very act of composition has been as much about the journey as the end result. Acts of composition allow us to know our subject matter, or, more precisely, show us what we don’t know and test our assumptions.",
-     "zh": "对超过 1500 万份生物医学摘要的分析发现，2022 年之后，语言模型青睐的词汇急剧增加，而英国高等教育政策研究所的一项调查发现，使用生成式人工智能来帮助完成评估作业现在在学生中几乎普遍存在。从历史上看，创作的行为本身与旅程和最终结果一样重要。构图行为让我们了解我们的主题，或者更准确地说，向我们展示我们不知道的东西并测试我们的假设。"
+     "zh": "对超过 1500 万份生物医学摘要的分析发现，2022 年之后，语言模型青睐的词汇急剧增加，而英国高等教育政策研究所的一项调查发现，使用生成式人工智能来帮助完成评估作业现在在学生中几乎普遍存在。从历史上看，作曲的行为本身与旅程和最终结果一样重要。构图行为让我们了解我们的主题，或者更准确地说，向我们展示我们不知道的东西并测试我们的假设。"
     },
     {
      "k": "p",
@@ -1153,12 +1265,127 @@
     {
      "k": "p",
      "en": "Generative AI directly interferes in this process, making difficult ideas and tasks seem easier than they should. We are becoming increasingly accustomed to selecting from knowledge produced for us. With generative AI, we can convince ourselves that we’re more capable than we are, that we have produced something “in collaboration” with AI that is more polished than would have been possible if we had acted alone. Whatever we might tell ourselves about the artifacts that emerge from such collaboration, we have likely done far less thinking to produce them. The consequence is that we have never been less equipped to produce our own answers.",
-     "zh": "生成式人工智能直接干预这一过程，使困难的想法和任务看起来比应有的更容易。我们越来越习惯于从为我们产生的知识中进行选择。借助生成式人工智能，我们可以说服自己，我们比我们自己更有能力，我们与人工智能“合作”创造了一些东西，比我们单独行动时更完美。无论我们如何告诉自己关于这种合作产生的工件，我们在生产它们时可能付出的思考要少得多。结果是我们从未有能力给出自己的答案。"
+     "zh": "生成式人工智能直接干预这一过程，使困难的想法和任务看起来比应有的更容易。我们越来越习惯于从为我们生成的知识中进行选择。借助生成式人工智能，我们可以说服自己，我们比我们自己更有能力，我们与人工智能“合作”创造了一些东西，比我们单独行动时更完美。无论我们如何告诉自己关于这种合作产生的工件，我们在生产它们时可能付出的思考要少得多。结果是我们从未有能力给出自己的答案。"
     },
     {
      "k": "p",
      "en": "Many seem prepared to make this trade for efficiency gains, but research shows that people can be prone to overestimating the positive impact generative AI has on their performance. METR, a non-profit research institute that evaluates frontier models, tested in early 2025 whether AI helps experienced programmers finish tasks faster. The findings show that developers, while expecting AI to reduce their working time by about 24%, actually took 19% longer to finish because of time spent reviewing and correcting AI-generated code. Even with the benefit of hindsight after the work was completed, developers still felt they had worked around 20% faster.",
      "zh": "许多人似乎准备通过这种交易来提高效率，但研究表明，人们可能容易高估生成式人工智能对其绩效的积极影响。 METR 是一家评估前沿模型的非营利性研究机构，于 2025 年初测试了人工智能是否可以帮助经验丰富的程序员更快地完成任务。调查结果显示，开发人员虽然期望 AI 能够将他们的工作时间减少约 24%，但由于审查和纠正 AI 生成的代码所花费的时间，实际上需要多花 19% 的时间才能完成。即使工作完成后事后诸葛亮，开发人员仍然觉得他们的工作速度提高了 20% 左右。"
+    },
+    {
+     "k": "p",
+     "en": "Contradictory studies exist, but the point is that workers are being encouraged to accumulate intellectual debt for efficiency gains that may not materialize. METR’s February 2026 update suggested that developers were working faster with newer tools but could not reliably measure by how much: some developers declined to participate, or withheld tasks, because they did not want to work without AI, skewing the sample. As Cunningham said, a little debt can be positive if it allows for relatively quick progress, but what if we never pay it back? And what if we’re equally unaware of what that exchange costs?",
+     "zh": "存在相互矛盾的研究，但要点是，工人被鼓励积累智力债务，以实现可能无法实现的效率提升。 METR 2026 年 2 月的更新表明，开发人员使用更新的工具更快地工作，但无法可靠地衡量其速度：一些开发人员拒绝参与或保留任务，因为他们不想在没有人工智能的情况下工作，从而扭曲了样本。正如坎宁安所说，如果能够取得相对较快的进展，少量债务可能是积极的，但如果我们永远不偿还怎么办？如果我们同样不知道交换成本怎么办？"
+    },
+    {
+     "k": "p",
+     "en": "Working with generative AI may or may not increase a person’s productivity, but it certainly doesn’t enhance their command of the problem domain. Following an argument is radically different from constructing it, just as recognizing a good solution is different from finding one. If our perceptions of something as trivial as the time taken to complete familiar tasks can be mistaken, consider the consequences for complex capacities like understanding. Do people who rely on generative AI truly recognize what they do and don’t understand in the outputs they claim to have co-produced?",
+     "zh": "使用生成式人工智能可能会也可能不会提高一个人的生产力，但它肯定不会增强他们对问题领域的控制。遵循一个论点与构建它完全不同，就像认识到一个好的解决方案与找到一个好的解决方案不同一样。如果我们对像完成熟悉的任务所需的时间这样微不足道的事情的看法可能是错误的，那么请考虑一下对理解等复杂能力的影响。依赖生成式人工智能的人们是否真正认识到他们在声称共同制作的输出中所做的事情和不理解的事情？"
+    },
+    {
+     "k": "p",
+     "en": "Cognitive psychologists refer to the overestimation of one’s own understanding as the “illusion of explanatory depth.” Leonid Rozenblit and Frank Keil asked people how well they understood familiar mechanisms such as zippers and flush toilets, then asked them to explain those mechanisms in detail. Confidence fell once an explanation was required, because familiarity had been mistaken for understanding. It’s only when we are called upon to explain how something works in detail that it becomes clear how well we truly understand something.",
+     "zh": "认知心理学家将高估自己的理解称为“解释深度的错觉”。列昂尼德·罗森布利特和弗兰克·凯尔询问人们对拉链和抽水马桶等熟悉机制的理解程度，然后要求他们详细解释这些机制。一旦需要解释，信心就会下降，因为熟悉被误认为是理解。只有当我们被要求详细解释某事物如何工作时，我们才能清楚地了解某事物的真正理解程度。"
+    },
+    {
+     "k": "p",
+     "en": "Generative AI can produce explanations before users ever formulate their own, denying them the chance to discover the limits of their understanding. And it is human nature to confuse comprehension with understanding, and to take up an explanation without recognizing that we couldn’t have produced it ourselves.",
+     "zh": "生成式人工智能可以在用户形成自己的解释之前就产生解释，从而使他们没有机会发现自己理解的局限性。人类的本性就是将理解与理解混为一谈，并在没有意识到我们自己无法做出解释的情况下就接受了解释。"
+    },
+    {
+     "k": "p",
+     "en": "The linguist Merrill Swain identified how children immersed in a foreign language can comprehend far more than they can express; listeners can understand an utterance despite gaps in their knowledge that only become apparent when they try to speak. This is because speaking, unlike listening, requires learners to identify what they can’t express. Other intellectual tasks can reveal similar gaps, like trying to organize a paragraph or explain the failure in a bit of code.",
+     "zh": "语言学家梅里尔·斯温 (Merrill Swain) 指出，沉浸在外语环境中的儿童所理解的内容远远多于他们所能表达的内容。尽管听众的知识差距只有在他们尝试说话时才会变得明显，但他们仍能理解话语。这是因为说与听不同，要求学习者识别他们无法表达的内容。其他智力任务也可以揭示类似的差距，例如尝试组织一个段落或用一段代码解释失败。"
+    },
+    {
+     "k": "p",
+     "en": "Of course, not all difficulty is useful. Examining an argument can expose a missing premise, but there is little to be gained from struggling with a badly designed interface. There is a marked difference between intellectual effort that builds understanding and effort that wastes time needlessly. The challenge is to determine which category a specific activity falls into and whether AI is denying understanding or saving meaningless effort.",
+     "zh": "当然，并不是所有的困难都有用。检查一个论点可以暴露一个缺失的前提，但与设计糟糕的界面作斗争却没有什么好处。建立理解的智力努力和不必要地浪费时间的努力之间存在显着差异。挑战在于确定特定活动属于哪个类别，以及人工智能是否拒绝理解或节省无意义的努力。"
+    },
+    {
+     "k": "p",
+     "en": "Educational experiments show that improved task performance does not necessarily mean improved learning. In a study of Turkish high-school students, those given access to ChatGPT performed 48% better than the control group during practice for a mathematics exam. However, on the actual exam, when access to ChatGPT was taken away, the same cohort scored 17% worse than the control group.",
+     "zh": "教育实验表明，任务绩效的提高并不一定意味着学习能力的提高。在一项针对土耳其高中生的研究中，那些使用 ChatGPT 的学生在数学考试练习中的表现比对照组高出 48%。然而，在实际考试中，当 ChatGPT 的访问权限被取消时，同一组的得分比对照组低 17%。"
+    },
+    {
+     "k": "p",
+     "en": "Beyond education, institutions routinely treat successful performance as evidence of lasting competence. If a person produces a sound analysis, it is assumed they also have the expertise necessary to recognize an unsound one; or if somebody can operate a system under ordinary conditions, it is assumed they have acquired enough familiarity to respond when conditions change. Lisanne Bainbridge examined this assumption in her 1983 paper “Ironies of Automation,” in which she posited that the trouble with automation is that it deprives human operators of the ordinary practices from which expertise is built, leaving them without such expertise when exceptional cases an automated system cannot handle arise.",
+     "zh": "除了教育之外，各机构通常将成功的表现视为持久能力的证据。如果一个人做出了合理的分析，则假定他们也拥有识别不合理分析所需的专业知识；或者，如果某人可以在正常条件下操作系统，则假设他们已经足够熟悉，可以在条件发生变化时做出反应。 Lisanne Bainbridge 在她 1983 年的论文《自动化的讽刺》中研究了这一假设，她在文中指出，自动化的问题在于，它剥夺了人类操作员构建专业知识的普通实践，当出现自动化系统无法处理的特殊情况时，他们就无法获得此类专业知识。"
+    },
+    {
+     "k": "p",
+     "en": "Research in “The Lancet” compared clinicians’ performance before and after they began using AI-assisted colonoscopy. Nineteen highly experienced specialists at four Polish endoscopy centers began routinely using a computer-vision system that flagged possible polyps, and afterward, when they performed procedures without it, their detection rate for adenomas — a type of polyp that can develop into cancer — fell from 28.4% to 22.4%.",
+     "zh": "《柳叶刀》的研究比较了临床医生开始使用人工智能辅助结肠镜检查前后的表现。波兰四个内窥镜中心的 19 名经验丰富的专家开始定期使用计算机视觉系统来标记可能的息肉，之后，当他们在没有该系统的情况下进行手术时，他们对腺瘤（一种可能发展成癌症的息肉）的检出率从 28.4% 下降到 22.4%。"
+    },
+    {
+     "k": "p",
+     "en": "A survey conducted by Microsoft Research and Carnegie Mellon’s Hao-Ping (Hank) Lee found that workers who trusted AI more were less likely to report questioning or evaluating its answers, while those who felt more confident in their own ability to do the task were more likely to query the information received.",
+     "zh": "微软研究院和卡内基梅隆大学的Hao-Ping (Hank) Lee进行的一项调查发现，更信任人工智能的员工不太可能提出质疑或评估其答案，而那些对自己完成任务的能力更有信心的员工更有可能查询收到的信息。"
+    },
+    {
+     "k": "p",
+     "en": "All this research suggests a worrying decline, a cognitive death spiral wherein people get less practice completing tasks themselves as they hand more work to AI. In doing so, they render themselves increasingly unequipped to assess what the AI feeds back. The more unprepared they are to spot mistakes in what ChatGPT produces, the more likely they are to become further dependent on its use and less able to judge its trustworthiness. Through this cycle, people’s intellectual debt, and that of wider society, will continue to grow, until one day we will find ourselves drowning.",
+     "zh": "所有这些研究都表明，认知衰退令人担忧，这是一种认知死亡螺旋，人们在将更多工作交给人工智能时，自己完成任务的练习就越少。在这样做的过程中，他们越来越无法评估人工智能反馈的内容。他们越没有准备好发现 ChatGPT 生成的错误，他们就越有可能进一步依赖其使用，并且无法判断其可信度。在这个循环中，人们的智力债务以及更广泛的社会的智力债务将继续增长，直到有一天我们发现自己被淹没。"
+    },
+    {
+     "k": "p",
+     "en": "The Limits of Borrowed Knowledge",
+     "zh": "借用知识的局限性"
+    },
+    {
+     "k": "p",
+     "en": "Concerns about intellectual dependence of this sort predate AI. In Plato’s “Phaedrus,” Socrates tells a story in which King Thamus warns that writing will encourage people to rely on written words instead of exercising their memory and intellect, and that they may repeat what they have read without understanding it, making them appear wiser than they are.",
+     "zh": "对这种智力依赖的担忧早在人工智能出现之前就已存在。在柏拉图的《斐德罗篇》中，苏格拉底讲述了一个故事，泰姆斯国王警告说，写作会鼓励人们依赖书面文字，而不是锻炼他们的记忆和智力，而且他们可能会在不理解的情况下重复所读过的内容，使他们显得比实际更聪明。"
+    },
+    {
+     "k": "p",
+     "en": "But needing help to know something is not in itself a failure. People have always relied on the knowledge of others, what the philosopher John Hardwig termed “epistemic dependence.” Nobody has the capacity to personally check everything that they might have good reason to believe, just as nobody could learn everything upon which modern life depends. The same goes for generative AI: A person using a dependable tool appropriately — to check for errors in an argument they have developed and can explain and defend, for example — may well do better work than they could alone. One wonders if it might be a pyrrhic moral victory to achieve something without the use of AI, when something even more remarkable might have been achieved with it.",
+     "zh": "但需要帮助来了解某件事本身并不是失败。人们总是依赖他人的知识，哲学家约翰·哈德维格将其称为“认知依赖”。没有人有能力亲自检查他们可能有充分理由相信的一切，就像没有人能够了解现代生活所依赖的一切一样。生成式人工智能也是如此：一个人适当地使用可靠的工具——例如检查他们提出的论点中的错误，并可以解释和辩护——很可能比他们单独做的更好。人们想知道，如果不使用人工智能来实现某些目标，是否可能是一场代价高昂的道德胜利，而使用人工智能本来可以实现更引人注目的目标。"
+    },
+    {
+     "k": "p",
+     "en": "Patients often don’t understand how particular medicines work, relying instead on their doctor’s prescription, just as travelers crossing a bridge have faith in those engineers that oversaw its construction. Human society functions on epistemic dependence, on people turning to others when there is some gap in their own knowledge. This is naturally an imperfect arrangement; things can fail, but where there is failure, there is the opportunity for investigation and correction. Writing serves an essential role in this process of correction. Ironically, Thamus’ qualms about writing are known today because someone wrote them down, allowing his argument to be examined and challenged. Writing, as Thamus claimed, does reduce the necessity for memorization, but it also expands who can know it and what society can check.",
+     "zh": "患者常常不了解特定药物的作用原理，而是依赖医生的处方，就像过桥的旅行者对监督桥梁建设的工程师充满信心一样。人类社会的运作依赖于认知依赖，当人们自己的知识存在一些差距时，就会转向他人。这自然是一个不完美的安排；事情可能会失败，但哪里有失败，哪里就有调查和纠正的机会。写作在这个纠正过程中起着至关重要的作用。讽刺的是，塔姆斯对写作的疑虑如今为人所知，因为有人把它们写下来，让他的论点受到检验和挑战。正如塔姆斯所说，写作确实减少了记忆的必要性，但它也扩大了谁可以知道它以及社会可以检查什么。"
+    },
+    {
+     "k": "p",
+     "en": "What then of generative AI? If doctors are trusted with medicine and engineers with bridges, why not trust large language models trained on vast banks of often expert and peer-reviewed human writing? An LLM generates text from learned patterns that aren’t borne of intelligence, but a simulacrum of such, a prediction of tokens designed to resemble intelligence. Its answers can be checked against evidence, but explaining why an answer is justified is not the same as explaining how a model generated it.",
+     "zh": "那么生成式人工智能呢？如果医生可以信赖医学，工程师可以信赖桥梁，那么为什么不相信在大量经过专家和同行评审的人类写作中训练的大型语言模型呢？法学硕士根据学习的模式生成文本，这些模式不是由智力产生的，而是这种模式的拟像，是对旨在类似于智力的标记的预测。它的答案可以根据证据进行检查，但解释为什么答案是合理的与解释模型如何生成它不同。"
+    },
+    {
+     "k": "p",
+     "en": "But when nobody takes responsibility for an AI output, what is accrued is unsecured intellectual debt because nobody stands behind it. When a patient relies on a doctor or a traveler on an engineer, the dependence that Hardwig describes doesn’t rest only on the correctness of the prescription or the soundness of the bridge; it also rests on a person who can be asked why, a person who holds a profession that has been recognized by society to mean something, affirmed by institutional accreditation, answerable to bodies with the power to hold them accountable. A large language model can also be queried, and indeed, it can supply reasons without limit, but each of those reasons is simply further output. Generative AI undertakes nothing in making a claim, loses nothing by being wrong and cannot be held tomorrow to what it produced today. Here, trust means accountability as well as accuracy. A training reward is not a commitment to investigate harm or correct a decision. Those affected need a person or institution that will explain the decision, investigate errors and provide a way to challenge it.",
+     "zh": "但是，当没有人对人工智能输出负责时，就会产生无担保的智力债务，因为没有人支持它。当病人依赖医生或旅行者依赖工程师时，哈德维格所描述的依赖不仅仅取决于处方的正确性或桥梁的健全性；还取决于处方的正确性或桥梁的健全性。它还取决于一个可以被问为什么的人，一个拥有社会认可的职业意义的人，一个得到机构认证确认的人，一个对有权追究其责任的机构负责的人。一个大的语言模型也可以被查询，事实上，它可以提供无限的理由，但每一个理由都只是进一步的输出。生成式人工智能在提出主张时不承担任何责任，不会因为错误而损失任何东西，并且明天不能坚持今天所产生的结果。在这里，信任意味着责任和准确性。培训奖励并不是调查伤害或纠正决定的承诺。受影响的人需要一个人或机构来解释决定、调查错误并提供质疑的方法。"
+    },
+    {
+     "k": "p",
+     "en": "Cunningham’s debt metaphor drew on the language of finance because financial debt is easy to understand: it can be measured, sold, consolidated and settled. The intellectual debt that results from generative AI has none of these properties.",
+     "zh": "坎宁安的债务比喻借鉴了金融语言，因为金融债务很容易理解：它可以衡量、出售、合并和结算。生成式人工智能产生的智力债务不具备这些特性。"
+    },
+    {
+     "k": "h",
+     "en": "A Theory Of Intellectual Debt",
+     "zh": "智力债务理论"
+    },
+    {
+     "k": "p",
+     "en": "Every artifact of expression says something about its origin, and when a person makes a claim, they commit to justifying it when challenged. Intellectual debt is the understanding owed to those who rely on work no one answers to, and it is what we owe ourselves when we forgo the practice needed to produce such work independently. In the age of generative AI, intellectual debt is the accumulated reliance on outputs produced by large language models, accepted and acted upon without true understanding.",
+     "zh": "每一种表达方式都说明了其起源，当一个人提出主张时，他们会承诺在受到挑战时证明其合理性。智力债务是对那些依赖无人负责的工作的人的理解，也是当我们放弃独立创作此类工作所需的实践时我们欠自己的。在生成式人工智能时代，智力债务是对大型语言模型产生的输出的累积依赖，这些输出在没有真正理解的情况下被接受并采取行动。"
+    },
+    {
+     "k": "p",
+     "en": "Lisa Messeri and M. J. Crockett warn in “Artificial intelligence and illusions of understanding in scientific research” that AI can increase research output while encouraging researchers to overestimate their understanding. Irene Unceta, Paula Subías-Beltrán and Oriol Pujol describe in “The epistemic debt of generative AI” how reliance on AI outputs without adequate understanding can leave authors unable to justify the work they present. Building on these accounts, the argument here is that institutions accrue intellectual debt when they continue to claim the authority of expertise while neglecting the practices that sustain it. The costs can then fall on those who must rely on, challenge or repair their work.",
+     "zh": "Lisa Messeri 和 M. J. Crockett 在《人工智能和科学研究中的理解错觉》中警告说，人工智能可以增加研究成果，同时鼓励研究人员高估自己的理解。 Irene Unceta、Paula Subías-Beltrán 和 Oriol Pujol 在《生成人工智能的认知债》中描述了在没有充分理解的情况下对人工智能输出的依赖如何导致作者无法证明他们所呈现的工作的合理性。基于这些说法，这里的论点是，当机构继续声称拥有专业知识的权威而忽视维持这种权威的实践时，它们就会积累智力债务。然后，成本就会落在那些必须依赖、挑战或修复他们的工作的人身上。"
+    },
+    {
+     "k": "p",
+     "en": "Avoiding such debt does not require every user to understand every part of the work. As with other forms of delegated knowledge, the relevant understanding can be distributed, as long as those inviting reliance ensure it remains available for scrutiny, correction and renewal. As it was with Cunningham’s technical debt, a little debt can be useful if it is repaid. Using LLMs to check for typos need not incur such debt, at all. But too much debt, as Zittrain warns, comes at the expense of understanding.",
+     "zh": "避免此类债务并不需要每个用户都了解工作的每个部分。与其他形式的委托知识一样，相关的理解可以被分发，只要那些邀请依赖的人确保它仍然可供审查、纠正和更新。正如坎宁安的技术债务一样，如果偿还了一点债务，可能会有用。使用法学硕士来检查拼写错误根本不需要承担这样的债务。但正如齐特林警告的那样，过多的债务是以牺牲理解为代价的。"
+    },
+    {
+     "k": "p",
+     "en": "Understanding, the ability to explain something in our own words and apply it when circumstances change, is an often slow and arduous process. Cal Newport, a best-selling author who advocates deep thinking in a world of ever-increasing distraction, argues that professional activities performed in a state of distraction-free concentration push cognitive abilities to their limit and create new value.",
+     "zh": "理解，即用我们自己的语言解释某些事物并在情况发生变化时应用它的能力，通常是一个缓慢而艰巨的过程。畅销书作家卡尔·纽波特（Cal Newport）主张在一个日益分心的世界中进行深度思考，他认为，在无分心的专注状态下进行的专业活动会将认知能力推向极限，并创造新的价值。"
     }
    ],
    "kind": "long"
@@ -1183,7 +1410,7 @@
     {
      "k": "p",
      "en": "As of March 15, 2027, Chrome intends to stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1). Websites whose certificates chain to a P-256 CA will need a new certificate to stay trusted by default in Chrome. The new certificate must be issued by a CA that does not use an ECDSA P-256 key, ideally one that is CNSA 1.0 compliant. After that date, Chrome will display a full-page interstitial to users visiting sites using TLS certificates that chain to an ECDSA P-256 CA.",
-     "zh": "自 2027 年 3 月 15 日起，Chrome 打算停止信任使用 ECDSA P-256 (secp256r1) 的证书颁发机构 (CA) 密钥。默认情况下，证书链接到 P-256 CA 的网站将需要新证书才能保持受信任状态。新证书必须由不使用 ECDSA P-256 密钥的 CA 颁发，最好是符合 CNSA 1.0 的密钥。在此日期之后，Chrome 将向使用链接到 ECDSA P-256 CA 的 TLS 证书访问网站的用户显示全页插页式广告。"
+     "zh": "自 2027 年 3 月 15 日起，Chrome 打算停止信任使用 ECDSA P-256 (secp256r1) 的证书颁发机构 (CA) 密钥。默认情况下，证书链接到 P-256 CA 的网站将需要新证书才能在 Chrome 中保持受信任状态。新证书必须由不使用 ECDSA P-256 密钥的 CA 颁发，最好是符合 CNSA 1.0 的密钥。在此日期之后，Chrome 将向使用链接到 ECDSA P-256 CA 的 TLS 证书访问网站的用户显示全页插页式广告。"
     },
     {
      "k": "p",
@@ -1323,12 +1550,12 @@
     {
      "k": "h",
      "en": "Get the latest updates fromMIT Technology Review",
-     "zh": "从《麻省理工科技评论》获取最新更新"
+     "zh": "从《麻省理工科技评论》获取最新动态"
     },
     {
      "k": "p",
      "en": "Discover special offers, top stories, upcoming events, and more.",
-     "zh": "发现特别优惠、热门新闻、即将举办的活动等等。"
+     "zh": "发现特别优惠、热门新闻、即将举办的活动等。"
     }
    ],
    "kind": "long"
@@ -1514,6 +1741,61 @@
      "k": "h",
      "en": "Most Popular",
      "zh": "最受欢迎"
+    },
+    {
+     "k": "h",
+     "en": "“We were looking at it wrong”: The explosive claim that’s upended the AI world",
+     "zh": "“我们的看法是错误的”：颠覆人工智能世界的爆炸性主张"
+    },
+    {
+     "k": "p",
+     "en": "An exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.",
+     "zh": "对研究员尼克·卡马拉塔 (Nick Cammarata) 的独家采访，他的 26,000 字病毒博客文章让人工智能安全人士欢呼不已。"
+    },
+    {
+     "k": "h",
+     "en": "The agentic web is here",
+     "zh": "代理网络就在这里"
+    },
+    {
+     "k": "p",
+     "en": "With the rise of personal AI assistants, the internet isn't just for humans anymore.",
+     "zh": "随着个人人工智能助理的兴起，互联网不再只是人类的专利。"
+    },
+    {
+     "k": "h",
+     "en": "We’re still figuring out the side effects of GLP-1 weight-loss drugs",
+     "zh": "我们仍在研究 GLP-1 减肥药的副作用"
+    },
+    {
+     "k": "p",
+     "en": "Could the drugs affect hair, nails, and vision?",
+     "zh": "这些药物会影响头发、指甲和视力吗？"
+    },
+    {
+     "k": "h",
+     "en": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
+     "zh": "我看到一个人形机器人打扫我的公寓。感觉就像是未来的味道。"
+    },
+    {
+     "k": "p",
+     "en": "The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.",
+     "zh": "初创公司 Tau Robotics 正在派遣人形机器人来清洁旧金山的房屋。他们仍然需要大量的人类指导，但他们正在学习。"
+    },
+    {
+     "k": "h",
+     "en": "Stay connected",
+     "zh": "保持联系"
+    },
+    {
+     "k": "h",
+     "en": "Get the latest updates fromMIT Technology Review",
+     "zh": "从《麻省理工科技评论》获取最新动态"
+    },
+    {
+     "k": "p",
+     "en": "Discover special offers, top stories, upcoming events, and more.",
+     "zh": "发现特别优惠、热门新闻、即将举办的活动等。"
     }
    ],
    "kind": "long"
@@ -1877,7 +2159,7 @@
       "Deep customization: companies can license FLUX weights and fine-tune them on their own data, IP, products or visual style, with support from our forward-deployed engineers. Combined with FLUX 3.1 Image’s speed, reference fidelity and precise editing, you get specialized models for high-volume workflows that run on your own infrastructure."
      ],
      "zh": [
-      "需要大规模生成和编辑的大容量创意应用程序。 FLUX 3.1 平衡了近乎实时的速度和质量，并以针对数量而设计的定价。",
+      "需要大规模生成和编辑的大批量创意应用程序。 FLUX 3.1 平衡了近乎实时的速度和质量，并以针对数量而设计的定价。",
       "电子商务和零售：经过高参考保真度和像素完美编辑的培训。足够快速且经济高效，适用于整个产品目录或数百万购物者的虚拟试穿。",
       "媒体和娱乐：工作室可以近乎实时地创建和完善概念艺术、故事板和关键艺术，同时保持角色和对象的一致。精确编辑使团队可以修改特定细节，而无需触及已批准图像的其余部分。",
       "深度定制：公司可以授权 FLUX 权重，并在我们前沿部署的工程师的支持下，根据自己的数据、IP、产品或视觉风格对其进行微调。结合 FLUX 3.1 Image 的速度、参考保真度和精确编辑，您可以获得在您自己的基础设施上运行的大容量工作流程的专用模型。"
