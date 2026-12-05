@@ -19,6 +19,8 @@ Usage:
 import argparse, concurrent.futures as cf, datetime as dt, json, re, sys
 from pathlib import Path
 
+from urllib.parse import urlparse
+
 import requests
 import trafilatura
 
@@ -127,7 +129,10 @@ def build_day(date, force=False):
         en = it["lang"] == "en"
         other = texts.many(paras, "en", "zh") if en else texts.many(paras, "zh", "en")
         other_title = titles.zh(it["title"]) if en else titles.en(it["title"])
-        items.append({"id": it["id"], "topic": it["topic"], "url": it["url"], "source": it["source"], "image": it.get("image"),
+        source = it["source"]
+        if source.startswith("Hacker News"):  # name the site the story is on, not the aggregator
+            source = re.sub(r"^www\.", "", urlparse(it["url"]).netloc) or source
+        items.append({"id": it["id"], "topic": it["topic"], "url": it["url"], "source": source, "image": it.get("image"),
                       "lang": it["lang"], "score": it["score"], "status": status,
                       "title_en": it["title"] if en else other_title, "title_zh": other_title if en else it["title"],
                       "paras_en": paras if en else other, "paras_zh": other if en else paras})

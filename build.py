@@ -62,12 +62,19 @@ def para_html(p):
 def body_html(ps, lang, keep):
     """The first `keep` paragraphs open, the rest behind a "continue reading" fold."""
     s = T[lang]
-    head = "".join(para_html(p) for p in ps[:keep])
-    if len(ps) <= keep:
+    cut, seen = len(ps), 0  # keep `keep` real paragraphs open; subheadings ride along
+    for i, p in enumerate(ps):
+        if not para_html(p).startswith("<h4"):
+            seen += 1
+            if seen == keep:
+                cut = i + 1
+                break
+    head = "".join(para_html(p) for p in ps[:cut])
+    if len(ps) <= cut:
         return head
-    rest = "".join(para_html(p) for p in ps[keep:])
+    rest = "".join(para_html(p) for p in ps[cut:])
     return (head + f'<details class="rest"><summary><span class="open">{s["more_paras"]}</span><span class="shut">{s["fold"]}</span>'
-            f'<small>+{len(ps) - keep}</small></summary>{rest}</details>')
+            f'<small>+{len(ps) - cut}</small></summary>{rest}</details>')
 
 
 def source_link(it, lang):
