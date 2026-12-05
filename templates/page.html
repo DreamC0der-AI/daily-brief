@@ -87,17 +87,23 @@ nav .lang:hover{background:var(--color-ink);color:var(--color-paper);text-decora
 
 /* front: date, standfirst, contents */
 main{padding-block:var(--space-xl) var(--space-2xl)}
-.front{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:var(--space-sm) var(--space-2xl);align-items:start}
+.front{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--space-sm);align-items:start}
 .date{grid-column:1/-1;font-size:var(--text-display);line-height:1;margin:0;max-width:none}
 .sub{grid-column:1/-1;display:flex;align-items:center;gap:var(--space-sm);flex-wrap:wrap;color:var(--color-muted);font-size:var(--text-sm);padding-bottom:var(--space-lg);border-bottom:var(--rule-hair) solid var(--color-rule)}
 .sub>span+span{padding-left:var(--space-sm);border-left:var(--rule-hair) solid var(--color-rule)}
 .intro{margin:var(--space-md) 0 0;font-size:var(--text-lead);line-height:1.5;max-width:52ch;color:var(--color-ink-2)}
 .intro:empty{display:none}
-.topics{margin-top:var(--space-md);font-size:var(--text-sm);border-left:var(--rule-hair) solid var(--color-rule);padding-left:var(--space-lg)}
-.topics .jump{display:flex;gap:var(--space-lg)}
-.topics .jump a{font-family:var(--font-display);font-weight:700;font-size:1.0625rem;text-decoration:none;padding-bottom:var(--space-xs)}
-.topics .jump a:hover{text-decoration:underline;text-decoration-color:var(--color-accent)}
-.toc{list-style:none;margin:0;padding:0;border-top:var(--rule-hair) solid var(--color-rule-2)}
+/* In depth / Briefs tabs, sticky under the masthead */
+.tabs{position:sticky;top:var(--hdr,58px);z-index:4;display:flex;gap:var(--space-xs);margin-top:var(--space-xl);padding-top:var(--space-xs);background:var(--color-paper);border-bottom:2px solid var(--color-ink)}
+.tabs [role=tab]{display:inline-flex;align-items:baseline;gap:var(--space-xs);padding:var(--space-sm) var(--space-lg);border:var(--rule-hair) solid transparent;border-bottom:0;background:none;color:var(--color-muted);font-family:var(--font-display);font-weight:700;font-size:clamp(1.25rem,1vw + .9rem,1.75rem);line-height:1.1;cursor:pointer;margin-bottom:-2px}
+.tabs [role=tab] small{font-family:var(--font-body);font-weight:400;font-size:var(--text-sm);color:var(--color-muted)}
+.tabs [role=tab]:hover{color:var(--color-ink)}
+.tabs [role=tab][aria-selected=true]{color:var(--color-paper);background:var(--color-ink);border-color:var(--color-ink)}
+.tabs [role=tab][aria-selected=true] small{color:color-mix(in srgb,var(--color-paper) 70%,transparent)}
+.panel{margin-top:0}
+.panel[hidden]{display:none}
+/* contents: full width, two columns */
+.toc{list-style:none;margin:0 0 var(--space-lg);padding:var(--space-md) 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-2xl)}
 .toc li{border-bottom:var(--rule-hair) solid var(--color-rule)}
 .toc a{display:grid;grid-template-columns:2rem minmax(0,1fr);gap:var(--space-xs);padding:var(--space-xs) 0;text-decoration:none;line-height:1.35;font-size:.9375rem}
 .toc a:hover span{text-decoration:underline;text-decoration-color:var(--color-accent)}
@@ -121,6 +127,18 @@ section{margin-top:var(--space-2xl)}
 .hero img,.thumb img{width:100%;height:100%;object-fit:cover}
 .long .body{grid-area:body}
 .long .body p{margin:0 0 var(--space-md);font-size:var(--text-body);line-height:1.6;max-width:70ch}
+.body pre.code,.sum pre.code{margin:0 0 var(--space-md);padding:var(--space-sm) var(--space-md);max-width:100%;overflow-x:auto;background:var(--color-paper-2);border-left:3px solid var(--t,var(--color-rule-2));font:13.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;white-space:pre;tab-size:4}
+.body pre.code code,.sum pre.code code{font:inherit}
+.body ul,.body ol,.sum ul,.sum ol{margin:0 0 var(--space-md);padding-left:1.4em;max-width:68ch;font-size:var(--text-body);line-height:1.55}
+.sum ul,.sum ol{font-size:var(--text-md)}
+.body li,.sum li{margin-bottom:var(--space-2xs)}
+.body blockquote,.sum blockquote{margin:0 0 var(--space-md);padding:var(--space-2xs) var(--space-md);max-width:66ch;border-left:3px solid var(--t,var(--color-accent));color:var(--color-ink-2);font-style:italic}
+:lang(zh) .body blockquote,:lang(zh) .sum blockquote{font-style:normal}
+.body blockquote p,.sum blockquote p{margin:0}
+.tbl{max-width:100%;overflow-x:auto;margin:0 0 var(--space-md)}
+.tbl table{border-collapse:collapse;font-size:var(--text-sm);font-variant-numeric:tabular-nums}
+.tbl td{padding:var(--space-2xs) var(--space-sm);border-bottom:var(--rule-hair) solid var(--color-rule);text-align:left;vertical-align:top}
+.tbl tr:first-child td{font-weight:500;border-bottom:var(--rule-hair) solid var(--color-ink)}
 .body .subhead,.sum .subhead{margin:var(--space-lg) 0 var(--space-sm);font-size:1.125rem;line-height:1.25;color:var(--t,var(--color-ink))}
 .sum .subhead{font-size:1rem;margin-top:var(--space-md)}
 .why{grid-area:why;margin:var(--space-xs) 0 0;padding:var(--space-sm) var(--space-md);max-width:calc(70ch + 2rem);font-size:var(--text-md);font-style:italic;color:var(--color-ink-2);background:var(--color-paper-2);border-block:var(--rule-hair) solid var(--color-rule)}
@@ -202,7 +220,7 @@ dialog.share::backdrop{background:var(--color-scrim)}
 @media (max-width:900px){
   :root{--gutter:24px}
   .front{grid-template-columns:minmax(0,1fr)}
-  .topics{border-left:0;padding-left:0;margin-top:var(--space-lg)}
+  .toc{grid-template-columns:minmax(0,1fr)}
   .long,.long:first-of-type{grid-template-columns:minmax(0,1fr);grid-template-areas:"title" "meta" "hero" "body" "why" "more";padding:var(--space-lg) 0 var(--space-xl)}
   .long .meta{flex-direction:row;align-items:center;gap:var(--space-sm);border-top:0;padding-top:0;margin-bottom:var(--space-md)}
   .long .num,.long:first-of-type .num{font-size:1.5rem;font-variant-numeric:tabular-nums}
@@ -236,7 +254,6 @@ dialog.share::backdrop{background:var(--color-scrim)}
   <h1 class="date">{{DATE_LONG}}</h1>
   <div class="sub"><span>{{COUNT}} {{ITEMS_WORD}}</span></div>
   <p class="intro">{{INTRO}}</p>
-  <div class="topics"><div class="jump"><a href="#depth">{{INDEPTH}}</a><a href="#briefs">{{BRIEFS}}</a></div></div>
   </div>
   {{SECTIONS}}
   <div class="pager">{{PREV}}{{NEXT}}</div>
@@ -272,14 +289,15 @@ dialog.share::backdrop{background:var(--color-scrim)}
 
 <script>
 (function(){
-  // front-page contents: the in-depth headlines, numbered, linking down the page
-  var box=document.querySelector('.topics'),longs=document.querySelectorAll('article.long');
-  if(!longs.length)longs=[].slice.call(document.querySelectorAll('article.short'),0,10);
-  if(box&&!document.getElementById('depth')){var dj=box.querySelector('a[href="#depth"]');if(dj)dj.remove()}
-  if(box&&longs.length){var ol=document.createElement('ol');ol.className='toc';
-    longs.forEach(function(a,i){var h=a.querySelector('h2,h3');if(!h)return;var li=document.createElement('li'),l=document.createElement('a'),n=document.createElement('b'),t=document.createElement('span');
-      l.href='#'+a.id;n.textContent=String(i+1).padStart(2,'0');t.textContent=h.textContent;l.appendChild(n);l.appendChild(t);li.appendChild(l);ol.appendChild(li)});
-    box.appendChild(ol)}
+  // In depth / Briefs tabs; a link to a story (#id) opens the tab that holds it
+  var tabs=[].slice.call(document.querySelectorAll('.tabs [role=tab]'));if(!tabs.length)return;
+  var hdr=document.querySelector('header');function setH(){document.documentElement.style.setProperty('--hdr',hdr.offsetHeight+'px')}setH();addEventListener('resize',setH);
+  function show(k){tabs.forEach(function(t){var on=t.dataset.tab===k;t.setAttribute('aria-selected',on?'true':'false');t.tabIndex=on?0:-1;document.getElementById(t.dataset.tab).hidden=!on})}
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){show(t.dataset.tab);history.replaceState(null,'','#'+t.dataset.tab);
+      var bar=t.parentNode,top=bar.getBoundingClientRect().top;if(top<=hdr.offsetHeight+1){var y=document.getElementById(t.dataset.tab).getBoundingClientRect().top+scrollY-hdr.offsetHeight-bar.offsetHeight;scrollTo(0,y)}});
+    t.addEventListener('keydown',function(e){var d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(!d)return;var n=tabs[(i+d+tabs.length)%tabs.length];n.focus();n.click()})});
+  function fromHash(){var h=decodeURIComponent(location.hash.slice(1)),el=h&&document.getElementById(h);if(!el)return false;var p=el.closest('.panel');if(!p)return false;show(p.id);if(el!==p)el.scrollIntoView();return true}
+  if(!fromHash())show(tabs[0].dataset.tab);addEventListener('hashchange',fromHash);
 })();
 (function(){
   var dlg=document.getElementById('share-dlg'),qrBox=document.getElementById('share-qr'),wx=document.getElementById('share-wx');

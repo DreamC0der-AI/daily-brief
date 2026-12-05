@@ -6,7 +6,10 @@ commits, so each day is fetched and translated once:
 
   {"date": ..., "generated_at": ..., "items": [
      {"id", "kind": "long"|"short", "topic", "url", "source", "image", "lang", "status": "full"|"excerpt",
-      "title_en", "title_zh", "paras_en": [...], "paras_zh": [...]}, ...]}
+      "title_en", "title_zh", "blocks": [{"k": "p"|"h"|"quote"|"code"|"ul"|"ol"|"table", "en": ..., "zh": ...}]}, ...]}
+
+Blocks keep the article's structure: headings, lists, quotes, tables, and code (monospace, never translated).
+Older files (before 2026-12-05) have "paras_en"/"paras_zh" lists instead; build.py reads both.
 
 The text is extracted with trafilatura; when a page gives nothing usable (paywall, PDF, video, block)
 the feed excerpt is used instead and the story still links to its source. English stories are
@@ -23,6 +26,7 @@ from urllib.parse import urlparse
 
 import requests
 import trafilatura
+from lxml import etree
 
 from translate import Translator
 
@@ -33,7 +37,8 @@ UA = {"User-Agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit
       "Accept-Language": "en-US,en;q=0.9,zh-CN;q=0.8"}
 QUOTA = {"ai": 6, "tech": 6, "crypto": 4, "bio": 4}  # 20 stories a day
 LONG = 10            # the top-scoring stories with full text run as "In depth"; the rest as briefs
-MAX_CHARS = 9000     # article text kept per story (about 1,500 English words), cut at a paragraph
+MAX_CHARS = 20000    # article text kept per story (about 3,000 English words), cut at a block
+MAX_CODE = 3000     # characters kept per code block
 MIN_CHARS = 400      # less than this counts as "no article text"
 HN_BOILERPLATE = re.compile(r"(Article URL|Comments URL):\s*\S+|Points:\s*\d+|#\s*Comments:\s*\d+")
 NOISE = re.compile(r"^(advertisement|subscribe|sign up|related:|read more|share this|image:|photo:|credit:|access options)|newsletter|all rights reserved|cookie"
@@ -78,7 +83,7 @@ def pick_with_text(cand):
                 pos[t] += need
             if not jobs:
                 break
-            for it, ps in zip(jobs, ex.map(lambda it: extract(it["url"]), jobs)):
+            for it, ps in zip(jobs, ex.map(lambda it: extract(it["url"], it["title"]), jobs)):
                 chosen[it["topic"]].append((it, ps))
     out = []
     for t, q in QUOTA.items():
@@ -88,28 +93,110 @@ def pick_with_text(cand):
     return out
 
 
-def extract(url):
-    """Paragraphs of the article at `url`, or [] if nothing usable came back."""
+def _text(el):
+    return re.sub(r"\s+", " ", "".join(el.itertext())).strip()
+
+
+def parse_blocks(xml, title=""):
+    """trafilatura XML -> blocks: {"k": "p"|"h"|"quote"|"code"|"ul"|"ol"|"table", "src": text | [items] | [[cells]]}."""
+    root = etree.fromstring(xml.encode())
+    main = root.find("main")
+    blocks = []
+    for el in (main if main is not None else []):
+        tag = el.tag
+        if tag == "p":
+            t = _text(el)
+            if len(t) >= 2 and not (NOISE.search(t) and len(t) < 200):
+                blocks.append({"k": "p", "src": t})
+        elif tag == "head":
+            t = _text(el)
+            if t and t.lower() != title.strip().lower():
+                blocks.append({"k": "h", "src": t})
+        elif tag == "quote":
+            t = _text(el)
+            if t:
+                blocks.append({"k": "quote", "src": t})
+        elif tag == "code":
+            code = "".join(el.itertext()).strip("\n")
+            if code.strip():
+                blocks.append({"k": "code", "src": code[:MAX_CODE]})
+        elif tag == "list":
+            items = [_text(i) for i in el.iter("item")]
+            items = [i for i in items if i]
+            if items:
+                blocks.append({"k": "ol" if el.get("rend") == "ol" else "ul", "src": items})
+        elif tag == "table":
+            rows = [[_text(c) for c in r.iter("cell")] for r in el.iter("row")]
+            rows = [r for r in rows if any(r)][:40]
+            if rows:
+                blocks.append({"k": "table", "src": rows})
+    return blocks
+
+
+def block_len(b):
+    v = b["src"]
+    return len(v) if isinstance(v, str) else sum(len(x) if isinstance(x, str) else sum(map(len, x)) for x in v)
+
+
+def extract(url, title=""):
+    """Blocks of the article at `url`, or [] if nothing usable came back."""
     try:
         r = requests.get(url, headers=UA, timeout=25)
         if r.status_code >= 400 or "html" not in r.headers.get("content-type", "html"):
             return []
-        text = trafilatura.extract(r.content, url=url, include_comments=False, include_tables=False,
-                                   include_images=False, favor_precision=True, deduplicate=True) or ""
+        xml = trafilatura.extract(r.content, url=url, output_format="xml", include_comments=False, include_tables=True,
+                                  include_formatting=True, include_images=False, favor_precision=True, deduplicate=True) or ""
+        blocks = parse_blocks(xml, title) if xml else []
     except Exception as e:
         print(f"  fetch failed {url[:80]}: {type(e).__name__}", file=sys.stderr)
         return []
-    if PAYWALL.search(text):  # a teaser behind a paywall notice counts as no text
+    if any(b["k"] == "p" and PAYWALL.search(b["src"]) for b in blocks):  # a teaser behind a paywall notice
         return []
-    paras, total = [], 0
-    for p in (re.sub(r"\s+", " ", x).strip() for x in text.split("\n")):
-        if len(p) < 2 or NOISE.search(p) and len(p) < 200:
-            continue
-        if total + len(p) > MAX_CHARS and paras:
+    out, total = [], 0
+    for b in blocks:
+        n = block_len(b)
+        if total + n > MAX_CHARS and out:
             break
-        paras.append(p)
-        total += len(p)
-    return paras if total >= MIN_CHARS else []
+        out.append(b)
+        total += n
+    prose = sum(block_len(b) for b in out if b["k"] in ("p", "quote", "ul", "ol"))
+    return out if prose >= MIN_CHARS else []
+
+
+def translate_blocks(blocks, tr, sl, tl):
+    """Fill b[sl] (original) and b[tl] (translation) for every block. Code is never translated; table cells
+    and list items are translated one by one; anything that fails stays in the original language."""
+    units, where = [], []
+    for bi, b in enumerate(blocks):
+        v = b["src"]
+        if b["k"] == "code":
+            continue
+        if isinstance(v, str):
+            units.append(v); where.append((bi, None, None))
+        elif b["k"] == "table":
+            for ri, row in enumerate(v):
+                for ci, c in enumerate(row):
+                    if re.search(r"[A-Za-z\u4e00-\u9fff]{2}", c):
+                        units.append(c); where.append((bi, ri, ci))
+        else:
+            for ii, x in enumerate(v):
+                units.append(x); where.append((bi, ii, None))
+    done = tr.many(units, sl, tl) if units else []
+    for b in blocks:
+        v = b.pop("src")
+        b[sl] = v
+        b[tl] = [list(r) for r in v] if b["k"] == "table" else (list(v) if isinstance(v, list) else v)
+    for (bi, i, j), t in zip(where, done):
+        if not t:
+            continue
+        b = blocks[bi]
+        if i is None:
+            b[tl] = t
+        elif j is None:
+            b[tl][i] = t
+        else:
+            b[tl][i][j] = t
+    return sum(1 for t in done if t), len(units)
 
 
 def build_day(date, force=False):
@@ -122,23 +209,23 @@ def build_day(date, force=False):
     titles = Translator()                                   # shared, committed cache
     texts = Translator(cache=None, max_requests=600)        # bodies: stored in the articles file instead
     items = []
-    for it, paras in rows:
-        status = "full" if paras else "excerpt"
-        if not paras:
+    for it, blocks in rows:
+        status = "full" if blocks else "excerpt"
+        if not blocks:
             ex_ = clean_excerpt(it.get("excerpt"))
-            paras = [ex_] if ex_ else []
+            blocks = [{"k": "p", "src": ex_}] if ex_ else []
         en = it["lang"] == "en"
-        other = texts.many(paras, "en", "zh") if en else texts.many(paras, "zh", "en")
-        other_title = titles.zh(it["title"]) if en else titles.en(it["title"])
+        sl, tl = ("en", "zh") if en else ("zh", "en")
+        done, total = translate_blocks(blocks, texts, sl, tl)
+        other_title = titles.translate(it["title"], sl, tl)
         source = it["source"]
         if source.startswith("Hacker News"):  # name the site the story is on, not the aggregator
             source = re.sub(r"^www\.", "", urlparse(it["url"]).netloc) or source
         items.append({"id": it["id"], "topic": it["topic"], "url": it["url"], "source": source, "image": it.get("image"),
                       "lang": it["lang"], "score": it["score"], "status": status,
                       "title_en": it["title"] if en else other_title, "title_zh": other_title if en else it["title"],
-                      "paras_en": paras if en else other, "paras_zh": other if en else paras})
-        done = sum(1 for x in other if x)
-        print(f"{it['id']:11} {it['topic']:6} {status:7} {len(paras):3} paras  translated {done}/{len(paras)}  {it['title'][:60]}")
+                      "blocks": blocks})
+        print(f"{it['id']:11} {it['topic']:6} {status:7} {len(blocks):3} blocks  translated {done}/{total}  {it['title'][:60]}")
     # In depth: the best-scored stories that have full text; everything else is a brief.
     ranked = sorted(items, key=lambda x: (x["status"] != "full", -x["score"]))
     for i, x in enumerate(ranked):
