@@ -37,15 +37,16 @@ MAX_CHARS = 9000     # article text kept per story (about 1,500 English words), 
 MIN_CHARS = 400      # less than this counts as "no article text"
 HN_BOILERPLATE = re.compile(r"(Article URL|Comments URL):\s*\S+|Points:\s*\d+|#\s*Comments:\s*\d+")
 NOISE = re.compile(r"^(advertisement|subscribe|sign up|related:|read more|share this|image:|photo:|credit:|access options)|newsletter|all rights reserved|cookie"
-                   r"|thank you for visiting|browser version with limited support|turn off compatibility mode|without styles and javascript", re.I)
+                   r"|thank you for visiting|browser version with limited support|up to date browser|compatibility mode|without styles and javascript", re.I)
 PAYWALL = re.compile(r"access options|subscribe to (this journal|continue|read)|buy this article|this content is for subscribers|"
                      r"already a subscriber|get nature\+|to continue reading", re.I)
-TRIES = 3  # per open slot: how many candidates to try before giving up on full text for it
+TRIES = 5  # per open slot: how many candidates to try before giving up on full text for it
 
 
 def clean_excerpt(text):
     text = HN_BOILERPLATE.sub(" ", text or "")
     text = re.sub(r"https?://\S+", " ", text)
+    text = re.sub(r"^.{0,60}Published online:[^;]*;\s*doi:\S+", " ", text)  # Nature feed prefix
     return re.sub(r"\s+", " ", text).strip()
 
 
