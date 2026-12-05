@@ -1,7 +1,7 @@
 # Digest file schema — digests/YYYY-MM-DD.json
 
 Written by the editor with the file-writing tool, as plain data. Never generate it by running code.
-`publish.py` validates it, fills in missing fields from the candidates files, and normalizes it.
+(Historical: hand-written digests are no longer produced; the files here are kept as the archive for those days.)
 
 ```json
 {

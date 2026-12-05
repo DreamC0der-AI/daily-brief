@@ -7,17 +7,17 @@ Live at https://dreamc0der-ai.github.io/daily-brief/
 
 - **Personal use only.** This site is built for one reader. It is not a news service, carries no advertising, sells nothing, and collects no visitor data.
 - **Non-commercial.** No revenue is generated from this site in any form.
-- **Attribution.** Every item links to its original source. Headlines and summaries are written in our own words from publicly available RSS feeds. Articles and images remain the property of their publishers; images are referenced from the publishers' own servers and are not copied or redistributed.
+- **Attribution.** Every story links to its original source. Stories are picked from publicly available RSS feeds and their text is fetched from the publishers' pages and machine-translated. Articles and images remain the property of their publishers; images are referenced from the publishers' own servers.
 - **Takedown.** If you hold rights to any content shown here and want it removed, open an issue in this repository. It will be removed promptly, no questions asked.
 
 ## How it works
 
 - `collect.py` fetches public RSS feeds listed in `feeds.json` once a day on GitHub Actions.
-- A curated digest for each day is written by hand (with Claude Code) into `digests/`.
+- `articles.py` picks the day's 20 stories, fetches their full text and machine-translates it (English ↔ Chinese) into `data/articles/`.
 - `build.py` renders static HTML into `site/`, deployed to GitHub Pages.
 
-See `CLAUDE.md` for the editing procedure.
+Everything runs in the GitHub Action; nothing is written by hand. See `CLAUDE.md` for details.
 
 ## Disclaimer
 
-The summaries are a reader's notes, provided as-is, and may contain errors. They are not advice of any kind. Always refer to the linked original article.
+Translations are automatic, provided as-is, and may contain errors. They are not advice of any kind. Always refer to the linked original article.

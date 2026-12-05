@@ -5,6 +5,10 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+    inputs:
+      date:
+        description: "Refetch and retranslate the full stories for this day (YYYY-MM-DD); empty = newest day"
+        required: false
 
 permissions:
   contents: write
@@ -36,15 +40,21 @@ jobs:
           git add data/candidates
           git commit -m "collect: $(TZ=Asia/Tokyo date +%F)" || echo "nothing to commit"
           git push
-      - run: python build.py
-      - name: Save new Chinese translations for the auto pages
+      - name: Fetch and translate the day's full stories
+        env:
+          TZ: Asia/Tokyo
+          DAY: ${{ inputs.date }}
         run: |
-          git add data/translations
+          if [ -n "$DAY" ]; then python articles.py --date "$DAY" --force; else python articles.py; fi
+      - run: python build.py
+      - name: Save fetched stories and new translations
+        run: |
+          git add data/translations data/articles
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "news-bot"
           git config user.email "news-bot@users.noreply.github.com"
-          git commit -m "translate: $(TZ=Asia/Tokyo date +%F)"
-          git pull -q --rebase origin main && git push || echo "could not push translation cache; it will be redone next run"
+          git commit -m "stories: $(TZ=Asia/Tokyo date +%F)"
+          git pull -q --rebase origin main && git push || echo "could not push stories/translations; they will be redone next run"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site

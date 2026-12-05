@@ -29,7 +29,8 @@
 <style>
 /* Hallmark · shape: Index-First front page · genre: editorial · theme: Newsprint (deal: manual, the dealt three had no paper stock) · redesign: full
  * hero: Settled, the date as the head with the standfirst and the contents beside it · nav: edge-aligned wordmark and three plain links over a double rule · footer: ruled colophon · imagery: the publishers' photographs, mono until hovered · signature: the day's in-depth headlines set as a numbered front-page contents
- * axes: light/slab-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0 */
+ * axes: light/slab-serif/warm · posture: restrained · contrast: pass · fold: pass · v2.0.0
+ * v2.1: colour restored (full-colour photos, a colour per topic on tags, numbers and story rules); full stories with a "continue reading" fold */
 /* Hallmark · pre-emit critique: P4 H5 E4 S4 R5 V3 · weakest: V, a broadsheet is the expected look for news; earned it with the contents column and the numbered rail so a 20-item day scans in one screen */
 @font-face{font-family:"Zilla Slab";font-style:normal;font-weight:700;font-display:swap;src:url(zilla-slab-700.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Spectral";font-style:normal;font-weight:400;font-display:swap;src:url(spectral-400.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
@@ -41,6 +42,7 @@
   --color-ink:#130e0a;--color-ink-2:#2b2521;--color-muted:#5e5650;
   --color-rule:#9e978e;--color-rule-2:#3d3732;
   --color-accent:#8c2f1f;--color-accent-ink:#f4f1ea;--color-focus:#a8260f;
+  --ai:#3552c8;--tech:#0d7a63;--crypto:#b26b00;--bio:#b8325f;
   --color-qr:#fdfcf9;--color-scrim:rgb(19 14 10 / .55);--color-guide:rgb(19 14 10 / .8);--color-guide-ink:#f4f1ea;
   --font-display:"Zilla Slab","Songti SC","Noto Serif CJK SC","Source Han Serif SC","Noto Serif SC","PingFang SC","Microsoft YaHei",Georgia,serif;
   --font-body:"Spectral","PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Microsoft YaHei",Georgia,serif;
@@ -55,7 +57,9 @@
   --color-ink:#e4e1d8;--color-ink-2:#cecac2;--color-muted:#a39e96;
   --color-rule:#47413c;--color-rule-2:#a9a49b;
   --color-accent:#e4896a;--color-accent-ink:#120f0c;--color-focus:#f48a64;
+  --ai:#8da2ff;--tech:#4cc9a6;--crypto:#f0b34a;--bio:#f27aa3;
 }}
+.t-ai,.tag.ai{--t:var(--ai)}.t-tech,.tag.tech{--t:var(--tech)}.t-crypto,.tag.crypto{--t:var(--crypto)}.t-bio,.tag.bio{--t:var(--bio)}
 *,*::before,*::after{box-sizing:border-box}
 html,body{overflow-x:clip}
 html{scroll-padding-top:80px;scrollbar-color:var(--color-muted) var(--color-paper)}
@@ -71,10 +75,10 @@ img{display:block;max-width:100%}
 
 /* masthead bar */
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:color-mix(in srgb,var(--color-paper) 94%,transparent);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-header::after{content:"";display:block;height:2px;max-width:calc(var(--container) - 2 * var(--gutter));margin:0 auto;border-block:var(--rule-hair) solid var(--color-rule-2)}
+header::after{content:"";display:block;height:3px;max-width:calc(var(--container) - 2 * var(--gutter));margin:0 auto;background:linear-gradient(90deg,var(--ai) 0 25%,var(--tech) 25% 50%,var(--crypto) 50% 75%,var(--bio) 75%)}
 .bar{display:flex;align-items:center;gap:var(--space-lg);padding-block:var(--space-sm)}
 .brand{font-family:var(--font-display);font-weight:700;font-size:1.5rem;letter-spacing:-.02em;line-height:1;text-decoration:none}
-.brand em{font-style:normal;margin-left:.24em}
+.brand em{font-style:normal;margin-left:.24em;color:var(--color-accent)}
 nav{margin-left:auto;display:flex;align-items:center;gap:var(--space-xs);font-size:var(--text-sm)}
 nav>a,nav>button{display:inline-flex;align-items:center;gap:var(--space-xs);min-height:36px;padding:0 var(--space-sm);color:var(--color-ink-2);text-decoration:none;border:0;background:none;font:inherit;cursor:pointer}
 nav>a:hover,nav>button:hover{color:var(--color-ink);text-decoration:underline;text-decoration-color:var(--color-accent)}
@@ -87,9 +91,6 @@ main{padding-block:var(--space-xl) var(--space-2xl)}
 .date{grid-column:1/-1;font-size:var(--text-display);line-height:1;margin:0;max-width:none}
 .sub{grid-column:1/-1;display:flex;align-items:center;gap:var(--space-sm);flex-wrap:wrap;color:var(--color-muted);font-size:var(--text-sm);padding-bottom:var(--space-lg);border-bottom:var(--rule-hair) solid var(--color-rule)}
 .sub>span+span{padding-left:var(--space-sm);border-left:var(--rule-hair) solid var(--color-rule)}
-.badge{color:var(--color-ink);font-weight:500}
-.badge.auto{color:var(--color-muted)}
-.badge-sm{font-size:var(--text-xs);color:var(--color-muted);margin-left:var(--space-xs)}
 .intro{margin:var(--space-md) 0 0;font-size:var(--text-lead);line-height:1.5;max-width:52ch;color:var(--color-ink-2)}
 .intro:empty{display:none}
 .topics{margin-top:var(--space-md);font-size:var(--text-sm);border-left:var(--rule-hair) solid var(--color-rule);padding-left:var(--space-lg)}
@@ -110,20 +111,28 @@ section{margin-top:var(--space-2xl)}
 /* in depth */
 .long{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);grid-template-areas:"meta title" "meta hero" "meta body" "meta why" "meta more";column-gap:var(--space-xl);padding:var(--space-xl) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
 .long>template{display:none}
-.long .meta{grid-area:meta;align-self:start;display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:var(--text-sm);color:var(--color-muted);padding-top:var(--space-2xs);border-top:var(--rule-hair) solid var(--color-rule-2)}
-.long .num{font-family:var(--font-display);font-weight:700;font-size:2.5rem;line-height:1.1;color:var(--color-ink);font-variant-numeric:tabular-nums}
-.tag{color:var(--color-ink);font-weight:500}
+.long .meta{grid-area:meta;align-self:start;display:flex;flex-direction:column;align-items:flex-start;gap:2px;font-size:var(--text-sm);color:var(--color-muted);padding-top:var(--space-2xs);border-top:3px solid var(--t,var(--color-rule-2))}
+.long .num{font-family:var(--font-display);font-weight:700;font-size:2.5rem;line-height:1.1;color:var(--t,var(--color-ink));font-variant-numeric:tabular-nums}
+.tag{display:inline-block;padding:1px 8px;font-weight:500;font-size:var(--text-xs);letter-spacing:.04em;text-transform:uppercase;color:var(--t,var(--color-ink));background:color-mix(in srgb,var(--t,var(--color-ink)) 13%,transparent)}
 .long h2{grid-area:title;margin:0 0 var(--space-md);font-size:var(--text-title);line-height:1.15;max-width:38ch}
 .long h2 a,.short h3 a{text-decoration:none}
 .long h2 a:hover,.short h3 a:hover{text-decoration:underline;text-decoration-thickness:2px;text-decoration-color:var(--color-accent)}
 .hero{grid-area:hero;display:block;margin:0 0 var(--space-lg);aspect-ratio:2/1;max-width:44rem;overflow:hidden;background:var(--color-paper-2);border:var(--rule-hair) solid var(--color-rule)}
-.hero img,.thumb img{width:100%;height:100%;object-fit:cover;filter:grayscale(1) contrast(1.08);transition:filter var(--dur) ease-out}
-.hero:hover img,.hero:focus-visible img,.thumb:hover img,.thumb:focus-visible img{filter:none}
+.hero img,.thumb img{width:100%;height:100%;object-fit:cover}
 .long .body{grid-area:body}
 .long .body p{margin:0 0 var(--space-md);font-size:var(--text-body);line-height:1.6;max-width:70ch}
+.body .subhead,.sum .subhead{margin:var(--space-lg) 0 var(--space-sm);font-size:1.125rem;line-height:1.25;color:var(--t,var(--color-ink))}
+.sum .subhead{font-size:1rem;margin-top:var(--space-md)}
 .why{grid-area:why;margin:var(--space-xs) 0 0;padding:var(--space-sm) var(--space-md);max-width:calc(70ch + 2rem);font-size:var(--text-md);font-style:italic;color:var(--color-ink-2);background:var(--color-paper-2);border-block:var(--rule-hair) solid var(--color-rule)}
 :lang(zh) .why{font-style:normal}
 .more{grid-area:more;margin:var(--space-md) 0 0;font-size:var(--text-sm)}
+/* the rest of a story, behind a fold */
+details.rest>summary{display:inline-flex;align-items:baseline;gap:var(--space-xs);cursor:pointer;list-style:none;margin:0 0 var(--space-md);padding:var(--space-2xs) var(--space-sm);font-family:var(--font-display);font-weight:700;font-size:var(--text-sm);color:var(--t,var(--color-accent));border:var(--rule-hair) solid currentColor}
+details.rest>summary::-webkit-details-marker{display:none}
+details.rest>summary small{font-family:var(--font-body);font-weight:400;color:var(--color-muted)}
+details.rest>summary:hover{background:color-mix(in srgb,var(--t,var(--color-accent)) 10%,transparent)}
+details.rest .shut,details.rest[open] .open,details.rest[open]>summary small{display:none}
+details.rest[open] .shut{display:inline}
 .more a{color:var(--color-accent);text-decoration:underline;text-decoration-color:var(--color-accent)}
 .more a:hover{text-decoration-thickness:2px}
 /* the lead story runs bigger */
@@ -139,14 +148,15 @@ section{margin-top:var(--space-2xl)}
 .share-btn.small:hover{border-color:var(--color-ink)}
 
 /* briefs: two ruled columns */
-.shorts{columns:2;column-gap:var(--space-2xl);column-rule:var(--rule-hair) solid var(--color-rule);margin-top:var(--space-xs)}
-.short{break-inside:avoid;display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:var(--space-md);padding:var(--space-lg) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
+.shorts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--space-2xl);align-items:start;margin-top:var(--space-xs)}
+.short{display:grid;grid-template-columns:minmax(0,1fr) 88px;gap:var(--space-md);padding:var(--space-lg) 0;border-bottom:var(--rule-hair) solid var(--color-rule)}
 .short:not(:has(.thumb)){grid-template-columns:minmax(0,1fr)}
-.short .thumb{order:2;display:block;width:88px;aspect-ratio:1;overflow:hidden;background:var(--color-paper-2);border:var(--rule-hair) solid var(--color-rule)}
-.short .meta{display:flex;gap:var(--space-xs);font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-xs)}
+.short .thumb{order:2;display:block;margin:0;width:88px;aspect-ratio:1;overflow:hidden;background:var(--color-paper-2);border:var(--rule-hair) solid var(--color-rule)}
+.short .meta{display:flex;align-items:center;gap:var(--space-xs);font-size:var(--text-xs);color:var(--color-muted);margin-bottom:var(--space-xs)}
 .short .meta span+span{padding-left:var(--space-xs);border-left:var(--rule-hair) solid var(--color-rule)}
 .short h3{font-size:1.1875rem;line-height:1.2;margin:0 0 var(--space-2xs)}
-.short .sum{font-size:var(--text-md);line-height:1.5;color:var(--color-ink-2);margin:0}
+.short .sum p{font-size:var(--text-md);line-height:1.55;color:var(--color-ink-2);margin:0 0 var(--space-sm)}
+.short .more{margin-top:var(--space-2xs)}
 
 /* pager, archive, footer */
 .pager{display:flex;justify-content:space-between;gap:var(--space-md);margin-top:var(--space-2xl);padding-top:var(--space-md);border-top:2px solid var(--color-ink);font-family:var(--font-display);font-weight:700;font-variant-numeric:tabular-nums}
@@ -197,7 +207,7 @@ dialog.share::backdrop{background:var(--color-scrim)}
   .long .meta{flex-direction:row;align-items:center;gap:var(--space-sm);border-top:0;padding-top:0;margin-bottom:var(--space-md)}
   .long .num,.long:first-of-type .num{font-size:1.5rem;font-variant-numeric:tabular-nums}
   .long .meta .share-btn.small{margin:0 0 0 auto}
-  .shorts{columns:1}
+  .shorts{grid-template-columns:minmax(0,1fr)}
 }
 @media (max-width:560px){
   :root{--gutter:16px}
@@ -224,7 +234,7 @@ dialog.share::backdrop{background:var(--color-scrim)}
 <main>
   <div class="front">
   <h1 class="date">{{DATE_LONG}}</h1>
-  <div class="sub">{{BADGE}}<span>{{COUNT}} {{ITEMS_WORD}}</span></div>
+  <div class="sub"><span>{{COUNT}} {{ITEMS_WORD}}</span></div>
   <p class="intro">{{INTRO}}</p>
   <div class="topics"><div class="jump"><a href="#depth">{{INDEPTH}}</a><a href="#briefs">{{BRIEFS}}</a></div></div>
   </div>
@@ -232,9 +242,9 @@ dialog.share::backdrop{background:var(--color-scrim)}
   <div class="pager">{{PREV}}{{NEXT}}</div>
 </main>
 <footer>
-  <p class="notice" lang="en"><strong>Personal, non-commercial use only.</strong> Daily Brief is a private reading digest for one person. It carries no advertising, sells nothing, and collects no data. Headlines and summaries are written in our own words from publicly available RSS feeds; every article and image remains the property of its original publisher and is linked to its source. Rights holders who want an item removed can <a href="https://github.com/DreamC0der-AI/daily-brief/issues" target="_blank" rel="noopener">open an issue</a> and it will be taken down promptly.</p>
-  <p class="notice" lang="zh"><strong>仅供个人非商业使用。</strong>Daily Brief 是一个人的私人阅读摘要，不含广告、不销售任何内容、不收集数据。标题与摘要基于公开 RSS 源，以我们自己的语言撰写；所有文章和图片的版权归原出版方所有，并均链接至原始来源。权利人如需删除某条内容，可在 <a href="https://github.com/DreamC0der-AI/daily-brief/issues" target="_blank" rel="noopener">GitHub 提交 issue</a>，我们将及时处理。</p>
-  <p>Built from public RSS feeds, with summaries written by Claude Code. <a href="https://github.com/DreamC0der-AI/daily-brief" target="_blank" rel="noopener">Source</a></p>
+  <p class="notice" lang="en"><strong>Personal, non-commercial use only.</strong> Daily Brief is a private reading digest for one person. It carries no advertising, sells nothing, and collects no data. Stories are picked automatically from public RSS feeds, their text is fetched from the publishers' pages and machine-translated between English and Chinese; every article and image remains the property of its original publisher and links to its source. Rights holders who want an item removed can <a href="https://github.com/DreamC0der-AI/daily-brief/issues" target="_blank" rel="noopener">open an issue</a> and it will be taken down promptly.</p>
+  <p class="notice" lang="zh"><strong>仅供个人非商业使用。</strong>Daily Brief 是一个人的私人阅读摘要，不含广告、不销售任何内容、不收集数据。内容由脚本从公开 RSS 源自动挑选，正文取自原出版方网页并在中英文之间机器翻译；所有文章和图片的版权归原出版方所有，并均链接至原始来源。权利人如需删除某条内容，可在 <a href="https://github.com/DreamC0der-AI/daily-brief/issues" target="_blank" rel="noopener">GitHub 提交 issue</a>，我们将及时处理。</p>
+  <p>Generated daily by a script on GitHub Actions. <a href="https://github.com/DreamC0der-AI/daily-brief" target="_blank" rel="noopener">Source</a></p>
 </footer>
 
 <dialog class="share" id="share-dlg" data-t-page="{{SHARE_PAGE}}" data-t-item="{{SHARE_ITEM}}" data-t-copied="{{COPIED}}" data-t-moments-title="{{MOMENTS_TITLE}}" data-t-moments-text="{{MOMENTS_TEXT}}" data-t-chat-text="{{WX_GUIDE_TEXT}}" data-t-moments-qr="{{MOMENTS_QR}}">
