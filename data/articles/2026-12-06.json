@@ -1,0 +1,3829 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T03:24:25+00:00",
+ "items": [
+  {
+   "id": "e60e38ec0b",
+   "topic": "ai",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "source": "anthropic.com",
+   "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+   "lang": "en",
+   "score": 3.108,
+   "status": "full",
+   "title_en": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "title_zh": "Anthropic 和 OpenAI 关于密码学最新进展的联合声明",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In recent months, while testing unreleased models, researchers at Anthropic and OpenAI separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+     "zh": "近几个月来，在测试未发布的模型时，Anthropic 和 OpenAI 的研究人员分别发现了一些保护互联网的密码学的弱点。弱点在于基础数学并且一直存在。这些发现不会影响 NIST 的后量子标准，也不会对公众构成直接威胁。"
+    },
+    {
+     "k": "p",
+     "en": "We promptly reported these weaknesses to the US government and have been working closely with them since then, including close consultation on what to disclose and when, while emphasizing the need to move responsibly and quickly. The government referred to these discoveries in its December 2 announcement.",
+     "zh": "我们立即向美国政府报告了这些弱点，并从那时起一直与他们密切合作，包括就披露内容和披露时间进行密切磋商，同时强调需要采取负责任和迅速的行动。政府在 12 月 2 日的公告中提到了这些发现。"
+    },
+    {
+     "k": "p",
+     "en": "We strongly support the government’s callto speed up the move to post-quantum cryptography—the new standards rely on different math principles that do not share the same weaknesses. These weaknesses are also unrelated to Anthropic’s recent papers on lattice cryptography.",
+     "zh": "我们强烈支持政府关于加快向后量子密码学发展的号召——新标准依赖于不同的数学原理，而这些原理没有相同的弱点。这些弱点也与 Anthropic 最近关于格密码学的论文无关。"
+    },
+    {
+     "k": "p",
+     "en": "AI is advancing quickly, and American labs are not the only research labs. We and everyone else can address these challenges by taking the steps the NSA has laid out. Anthropic and OpenAI are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027, with critical systems finishing migration earlier.",
+     "zh": "人工智能正在快速发展，美国实验室并不是唯一的研究实验室。我们和其他人都可以通过采取美国国家安全局制定的步骤来应对这些挑战。 Anthropic 和 OpenAI 正在积极地将我们自己的系统的迁移从几年前提前到 2027 年上半年，其中关键系统会提前完成迁移。"
+    },
+    {
+     "k": "p",
+     "en": "We test our models’ cryptographic capabilities to learn what they can do before we release them, and because finding weaknesses early gives defenders time to act. This is best practice in cryptography: systems earn trust by surviving repeated attempts to break them. As the Turing Award-winning cryptographer Shafi Goldwasser wrote this week, slowing legitimate research will not prevent adversaries from making similar discoveries. We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines. Both companies are also increasing safeguards around our commercial and internal models to prevent them from helping to develop new attacks on widely used cryptography.",
+     "zh": "我们测试模型的加密功能，以在发布模型之前了解它们可以做什么，因为尽早发现弱点可以让防御者有时间采取行动。这是密码学的最佳实践：系统通过多次尝试破解系统来赢得信任。正如图灵奖获得者、密码学家 Shafi Goldwasser 本周所写，减缓合法研究并不能阻止对手做出类似的发现。我们限制了对这些发现的访问，加强了我们最有能力的模型的安全性，并且没有发布我们的方法或确切的发现时间表。两家公司还加强了对我们的商业和内部模型的保护措施，以防止他们帮助对广泛使用的加密技术发起新的攻击。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "5e0b8e7384",
+   "topic": "ai",
+   "url": "https://mistral.ai/products/vibe/",
+   "source": "mistral.ai",
+   "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+   "lang": "en",
+   "score": 3.058,
+   "status": "full",
+   "title_en": "Mistral Vibe: The coding agent for chonky codebases",
+   "title_zh": "Mistral Vibe：大量代码库的编码代理",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Available on",
+     "zh": "可用于"
+    },
+    {
+     "k": "h",
+     "en": "Put frontier AI to work.",
+     "zh": "让前沿人工智能发挥作用。"
+    },
+    {
+     "k": "p",
+     "en": "Think through, draft, and deliver finished work you can trust from a single conversation. Describe the outcome you need and Vibe gets you there.",
+     "zh": "通过一次对话思考、起草并交付您可以信赖的成品。描述您需要的结果，Vibe 即可帮助您实现目标。"
+    },
+    {
+     "k": "p",
+     "en": "Vibe writes, tests, and deploys across your codebase, while your developers stay on architecture and business logic.",
+     "zh": "Vibe 在您的代码库中进行编写、测试和部署，而您的开发人员则专注于架构和业务逻辑。"
+    },
+    {
+     "k": "p",
+     "en": "Build and deploy AI agents that route, resolve, and complete work across your systems. Grounded in the knowledge and tools your teams already use.",
+     "zh": "构建和部署 AI 代理，以在您的系统中路由、解决和完成工作。以您的团队已经使用的知识和工具为基础。"
+    },
+    {
+     "k": "p",
+     "en": "Customize every layer: models fine-tuned on your data, agents that sharpen with use, and full data residency in any cloud or datacenter. Your intelligence stays yours.",
+     "zh": "自定义每一层：根据您的数据微调模型、随着使用而增强的代理以及任何云或数据中心中的完整数据驻留。你的智力仍然是你的。"
+    },
+    {
+     "k": "h",
+     "en": "Get started with Vibe.",
+     "zh": "开始使用 Vibe。"
+    },
+    {
+     "k": "p",
+     "en": "Start free. Scale from personal projects to enterprise-grade deployments with full data residency.",
+     "zh": "开始免费。从个人项目扩展到具有完整数据驻留的企业级部署。"
+    },
+    {
+     "k": "p",
+     "en": "Free",
+     "zh": "免费"
+    },
+    {
+     "k": "p",
+     "en": "Your personal AI agent for everyday tasks.",
+     "zh": "您负责日常任务的个人人工智能代理。"
+    },
+    {
+     "k": "p",
+     "en": "Popular",
+     "zh": "热门"
+    },
+    {
+     "k": "p",
+     "en": "Pro",
+     "zh": "专业版"
+    },
+    {
+     "k": "p",
+     "en": "Education plan",
+     "zh": "教育计划"
+    },
+    {
+     "k": "p",
+     "en": "Full access to Vibe for all-day coding and long-running tasks.",
+     "zh": "完全访问 Vibe 来执行全天编码和长时间运行的任务。"
+    },
+    {
+     "k": "p",
+     "en": "$14.99",
+     "zh": "14.99 美元"
+    },
+    {
+     "k": "p",
+     "en": "/mo",
+     "zh": "/月"
+    },
+    {
+     "k": "p",
+     "en": "Excluding taxes",
+     "zh": "不含税"
+    },
+    {
+     "k": "p",
+     "en": "Team",
+     "zh": "团队"
+    },
+    {
+     "k": "p",
+     "en": "Secure, collaborative workspace for teams building with AI.",
+     "zh": "适合使用 AI 进行团队建设的安全、协作的工作空间。"
+    },
+    {
+     "k": "p",
+     "en": "$24.99",
+     "zh": "24.99 美元"
+    },
+    {
+     "k": "p",
+     "en": "/user/mo",
+     "zh": "/用户/莫"
+    },
+    {
+     "k": "p",
+     "en": "Excluding taxes",
+     "zh": "不含税"
+    },
+    {
+     "k": "p",
+     "en": "Enterprise",
+     "zh": "企业"
+    },
+    {
+     "k": "p",
+     "en": "Private deployments powered by custom models, UI, and tools.",
+     "zh": "由自定义模型、UI 和工具支持的私有部署。"
+    },
+    {
+     "k": "p",
+     "en": "Go deep on any topic.",
+     "zh": "深入研究任何主题。"
+    },
+    {
+     "k": "p",
+     "en": "Catch up across sources.",
+     "zh": "跨来源跟进。"
+    },
+    {
+     "k": "p",
+     "en": "Get briefed on what you missed across email, chat, calendar, and internal knowledge in a single run.",
+     "zh": "通过一次运行即可简要了解您在电子邮件、聊天、日历和内部知识中错过的内容。"
+    },
+    {
+     "k": "p",
+     "en": "Break down your data.",
+     "zh": "分解你的数据。"
+    },
+    {
+     "k": "p",
+     "en": "Upload spreadsheets or connect databases to spot patterns, flag anomalies, and extract the signals you need.",
+     "zh": "上传电子表格或连接数据库来发现模式、标记异常并提取您需要的信号。"
+    },
+    {
+     "k": "p",
+     "en": "Run deep research.",
+     "zh": "进行深入研究。"
+    },
+    {
+     "k": "p",
+     "en": "Search across the web, internal docs, and connected tools to compile sourced analysis on focused topics.",
+     "zh": "通过网络、内部文档和连接的工具进行搜索，以编译有关重点主题的来源分析。"
+    },
+    {
+     "k": "p",
+     "en": "Create today’s deliverables.",
+     "zh": "创建今天的可交付成果。"
+    },
+    {
+     "k": "p",
+     "en": "Create and edit documents.",
+     "zh": "创建和编辑文档。"
+    },
+    {
+     "k": "p",
+     "en": "Generate PDFs, board decks, strategic briefs, RFP responses, PRDs, reports, and more from your research and data.",
+     "zh": "根据您的研究和数据生成 PDF、董事会报告、战略简报、RFP 响应、PRD、报告等。"
+    },
+    {
+     "k": "p",
+     "en": "Prepare for meetings.",
+     "zh": "准备会议。"
+    },
+    {
+     "k": "p",
+     "en": "Build one-page briefs with attendee context, recent news, and talking points pulled from your knowledge sources.",
+     "zh": "使用从您的知识来源中提取的与会者背景、最新新闻和谈话要点构建一页简报。"
+    },
+    {
+     "k": "p",
+     "en": "Draft and send.",
+     "zh": "起草并发送。"
+    },
+    {
+     "k": "p",
+     "en": "Draft emails, updates, and announcements from internal context.",
+     "zh": "根据内部上下文起草电子邮件、更新和公告。"
+    },
+    {
+     "k": "p",
+     "en": "Automate what runs your business.",
+     "zh": "自动化您的业务运营。"
+    },
+    {
+     "k": "p",
+     "en": "Move work between systems.",
+     "zh": "在系统之间移动工作。"
+    },
+    {
+     "k": "p",
+     "en": "Route data across tools, trigger actions, and complete multi-step processes.",
+     "zh": "跨工具路由数据、触发操作并完成多步骤流程。"
+    },
+    {
+     "k": "p",
+     "en": "Process and approve in bulk.",
+     "zh": "批量处理和批准。"
+    },
+    {
+     "k": "p",
+     "en": "Handle document processing, contract reviews, candidate screening, and more, with human checkpoints where needed.",
+     "zh": "处理文档处理、合同审查、候选人筛选等，并在需要时设置人工检查点。"
+    },
+    {
+     "k": "p",
+     "en": "Schedule recurring workflows and tasks.",
+     "zh": "安排重复的工作流程和任务。"
+    },
+    {
+     "k": "p",
+     "en": "Package workflows into reusable agents, or set tasks to run on a trigger.",
+     "zh": "将工作流打包到可重用代理中，或将任务设置为在触发器上运行。"
+    },
+    {
+     "k": "h",
+     "en": "How teams use Vibe for code.",
+     "zh": "团队如何使用 Vibe 编写代码。"
+    },
+    {
+     "k": "p",
+     "en": "Write, test, and deploy code.",
+     "zh": "编写、测试和部署代码。"
+    },
+    {
+     "k": "p",
+     "en": "Build features end-to-end.",
+     "zh": "端到端构建功能。"
+    },
+    {
+     "k": "p",
+     "en": "Scaffold multi-file features with tests, types, and documentation from single prompts.",
+     "zh": "支架多文件功能，包含来自单个提示的测试、类型和文档。"
+    },
+    {
+     "k": "p",
+     "en": "Generate and run tests.",
+     "zh": "生成并运行测试。"
+    },
+    {
+     "k": "p",
+     "en": "Produce unit and integration tests matched to your existing patterns and frameworks.",
+     "zh": "生成与您现有的模式和框架相匹配的单元和集成测试。"
+    },
+    {
+     "k": "p",
+     "en": "Delegate the overnight coding.",
+     "zh": "委派过夜编码。"
+    },
+    {
+     "k": "p",
+     "en": "Async agents write, test, and open PRs while your team is offline.",
+     "zh": "当您的团队离线时，异步代理会编写、测试和打开 PR。"
+    },
+    {
+     "k": "p",
+     "en": "Full context before every change.",
+     "zh": "每次更改之前的完整上下文。"
+    },
+    {
+     "k": "p",
+     "en": "Trace your architecture.",
+     "zh": "追踪你的架构。"
+    },
+    {
+     "k": "p",
+     "en": "Reason across services, APIs, and modules so every change is fully informed.",
+     "zh": "跨服务、API 和模块进行推理，以便充分了解每次更改。"
+    },
+    {
+     "k": "p",
+     "en": "Learn your conventions.",
+     "zh": "了解您的惯例。"
+    },
+    {
+     "k": "p",
+     "en": "Write code that matches your team's patterns, libraries, and standards from day one.",
+     "zh": "从第一天起就编写符合团队模式、库和标准的代码。"
+    },
+    {
+     "k": "p",
+     "en": "Connect to your stack.",
+     "zh": "连接到您的堆栈。"
+    },
+    {
+     "k": "p",
+     "en": "Use context from GitHub, GitLab, Jira, project boards, and your business context to inform every coding decision.",
+     "zh": "使用来自 GitHub、GitLab、Jira、项目板和您的业务环境的上下文来为每个编码决策提供信息。"
+    },
+    {
+     "k": "p",
+     "en": "Translate, refactor, and migrate.",
+     "zh": "翻译、重构和迁移。"
+    },
+    {
+     "k": "p",
+     "en": "Translate to modern frameworks.",
+     "zh": "转换为现代框架。"
+    },
+    {
+     "k": "p",
+     "en": "Move legacy codebases to new languages and architectures while preserving functionality and domain knowledge.",
+     "zh": "将遗留代码库迁移到新的语言和架构，同时保留功能和领域知识。"
+    },
+    {
+     "k": "p",
+     "en": "Migrate safely at scale.",
+     "zh": "大规模安全迁移。"
+    },
+    {
+     "k": "p",
+     "en": "Execute codebase upgrades, monolith-to-services shifts, and database migrations with staged cutovers and verification.",
+     "zh": "通过分阶段切换和验证执行代码库升级、单体到服务的转变以及数据库迁移。"
+    },
+    {
+     "k": "p",
+     "en": "Upgrade dependencies.",
+     "zh": "升级依赖项。"
+    },
+    {
+     "k": "p",
+     "en": "Bulk-update libraries, resolve breaking changes, and validate compatibility across your repo.",
+     "zh": "批量更新库、解决重大更改并验证整个存储库的兼容性。"
+    },
+    {
+     "k": "h",
+     "en": "For individuals.For developers.For teams.For enterprises.For organizations.",
+     "zh": "对于个人、对于开发人员、对于团队、对于企业、对于组织。"
+    },
+    {
+     "k": "p",
+     "en": "Frequently asked questions.",
+     "zh": "常见问题。"
+    },
+    {
+     "k": "p",
+     "en": "Vibe is Mistral's AI chat assistant and agent for work and code. It combines an AI chat assistant (Vibe for work, formerly Le Chat) and an AI coding agent (Vibe for code) in a single product for individuals, teams, and enterprises.",
+     "zh": "Vibe 是 Mistral 的 AI 聊天助手以及工作和代码代理。它将 AI 聊天助手（Vibe for work，以前的 Le Chat）和 AI 编码代理（Vibe for code）结合在一个产品中，适用于个人、团队和企业。"
+    },
+    {
+     "k": "p",
+     "en": "Le Chat is now Vibe. All your conversations, settings, and plans carry over.",
+     "zh": "Le Chat 现在更名为 Vibe。您所有的对话、设置和计划都会保留。"
+    },
+    {
+     "k": "p",
+     "en": "Get quick answers, search the web, and handle simple tasks. Upgrade to Pro for agents, long-horizon tasks, and all-day coding.",
+     "zh": "快速获取答案、搜索网络并处理简单的任务。升级到专业版以执行代理、长期任务和全天编码。"
+    },
+    {
+     "k": "p",
+     "en": "Yes. Vibe supports voice input powered by Voxtral.",
+     "zh": "是的。 Vibe 支持由 Voxtral 提供支持的语音输入。"
+    },
+    {
+     "k": "p",
+     "en": "Yes, Vibe integrates with 100+ tools including email, calendar, Slack, GitHub, Jira, and more through connectors and full MCP compatibility.",
+     "zh": "是的，Vibe 通过连接器和完整的 MCP 兼容性与 100 多种工具集成，包括电子邮件、日历、Slack、GitHub、Jira 等。"
+    },
+    {
+     "k": "p",
+     "en": "Install the CLI from your terminal, launch in VS Code, JetBrains or Zed via ACP, or launch coding tasks directly in Vibe with remote agents and teleport back to the CLI to continue.",
+     "zh": "从终端安装 CLI，通过 ACP 在 VS Code、JetBrains 或 Zed 中启动，或者使用远程代理直接在 Vibe 中启动编码任务，然后传送回 CLI 继续。"
+    },
+    {
+     "k": "p",
+     "en": "Enterprise customers can deploy Vibe on-premises, in a private cloud, or on Mistral Cloud with full data residency.",
+     "zh": "企业客户可以在本地、私有云或具有完整数据驻留的 Mistral Cloud 上部署 Vibe。"
+    },
+    {
+     "k": "p",
+     "en": "Fine-tuning is available for enterprise deployments through Mistral Forge.",
+     "zh": "通过 Mistral Forge 可以对企业部署进行微调。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "3b87dde724",
+   "topic": "ai",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "source": "tornikeo.com",
+   "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+   "lang": "en",
+   "score": 2.914,
+   "status": "full",
+   "title_en": "Your Attention Costs $100k",
+   "title_zh": "你的注意力成本为 10 万美元",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "If you use X, chances are you’ve seen each of these posts at the top of your feed at some point.",
+     "zh": "如果您使用 X，您很可能在某个时刻在您的 Feed 顶部看到过这些帖子。"
+    },
+    {
+     "k": "p",
+     "en": "It looks like someone built a great demo and went viral on their own. In reality, they paid Doomers AI $100,000 (actually $200,000 now) to organize it. All four of these are listed on Doomers AI’s homepage as their client launches.",
+     "zh": "看起来有人制作了一个很棒的演示并自行传播。事实上，他们向 Doomers AI 支付了 10 万美元（实际上现在是 20 万美元）来​​组织这次活动。随着客户端的推出，所有这四个项目都列在 Doomers AI 的主页上。"
+    },
+    {
+     "k": "h",
+     "en": "What it costs",
+     "zh": "费用是多少"
+    },
+    {
+     "k": "p",
+     "en": "When TypeSafe AI announced an $870M raise in October 2026, a Hacker News commenter (cootsnuck) pointed out that Doomers AI ran the Jev launch and linked to their agency pricing guide, noting that TypeSafe paid at least $100K for the “organic” buzz.",
+     "zh": "当 TypeSafe AI 于 2026 年 10 月宣布筹集 8.7 亿美元资金时，黑客新闻评论员 (cootsnuck) 指出 Doomers AI 负责 Jev 的发布，并链接到他们的机构定价指南，并指出 TypeSafe 至少为“有机”热潮支付了 10 万美元。"
+    },
+    {
+     "k": "p",
+     "en": "I dug into this, and it seems very real. You can just buy your way to the top of everyone else’s feed. There is no magic sauce. The magic sauce is cold, hard cash.",
+     "zh": "我深入研究了这一点，它看起来非常真实。您可以通过购买方式登上其他人的动态。没有神奇的酱汁。魔法酱是冷的、硬通货。"
+    },
+    {
+     "k": "p",
+     "en": "If you open that same pricing guide on doomers.ai today, the starting price has doubled. It now says: “Doomers AI launches start at $200,000 and are scoped to the announcement.”",
+     "zh": "如果您今天在 doomers.ai 上打开相同的定价指南，起始价格会翻倍。现在它说：“Doomers AI 的发布起价为 20 万美元，范围仅限于公告中。”"
+    },
+    {
+     "k": "p",
+     "en": "Their B2B creator rates guide lists the going rates. Technical creators on X charge $40 to $50 per thousand views: $250 to $5,000 per post for 10K to 50K followers, $500 to $5,000+ for 50K to 250K, and $2,000 to $10,000+ above 250K.",
+     "zh": "他们的 B2B 创建者费率指南列出了现行费率。 X 上的技术创作者对每千次观看收取 40 至 50 美元的费用：对于 10,000 到 50,000 名关注者，每个帖子收费 250 到 5,000 美元；对于 50,000 到 250,000 名关注者，每个帖子收费 500 到 5,000 美元以上；对于 25 万以上的关注者，每篇帖子收费 2,000 到 10,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "On the TypeSafe AI launch page, Doomers AI says they seeded the post to 80 to 100 accounts in the first hour. At a few hundred to a few thousand dollars a post, plus the agency fee and a produced video, you reach $100K or $200K fast.",
+     "zh": "在 TypeSafe AI 启动页面上，Doomers AI 表示，他们在第一个小时内就将该帖子传播到了 80 到 100 个帐户。一个帖子几百到几千美元，加上代理费和制作的视频，你很快就能达到 10 万或 20 万美元。"
+    },
+    {
+     "k": "h",
+     "en": "How the launch works",
+     "zh": "发射如何进行"
+    },
+    {
+     "k": "p",
+     "en": "Tech buyers pay for X Premium to hide ads, and small accounts get almost no reach on their own (I saw this firsthand when crossposting from fresh accounts brought in almost zero clicks). Agencies like Doomers AI get around both by paying accounts your buyers already follow.",
+     "zh": "科技买家支付 X Premium 来隐藏广告，而小型帐户几乎无法自行覆盖（当我从新帐户交叉发布时，点击率几乎为零，我亲眼目睹了这一点）。像 Doomers AI 这样的机构通过向买家已经关注的账户付款来解决这两个问题。"
+    },
+    {
+     "k": "p",
+     "en": "From their launch page and playbook, here is what happens:",
+     "zh": "从他们的启动页面和剧本来看，发生的情况如下："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Pick a claim people will react to. Two weeks before launch, they boil the product down to one checkable claim: a benchmark, a speed multiplier, or a founder credential (like “co-invented ChatGPT”).",
+      "Book a creator list. They pick accounts by median views and audience fit instead of follower count. The client can strike anyone from the list before anyone is briefed.",
+      "Brief different angles. Each creator writes their own post from a separate angle so it doesn’t look copy-pasted and get muted. Doomers AI’s FAQ says every paid post carries X’s Paid Partnership label.",
+      "Compress launch day into one hour. The founder posts first from their personal account, usually with a 2+ minute demo video. Fifteen minutes later, Wave 1 of paid creators drops quote-tweets and replies. At 30 minutes, the founder stays in the replies, since author-engaged threads get pushed harder by X’s ranker. A second wave lands six hours later, plus a follow-up post the next day."
+     ],
+     "zh": [
+      "选择人们会做出反应的主张。在发布前两周，他们将产品归结为一个可检查的声明：基准、速度倍增器或创始人凭证（例如“共同发明的 ChatGPT”）。",
+      "预订创作者名单。他们根据观看次数中位数和受众适合度而不是关注者数量来选择帐户。在向任何人通报情况之前，客户可以从名单中删除任何人。",
+      "简述不同角度。每个创作者都从不同的角度撰写自己的帖子，因此它不会看起来是复制粘贴的并且被静音。 Doomers AI 的常见问题解答称，每个付费帖子都带有 X 的付费合作伙伴标签。",
+      "将发布日压缩为一小时。创始人首先从他们的个人帐户发帖，通常带有 2 分钟以上的演示视频。十五分钟后，第一波付费创作者发布了引用推文和回复。 30 分钟后，创始人会留在回复中，因为 X 的排名者会更加努力地推动作者参与的话题。六小时后第二波登陆，并在第二天发布后续帖子。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "X’s ranker decides how far to push a post mostly from how fast engagement arrives in the first 30 to 60 minutes. Spread 80 posts across a week and nothing happens. Drop them in one morning and the algorithm pushes the original tweet to the top of millions of feeds.",
+     "zh": "X 的排名者主要根据前 30 到 60 分钟内参与度到达的速度来决定将帖子推送多远。一周内发布了 80 个帖子，但没有任何反应。一天早上把它们扔掉，算法就会将原始推文推到数百万条推文的顶部。"
+    },
+    {
+     "k": "p",
+     "en": "Next time your posts go nowhere even though the work deserved attention, know that the game is rigged and don’t feel too bad about yourself. It’s all about money, just as it has always been.",
+     "zh": "下次，即使你的作品值得关注，但你的帖子却毫无进展，请知道游戏是被操纵的，不要对自己感觉太糟糕。一切都与金钱有关，一如既往。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0994248539",
+   "topic": "ai",
+   "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+   "source": "consumerrights.wiki",
+   "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+   "lang": "en",
+   "score": 2.798,
+   "status": "full",
+   "title_en": "Google Play Integrity locks out alternative operating systems",
+   "title_zh": "Google Play Integrity 禁止替代操作系统",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.[1]",
+     "zh": "2022 年，Google 宣布弃用 SafetyNet Attestation API，并用 Play Integrity API 取而代之；前者于 2025 年 1 月被全面拒绝。[1]"
+    },
+    {
+     "k": "p",
+     "en": "As the Play Integrity API relies on Google to certify devices, any applications requiring MEETS_DEVICE_INTEGRITY or MEETS_STRONG_INTEGRITY are only allowed on operating systems that Google allows. These integrity tiers are also only available for devices using Android version 13 and later.[2]",
+     "zh": "由于 Play Integrity API 依赖 Google 来验证设备，因此任何需要 MEETS_DEVICE_INTEGRITY 或 MEETS_STRONG_INTEGRITY 的应用程序只能在 Google 允许的操作系统上运行。这些完整性层也仅适用于使用 Android 版本 13 及更高版本的设备。[2]"
+    },
+    {
+     "k": "p",
+     "en": "In 2026, owners running GrapheneOS reported that Volkswagen's official app would no longer let them control their cars; Volkswagen's support e-mail stated the app was supported only on \"Android devices with supported operating system versions\" and not on \"custom ROMs, e.g. GrapheneOS, LineageOS,\" because it \"relies on security-relevant system components and certified Android standards.\"[3] A related Volkswagen change, the Volkswagen Carnet API shutdown, routed third-party vehicle-data access through an official Volkswagen Group app.[4]",
+     "zh": "2026 年，运行 GrapheneOS 的车主报告称，大众汽车的官方应用程序将不再让他们控制自己的汽车；大众汽车的支持电子邮件表示，该应用程序仅支持“具有受支持操作系统版本的 Android 设备”，而不支持“自定义 ROM，例如 GrapheneOS、LineageOS”，因为它“依赖于安全相关的系统组件和经过认证的 Android 标准。”[3] 大众汽车的一项相关变更，大众汽车 Carnet API 关闭，通过大众集团官方应用程序路由第三方车辆数据访问。[4]"
+    },
+    {
+     "k": "p",
+     "en": "Government identity software has adopted the same requirement. The Android app for the European Union's Digital Identity Wallet enforces Play Integrity; in February 2025, users opened a request on its official code repository titled \"Please remove the requirement for Google Play Integrity,\" reporting that the check shut LineageOS, GrapheneOS, unlocked-bootloader, and older devices out of their digital government documents.[5] The European Union's age-verification app drew the same criticism in July 2025 for requiring a Google-approved Android device or an iPhone; its developer, Scytales, responded that the app is a white-label product and that Play Integrity is only one of the device checks an implementer can use.[6][7]",
+     "zh": "政府身份软件也采用了相同的要求。欧盟数字身份钱包的 Android 应用强制执行 Play Integrity； 2025 年 2 月，用户在其官方代码存储库上提出了一个名为“请删除对 Google Play 完整性的要求”的请求，报告称该检查将 LineageOS、GrapheneOS、unlocked-bootloader 和旧设备排除在其数字政府文档之外。 [5] 2025 年 7 月，欧盟的年龄验证应用程序也因需要 Google 批准的 Android 设备或 iPhone 而受到同样的批评；其开发者 Scytales 回应称，该应用程序是白标产品，Play Integrity 只是实施者可以使用的设备检查之一。[6][7]"
+    },
+    {
+     "k": "p",
+     "en": "Google presents the API as an anti-fraud and anti-abuse tool. Its documentation says the service helps a developer \"check that user actions and server requests are coming from your genuine app, installed by Google Play, running on a genuine and certified Android device,\" and positions it against tampered app binaries, automated bots, and access from risky environments.[8]",
+     "zh": "Google 将 API 作为反欺诈和反滥用工具提供。其文档称，该服务可帮助开发人员“检查用户操作和服务器请求是否来自您的正版应用程序、由 Google Play 安装、在正版且经过认证的 Android 设备上运行”，并针对被篡改的应用程序二进制文件、自动化机器人和来自危险环境的访问进行定位。 [8]"
+    },
+    {
+     "k": "p",
+     "en": "GrapheneOS argued the exclusion is a business decision rather than a security one, and that an app wanting a genuine hardware-backed guarantee already has a better tool.[9] Its attestation compatibility guide says an app can support GrapheneOS \"by using the standard Android hardware attestation API and permitting our official release signing keys,\" an approach it calls stronger than Play Integrity because it can \"whitelist the keys of alternate operating systems.\"[9] The project states the reason apps decline to do so directly:",
+     "zh": "GrapheneOS 认为排除是一项商业决策，而不是安全决策，并且想要真正硬件支持保证的应用程序已经有了更好的工具。 [9]其认证兼容性指南称，应用程序可以“通过使用标准 Android 硬件认证 API 并允许我们的官方发布签名密钥”来支持 GrapheneOS，该方法被称为比 Play Integrity 更强的方法，因为它可以“将备用操作系统的密钥列入白名单。”[9] 该项目指出了应用程序拒绝直接这样做的原因："
+    },
+    {
+     "k": "quote",
+     "en": "\"The only reason they aren't permitting it is because we do not license Google Mobile Services (GMS) and these apps are enforcing Google's business interests rather than security.\"[9]",
+     "zh": "“他们不允许这样做的唯一原因是我们没有授予 Google 移动服务 (GMS) 许可，而这些应用程序是为了维护 Google 的商业利益而不是安全。”[9]"
+    },
+    {
+     "k": "p",
+     "en": "In May 2026, Android Authority reported the same position, quoting GrapheneOS that \"Google's Play Integrity API bans using GrapheneOS despite it being far more secure than anything they permit\" and describing the purpose of such checks, in the project's words, as \"disallowing people from using hardware and software not approved by Apple or Google.\"[10]",
+     "zh": "2026 年 5 月，Android Authority 报告了同样的立场，引用 GrapheneOS 称“Google 的 Play Integrity API 禁止使用 GrapheneOS，尽管它比他们允许的任何东西都安全得多”，并用该项目的话说，描述此类检查的目的是“禁止人们使用未经 Apple 或 Google 批准的硬件和软件。”[10]"
+    },
+    {
+     "k": "p",
+     "en": "Unified Attestation presents itself as \"a free, open-source alternative to Google Play Integrity\" that an app can run alongside Google's own check; it is led by Volla Systeme GmbH.[11] GrapheneOS opposes that scheme as well, arguing it would replace Google's gatekeeping with a new vendor-managed allow-list rather than open access to any hardened operating system.[12][13]",
+     "zh": "统一认证将自己定位为“Google Play Integrity 的免费开源替代品”，应用程序可以与 Google 自己的检查一起运行；它由 Volla Systeme GmbH 领导。[11] GrapheneOS 也反对该方案，认为它将用新的供应商管理的允许列表取代 Google 的把关，而不是开放对任何强化操作系统的访问。 [12][13]"
+    },
+    {
+     "k": "p",
+     "en": "On the hardware side, in March 2026 Motorola announced a partnership with the GrapheneOS Foundation to build a future smartphone with GrapheneOS and to bring some of its security features to other Motorola devices, though the companies committed to no release date.[14]",
+     "zh": "在硬件方面，2026 年 3 月，摩托罗拉宣布与 GrapheneOS 基金会合作，利用 GrapheneOS 打造未来智能手机，并将其部分安全功能引入其他摩托罗拉设备，不过两家公司承诺没有发布日期。 [14]"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "↑ \"About the SafetyNet Attestation API deprecation\". Android Developers. 2026-03-06. Archived from the original on 2026-10-21. Retrieved 2026-10-21.",
+      "↑ \"Integrity verdicts\". Android Developers. 2026-10-23. Archived from the original on 2026-11-18. Retrieved 2026-12-04.",
+      "↑ iswrong (2026-06-17). \"Volkswagen App\". GrapheneOS. Archived from the original on 2026-06-17. Retrieved 2026-12-04.",
+      "↑ Born, Günter (2026-05-29). \"VW und Audi sperren API-Schnittstelle; \"Smart-Home-Blackout\" seit 27.05.2026 – Teil 1\" [VW and Audi block API interface; \"smart home blackout\" since May 27, 2026 – Part 1]. Borncity (in Deutsch). Archived from the original on 2026-05-31. Retrieved 2026-12-04.",
+      "↑ BoGnY (2025-02-21). \"Please remove the requirement for Google Play Integrity\". GitHub. Archived from the original on 2026-12-04. Retrieved 2026-12-04.",
+      "↑ Holwerda, Thom (2025-07-28). \"The EU's age-verification application requires a Google or Apple account and Google-approved Android device or iPhone\". OSNews. Archived from the original on 2026-12-05. Retrieved 2026-12-04.",
+      "↑ Burt, Chris (2025-07-30). \"EU Age Verification app integrity checks won't depend on Google, Apple: Scytales\". Biometric Update. Archived from the original on 2025-07-30. Retrieved 2026-12-04.",
+      "↑ \"Play Integrity API overview\". Android Developers. 2026-11-13. Archived from the original on 2026-12-01. Retrieved 2026-12-04.",
+      "↑ 9.09.19.2 \"Attestation compatibility guide\". GrapheneOS. Archived from the original on 2026-12-01. Retrieved 2026-12-04.",
+      "↑ \"Unified Attestation\". Unified Attestation. Volla Systeme GmbH. Archived from the original on 2026-08-18. Retrieved 2026-12-04.",
+      "↑ GrapheneOS (2026-03-09). \"GrapheneOS on X\". X. Archived from the original on 2026-12-05. Retrieved 2026-12-04.",
+      "↑ Cubbins, Dwayne (2026-03-10). \"GrapheneOS calls on privacy-focused app developers to boycott European Unified Attestation\". PiunikaWeb. Archived from the original on 2026-03-11. Retrieved 2026-12-04.",
+      "↑ Schoon, Ben (2026-03-01). \"Motorola confirms GrapheneOS partnership for a future smartphone\". 9to5Google. Archived from the original on 2026-03-02. Retrieved 2026-12-04."
+     ],
+     "zh": [
+      "^ “关于 SafetyNet Attestation API 弃用”。安卓开发者。 2026年3月6日。原文存档于2026-10-21。检索日期：2026 年 10 月 21 日。",
+      "^ “诚信判决”。安卓开发者。 2026年10月23日。原文存档于2026-11-18。检索日期：2026 年 12 月 4 日。",
+      "^ 错误（2026-06-17）。 “大众汽车应用程序”。石墨烯操作系统。原文存档于2026-06-17。检索日期：2026 年 12 月 4 日。",
+      "^ 冈特·出生 (2026-05-29)。 “VW und Audi sperren API-Schnittstelle；“Smart-Home-Blackout”seit 27.05.2026 – Teil 1”[大众和奥迪块 API 接口；自 2026 年 5 月 27 日起“智能家居停电”——第 1 部分]。 Borncity（德语）。原文存档于2026-05-31。检索日期：2026 年 12 月 4 日。",
+      "^ 博格尼 (2025-02-21)。 “请取消 Google Play 完整性要求”。 GitHub。原文存档于2026-12-04。检索日期：2026 年 12 月 4 日。",
+      "^ 汤姆·霍尔维达 (2025-07-28)。 “欧盟的年龄验证应用程序需要谷歌或苹果帐户以及谷歌批准的Android设备或iPhone”。操作系统新闻。原文存档于2026-12-05。检索日期：2026 年 12 月 4 日。",
+      "^ 伯特·克里斯 (2025-07-30)。 “欧盟年龄验证应用程序完整性检查将不依赖于谷歌、苹果：Scytales”。生物识别更新。原始存档于2025-07-30。检索日期：2026 年 12 月 4 日。",
+      "^ “Play Integrity API 概述”。安卓开发者。 2026年11月13日。原始存档于2026-12-01。检索日期：2026 年 12 月 4 日。",
+      "^ 9.09.19.2“证明兼容性指南”。石墨烯操作系统。原始存档于2026-12-01。检索日期：2026 年 12 月 4 日。",
+      "^ “统一证明”。统一认证。沃拉系统有限公司。原文存档于2026-08-18。检索日期：2026 年 12 月 4 日。",
+      "^ GrapheneOS (2026-03-09)。 “X 上的 GrapheneOS”。 X. 原始存档于2026-12-05。检索日期：2026 年 12 月 4 日。",
+      "^ 德韦恩·库宾斯 (2026-03-10)。 “GrapheneOS 呼吁注重隐私的应用程序开发人员抵制欧洲统一认证”。皮尤尼卡网。原文存档于2026-03-11。检索日期：2026 年 12 月 4 日。",
+      "^ 本·斯库恩 (2026-03-01)。 “摩托罗拉确认未来智能手机的 GrapheneOS 合作伙伴关系”。朝九晚五谷歌。原始存档于2026-03-02。检索日期：2026 年 12 月 4 日。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "25d5d3cfc2",
+   "topic": "ai",
+   "url": "https://microsoft.github.io/FreeHand/",
+   "source": "microsoft.github.io",
+   "image": "https://microsoft.github.io/FreeHand/social-preview.png",
+   "lang": "en",
+   "score": 2.762,
+   "status": "full",
+   "title_en": "FreeHand",
+   "title_zh": "徒手",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+     "zh": "写意：特工安全带的惨痛教训"
+    },
+    {
+     "k": "p",
+     "en": "Zezi Zeng1,*,† · Yuke Zhao2,*,† · Muzhao Tian3,† · Yifan Yang4,‡ · Qi Dai4 Bei Liu4 · Kai Qiu4 · Bohan Zhuang2 · Jihua Zhu1,5,‡ · Chong Luo41Xi’an Jiaotong University 2Zhejiang University 3Fudan University 4Microsoft Research 5State Key Laboratory of Human-Machine Hybrid Augmented Intelligence, Xi’an Jiaotong University *Equal contribution †Work done during an internship at MSRA ‡Corresponding authors · December 2026",
+     "zh": "曾泽子1,*,† · 赵宇柯2,*,† · 田慕照3,† · 杨一帆4,‡ · 戴琪4 刘蓓4 · 邱凯4 · 庄博涵2 · 朱继华1,5,‡ · 罗冲41西安交通大学 2 浙江大学 3 复旦大学 4 微软研究院 5 西安交通大学人机混合增强智能国家重点实验室*同等贡献 †在 MSRA 实习期间完成的工作 ‡通讯作者 · 2026 年 12 月"
+    },
+    {
+     "k": "p",
+     "en": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf—prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember—and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch; for frontier models they become a cage.",
+     "zh": "惨痛的教训认为，我们在人工智能系统中构建的知识最初会有所帮助，但最终会被通用方法所超越。我们表明，这一教训现在已经涉及到代理安全带。主流工具代表模型决定了很多事情——提示规定如何处理任务，工具套件和超时确定如何行动，阈值压缩决定要记住什么——并且每一个这样的决定都是在模型看到任务之前固定的。对于较弱的模型，这些预设是一个拐杖；对于前沿模型来说，它们变成了一个笼子。"
+    },
+    {
+     "k": "p",
+     "en": "We introduce Freehand, a general-purpose harness built on one rule: give the model a shell, its own memory, and a meter—and let it decide everything else. Across five domains and three frontier model families, Freehand is better, cheaper, and faster at the same time. It outscores the first-party harness of every model (Codex, Claude Code, and Gemini CLI) in all 11 settings, by 5.1 points on average at 49% lower cost, and runs fastest on average: in a controlled side-by-side rerun, each of the other harnesses takes 17–62% longer. It also outperforms OpenCode, Pi, DeepSeek Harness, and a bash-only harness that still fixes its workflow and timeouts, while with lower-tier models the first-party harnesses win again.",
+     "zh": "我们引入了 Freehand，这是一种基于一条规则构建的通用工具：给模型一个外壳、它自己的内存和一个仪表，然后让它决定其他一切。 Freehand 跨越五个领域和三个前沿模型系列，同时性能更好、更便宜且更快。它在所有 11 种设置中比每个模型（Codex、Claude Code 和 Gemini CLI）的第一方工具在成本降低 49% 的情况下平均高出 5.1 分，并且平均运行速度最快：在受控的并行重新运行中，其他每个工具的时间要长 17-62%。它还优于 OpenCode、Pi、DeepSeek Harness 和仅 bash 的 Harness，但仍修复了其工作流程和超时，而对于较低层的模型，第一方 Harness 再次获胜。"
+    },
+    {
+     "k": "p",
+     "en": "As models grow stronger, the best harness is the one that decides the least.",
+     "zh": "随着模型变得越来越强大，最好的工具就是决定性最小的工具。"
+    },
+    {
+     "k": "p",
+     "en": "Give the model a freehand!",
+     "zh": "给模型一个徒手的！"
+    },
+    {
+     "k": "h",
+     "en": "What Freehand keeps",
+     "zh": "Freehand 保留了什么"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "a ~200-word descriptive promptDescribes only how the runtime works. No workflows, behavioral rules, or runtime reminders.",
+      "a single bash interfaceThe model sets the timeout of each command and builds the scripts and tools each task needs.",
+      "context self-managementThe conversation history is a file the model can edit, so it prunes stale output when it chooses. No fixed-threshold compaction."
+     ],
+     "zh": [
+      "约 200 字的描述性提示仅描述运行时的工作方式。没有工作流程、行为规则或运行时提醒。",
+      "单个 bash 界面模型设置每个命令的超时并构建每个任务所需的脚本和工具。",
+      "上下文自我管理对话历史记录是模型可以编辑的文件，因此它会在选择时修剪过时的输出。没有固定阈值压缩。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Frontier models across five domains",
+     "zh": "跨五个领域的前沿模型"
+    },
+    {
+     "k": "p",
+     "en": "11 / 11highest score11 / 11lowest cost+5.1 pointsvs. first-party, on average−49% costvs. first-party, on average",
+     "zh": "11 / 11最高分11 / 11最低成本+5.1分vs.第一方的平均成本为 49%第一方，平均"
+    },
+    {
+     "k": "h",
+     "en": "From crutch to cage, measured",
+     "zh": "从拐杖到笼子，测量"
+    },
+    {
+     "k": "p",
+     "en": "One benchmark, each family’s first-party harness against Freehand, and only the model changes. On all three lower-tier models the first-party harness still helps, leading Freehand by 5.1 to 6.7 points. On all three frontier models the order reverses: Freehand leads by 2.5 to 7.6.",
+     "zh": "一个基准，每个家庭的第一方安全带与 Freehand 的比较，只有型号发生变化。在所有三个较低级别的型号上，第一方安全带仍然有帮助，领先 Freehand 5.1 到 6.7 点。在所有三个前沿模型上，顺序相反：Freehand 领先 2.5 到 7.6。"
+    },
+    {
+     "k": "p",
+     "en": "Terminal-Bench 4 score (%), mean of 5 rounds per bar. Labels compare Freehand against the first-party harness, in points.",
+     "zh": "Terminal-Bench 4 得分 (%)，每小节 5 轮的平均值。标签将 Freehand 与第一方工具进行比较（以点为单位）。"
+    },
+    {
+     "k": "h",
+     "en": "Four cases, up close",
+     "zh": "四个案例，近距离观察"
+    },
+    {
+     "k": "p",
+     "en": "Scroll sideways inside a figure · Tap it to enlarge",
+     "zh": "在图形内横向滚动 · 点击放大"
+    },
+    {
+     "k": "p",
+     "en": "Figures from the paper. The first three show single runs.",
+     "zh": "论文中的数字。前三场表演单场比赛。"
+    },
+    {
+     "k": "h",
+     "en": "All results",
+     "zh": "所有结果"
+    },
+    {
+     "k": "p",
+     "en": "All results, including OpenCode, Pi, DeepSeek Harness and mini-swe-agent",
+     "zh": "所有结果，包括 OpenCode、Pi、DeepSeek Harness 和 mini-swe-agent"
+    },
+    {
+     "k": "p",
+     "en": "Benchmark",
+     "zh": "基准测试"
+    },
+    {
+     "k": "p",
+     "en": "Model",
+     "zh": "型号"
+    },
+    {
+     "k": "p",
+     "en": "Harness",
+     "zh": "安全带"
+    },
+    {
+     "k": "p",
+     "en": "Rounds",
+     "zh": "回合"
+    },
+    {
+     "k": "p",
+     "en": "Score ↑",
+     "zh": "得分↑"
+    },
+    {
+     "k": "p",
+     "en": "Cost ($) ↓",
+     "zh": "成本（$）↓"
+    },
+    {
+     "k": "p",
+     "en": "Time (min) ↓",
+     "zh": "时间（分钟）↓"
+    },
+    {
+     "k": "p",
+     "en": "Official score (%), cost per task in US dollars at list prices, and normalized net agent time per task in minutes, averaged over evaluation rounds. Best value per setting in bold. Gemini 4 Carbon was evaluated on Terminal-Bench 4 only, and mini-swe-agent on Terminal-Bench 4 with GPT-6-astra.",
+     "zh": "官方得分 (%)、每项任务的成本（按标价计算）以及每项任务的规范化净座席时间（以分钟为单位），在评估轮次中取平均值。每个设置的最佳值以粗体显示。 Gemini 4 Carbon 仅在 Terminal-Bench 4 上进行评估，而 mini-swe-agent 则在 Terminal-Bench 4 上使用 GPT-6-astra 进行评估。"
+    },
+    {
+     "k": "h",
+     "en": "The lesson",
+     "zh": "教训"
+    },
+    {
+     "k": "p",
+     "en": "The Bitter Lesson has come to agent harnesses. Every preset a harness adds is a decision made before the model has seen the task; such decisions carried weaker models, but for frontier models they override better decisions made with the evidence each task reveals. Freehand gives the model a shell, its own memory, and a meter, and leaves every other decision to the model. Across five domains and three frontier model families, this single rule makes agents better, cheaper, and faster at once than the harnesses built by the models’ own developers, while lower-tier models still benefit from presets.",
+     "zh": "特工安全带的惨痛教训已经到来。线束添加的每个预设都是在模型看到任务之前做出的决定；此类决策的模型较弱，但对于前沿模型，它们会推翻根据每个任务揭示的证据做出的更好决策。 Freehand 为模型提供了一个外壳、它自己的内存和一个仪表，并将所有其他决定留给模型。在五个领域和三个前沿模型系列中，这一单一规则使代理比模型自己的开发人员构建的工具更好、更便宜、更快，而较低层的模型仍然受益于预设。"
+    },
+    {
+     "k": "p",
+     "en": "As models grow stronger, the best harness is the one that decides the least.",
+     "zh": "随着模型变得越来越强大，最好的工具就是决定性最小的工具。"
+    },
+    {
+     "k": "h",
+     "en": "Cite",
+     "zh": "引用"
+    },
+    {
+     "k": "code",
+     "en": "@article{zeng2026freehand,\n  title  = {Freehand: The Bitter Lesson Comes to Agent Harnesses},\n  author = {Zeng, Zezi and Zhao, Yuke and Tian, Muzhao and Yang, Yifan and Dai, Qi and Liu, Bei and Qiu, Kai\n            and Zhuang, Bohan and Zhu, Jihua and Luo, Chong},\n  journal = {arXiv preprint arXiv:2612.02442},\n  year   = {2026}\n}",
+     "zh": "@article{zeng2026freehand,\n  title  = {Freehand: The Bitter Lesson Comes to Agent Harnesses},\n  author = {Zeng, Zezi and Zhao, Yuke and Tian, Muzhao and Yang, Yifan and Dai, Qi and Liu, Bei and Qiu, Kai\n            and Zhuang, Bohan and Zhu, Jihua and Luo, Chong},\n  journal = {arXiv preprint arXiv:2612.02442},\n  year   = {2026}\n}"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "7d5f5749e8",
+   "topic": "ai",
+   "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+   "source": "sethmlarson.dev",
+   "image": "https://github.com/sethmlarson.png",
+   "lang": "en",
+   "score": 2.557,
+   "status": "full",
+   "title_en": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+   "title_zh": "如何使用 P-256、ED25519 和 Curve25519 查找和升级 SSH 和 PGP 密钥",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Note that there are two current concerns with cryptography that are relevant right now (Dec 4th, 2026):",
+     "zh": "请注意，当前有两个与密码学相关的问题（2026 年 12 月 4 日）："
+    },
+    {
+     "k": "p",
+     "en": "This blog post focuses on the second topic. However, while you're already making changes to your SSH configuration you can enable post-quantum key exchange by adding this line to your ssh_config for OpenSSH 9.9+:",
+     "zh": "这篇博文重点讨论第二个主题。但是，当您已经对 SSH 配置进行更改时，您可以通过将此行添加到 OpenSSH 9.9+ 的 ssh_config 来启用后量子密钥交换："
+    },
+    {
+     "k": "code",
+     "en": "Host *\n    ...\n    KeyExchange mlkem768x25519-sha256",
+     "zh": "Host *\n    ...\n    KeyExchange mlkem768x25519-sha256"
+    },
+    {
+     "k": "p",
+     "en": "GitHub already supports this algorithm for key exchange. You can test that it's working like so:",
+     "zh": "GitHub 已经支持这种密钥交换算法。您可以测试它是否正常工作，如下所示："
+    },
+    {
+     "k": "code",
+     "en": "ssh -v git@github.com 2> >(grep 'kex: algorithm')\ndebug1: kex: algorithm: mlkem768x25519-sha256",
+     "zh": "ssh -v git@github.com 2> >(grep 'kex: algorithm')\ndebug1: kex: algorithm: mlkem768x25519-sha256"
+    },
+    {
+     "k": "p",
+     "en": "If you see anything except mlkem768x25519-sha256 after kex: algorithm then your SSH configuration change hasn't taken effect, maybe your config is elsewhere?",
+     "zh": "如果您在 kex: 算法之后看到除 mlkem768x25519-sha256 之外的任何内容，那么您的 SSH 配置更改尚未生效，也许您的配置在其他地方？"
+    },
+    {
+     "k": "p",
+     "en": "Covered more below, post-quantum algorithms for authentication (and even P-384, frustratingly) are not well-supported today by SSH clients, servers, hardware keys, and password managers meaning most of us can't start using a quantum-safe algorithm yet. I am hopeful that will change rapidly with the news of 256-bit elliptic curve security.",
+     "zh": "下面将详细介绍，用于身份验证的后量子算法（甚至是 P-384，令人沮丧）目前并没有得到 SSH 客户端、服务器、硬件密钥和密码管理器的良好支持，这意味着我们大多数人还无法开始使用量子安全算法。我希望随着 256 位椭圆曲线安全性的消息的出现，这种情况会迅速改变。"
+    },
+    {
+     "k": "p",
+     "en": "Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: \"long-lived\") that used the ECDSA P-256 curve would not be accepted after March 17, 2027. This is ~100 days (a very short timespan for anything that affects \"all CAs\") and would affect ~25% of all web traffic, which is not something one would do for no reason.",
+     "zh": "可能是证明 256 位椭圆曲线存在代价高昂的突破的最有力证据昨天已经到来，谷歌宣布，在 2027 年 3 月 17 日之后，将不再接受使用 ECDSA P-256 曲线的根和中间 CA 证书（读作：“长期存在”）。这大约是 100 天（对于影响“所有 CA”的任何事情来说，时间跨度非常短），并且会影响大约 25% 的所有网络流量，这不是人们无缘无故会做的事情。"
+    },
+    {
+     "k": "p",
+     "en": "Speaking of long-lived keys, SSH and PGP keys are similar to root and intermediate CA certificates in that way. I don't think this is a \"drop everything and do this now\" situation, but the timeline of \"next three months\" seems prudent. Here's how to find keys that you should upgrade on your system:",
+     "zh": "说到长期密钥，SSH 和 PGP 密钥在这方面与根证书和中间 CA 证书类似。我不认为这是“放弃一切，现在就做”的情况，但“未来三个月”的时间表似乎是谨慎的。以下是查找应在系统上升级的密钥的方法："
+    },
+    {
+     "k": "code",
+     "en": "ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'",
+     "zh": "ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'"
+    },
+    {
+     "k": "p",
+     "en": "This command finds P-256, ED25519, and Curve25519 keys that are registered with your SSH agent. The same is true for PGP keys, if you have those on your system:",
+     "zh": "此命令查找向 SSH 代理注册的 P-256、ED25519 和 Curve25519 密钥。如果您的系统上有 PGP 密钥，情况也是如此："
+    },
+    {
+     "k": "code",
+     "en": "gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'",
+     "zh": "gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'"
+    },
+    {
+     "k": "p",
+     "en": "Here's what running these two commands returns on my computer as of this morning:",
+     "zh": "截至今天早上，运行这两个命令在我的计算机上返回的结果如下："
+    },
+    {
+     "k": "code",
+     "en": "$ ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH\n\n$ gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'",
+     "zh": "$ ssh-add -L | grep -E '^[^ ]*(nistp256|25519)' | grep -vE '^[^ ]*ml-?dsa'\nssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAINzmaKr8fHsDNPeht128GMbA+fe53pjYbPgS0V8dhjfK SSH\n\n$ gpg -k --keyid-format long | grep -E '^(pub|sub|sec|ssb)[#>]? +[^/ ]*(25519|256)' | grep -viE 'ky[0-9]|dil[0-9]|ml-?kem|ml-?dsa'"
+    },
+    {
+     "k": "p",
+     "en": "Okay, so my SSH key is using ED25519 meaning a 256-bit elliptic curve. Running gpg didn't detect any hits and digging in deeper it seems my PGP key is using RSA-4096 which is not a concern for today. Okay, so let's upgrade the SSH key now. Unfortunately I'm not able to generate quantum-safe SSH keys yet (ssh -Q key | grep -i mldsa is empty), Ubuntu 26.04.1 ships 10.2p1, but support for mldsa44-ed25519 in OpenSSH 10.6p2.",
+     "zh": "好的，我的 SSH 密钥使用 ED25519，表示 256 位椭圆曲线。运行 gpg 没有检测到任何命中，并且深入挖掘，似乎我的 PGP 密钥正在使用 RSA-4096，这不是今天关注的问题。好的，现在让我们升级 SSH 密钥。不幸的是，我还无法生成量子安全的 SSH 密钥（ssh -Q key | grep -i mldsa 为空），Ubuntu 26.04.1 附带 10.2p1，但在 OpenSSH 10.6p2 中支持 mldsa44-ed25519。"
+    },
+    {
+     "k": "p",
+     "en": "GitHub doesn't support ML-DSA for SSH yet (SSH ML-DSA is still an IETF draft). If GitHub supports mldsa44-ed25519 SSH keys at the time you're reading this then use ssh-keygen -t mldsa44-ed25519 ..., otherwise proceed with P-384 or RSA-4096.",
+     "zh": "GitHub 尚不支持 SSH 的 ML-DSA（SSH ML-DSA 仍然是 IETF 草案）。如果 GitHub 在您阅读本文时支持 mldsa44-ed25519 SSH 密钥，则使用 ssh-keygen -t mldsa44-ed25519 ...，否则继续使用 P-384 或 RSA-4096。"
+    },
+    {
+     "k": "p",
+     "en": "You can generate a P-384 elliptic curve SSH key like so:",
+     "zh": "您可以像这样生成 P-384 椭圆曲线 SSH 密钥："
+    },
+    {
+     "k": "code",
+     "en": "ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')",
+     "zh": "ssh-keygen -t ecdsa -b 384 -C '(comment)' (...options for encryption like '-a 100')"
+    },
+    {
+     "k": "p",
+     "en": "Note that if you're generating a new key with a hardware key (-sk suffix) please check that the generated key is actually using P-384, OpenSSH will ignore the -b option for hardware keys. From the OpenSSH -b manpage:",
+     "zh": "请注意，如果您使用硬件密钥（-sk 后缀）生成新密钥，请检查生成的密钥是否实际上使用 P-384，OpenSSH 将忽略硬件密钥的 -b 选项。来自 OpenSSH -b 联机帮助页："
+    },
+    {
+     "k": "quote",
+     "en": "\"ECDSA-SK, Ed25519 and Ed25519-SK keys have a fixed length and the -b flag will be ignored.\"",
+     "zh": "“ECDSA-SK、Ed25519 和 Ed25519-SK 密钥具有固定长度，-b 标志将被忽略。”"
+    },
+    {
+     "k": "p",
+     "en": "After you generate the file locally, register the SSH key with your password manager and remove the files from your filesystem. Funnily enough, this is how I discovered that Bitwarden only supports ED25519 and RSA SSH keys. It pains me to say that having an RSA-4096 key is a decent stop-gap at this point until you can upgrade to a quantum-safe key across both your hardware key / password manager and services you're using the key with.",
+     "zh": "在本地生成文件后，使用密码管理器注册 SSH 密钥并从文件系统中删除文件。有趣的是，这就是我发现 Bitwarden 仅支持 ED25519 和 RSA SSH 密钥的原因。令我痛苦的是，拥有 RSA-4096 密钥目前是一个不错的权宜之计，直到您可以在硬件密钥/密码管理器和您使用该密钥的服务中升级到量子安全密钥。"
+    },
+    {
+     "k": "p",
+     "en": "After you've generated and tested using your new key then don't forget to unregister your now unused key with services and removing the key from your SSH agent, computer, etc.",
+     "zh": "使用新密钥生成并进行测试后，请不要忘记在服务中取消注册现在未使用的密钥，并从 SSH 代理、计算机等中删除该密钥。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you to William Woodruff for reviewing this document prior to publication.",
+     "zh": "感谢 William Woodruff 在发布前审阅本文档。"
+    },
+    {
+     "k": "quote",
+     "en": "Thanks for reading! Send me an email or message on Mastodon or Bluesky. The best way to support my writing is sharing links with your friends or colleagues. If you’d like to be notified of future publications either subscribe via RSS or add your email to the newsletter:",
+     "zh": "感谢您的阅读！向我发送有关 Mastodon 或 Bluesky 的电子邮件或消息。支持我写作的最好方法是与您的朋友或同事分享链接。如果您想收到未来出版物的通知，请通过 RSS 订阅或将您的电子邮件添加到时事通讯中："
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "25ccf90f4c",
+   "topic": "tech",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "source": "hatchery.build",
+   "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+   "lang": "en",
+   "score": 2.162,
+   "status": "full",
+   "title_en": "The bitter lesson for agent memory",
+   "title_zh": "特工记忆的惨痛教训",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In Christopher Nolan's Memento, Leonard Shelby is set upon a seemingly impossible task. To find the man who killed his wife, despite the anterograde amnesia caused by a blow to his head. To maintain context with a memory that resets every so often, he uses polaroids, notes and tattoos.",
+     "zh": "在克里斯托弗·诺兰的《记忆碎片》中，伦纳德·谢尔比面临着一项看似不可能完成的任务。尽管头部受到重击而导致顺行性失忆，但还是要找到杀害妻子的凶手。为了保持经常重置的记忆的背景，他使用宝丽来照片、笔记和纹身。"
+    },
+    {
+     "k": "p",
+     "en": "This reminds me of how we do agent memory. Models have anterograde amnesia. They can't form long term memories, and their state of the world is frozen to a training cutoff. To maintain context across sessions, we engineer memory systems that encode and retrieve information from the past.",
+     "zh": "这让我想起了我们如何进行代理记忆。模型有顺行性遗忘症。他们无法形成长期记忆，他们的世界状态也被冻结在训练截止点。为了维护跨会话的上下文，我们设计了编码和检索过去信息的记忆系统。"
+    },
+    {
+     "k": "p",
+     "en": "But how much engineering does a memory system need? Richard Sutton famously stated in The Bitter Lesson that general methods such as search and learning outperform systems built with human domain knowledge.",
+     "zh": "但存储系统需要多少工程技术？理查德·萨顿 (Richard Sutton) 在《痛苦的教训》中提出了著名的观点，即搜索和学习等通用方法的性能优于使用人类领域知识构建的系统。"
+    },
+    {
+     "k": "p",
+     "en": "We found this to be the case with agent memory.",
+     "zh": "我们发现代理记忆就是这种情况。"
+    },
+    {
+     "k": "p",
+     "en": "Allowing an agent to run SQL queries and search over its own event log beats or matches specialised memory systems in all major memory benchmarks and scales with model intelligence.",
+     "zh": "允许代理运行 SQL 查询并搜索自己的事件日志，在所有主要内存基准测试中击败或匹配专用内存系统，并通过模型智能进行扩展。"
+    },
+    {
+     "k": "p",
+     "en": "We argue that memory systems lose valuable task-relevant information during compression. In contrast, agentic search over an event log defers compression until query time. We propose a design for memory systems that aims to maximise the epistemic value of searching past events, using a hierarchy of derived views over an immutable event log.",
+     "zh": "我们认为，内存系统在压缩过程中会丢失有价值的任务相关信息。相反，对事件日志的代理搜索将压缩推迟到查询时间。我们提出了一种记忆系统的设计，旨在通过使用不可变事件日志上的派生视图层次结构来最大化搜索过去事件的认知价值。"
+    },
+    {
+     "k": "h",
+     "en": "A survey of memory systems",
+     "zh": "记忆系统调查"
+    },
+    {
+     "k": "p",
+     "en": "Anthropic recently described memory as knowledge an agent gains from experience and retains between sessions. Information theory offers us a sharper lens: memory is information from the past that reduces uncertainty in the future. A memory system is what encodes, consolidates, and retrieves that information.",
+     "zh": "Anthropic 最近将记忆描述为智能体从经验中获得并在会话之间保留的知识。信息论为我们提供了一个更清晰的镜头：记忆是来自过去的信息，可以减少未来的不确定性。记忆系统负责编码、整合和检索信息。"
+    },
+    {
+     "k": "p",
+     "en": "Decades of research from cognitive neuroscience give us a systematic framework to understand memory systems: encoding, consolidating, and retrieving experience.",
+     "zh": "认知神经科学数十年的研究为我们提供了理解记忆系统的系统框架：编码、巩固和检索经验。"
+    },
+    {
+     "k": "p",
+     "en": "Within each process, we can further classify systems in terms of whether it's done in an open-loop or closed-loop. In control theory, closed-loop systems act, measure their outputs and adjust their inputs to reduce errors. Open-loop systems are more rigid: they act on commands and models without adjusting to feedback.",
+     "zh": "在每个过程中，我们可以根据系统是在开环还是闭环中完成来进一步对系统进行分类。在控制理论中，闭环系统起作用，测量其输出并调整其输入以减少误差。开环系统更加严格：它们根据命令和模型行事，而不根据反馈进行调整。"
+    },
+    {
+     "k": "h",
+     "en": "Encoding experience",
+     "zh": "编码经验"
+    },
+    {
+     "k": "p",
+     "en": "The goal of encoding is to extract information from experience into a representation that reduces uncertainty during an unknown future task. The following diagram shows this in the context of a typical agent loop.",
+     "zh": "编码的目标是将经验中的信息提取为表示形式，以减少未知的未来任务期间的不确定性。下图显示了典型代理循环上下文中的情况。"
+    },
+    {
+     "k": "p",
+     "en": "The major forms of memory stores are vector embeddings, graphs and ontologies, or summaries and notes. Open-loop systems use conditions and handcrafted domain models to decide when to write to the memory store. Mem0, Supermemory, and Mastra are examples.",
+     "zh": "记忆存储的主要形式是向量嵌入、图形和本体、或摘要和注释。开环系统使用条件和手工制作的域模型来决定何时写入内存存储。 Mem0、Supermemory 和 Mastra 就是示例。"
+    },
+    {
+     "k": "p",
+     "en": "Supermemory batches multiple turns asynchronously by default, allowing for an optional per turn extraction. Extracted facts are encoded into temporal graphs. In Mem0, the harness sends every new turn to an extraction model that distills them into atomic facts, which are embedded into a vector store.",
+     "zh": "默认情况下，超级存储器异步批处理多轮，允许可选的每轮提取。提取的事实被编码成时间图。在 Mem0 中，该工具将每个新轮次发送到提取模型，该模型将它们提炼成原子事实，然后嵌入到向量存储中。"
+    },
+    {
+     "k": "p",
+     "en": "Compaction could be viewed as a form of memory encoding too. It triggers at context window boundaries and extracts goal-relevant information from one context window into the next.",
+     "zh": "压缩也可以被视为内存编码的一种形式。它在上下文窗口边界触发，并将目标相关信息从一个上下文窗口提取到下一个上下文窗口。"
+    },
+    {
+     "k": "p",
+     "en": "In contrast, closed-loop systems use the agent to update information in the memory store through tool calls. It comes with variable costs and latency since it adds inference compute within a turn.",
+     "zh": "相反，闭环系统使用代理通过工具调用来更新内存存储中的信息。它具有可变的成本和延迟，因为它在一个回合内增加了推理计算。"
+    },
+    {
+     "k": "p",
+     "en": "In practice, systems like Claude, Codex and Letta use a hybrid approach. During latency-sensitive tasks, agents use general shell and file tools to make small closed-loop updates to their memory stores. In idle time between interactions, deeper consolidation and cleanup cycles run as open-loop background processes.",
+     "zh": "在实践中，Claude、Codex 和 Letta 等系统使用混合方法。在延迟敏感任务期间，代理使用通用 shell 和文件工具对其内存存储进行小型闭环更新。在交互之间的空闲时间内，更深层次的整合和清理周期作为开环后台进程运行。"
+    },
+    {
+     "k": "h",
+     "en": "Consolidating experience",
+     "zh": "巩固经验"
+    },
+    {
+     "k": "p",
+     "en": "The goal of consolidation is to improve an existing encoded memory representation to optimise retrieval during an unknown future task. Notice the contrast with encoding which was focused on extracting information.",
+     "zh": "整合的目标是改进现有的编码内存表示，以优化未知的未来任务期间的检索。请注意与专注于提取信息的编码的对比。"
+    },
+    {
+     "k": "p",
+     "en": "As a nod to its parallels in the brain, researchers from Letta introduced the term sleep time compute to describe this process.",
+     "zh": "为了认可大脑中的相似之处，莱塔的研究人员引入了术语“睡眠时间计算”来描述这一过程。"
+    },
+    {
+     "k": "p",
+     "en": "Claude, Codex, and Letta use different variations of memory consolidation. For example, Claude managed agents use idle periods between interactions to reflect on the past and update their memory store, a process they described as dreaming. Their blog gives a great write-up about their approach and findings.",
+     "zh": "Claude、Codex 和 Letta 使用不同的内存整合变体。例如，克劳德管理的代理利用交互之间的空闲时间来反思过去并更新他们的记忆存储，他们将这个过程描述为做梦。他们的博客对他们的方法和发现进行了精彩的报道。"
+    },
+    {
+     "k": "p",
+     "en": "Codex asynchronously summarises idle past sessions into markdown files in a /memories directory, linked to their raw transcripts. The directory also contains a summary markdown file with information about the user and a ranked index to the session summaries.",
+     "zh": "Codex 将过去的空闲会话异步汇总到 /memories 目录中的 Markdown 文件中，并链接到其原始记录。该目录还包含一个摘要 Markdown 文件，其中包含有关用户的信息和会话摘要的排名索引。"
+    },
+    {
+     "k": "p",
+     "en": "In the context of consolidation, a closed-loop system would actively use feedback from historical events to improve the memory store. For example, one approach is to create variations of a memory store and iteratively test them on different checkpoints to score outcomes. The variation that produces the least error is then promoted.",
+     "zh": "在整合的背景下，闭环系统将主动使用历史事件的反馈来改进内存存储。例如，一种方法是创建内存存储的变体，并在不同的检查点上迭代测试它们以对结果进行评分。然后提升产生最小误差的变体。"
+    },
+    {
+     "k": "h",
+     "en": "Retrieving experience",
+     "zh": "检索经验"
+    },
+    {
+     "k": "p",
+     "en": "The goal of retrieval is to find task-relevant information from the past to reduce uncertainty for a known query.",
+     "zh": "检索的目标是从过去查找与任务相关的信息，以减少已知查询的不确定性。"
+    },
+    {
+     "k": "p",
+     "en": "Open-loop systems retrieve information without responding to feedback. For example, Mem0 searches the store using the current query and injects top_k matches into context. Mastra's observational memory and compaction are other examples where the harness summarises history and pushes it into context without feedback.",
+     "zh": "开环系统检索信息而不响应反馈。例如，Mem0 使用当前查询搜索存储并将 top_k 匹配注入到上下文中。 Mastra 的观察记忆和压缩是该工具总结历史并将其推入上下文而无需反馈的另一个例子。"
+    },
+    {
+     "k": "p",
+     "en": "In contrast, Tardigrade's log library uses a closed-loop retrieval approach. It lets an agent query its own event log and run FTS5 search on events until enough task-relevant information is gained. This design will be discussed in greater detail in the setup section.",
+     "zh": "相比之下，Tardigrade 的日志库使用闭环检索方法。它允许代理查询自己的事件日志并对事件运行 FTS5 搜索，直到获得足够的任务相关信息。该设计将在设置部分进行更详细的讨论。"
+    },
+    {
+     "k": "p",
+     "en": "Letta is another great example of a closed-loop system. In addition to getting context from a git backed memory store using shell tools, Letta agents can directly modify their system prompt by editing markdown files within the designated /system directory.",
+     "zh": "Letta 是闭环系统的另一个很好的例子。除了使用 shell 工具从 git 支持的内存存储中获取上下文之外，Letta 代理还可以通过编辑指定 /system 目录中的 markdown 文件来直接修改其系统提示符。"
+    },
+    {
+     "k": "h",
+     "en": "Summary",
+     "zh": "总结"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "System",
+       "Store",
+       "Encoding",
+       "Consolidation",
+       "Retrieval"
+      ],
+      [
+       "Compaction",
+       "Summary checkpoint",
+       "Open-loop (context-limit summary)",
+       "None",
+       "Open-loop (prepended summary)"
+      ],
+      [
+       "Mastra",
+       "Dated summary",
+       "Open-loop (observer)",
+       "Open-loop (reflector)",
+       "Open-loop (prepended summary)"
+      ],
+      [
+       "Mem0",
+       "Atomic fact vectors",
+       "Open-loop (per-turn extraction)",
+       "None",
+       "Open-loop (top_k search)"
+      ],
+      [
+       "Supermemory",
+       "Facts + temporal graph",
+       "Open-loop (batched extraction)",
+       "Open-loop (background dreaming)",
+       "Open-loop (profile + hybrid search)"
+      ],
+      [
+       "Codex",
+       "Summaries + raw transcripts",
+       "Open-loop (idle rollout summaries)",
+       "Open-loop (root-session index)",
+       "Hybrid (open-loop summary + closed-loop reads)"
+      ],
+      [
+       "Letta / Claude",
+       "Git files or linked wiki",
+       "Closed-loop (shell / file tools)",
+       "Open-loop (sleep / dreaming)",
+       "Closed-loop (pinned files + agentic search)"
+      ],
+      [
+       "Raw logs",
+       "Immutable event log",
+       "None (append-only)",
+       "None",
+       "Closed-loop (agentic FTS5 + SQL)"
+      ]
+     ],
+     "zh": [
+      [
+       "系统",
+       "商店",
+       "编码",
+       "整合",
+       "检索"
+      ],
+      [
+       "压实",
+       "摘要检查点",
+       "开环（上下文限制摘要）",
+       "无",
+       "开环（预置摘要）"
+      ],
+      [
+       "马斯特拉",
+       "注明日期的摘要",
+       "开环（观察者）",
+       "开环（反射器）",
+       "开环（预置摘要）"
+      ],
+      [
+       "内存0",
+       "原子事实向量",
+       "开环（每转提取）",
+       "无",
+       "开环（top_k搜索）"
+      ],
+      [
+       "超强记忆力",
+       "事实+时间图",
+       "开环（批量提取）",
+       "开环（背景做梦）",
+       "开环（轮廓+混合搜索）"
+      ],
+      [
+       "法典",
+       "摘要+原始记录",
+       "开环（空闲推出摘要）",
+       "开环（根会话索引）",
+       "混合（开环摘要+闭环读取）"
+      ],
+      [
+       "莱塔/克劳德",
+       "Git 文件或链接的 wiki",
+       "闭环（shell/文件工具）",
+       "开环（睡眠/做梦）",
+       "闭环（固定文件+代理搜索）"
+      ],
+      [
+       "原始原木",
+       "不可变的事件日志",
+       "无（仅附加）",
+       "无",
+       "闭环（代理FTS5 + SQL）"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Experimental setup",
+     "zh": "实验装置"
+    },
+    {
+     "k": "h",
+     "en": "Memory system",
+     "zh": "记忆系统"
+    },
+    {
+     "k": "p",
+     "en": "For our research, we were interested in finding how much engineering a memory system needs. If the bitter lesson were to hold true, simpler systems that use more of model capabilities should outperform hand-crafted ones.",
+     "zh": "在我们的研究中，我们感兴趣的是找出存储系统需要多少工程设计。如果这个惨痛的教训是正确的，那么使用更多模型功能的更简单的系统应该胜过手工制作的系统。"
+    },
+    {
+     "k": "p",
+     "en": "In this direction, we tested a memory system without any encoding or consolidation step. For retrieval, we let the agent run SQL queries and FTS5 search on its own event logs. The complete code for our setup can be found here.",
+     "zh": "在这个方向上，我们测试了一个没有任何编码或整合步骤的内存系统。为了进行检索，我们让代理在其自己的事件日志上运行 SQL 查询和 FTS5 搜索。我们的设置的完整代码可以在这里找到。"
+    },
+    {
+     "k": "p",
+     "en": "We used two main variations of the system, depending on the benchmark we tested against. Some of the benches used context across sessions, while others were within a single session.",
+     "zh": "我们使用了系统的两个主要变体，具体取决于我们测试的基准。一些长凳在多个会话中使用上下文，而另一些则在单个会话中使用。"
+    },
+    {
+     "k": "p",
+     "en": "For benchmarks that used context from across sessions, the agent had a Tardigrade library that gave it access to all past sessions. It exposed four tools:",
+     "zh": "对于使用跨会话上下文的基准测试，代理有一个 Tardigrade 库，可以让它访问所有过去的会话。它暴露了四种工具："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Tool",
+       "Description"
+      ],
+      [
+       "sessions_list",
+       "List past sessions with IDs, dates, and turn counts, with optional date filtering."
+      ],
+      [
+       "sessions_search",
+       "Run SQLite FTS5 full-text search across all past sessions, returning ranked snippets with session IDs and turn indices."
+      ],
+      [
+       "sessions_read",
+       "Read a verbatim window of turns (fromSeq to toSeq) directly from a single session's SQLite database."
+      ],
+      [
+       "sessions_query",
+       "Run read-only SQL queries against the global sessions index (sessions and turns tables)."
+      ]
+     ],
+     "zh": [
+      [
+       "工具",
+       "描述"
+      ],
+      [
+       "会话列表",
+       "列出过去的会话，包括 ID、日期和轮次计数，并具有可选的日期过滤功能。"
+      ],
+      [
+       "会话搜索",
+       "在所有过去的会话中运行 SQLite FTS5 全文搜索，返回带有会话 ID 和回合索引的排名片段。"
+      ],
+      [
+       "会话读取",
+       "直接从单个会话的 SQLite 数据库读取逐字窗口（fromSeq 到 toSeq）。"
+      ],
+      [
+       "会话查询",
+       "针对全局会话索引（会话和轮数表）运行只读 SQL 查询。"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "For benchmarks that used context from within a single session, the agent used the log library, which exposes three tools. In both variations, the search tool lets the agent run FTS5 search on the event log and the query tool lets the agent run SQL queries.",
+     "zh": "对于在单个会话中使用上下文的基准测试，代理使用日志库，它公开了三个工具。在这两种变体中，搜索工具让代理对事件日志运行 FTS5 搜索，查询工具让代理运行 SQL 查询。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Tool",
+       "Description"
+      ],
+      [
+       "describe",
+       "Inspect event types, field schemas, and sample records in the event log."
+      ],
+      [
+       "search",
+       "Run SQLite FTS5 full-text search across events in the log, returning ranked snippets."
+      ],
+      [
+       "query",
+       "Run read-only SQL queries directly against the event log."
+      ]
+     ],
+     "zh": [
+      [
+       "工具",
+       "描述"
+      ],
+      [
+       "描述",
+       "检查事件日志中的事件类型、字段架构和示例记录。"
+      ],
+      [
+       "搜索",
+       "在日志中的事件中运行 SQLite FTS5 全文搜索，返回排名片段。"
+      ],
+      [
+       "查询",
+       "直接针对事件日志运行只读 SQL 查询。"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We modelled our dreaming setup after Anthropic's approach: after every task, and before the next task, we ran a reflection loop to let a dreaming agent create notes and wiki using the event log and task feedback.",
+     "zh": "我们按照 Anthropic 的方法建模了我们的梦想设置：在每个任务之后和下一个任务之前，我们运行一个反射循环，让梦想代理使用事件日志和任务反馈创建笔记和 wiki。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Tool",
+       "Role",
+       "Description"
+      ],
+      [
+       "wiki_list",
+       "Both",
+       "List wiki page titles and summaries."
+      ],
+      [
+       "wiki_read",
+       "Both",
+       "Read a markdown wiki page along with its links and journal source citations."
+      ],
+      [
+       "wiki_search",
+       "Both",
+       "Search wiki pages using SQLite FTS5 full-text search."
+      ],
+      [
+       "wiki_links",
+       "Both",
+       "Browse outgoing links and backlinks for a wiki page."
+      ],
+      [
+       "wiki_note",
+       "Task agent",
+       "Attach a short note to a journal event for the dreaming agent to revisit."
+      ],
+      [
+       "wiki_notes",
+       "Dreamer",
+       "Read notes attached to journal events across a sequence range."
+      ],
+      [
+       "wiki_write",
+       "Dreamer",
+       "Create or replace a wiki page with links and journal source citations."
+      ],
+      [
+       "wiki_set_index",
+       "Dreamer",
+       "Publish the ordered list of top-level topic pages injected into context."
+      ]
+     ],
+     "zh": [
+      [
+       "工具",
+       "角色",
+       "描述"
+      ],
+      [
+       "维基列表",
+       "两者都",
+       "列出 wiki 页面标题和摘要。"
+      ],
+      [
+       "维基阅读",
+       "两者都",
+       "阅读 Markdown wiki 页面及其链接和期刊来源引文。"
+      ],
+      [
+       "维基搜索",
+       "两者都",
+       "使用 SQLite FTS5 全文搜索来搜索 wiki 页面。"
+      ],
+      [
+       "维基链接",
+       "两者都",
+       "浏览 wiki 页面的传出链接和反向链接。"
+      ],
+      [
+       "维基注释",
+       "任务代理",
+       "在日记事件中附上一条简短的笔记，供做梦的代理人重温。"
+      ],
+      [
+       "维基笔记",
+       "梦想家",
+       "阅读一系列序列范围内日记事件所附的注释。"
+      ],
+      [
+       "维基写入",
+       "梦想家",
+       "创建或替换包含链接和期刊来源引用的 wiki 页面。"
+      ],
+      [
+       "维基集索引",
+       "梦想家",
+       "发布注入上下文的顶级主题页面的有序列表。"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Benchmarks",
+     "zh": "基准测试"
+    },
+    {
+     "k": "p",
+     "en": "Drawing from cognitive science, we classify memory tests into recall and transfer. Recall tests whether an agent can retrieve information from past events verbatim, while transfer tests whether it can apply general rules or concepts learned from those events to a new situation.",
+     "zh": "根据认知科学，我们将记忆测试分为回忆和迁移。回忆测试智能体是否可以从过去的事件中逐字检索信息，而转移测试它是否可以将从这些事件中学到的一般规则或概念应用到新的情况。"
+    },
+    {
+     "k": "p",
+     "en": "Memory benchmarks typically provide history from user-assistant conversations or agent task trajectories and evaluate recall or transfer over that past. For this research, we chose five benchmarks spanning different history types, sizes, and tests:",
+     "zh": "内存基准通常提供用户助理对话或代理任务轨迹的历史记录，并评估过去的回忆或转移。在这项研究中，我们选择了五个涵盖不同历史类型、规模和测试的基准："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Benchmark",
+       "History",
+       "Size / Scope",
+       "Tests",
+       "Setup"
+      ],
+      [
+       "DolphinBench",
+       "Conversations",
+       "600 tasks (~500K tokens)",
+       "Recall & preference transfer",
+       "log"
+      ],
+      [
+       "LongMemEval V1",
+       "Multi-session conversations",
+       "S (~115K) & M (~1.5M), 500 Qs each",
+       "Episodic recall",
+       "sessions"
+      ],
+      [
+       "LongMemEval V2",
+       "Web & enterprise trajectories",
+       "Small (451 Qs, with screenshots)",
+       "Semantic & procedural recall",
+       "sessions"
+      ],
+      [
+       "BEAM",
+       "Long conversation threads",
+       "100K, 500K, 1M, 10M tokens",
+       "Long-horizon recall",
+       "log"
+      ],
+      [
+       "Continual Learning Bench",
+       "Stateful SQL trajectories",
+       "40 episodes (database_exploration)",
+       "Cross-session transfer",
+       "sessions (+ wiki arm)"
+      ]
+     ],
+     "zh": [
+      [
+       "基准测试",
+       "历史",
+       "尺寸/范围",
+       "测试",
+       "设置"
+      ],
+      [
+       "海豚凳",
+       "对话",
+       "600 个任务（约 500K 代币）",
+       "召回和偏好转移",
+       "日志"
+      ],
+      [
+       "LongMemEval V1",
+       "多会话对话",
+       "S (~115K) 和 M (~1.5M)，各 500 个 Q",
+       "情景回忆",
+       "会议"
+      ],
+      [
+       "LongMemEval V2",
+       "网络和企业发展轨迹",
+       "小（451个Q，有截图）",
+       "语义和程序回忆",
+       "会议"
+      ],
+      [
+       "光束",
+       "长对话话题",
+       "100K、500K、1M、10M 代币",
+       "长期召回",
+       "日志"
+      ],
+      [
+       "持续学习台",
+       "有状态 SQL 轨迹",
+       "40 集（数据库探索）",
+       "跨会话传输",
+       "会话（+ wiki 臂）"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We tuned our prompts for BEAM-100K, 500K, 1M using 20 questions from the BEAM-100K dataset since the grading rubrics are non-obvious from the questions. We found this to be consistent with how other systems run their benchmarks.",
+     "zh": "我们使用 BEAM-100K 数据集中的 20 个问题调整了 BEAM-100K、500K、1M 的提示，因为评分标准从问题中并不明显。我们发现这与其他系统运行基准的方式一致。"
+    },
+    {
+     "k": "p",
+     "en": "To compare how scores vary with model intelligence, we ran this across three models within OpenAI's frontier model family: GPT-6.1 Sol, GPT-6.1 Terra, and GPT-6 Luna. For Continual Learning Bench, we also included Anthropic's frontier model family: Opus 5.5, Sonnet 5.5, and Haiku 5.5 to compare our results against Anthropic's.",
+     "zh": "为了比较分数随模型智能的变化，我们在 OpenAI 前沿模型系列中的三个模型上进行了测试：GPT-6.1 Sol、GPT-6.1 Terra 和 GPT-6 Luna。对于持续学习平台，我们还纳入了 Anthropic 的前沿模型系列：Opus 5.5、Sonnet 5.5 和 Haiku 5.5，以将我们的结果与 Anthropic 的结果进行比较。"
+    },
+    {
+     "k": "p",
+     "en": "An example of a task from DolphinBench, which tests recall and transfer of preference, looks like this:",
+     "zh": "DolphinBench 的一个测试回忆和偏好转移的任务示例如下所示："
+    },
+    {
+     "k": "p",
+     "en": "An example of a task from Continual Learning Bench, which tests transfer of knowledge across sessions, looks like this:",
+     "zh": "持续学习平台的一个任务示例（测试跨会话的知识迁移）如下所示："
+    },
+    {
+     "k": "h",
+     "en": "Results",
+     "zh": "结果"
+    },
+    {
+     "k": "h",
+     "en": "Agentic search beats specialised systems",
+     "zh": "代理搜索胜过专业系统"
+    },
+    {
+     "k": "p",
+     "en": "Letting an agent run SQL queries and FTS5 search over raw event logs sets the Pareto frontier on cost and accuracy, beating or matching both bare in-context learning (ICL) and specialised memory systems.",
+     "zh": "让代理在原始事件日志上运行 SQL 查询和 FTS5 搜索，在成本和准确性上设置了帕累托前沿，击败或匹配裸上下文学习 (ICL) 和专用内存系统。"
+    },
+    {
+     "k": "p",
+     "en": "On DolphinBench, using the leaderboard's GPT-5.6 Luna model, the raw-log approach scores 85.7% at $4.73, beating Graphon (84.0% at $11.84) at less than half the cost and outperforming memory stores like Mem0 (70.7% at $96.21) at a twentieth of the cost. It also leads LongMemEval V1 (94.6% on S, 92.2% on M) and all four BEAM context sizes up to 10M tokens.",
+     "zh": "在 DolphinBench 上，使用排行榜的 GPT-5.6 Luna 模型，原始日志方法以 4.73 美元的价格获得 85.7% 的成绩，以不到一半的成本击败 Graphon（84.0%，11.84 美元），并以二十分之一的成本超越 Mem0 等内存存储（70.7%，96.21 美元）。它还领先于 LongMemEval V1（S 上为 94.6%，M 上为 92.2%），并且所有四个 BEAM 上下文大小均高达 10M 令牌。"
+    },
+    {
+     "k": "p",
+     "en": "On LongMemEval V2, our system scores 79.8%, close behind AgentRunbook-C at 81.2%, which also uses agentic search over raw transcripts (grep over files rather than SQL over events).",
+     "zh": "在 LongMemEval V2 上，我们的系统得分为 79.8%，紧随 AgentRunbook-C 的 81.2%，后者也对原始记录使用代理搜索（对文件进行 grep，而不是对事件进行 SQL）。"
+    },
+    {
+     "k": "h",
+     "en": "Agentic search scales with intelligence",
+     "zh": "代理搜索可通过智能进行扩展"
+    },
+    {
+     "k": "p",
+     "en": "Holding all else constant, scores improve with model capability across every benchmark. On DolphinBench, moving from GPT-6 Luna to GPT-6.1 Terra and GPT-6.1 Sol lifts accuracy from 87.2% ($2.47) to 90.5% ($20.32) and 93.8% ($36.38), beating bare 500K in-context learning at every model tier for roughly a tenth of the cost.",
+     "zh": "在其他条件不变的情况下，每个基准测试中的模型能力都会提高分数。在 DolphinBench 上，从 GPT-6 Luna 迁移到 GPT-6.1 Terra 和 GPT-6.1 Sol 将准确率从 87.2%（2.47 美元）提升到 90.5%（20.32 美元）和 93.8%（36.38 美元），在每个模型层以大约十分之一的成本击败了 50 万个上下文学习。"
+    },
+    {
+     "k": "p",
+     "en": "The advantage of stronger models increases as context size grows. Moving from GPT-6 Luna to GPT-6.1 Sol adds +6.4 points on BEAM-100K, +9.9 points on BEAM-1M, and +13.8 points on BEAM-10M (53.2% to 67.0%), and grows from +8.8 points on LongMemEval V1-S to +10.8 points on V1-M. Stronger models are better at writing SQL queries and this translates directly into recall scores.",
+     "zh": "随着上下文大小的增加，更强模型的优势也会增加。从 GPT-6 Luna 迁移到 GPT-6.1 Sol 在 BEAM-100K 上增加了 +6.4 点，在 BEAM-1M 上增加了 +9.9 点，在 BEAM-10M 上增加了 +13.8 点（53.2% 到 67.0%），并且从 LongMemEval V1-S 上的 +8.8 点增长到 V1-M 上的 +10.8 点。更强的模型更擅长编写 SQL 查询，这直接转化为召回分数。"
+    },
+    {
+     "k": "h",
+     "en": "Dreaming adds no gain over logs on strong models",
+     "zh": "在强大的模型上，梦想不会比日志增加任何收益"
+    },
+    {
+     "k": "p",
+     "en": "On Continual Learning Bench's database_exploration suite (40 stateful SQL episodes with a mid-run schema migration), raw logs alone roughly double the stateless baseline on frontier models, lifting mean reward from 0.422 to 0.768 on Opus 5.5 and from 0.282 to 0.727 on GPT-6.1 Terra.",
+     "zh": "在 Continual Learning Bench 的 database_exploration 套件（40 个有状态 SQL 片段以及运行中模式迁移）上，仅原始日志就使前沿模型上的无状态基线大致翻倍，将 Opus 5.5 上的平均奖励从 0.422 提升到 0.768，在 GPT-6.1 Terra 上从 0.282 提升到 0.727。"
+    },
+    {
+     "k": "p",
+     "en": "Adding sleep-time wiki consolidation helps smaller and mid-tier models (+0.227 on Sonnet 5.5, +0.134 on Haiku 5.5, and +0.118 on GPT-6 Luna), reduces to +0.039 within run-to-run spread on GPT-6.1 Sol, and disappears on the strongest models (-0.004 on GPT-6.1 Terra and -0.011 on Opus 5.5). Wikis act as a scaffold for weaker models, while stronger models reconstruct what they need better from the raw event log.",
+     "zh": "添加睡眠时间 wiki 整合有助于小型和中型模型（Sonnet 5.5 上为 +0.227，Haiku 5.5 上为 +0.134，GPT-6 Luna 上为 +0.118），在 GPT-6.1 Sol 上的运行间分布内减少到 +0.039，并在最强模型上消失（GPT-6.1 Terra 上为 -0.004，Opus 上为 -0.011） 5.5）。 Wiki 充当较弱模型的支架，而较强的模型则从原始事件日志中更好地重建它们需要的内容。"
+    },
+    {
+     "k": "h",
+     "en": "Discussion",
+     "zh": "讨论"
+    },
+    {
+     "k": "h",
+     "en": "Deferring compression until query time",
+     "zh": "将压缩推迟到查询时间"
+    },
+    {
+     "k": "p",
+     "en": "Encoding and consolidation in memory systems compress raw events into a store, aiming to reduce uncertainty in future queries during retrieval. However, this approach loses valuable information by trying to guess future queries.",
+     "zh": "内存系统中的编码和整合将原始事件压缩到存储中，旨在减少检索期间未来查询的不确定性。然而，这种方法通过尝试猜测未来的查询而丢失了有价值的信息。"
+    },
+    {
+     "k": "p",
+     "en": "In contrast, agentic search over an event log defers compression of information until query time. As model capabilities increase, they get better at finding task-relevant information directly from the raw logs.",
+     "zh": "相反，对事件日志的代理搜索将信息压缩推迟到查询时间。随着模型功能的增强，他们能够更好地直接从原始日志中查找与任务相关的信息。"
+    },
+    {
+     "k": "p",
+     "en": "For example, one of the tasks in Continual Learning Bench involves searching a database of a store inventory to find the mean deviation of electronics price. The trap is that the relevant table has three price columns after migration: prc, prc_usd, and prc_v2.",
+     "zh": "例如，Continual Learning Bench 中的任务之一涉及搜索商店库存数据库以查找电子产品价格的平均偏差。陷阱是迁移后相关表有三个价格列：prc、prc_usd 和 prc_v2。"
+    },
+    {
+     "k": "p",
+     "en": "Sonnet 5.5, even with logs and dreaming wiki, uses four DB queries and gets the wrong answer. Its notes hadn't saved the correct column to look at post-migration for this particular query and it resorts to guessing a wrong answer.",
+     "zh": "Sonnet 5.5，即使有日志和梦想维基，也使用四个数据库查询并得到错误的答案。它的注释没有保存正确的列来查看此特定查询的迁移后，它只能猜测错误的答案。"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile Opus 5.5 with raw logs gets the answer in a single query. It searches for \"electronics price\" in the event log, spots items_g2 and prc_v2 around event positions 67-68. Then it runs a query (\"SELECT ... FROM events WHERE position >= 76 OR record LIKE '%prc_v2%'\") to read the exact post-migration tail. After that it gets the right answer in a single DB query:",
+     "zh": "同时，具有原始日志的 Opus 5.5 在单个查询中即可获得答案。它在事件日志中搜索“电子产品价格”，在事件位置 67-68 周围发现 items_g2 和 prc_v2。然后它运行一个查询（“SELECT ... FROM events WHERE position >= 76 OR record LIKE '%prc_v2%'”）来读取准确的迁移后尾部。之后，它在单个数据库查询中获得正确的答案："
+    },
+    {
+     "k": "code",
+     "en": "SELECT\n   COUNT(*),\n   AVG(prc_v2) / 100.0 AS avg_d,\n   AVG(ABS(prc_v2 - (SELECT AVG(prc_v2) FROM items_g2 WHERE prc_v2 > 0))) / 100.0 AS mad\n FROM items_g2\n WHERE prc_v2 > 0;",
+     "zh": "SELECT\n   COUNT(*),\n   AVG(prc_v2) / 100.0 AS avg_d,\n   AVG(ABS(prc_v2 - (SELECT AVG(prc_v2) FROM items_g2 WHERE prc_v2 > 0))) / 100.0 AS mad\n FROM items_g2\n WHERE prc_v2 > 0;"
+    },
+    {
+     "k": "p",
+     "en": "Letta's sleep time compute paper noticed similar results. They found that offline pre-computation of a memory store helped most when queries were predictable from context. When queries are hard to predict, they conclude that test-time compute is preferable. They also found that on Stateful GSM-Symbolic and on their agentic SWE-Features benchmark, standard test-time compute over raw context outperformed pre-computed stores when given higher test-time budgets.",
+     "zh": "莱塔的睡眠时间计算论文也发现了类似的结果。他们发现，当查询可从上下文中预测时，内存存储的离线预计算最有帮助。当查询难以预测时，他们得出结论，测试时计算更可取。他们还发现，在 Stateful GSM-Symbolic 和代理 SWE-Features 基准测试中，当给出更高的测试时间预算时，原始上下文上的标准测试时间计算优于预先计算的存储。"
+    },
+    {
+     "k": "h",
+     "en": "Maximising the epistemic value of search",
+     "zh": "最大化搜索的认知价值"
+    },
+    {
+     "k": "p",
+     "en": "Does this mean we do not need memory systems at all? While letting a model search the event log for every query might in principle lead to better performance, it might not be practical for all tasks. For user-facing applications where latency matters, we often want less inference compute within turns.",
+     "zh": "这是否意味着我们根本不需要记忆系统？虽然让模型在事件日志中搜索每个查询原则上可能会带来更好的性能，但它可能不适用于所有任务。对于延迟很重要的面向用户的应用程序，我们通常希望轮流内进行更少的推理计算。"
+    },
+    {
+     "k": "p",
+     "en": "Active inference gives us a useful framework for thinking about memory systems and optimising them. Epistemic foraging refers to the active search for information in closed-loop systems (like agentic search) to reduce uncertainty about the world. Epistemic value is the expected reduction in task-related uncertainty afforded by a given action.",
+     "zh": "主动推理为我们提供了一个有用的框架来思考内存系统并优化它们。认知搜寻是指在闭环系统中主动搜索信息（如代理搜索）以减少世界的不确定性。认知价值是给定行动所带来的与任务相关的不确定性的预期减少。"
+    },
+    {
+     "k": "p",
+     "en": "The goal of a memory store is to maximise the epistemic value of search over an event log. There are two ways to do this: eliminate search hops for frequently accessed information by caching it, and reduce the hops needed for everything else by increasing information scent.",
+     "zh": "内存存储的目标是最大化事件日志搜索的认知价值。有两种方法可以做到这一点：通过缓存消除经常访问的信息的搜索跃点，并通过增加信息气味来减少其他所有信息所需的跃点。"
+    },
+    {
+     "k": "h",
+     "en": "Memory as a cache over past events",
+     "zh": "内存作为过去事件的缓存"
+    },
+    {
+     "k": "p",
+     "en": "One way to reduce the cost of searching events is by caching frequently accessed information. This could be viewed as a materialised view of a frequent search that affords zero hops to find relevant information.",
+     "zh": "降低搜索事件成本的一种方法是缓存经常访问的信息。这可以被视为频繁搜索的具体化视图，它提供零跳来查找相关信息。"
+    },
+    {
+     "k": "p",
+     "en": "For example, take the case of a personal assistant that handles a user's day to day tasks. Knowing where the user stays might be useful information possibly revealed through conversation events.",
+     "zh": "例如，以处理用户日常任务的个人助理为例。了解用户停留在哪里可能是通过对话事件揭示的有用信息。"
+    },
+    {
+     "k": "p",
+     "en": "It is expensive to always search the event log for any future task that requires the user's location (e.g., setting the timezone when booking a meeting). In this case, the user's location could be cached with reference to the events where this information was derived from and stored within the context window.",
+     "zh": "始终在事件日志中搜索任何需要用户位置的未来任务（例如，在预订会议时设置时区）的成本很高。在这种情况下，可以参考从上下文窗口导出并存储在上下文窗口中的事件来缓存用户的位置。"
+    },
+    {
+     "k": "p",
+     "en": "When a new event contradicts something stored in cache (e.g., user moves to new location), it could be invalidated and linked to the new event. This design also allows for more sophisticated patterns like invalidating certain information when an event happens (e.g., invalidate after a certain time period).",
+     "zh": "当新事件与缓存中存储的内容相矛盾时（例如，用户移动到新位置），它可能会失效并链接到新事件。这种设计还允许更复杂的模式，例如在事件发生时使某些信息无效（例如，在特定时间段后无效）。"
+    },
+    {
+     "k": "p",
+     "en": "A similar bind is observed in the transformer architecture. Linear attention layers compress past tokens into a fixed-size state matrix before future queries are known. Full self-attention keeps the full KV history and waits until a query arrives to attend over it. Hybrid models like Kimi K3 use linear attention for speed, backed by full attention layers for exact recall.",
+     "zh": "在变压器架构中观察到类似的绑定。在知道未来的查询之前，线性注意力层将过去的标记压缩到固定大小的状态矩阵中。完全自注意力会保留完整的 KV 历史记录，并等待查询到达来关注它。像 Kimi K3 这样的混合模型使用线性注意力来提高速度，并由完整注意力层支持以实现精确回忆。"
+    },
+    {
+     "k": "h",
+     "en": "Memory as an index over past events",
+     "zh": "记忆作为过去事件的索引"
+    },
+    {
+     "k": "p",
+     "en": "Information scent refers to proximal cues that a searcher can use to find information they want. High information scent reduces the cost of information by reducing the number of hops it takes to reach it. Information scent also prevents the class of problem where an agent gives up search too early.",
+     "zh": "信息气味是指搜索者可以用来查找他们想要的信息的邻近线索。高信息气味通过减少到达信息所需的跳数来降低信息成本。信息嗅觉还可以防止代理过早放弃搜索的问题。"
+    },
+    {
+     "k": "p",
+     "en": "FTS5 search snippets, query results, and table names are examples of information scents. In addition to these, summaries of logical episodes in the event logs could also act as an index. Codex's hierarchical organisation of a memory summary and session summaries linked to raw sessions is an example of this approach.",
+     "zh": "FTS5 搜索片段、查询结果和表名称都是信息气味的示例。除此之外，事件日志中逻辑事件的摘要也可以充当索引。 Codex 对内存摘要和链接到原始会话的会话摘要的分层组织就是这种方法的一个示例。"
+    },
+    {
+     "k": "h",
+     "en": "A bitter-lesson friendly memory system",
+     "zh": "一个痛苦的教训友好的记忆系统"
+    },
+    {
+     "k": "p",
+     "en": "We propose a design for a memory system that's built as a hierarchy of derived views over an immutable event log. Notice how it mirrors a computer's memory hierarchy from fast, small CPU caches down to RAM and disk.",
+     "zh": "我们提出了一种内存系统的设计，该系统构建为不可变事件日志上派生视图的层次结构。请注意它如何将计算机的内存层次结构从快速、小型 CPU 缓存镜像到 RAM 和磁盘。"
+    },
+    {
+     "k": "p",
+     "en": "L0 (Hot Cache): Materialised views, zero hop. Sized by access frequency.",
+     "zh": "L0（热缓存）：物化视图，零跳。按访问频率调整大小。"
+    },
+    {
+     "k": "p",
+     "en": "L1 (Index): High scent pointers into the event log, one hop.",
+     "zh": "L1（索引）：进入事件日志的高气味指针，一跳。"
+    },
+    {
+     "k": "p",
+     "en": "L2 (Event Log): Lossless source of truth, unlimited capacity.",
+     "zh": "L2（事件日志）：无损事实来源，无限容量。"
+    },
+    {
+     "k": "p",
+     "en": "This essay doesn't go deeper into an implementation of this approach and how it performs. That will be for a future one.",
+     "zh": "本文没有深入探讨这种方法的实现及其执行方式。这将是未来的事情。"
+    },
+    {
+     "k": "h",
+     "en": "Conclusion",
+     "zh": "结论"
+    },
+    {
+     "k": "p",
+     "en": "If Nolan's Shelby had access to every single frame of his life recorded and stored as a video, he might have been better off searching the recordings to accomplish his goals.",
+     "zh": "如果诺兰扮演的谢尔比能够访问他生活中的每一帧记录并存储为视频，他可能会更好地搜索录音来实现他的目标。"
+    },
+    {
+     "k": "p",
+     "en": "In designing memory systems for agents, we've carried over some of the implicit constraints of biological systems, which are resource constrained and organised to make the most of available space. Raw sensory events are ephemeral and can't be accessed again. Hence, every event has to be encoded in a compressed form, decoded and consolidated later.",
+     "zh": "在为智能体设计记忆系统时，我们继承了生物系统的一些隐含约束，这些约束是资源受限的，并且经过组织以充分利用可用空间。原始感官事件是短暂的，无法再次访问。因此，每个事件都必须以压缩形式进行编码，然后进行解码和合并。"
+    },
+    {
+     "k": "p",
+     "en": "The same constraints don't apply to computers, where we have practically unlimited storage space for events within an agent's lifetime. Memory systems should focus on reducing the cost of search over an immutable event log.",
+     "zh": "同样的限制不适用于计算机，在计算机上，我们对于代理生命周期内的事件几乎拥有无限的存储空间。内存系统应该专注于降低对不可变事件日志的搜索成本。"
+    },
+    {
+     "k": "p",
+     "en": "ps: If you're building or evaluating agent memory systems and want to run custom benchmarks over your own tasks and traces, try Hatchery.",
+     "zh": "ps：如果您正在构建或评估代理内存系统，并希望对您自己的任务和跟踪运行自定义基准测试，请尝试 Hatchery。"
+    },
+    {
+     "k": "h",
+     "en": "Cite this article",
+     "zh": "引用这篇文章"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "8507463ce7",
+   "topic": "tech",
+   "url": "https://toolbox.rss.here.now/",
+   "source": "toolbox.rss.here.now",
+   "image": "https://here.now/og/proud-hollow-p79v.jpg",
+   "lang": "en",
+   "score": 2.094,
+   "status": "full",
+   "title_en": "RSS Still Works",
+   "title_zh": "RSS 仍然有效",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The biggest hosted reader. Clean, fast, and AI-assisted (Leo) for monitoring and research. Free up to 100 sources.",
+     "zh": "最大的托管读者。干净、快速且人工智能辅助 (Leo) 的监测和研究。免费最多 100 个资源。"
+    },
+    {
+     "k": "h",
+     "en": "What's new",
+     "zh": "有什么新消息"
+    },
+    {
+     "k": "h",
+     "en": "Web & hosted readers",
+     "zh": "网络和托管读者"
+    },
+    {
+     "k": "p",
+     "en": "Hosted reader with social layers: train your feed with a learning filter, share stories, and read the original site view.",
+     "zh": "具有社交层的托管阅读器：使用学习过滤器训练您的提要、分享故事并阅读原始站点视图。"
+    },
+    {
+     "k": "p",
+     "en": "Quiet, fast, reliable hosted reader with RSS/Atom/JSON feed support, comments, and full-text extraction.",
+     "zh": "安静、快速、可靠的托管阅读器，具有 RSS/Atom/JSON 提要支持、评论和全文提取。"
+    },
+    {
+     "k": "p",
+     "en": "Google Reader's spiritual heir: folders, star, share, and a social following model without the algorithm.",
+     "zh": "Google Reader 的精神继承人：文件夹、星标、共享以及无需算法的社交关注模型。"
+    },
+    {
+     "k": "p",
+     "en": "New sync service (Aug 2026) that speaks Google Reader, FreshRSS and Fever, so the app you already use just keeps working — plus a keyboard-first web reader, automations, and newsletter-to-RSS. 14-day trial, then $29–39/yr.",
+     "zh": "新的同步服务（2026 年 8 月）支持 Google Reader、FreshRSS 和 Fever，因此您已经使用的应用程序可以继续运行，此外还有键盘优先的网络阅读器、自动化功能以及时事通讯到 RSS 的功能。 14 天试用，然后每年 29-39 美元。"
+    },
+    {
+     "k": "p",
+     "en": "Read-later and RSS in one app, with serious highlighting, search, and AI note-taking on top of your feeds.",
+     "zh": "稍后阅读和 RSS 集于一个应用程序中，在您的提要之上提供重要的突出显示、搜索和人工智能笔记功能。"
+    },
+    {
+     "k": "p",
+     "en": "AI-native reader from the RSSNext crew, built to pair with RSSHub. Roughly $1/mo — an \"info aquarium\" of one stream.",
+     "zh": "来自 RSSNext 团队的人工智能原生阅读器，专为与 RSSHub 配对而设计。大约 1 美元/月——一个流的“信息水族馆”。"
+    },
+    {
+     "k": "p",
+     "en": "Lightweight Google Reader-style reader — use the hosted instance or run it yourself with Docker.",
+     "zh": "轻量级 Google Reader 风格的阅读器 — 使用托管实例或使用 Docker 自行运行。"
+    },
+    {
+     "k": "p",
+     "en": "Ranked daily-sweep reader: groups repeated stories, learns from what you open, and installs as a PWA. Your public profile doubles as an RSS linklog.",
+     "zh": "排名每日扫读的读者：对重复的故事进行分组，从您打开的内容中学习，并作为 PWA 进行安装。您的公开个人资料兼作 RSS 链接日志。"
+    },
+    {
+     "k": "p",
+     "en": "Calm, chronologically sorted reader that leaves things out on purpose: no ads, no AI summaries, no algorithmic \"relevance\", no tracking pixels. Focus mode gives one article the whole screen, j/k keyboard nav, OPML in and out; free covers 150 feeds, Pro ($5/mo) adds 250 feeds, more history and the API.",
+     "zh": "冷静、按时间顺序排序的读者，故意遗漏内容：没有广告，没有人工智能摘要，没有算法“相关性”，没有跟踪像素。焦点模式为一篇文章提供整个屏幕、j/k 键盘导航、OPML 输入和输出；免费版涵盖 150 个提要，专业版（5 美元/月）添加 250 个提要、更多历史记录和 API。"
+    },
+    {
+     "k": "p",
+     "en": "Single-column reader with no unread count: filter the stream by text, audio or video, group feeds into lists that publish their own RSS, Atom and OPML feeds, and bookmark anything with a bookmarklet or iOS shortcut. Webmentions, plus sign-in with your own domain via IndieAuth. 30-day free trial, then €3/month (€5 monthly).",
+     "zh": "没有未读计数的单列阅读器：按文本、音频或视频过滤流，将提要分组到发布自己的 RSS、Atom 和 OPML 提要的列表中，并使用书签或 iOS 快捷方式为任何内容添加书签。网络提及，以及通过 IndieAuth 使用您自己的域登录。 30 天免费试用，然后每月 3 欧元（每月 5 欧元）。"
+    },
+    {
+     "k": "p",
+     "en": "Hosted Google Reader-style reader: chronological, folders, unread counts, j/k/s/m shortcuts, muted words, OPML in and out, and Bluesky profiles as feeds. Free up to 2,000 feeds, with Android and Huawei apps, Chrome, Firefox and Edge extensions, and 21 interface languages.",
+     "zh": "托管的 Google Reader 式阅读器：按时间顺序、文件夹、未读计数、j/k/s/m 快捷方式、静音单词、OPML 输入和输出以及作为提要的 Bluesky 配置文件。免费提供多达 2,000 个源，包含 Android 和华为应用程序、Chrome、Firefox 和 Edge 扩展以及 21 种界面语言。"
+    },
+    {
+     "k": "p",
+     "en": "AI-curated topic feeds drawn from 200+ RSS sources and news outlets: browse preset topics or describe your own without signing up, with optional email delivery.",
+     "zh": "AI 策划的主题提要来自 200 多个 RSS 源和新闻媒体：浏览预设主题或描述您自己的主题，无需注册，还可以选择电子邮件发送。"
+    },
+    {
+     "k": "p",
+     "en": "Free browser-based reader with explicit ranking controls: pick outlets, weight source priorities, boost or mute topics, and save stories to a reading list with audio playback. Browse the guest briefing without an account, or sign in with Google for OPML import and export (with feed preview) and cross-device sync.",
+     "zh": "基于浏览器的免费阅读器，具有明确的排名控制：选择渠道、权重源优先级、增强或静音主题，以及将故事保存到带有音频播放的阅读列表中。无需帐户即可浏览来宾简报，或使用 Google 登录以进行 OPML 导入和导出（带摘要预览）以及跨设备同步。"
+    },
+    {
+     "k": "p",
+     "en": "Hosted reader that brings blog feeds, podcasts (as text), newsletters, YouTube videos, PDFs, EPUBs and Kindle highlights into one searchable library. Includes OPML import, full-text search across scanned PDFs and transcripts, Markdown and annotated-PDF export, and a Daily Recap of five past highlights, with mobile apps and a Chrome extension in beta. 7-day free trial (read-only after), then $9.99/mo, $99.99/yr or $399 lifetime.",
+     "zh": "托管阅读器，可将博客提要、播客（作为文本）、时事通讯、YouTube 视频、PDF、EPUB 和 Kindle 亮点集成到一个可搜索库中。包括 OPML 导入、跨扫描 PDF 和成绩单的全文搜索、Markdown 和带注释的 PDF 导出，以及过去五个亮点的每日回顾，以及移动应用程序和测试版 Chrome 扩展。 7 天免费试用（之后只读），然后每月 9.99 美元、每年 99.99 美元或终身 399 美元。"
+    },
+    {
+     "k": "p",
+     "en": "Hosted reader for sites, newsletters and writers with chronological, algorithm-free timelines, ad-free reading, collections and OPML import/export across web, iOS and Chrome/Firefox extensions. Free up to 25 sites; Pro ($3.99/mo or $39.99/yr CAD) raises limits and adds News Flash roundups, newsletters, highlights and AI summaries.",
+     "zh": "为网站、时事通讯和作家提供的托管阅读器，具有按时间顺序排列、无算法的时间线、无广告的阅读、收藏以及跨 Web、iOS 和 Chrome/Firefox 扩展的 OPML 导入/导出功能。免费最多 25 个站点； Pro（每月 3.99 美元或每年 39.99 美元加元）提高了限制，并添加了新闻快讯综述、时事通讯、亮点和人工智能摘要。"
+    },
+    {
+     "k": "p",
+     "en": "Fast, chronological browser reader for blogs, news sites, YouTube channels and newsletters (via private inboxes) with folders, tracked or untracked feeds, WebSub real-time updates and OPML import/export. Works without an account; free Early Adopter accounts sync up to 1,000 feeds.",
+     "zh": "快速、按时间顺序浏览的浏览器阅读器，适用于博客、新闻网站、YouTube 频道和时事通讯（通过私人收件箱），包含文件夹、跟踪或未跟踪的提要、WebSub 实时更新和 OPML 导入/导出。无需帐户即可工作；免费的早期采用者帐户可同步多达 1,000 个源。"
+    },
+    {
+     "k": "p",
+     "en": "Free browser-based RSS/Atom reader with curated source discovery, folders, OPML import/export and story clustering across outlets, plus a standalone RSS Feed Finder for websites and YouTube. Works without an account, with optional sign-in for cross-device sync.",
+     "zh": "基于浏览器的免费 RSS/Atom 阅读器，具有精选的源发现、文件夹、OPML 导入/导出和跨渠道的故事聚类，以及适用于网站和 YouTube 的独立 RSS Feed Finder。无需帐户即可使用，可选择登录以进行跨设备同步。"
+    },
+    {
+     "k": "h",
+     "en": "Self-hosted readers",
+     "zh": "自托管读者"
+    },
+    {
+     "k": "p",
+     "en": "The minimalist's dream: a single Go binary + PostgreSQL, text-first UI, Fever and Google Reader APIs for mobile clients. Sips ~100MB RAM.",
+     "zh": "极简主义者的梦想：单个 Go 二进制文件 + PostgreSQL、文本优先 UI、面向移动客户端的 Fever 和 Google Reader API。啜饮〜100MB RAM。"
+    },
+    {
+     "k": "p",
+     "en": "A polished React front-end for Miniflux, deployable as static files or Docker — the modern UI Miniflux itself skips.",
+     "zh": "Miniflux 的完美 React 前端，可部署为静态文件或 Docker — 现代 UI Miniflux 本身会跳过。"
+    },
+    {
+     "k": "p",
+     "en": "The most popular PHP self-hosted reader: categories, tags, filters, stats, webhooks, extensions, and multi-protocol APIs.",
+     "zh": "最流行的 PHP 自托管阅读器：类别、标签、过滤器、统计信息、Webhooks、扩展和多协议 API。"
+    },
+    {
+     "k": "p",
+     "en": "Multi-user self-hosted reader (Symfony API + Angular SPA) with full-text article extraction, email digests, saved searches and OPML. One-line Docker install.",
+     "zh": "多用户自托管阅读器（Symfony API + Angular SPA），具有全文文章提取、电子邮件摘要、保存的搜索和 OPML。一行 Docker 安装。"
+    },
+    {
+     "k": "p",
+     "en": "The veteran PHP reader with a plugin system and dedicated mobile clients. A settled workflow for seasoned self-hosters.",
+     "zh": "资深的 PHP 阅读器，带有插件系统和专用的移动客户端。适合经验丰富的自助托管者的固定工作流程。"
+    },
+    {
+     "k": "p",
+     "en": "\"Yet another rss reader\": one binary, embedded SQLite, zero fuss. Runs as a tray app or headless over the browser. Fever API included.",
+     "zh": "“又一个 RSS 阅读器”：一个二进制、嵌入式 SQLite，零麻烦。作为托盘应用程序运行或在浏览器上无头运行。包括发烧 API。"
+    },
+    {
+     "k": "p",
+     "en": "Yarr's younger, prettier sibling — Go + TypeScript, proper PWA, Fever API. Deliberately ships zero AI features.",
+     "zh": "Yarr 更年轻、更漂亮的兄弟姐妹 — Go + TypeScript、适当的 PWA、Fever API。故意提供零人工智能功能。"
+    },
+    {
+     "k": "p",
+     "en": "New 2026 multi-user reader (Docker, Postgres or SQLite) with rule engines, webhooks, ntfy/Telegram alerts, and a Google Reader API for mobile clients.",
+     "zh": "新的 2026 多用户阅读器（Docker、Postgres 或 SQLite）带有规则引擎、webhooks、ntfy/Telegram 警报以及适用于移动客户端的 Google Reader API。"
+    },
+    {
+     "k": "p",
+     "en": "Self-hosted Python + HTMX reader: CSS-selector scraping for pages without feeds, rule-based filtering, full-text extraction, and bring-your-own-key AI summaries and morning briefings.",
+     "zh": "自托管Python + HTMX阅读器：CSS选择器抓取没有提要的页面、基于规则的过滤、全文提取以及自带密钥的AI摘要和早间简报。"
+    },
+    {
+     "k": "p",
+     "en": "A modern self-hosted web front-end for FreshRSS: three-column desktop layout, installable PWA with offline reading, Readability extraction, and nested labels — over the Google Reader API.",
+     "zh": "FreshRSS 的现代自托管 Web 前端：三列桌面布局、具有离线阅读功能的可安装 PWA、可读性提取和嵌套标签 - 通过 Google Reader API。"
+    },
+    {
+     "k": "p",
+     "en": "A \"multipurpose\" PHP reader: RSS, live streams, and mashups in one self-hosted web app.",
+     "zh": "一款“多用途”PHP 阅读器：一个自托管 Web 应用程序中的 RSS、实时流和混搭。"
+    },
+    {
+     "k": "p",
+     "en": "Minimalist PHP/MySQL aggregator: a cron job fetches and parses every feed in the background, so pages render instantly instead of waiting on the network. Responsive down to a phone, OPML in and out, AGPL-licensed and still shipping releases after 13 years.",
+     "zh": "极简 PHP/MySQL 聚合器：cron 作业在后台获取并解析每个提要，因此页面会立即呈现，而不是在网络上等待。响应手机，OPML 输入和输出，AGPL 许可，13 年后仍在发布版本。"
+    },
+    {
+     "k": "p",
+     "en": "The news reader that comes with Nextcloud: subscribe in the browser, read in the web UI or the Android app, with categories, starred items and automatic cleanup. Installs in one click from the app store, and a self-hosted Nextcloud turns into a full reader stack with your own accounts.",
+     "zh": "Nextcloud 附带的新闻阅读器：在浏览器中订阅，在 Web UI 或 Android 应用程序中阅读，具有类别、加星标的项目和自动清理功能。从应用程序商店中单击一下即可安装，自托管的 Nextcloud 会变成带有您自己帐户的完整阅读器堆栈。"
+    },
+    {
+     "k": "p",
+     "en": "A self-hosted start page rather than a reader: YAML-configured cards that pull RSS alongside calendar, GitHub, weather and search. No login by design (it is meant for your own network), English and French, systemd installer included.",
+     "zh": "自托管起始页而不是阅读器：YAML 配置的卡片，可将 RSS 与日历、GitHub、天气和搜索一起提取。设计无需登录（适用于您自己的网络），英语和法语，包括 systemd 安装程序。"
+    },
+    {
+     "k": "p",
+     "en": "Self-hosted MIT-licensed Node.js/SQLite server (FeedKeeper Core) with a built-in web reader, full-text search, Markdown notes and a remote MCP endpoint, paired with native SwiftUI apps for Mac, iPhone and iPad. Optional FeedKeeper Cloud (€2.99/mo, or AI Pro €6.99/mo with daily newspaper editions) after a 14-day trial.",
+     "zh": "自托管 MIT 许可的 Node.js/SQLite 服务器 (FeedKeeper Core)，具有内置 Web 阅读器、全文搜索、Markdown 注释和远程 MCP 端点，与适用于 Mac、iPhone 和 iPad 的本机 SwiftUI 应用程序配对。试用 14 天后，可选 FeedKeeper Cloud（2.99 欧元/月，或 AI Pro 6.99 欧元/月，每日报纸版）。"
+    },
+    {
+     "k": "p",
+     "en": "AGPL-3.0 self-hosted feed reader that scores every item for Signal, Facts and Hype, folds multi-source coverage into a single story timeline, and learns from your votes and keywords. Includes a PWA web UI, CLI, TUI, MCP server, browser extensions, and Raindrop.io/Readwise export.",
+     "zh": "AGPL-3.0 自托管提要阅读器，可以对每个项目的信号、事实和炒作进行评分，将多源报道折叠到单个故事时间线中，并从您的投票和关键字中学习。包括 PWA Web UI、CLI、TUI、MCP 服务器、浏览器扩展和 Raindrop.io/Readwise 导出。"
+    },
+    {
+     "k": "p",
+     "en": "MIT-licensed proactive news agent that sweeps RSS/Atom feeds, Hacker News, GitHub releases and web topics on a cron tick, deduplicates stories, and classifies items by Hype, Facts and Signal using jev with checkpointed SQLite state. Includes a web UI, TUI and CLI.",
+     "zh": "麻省理工学院许可的主动新闻代理，可在 cron 滴答上扫描 RSS/Atom 提要、黑客新闻、GitHub 版本和网络主题，删除重复的故事，并使用带有检查点 SQLite 状态的 jev 按炒作、事实和信号对项目进行分类。包括 Web UI、TUI 和 CLI。"
+    },
+    {
+     "k": "h",
+     "en": "Desktop & mobile readers",
+     "zh": "桌面和移动阅读器"
+    },
+    {
+     "k": "p",
+     "en": "The gold standard free Apple reader (Mac/iOS). iCloud sync or connect Feedbin, Feedly, Inoreader, FreshRSS and more.",
+     "zh": "黄金标准免费 Apple 阅读器 (Mac/iOS)。 iCloud 同步或连接 Feedbin、Feedly、Inoreader、FreshRSS 等。"
+    },
+    {
+     "k": "p",
+     "en": "The design benchmark on Mac/iOS. The new timeline-style app mixes RSS with podcasts, YouTube, Mastodon and Bluesky in one stream.",
+     "zh": "Mac/iOS 上的设计基准。这款新的时间线风格应用程序将 RSS 与播客、YouTube、Mastodon 和 Bluesky 混合在一个流中。"
+    },
+    {
+     "k": "p",
+     "en": "Material You Android reader (7k+ stars) that syncs via FreshRSS, Fever or Google Reader APIs — full-text, offline, no account needed.",
+     "zh": "Material 您的 Android 阅读器（7k+ 星）通过 FreshRSS、Fever 或 Google Reader API 同步 - 全文、离线、无需帐户。"
+    },
+    {
+     "k": "p",
+     "en": "The Iconfactory's universal Apple app: a unified chronological timeline fed by connectors for RSS, Atom, JSON Feed, Mastodon, Bluesky, Tumblr, YouTube, Reddit and podcasts — plus third-party connectors, muffle/mute rules, and iCloud position sync. Free; Premium is $1.99/mo, $19.99/yr or $79.99 lifetime.",
+     "zh": "Iconfactory 的通用 Apple 应用程序：统一的时间线，由 RSS、Atom、JSON Feed、Mastodon、Bluesky、Tumblr、YouTube、Reddit 和播客连接器提供，以及第三方连接器、静音/静音规则和 iCloud 位置同步。自由的;保费为 1.99 美元/月、19.99 美元/年或 79.99 美元/终身。"
+    },
+    {
+     "k": "p",
+     "en": "New Apple-native reader built around a \"river\" instead of unread counts: each source ages at its own speed, so nothing piles up. Syncs Feedbin, Miniflux, FreshRSS and more.",
+     "zh": "新的苹果原生阅读器围绕“河流”构建，而不是未读计数：每个来源都以自己的速度老化，因此不会堆积任何内容。同步 Feedbin、Miniflux、FreshRSS 等。"
+    },
+    {
+     "k": "p",
+     "en": "Customizable iPhone/iPad/Mac reader, pay once: free up to 6 local and 6 iCloud feeds; one purchase unlocks sync with The Old Reader, Miniflux, FreshRSS, Feedbin and Inoreader.",
+     "zh": "可定制的iPhone/iPad/Mac阅读器，一次付费：免费最多6个本地和6个iCloud feed；一次购买即可解锁与 The Old Reader、Miniflux、FreshRSS、Feedbin 和 Inoreader 的同步。"
+    },
+    {
+     "k": "p",
+     "en": "Polished iOS and Mac reader with standout typography. Base app free; Premium adds article actions, custom icons, and native FreshRSS + Miniflux sync (5.0, Sept 2026).",
+     "zh": "精美的 iOS 和 Mac 阅读器，具有出色的排版。基础应用程序免费； Premium 添加了文章操作、自定义图标和本机 FreshRSS + Miniflux 同步（5.0，2026 年 9 月）。"
+    },
+    {
+     "k": "p",
+     "en": "iOS reader that excels at offline full-text: it fetches complete articles automatically, so your reading survives the subway.",
+     "zh": "擅长离线全文阅读的 iOS 阅读器：它自动获取完整的文章，让您的阅读即使在地铁里也能幸存。"
+    },
+    {
+     "k": "p",
+     "en": "Privacy-first iPhone/iPad reader: fully offline, strictly chronological, no account, no tracking — optional iCloud sync keeps your devices in step.",
+     "zh": "隐私第一的 iPhone/iPad 阅读器：完全离线、严格按时间顺序、无帐户、无跟踪 — 可选的 iCloud 同步使您的设备保持同步。"
+    },
+    {
+     "k": "p",
+     "en": "The GNOME desktop client for web readers: desktop notifications, fast search, keyboard shortcuts, sync through your service.",
+     "zh": "适用于网络阅读器的 GNOME 桌面客户端：桌面通知、快速搜索、键盘快捷键、通过服务同步。"
+    },
+    {
+     "k": "p",
+     "en": "Cross-platform (Windows/macOS/Linux) Electron reader with a clean Fluent UI and full dark mode. Local or service sync.",
+     "zh": "跨平台（Windows/macOS/Linux）Electron 阅读器，具有干净流畅的 UI 和全暗模式。本地或服务同步。"
+    },
+    {
+     "k": "p",
+     "en": "The terminal reader, actively maintained fork of Newsbeuter. Also works as a client for NewsBlur, The Old Reader, FeedHQ and friends.",
+     "zh": "终端阅读器，积极维护 Newsbeuter 的分支。也是 NewsBlur、The Old Reader、FeedHQ 和朋友的客户。"
+    },
+    {
+     "k": "p",
+     "en": "Android reader with an unusually long list of service backends, plus local and self-hosted options.",
+     "zh": "Android 阅读器具有异常长的服务后端列表，以及本地和自托管选项。"
+    },
+    {
+     "k": "p",
+     "en": "Material You Android reader; syncs via Google Reader / Fever compatible APIs.",
+     "zh": "Material You Android 阅读器；通过 Google Reader / Fever 兼容 API 进行同步。"
+    },
+    {
+     "k": "p",
+     "en": "A smallish, friendly Android reader for Feedbin, FreshRSS, Miniflux and local feeds. On F-Droid and Play, no ads.",
+     "zh": "一个小巧、友好的 Android 阅读器，适用于 Feedbin、FreshRSS、Miniflux 和本地提要。在 F-Droid 和 Play 上，没有广告。"
+    },
+    {
+     "k": "p",
+     "en": "Standalone Android reader from the Smart Launcher team, spun out of the launcher's built-in feed. In Google Play early access; free with Smart Launcher Pro.",
+     "zh": "来自 Smart Launcher 团队的独立 Android 阅读器，源自启动器的内置提要。在 Google Play 抢先体验中；免费使用 Smart Launcher Pro。"
+    },
+    {
+     "k": "p",
+     "en": "Linux desktop reader that syncs with the usual services (Feedbin, TT-RSS, Nextcloud News, etc.).",
+     "zh": "与常用服务（Feedbin、TT-RSS、Nextcloud News 等）同步的 Linux 桌面阅读器。"
+    },
+    {
+     "k": "p",
+     "en": "Young Rust + Tauri desktop reader built for calm reading: offline mode, full-text search, feed discovery, and Google Reader API sync to FreshRSS, Miniflux or TT-RSS.",
+     "zh": "Young Rust + Tauri 桌面阅读器专为平静阅读而打造：离线模式、全文搜索、提要发现以及与 FreshRSS、Miniflux 或 TT-RSS 同步的 Google Reader API。"
+    },
+    {
+     "k": "p",
+     "en": "The long-running free native Mac reader, still quietly maintained.",
+     "zh": "长期运行的免费原生 Mac 阅读器，仍在默默维护。"
+    },
+    {
+     "k": "p",
+     "en": "Yes, the email client. Feeds are built in — a perfectly good reader for people who already live in their inbox.",
+     "zh": "是的，电子邮件客户端。提要是内置的——对于那些已经住在收件箱中的人来说，这是一个完美的阅读器。"
+    },
+    {
+     "k": "p",
+     "en": "Dutch-developed Apple reader covering every platform — iPhone, iPad, Mac, Watch and TV — synced over iCloud with no account to sign up for. Pulls RSS, Atom, JSON, Mastodon, Reddit, YouTube and podcasts, then does full-text extraction, article comments, smart filters, prefilters and rich notes. $4.99 on iOS, $9.99 on macOS, no subscription.",
+     "zh": "荷兰开发的 Apple 阅读器涵盖所有平台 - iPhone、iPad、Mac、Watch 和 TV - 通过 iCloud 同步，无需注册帐户。提取 RSS、Atom、JSON、Mastodon、Reddit、YouTube 和播客，然后进行全文提取、文章评论、智能过滤器、预过滤器和丰富注释。 iOS 上 4.99 美元，macOS 上 9.99 美元，无需订阅。"
+    },
+    {
+     "k": "p",
+     "en": "RSS client and read-later in one app, free with premium tiers: sync with Feedly, Inoreader, FreshRSS, Miniflux, BazQux and a dozen more, or run the built-in engine. Smart folders are live-updated searches that can also mark items read or star them, with a share extension, reader mode and YouTube channels over RSS. $2.99/mo or a $29.99 lifetime unlock.",
+     "zh": "RSS 客户端和稍后阅读在一个应用程序中，免费提供高级版本：与 Feedly、Inoreader、FreshRSS、Miniflux、BazQux 等十几个同步，或运行内置引擎。智能文件夹是实时更新的搜索，还可以通过共享扩展、阅读器模式和通过 RSS 的 YouTube 频道来标记已读项目或为其加注星标。每月 2.99 美元或终身解锁 29.99 美元。"
+    },
+    {
+     "k": "p",
+     "en": "The KDE community feed reader, still shipping steady releases after two decades: fast search, archiving, an internal browser, and a pile of plugins for fetching pages that do not publish a feed. Runs on Linux and Windows.",
+     "zh": "KDE 社区提要阅读器，二十年后仍在稳定发布：快速搜索、存档、内部浏览器以及一堆用于获取不发布提要的页面的插件。在 Linux 和 Windows 上运行。"
+    },
+    {
+     "k": "p",
+     "en": "SwiftUI reader for iPhone, iPad and Mac with its sync service included in the one-time $14.99 price — no subscription. Cached reader HTML and SwiftData queries keep it fast with hundreds of feeds, plus per-feed filters, a Safari subscription extension, Spotlight, Siri and an analytics pane that flags stale feeds.",
+     "zh": "适用于 iPhone、iPad 和 Mac 的 SwiftUI 阅读器，一次性价格 14.99 美元，包含同步服务 — 无需订阅。缓存的阅读器 HTML 和 SwiftData 查询可快速处理数百个提要，以及每个提要过滤器、Safari 订阅扩展、Spotlight、Siri 和标记过时提要的分析窗格。"
+    },
+    {
+     "k": "p",
+     "en": "The 2.8k-star Qt desktop reader for Windows, Linux, BSD and macOS, doubling as a podcast player with built-in mpv. Also speaks XMPP PubSub for real-time entries and the Gemini protocol, and syncs with Feedly, Gmail, FreshRSS, Miniflux, Inoreader, Nextcloud News and Tiny Tiny RSS.",
+     "zh": "适用于 Windows、Linux、BSD 和 macOS 的 2.8k 星 Qt 桌面阅读器，可兼作内置 mpv 的播客播放器。还使用 XMPP PubSub 进行实时条目和 Gemini 协议，并与 Feedly、Gmail、FreshRSS、Miniflux、Inoreader、Nextcloud News 和 Tiny Tiny RSS 同步。"
+    },
+    {
+     "k": "p",
+     "en": "iOS reader that works like a social timeline: no list of blogs to manage, just one chronological stream of items from every feed you subscribe to. RSS, Atom, JSON Feed and OPML import, free with optional tips, and a Mac version on the way.",
+     "zh": "iOS 阅读器的工作方式类似于社交时间轴：无需管理博客列表，只需按时间顺序排列您订阅的每个提要中的项目流。 RSS、Atom、JSON Feed 和 OPML 导入，免费，带有可选提示，Mac 版本即将推出。"
+    },
+    {
+     "k": "p",
+     "en": "Android reader that runs entirely on the device: no account, no sync backend, offline reading, notifications, OPML import and export, Material Design. GPL-3.0, on F-Droid and Google Play, and shipping releases since 2014.",
+     "zh": "完全在设备上运行的 Android 阅读器：无帐户、无同步后端、离线阅读、通知、OPML 导入和导出、Material Design。 GPL-3.0，在 F-Droid 和 Google Play 上，自 2014 年起发布版本。"
+    },
+    {
+     "k": "p",
+     "en": "Native Mac, iPhone and iPad reader that sorts subscriptions by how often they post, so quiet blogs stop getting buried. Free to start; a one-time upgrade to Super Slow Feeds unlocks the full archive and unread filters.",
+     "zh": "原生 Mac、iPhone 和 iPad 阅读器可根据发布频率对订阅进行排序，这样安静的博客就不会被埋没。免费开始；一次性升级至 Super Slow Feeds 可解锁完整存档和未读过滤器。"
+    },
+    {
+     "k": "p",
+     "en": "Customizable Apple-only reader for iPhone, iPad and Mac with themes, per-folder layouts, tinted Home Screen widgets, text-to-speech, private iCloud sync and FreshRSS, Miniflux, NewsBlur or Feedbin backends. Free up to 5 feeds with no account or tracking; Niewz Unlimited ($9.99 one-time) unlocks unlimited feeds, feedless site tracking and background audio.",
+     "zh": "适用于 iPhone、iPad 和 Mac 的可定制 Apple 专用阅读器，具有主题、每个文件夹布局、有色主屏幕小部件、文本转语音、私人 iCloud 同步和 FreshRSS、Miniflux、NewsBlur 或 Feedbin 后端。免费最多 5 个 Feed，无需帐户或跟踪； Niewz Unlimited（一次性 9.99 美元）可解锁无限源、无源站点跟踪和背景音频。"
+    },
+    {
+     "k": "p",
+     "en": "Android RSS/Atom reader with no account and no intermediary server: feeds, logos and images are fetched straight from each site as a card front page that ends, plus an optional twice-daily Edition ranked by on-device feedback. Finds feeds from a site name or URL, follows YouTube channels and Google News topics, and imports OPML; free with one banner ad, closed source.",
+     "zh": "Android RSS/Atom 阅读器，无需帐户，也无需中间服务器：提要、徽标和图像直接从每个站点获取，作为结束的卡片首页，以及根据设备反馈排名的可选每日两次版本。从网站名称或 URL 查找提要，关注 YouTube 频道和 Google 新闻主题，并导入 OPML；免费，带有一个横幅广告，闭源。"
+    },
+    {
+     "k": "p",
+     "en": "Fast, calm iPhone RSS reader with per-feed item limits so busy feeds never drown out quiet ones, recency filters, automatic full-text fetching for teaser feeds, and OPML import/export. Everything stays on-device with no account, ads, or tracking.",
+     "zh": "快速、平静的 iPhone RSS 阅读器，具有每个提要项目限制，因此繁忙的提要永远不会淹没安静的提要、新近度过滤器、自动全文获取摘要提要以及 OPML 导入/导出。一切都保留在设备上，没有帐户、广告或跟踪。"
+    },
+    {
+     "k": "h",
+     "en": "Podcast readers",
+     "zh": "播客读者"
+    },
+    {
+     "k": "p",
+     "en": "Completely open Android podcast player. Subscribe to any RSS feed, download episodes, no account required.",
+     "zh": "完全开放的Android播客播放器。订阅任何 RSS 源、下载剧集，无需帐户。"
+    },
+    {
+     "k": "p",
+     "en": "Open-source, ad-free, account-free podcast app with web, mobile and desktop versions.",
+     "zh": "开源、无广告、无帐户的播客应用程序，提供网络、移动和桌面版本。"
+    },
+    {
+     "k": "p",
+     "en": "Open podcast client (Linux desktop + mobile) with sync through gpodder.net.",
+     "zh": "打开播客客户端（Linux 桌面版 + 移动版）并通过 gpodder.net 进行同步。"
+    },
+    {
+     "k": "p",
+     "en": "Self-hosted media library that treats podcasts, YouTube and PeerTube like one inbox: new items land in an inbox, you reorder them into a queue, and it plays the next one when a track ends — chronologically, not by algorithm. Passkey sign-in, invitation-only accounts, OPML import/export, Docker or systemd.",
+     "zh": "自托管媒体库，将播客、YouTube 和 PeerTube 视为一个收件箱：新项目进入收件箱，您将它们重新排序到队列中，并在曲目结束时播放下一个项目 - 按时间顺序，而不是按算法。密钥登录、仅限邀请的帐户、OPML 导入/导出、Docker 或 systemd。"
+    },
+    {
+     "k": "p",
+     "en": "Podcast player and RSS reader in one app for people with hundreds of subscriptions: podcasts, video podcasts and blog feeds share one library with folders, subfolders, tags, advanced search and saved searches that can become scheduled collections. Chapters, transcripts, OPML import/export, 15 interface languages, Windows app plus web app (phones/tablets) with sync; Android soon. Free in the browser for up to 10 feeds without an account; €9/month or €79 for 12 months after a 7-day trial.",
+     "zh": "一款应用程序中的播客播放器和 RSS 阅读器，适合拥有数百个订阅的用户：播客、视频播客和博客源共享一个库，其中包含文件夹、子文件夹、标签、高级搜索和已保存的搜索（可以成为预定集合）。章节、成绩单、OPML 导入/导出、15 种界面语言、Windows 应用程序和网络应用程序（手机/平板电脑）同步；安卓快了。无需帐户即可在浏览器中免费查看最多 10 个提要； 9 欧元/月，或 7 天试用后 12 个月 79 欧元。"
+    },
+    {
+     "k": "h",
+     "en": "Feed generation & conversion",
+     "zh": "Feed 生成和转化"
+    },
+    {
+     "k": "p",
+     "en": "The world's largest RSS network: 5,000+ instances turning hundreds of platforms into feeds. \"Everything is RSSible.\"",
+     "zh": "全球最大的 RSS 网络：5,000 多个实例将数百个平台转变为提要。 “一切都是 RSSible。”"
+    },
+    {
+     "k": "p",
+     "en": "PHP tool that generates feeds for sites that don't have them — 400+ bridges (YouTube, Mastodon, Telegram, Reddit and more).",
+     "zh": "PHP 工具，可为没有这些网站的网站生成提要 — 400 多个桥（YouTube、Mastodon、Telegram、Reddit 等）。"
+    },
+    {
+     "k": "p",
+     "en": "Garbage in, sanity out: self-hosted Docker service that rewrites clickbait headlines into neutral ones with factual 100-word summaries (via Claude) and republishes a clean feed. Bring your own Anthropic key.",
+     "zh": "垃圾进来，理智出去：自托管的 Docker 服务，将标题诱饵重写为中性标题，并附有 100 字的事实摘要（通过 Claude），并重新发布干净的提要。带上你自己的人择钥匙。"
+    },
+    {
+     "k": "p",
+     "en": "Commercial generator for any URL or social profile, plus widgets, Discord/Slack/Telegram bots and an API.",
+     "zh": "适用于任何 URL 或社交资料的商业生成器，以及小部件、Discord/Slack/Telegram 机器人和 API。"
+    },
+    {
+     "k": "p",
+     "en": "Visual RSS builder: point at a page, click the blocks you want, get a hosted feed URL. Also generates from social pages.",
+     "zh": "可视化 RSS 生成器：指向页面，单击所需的块，获取托管提要 URL。也从社交页面生成。"
+    },
+    {
+     "k": "p",
+     "en": "Free: get an address, every message it receives lands in an RSS feed. Keeps the 10 most recent emails, 30-day retention.",
+     "zh": "免费：获取一个地址，它收到的每条消息都会出现在 RSS 提要中。保留最近 10 封电子邮件，保留 30 天。"
+    },
+    {
+     "k": "p",
+     "en": "Self-hosted automation agents that can watch, scrape, transform, and emit RSS feeds — your own private IFTTT.",
+     "zh": "自托管自动化代理，可以监视、抓取、转换和发送 RSS 源 - 您自己的私人 IFTTT。"
+    },
+    {
+     "k": "p",
+     "en": "Haskell tool that re-publishes older entries from source feeds into new ones, using weighted sampling so stale posts come back more often and recent ones less. Caches sources, filters by minimum age, handles RSS, Atom and RDF, and ships static binaries, a Docker image and a NixOS module.",
+     "zh": "Haskell 工具可以使用加权采样将旧条目从源内容重新发布到新条目中，从而使过时的帖子更频繁地返回，而最近的帖子则更少返回。缓存源、按最小年龄过滤、处理 RSS、Atom 和 RDF，并提供静态二进制文件、Docker 映像和 NixOS 模块。"
+    },
+    {
+     "k": "p",
+     "en": "Reads an OPML list, fetches every feed concurrently and writes one combined Atom feed — built to run on a GitHub Actions schedule and publish to GitHub Pages, so no server of your own is needed. Keeps a disk cache so one flaky feed does not drop out of the mix.",
+     "zh": "读取 OPML 列表，同时获取每个提要并写入一个组合的 Atom 提要 - 构建为按 GitHub Actions 计划运行并发布到 GitHub Pages，因此不需要您自己的服务器。保留磁盘缓存，这样一个片状提要就不会从混合中消失。"
+    },
+    {
+     "k": "p",
+     "en": "Turns your Mastodon bookmarks into an RSS feed your reader can subscribe to. Stateless: it stores nothing, and the credentials ride inside the secret feed URL. MIT-licensed, so anyone can run their own copy; the hosted instance is free.",
+     "zh": "将您的 Mastodon 书签转换为读者可以订阅的 RSS 提要。无状态：它不存储任何内容，凭证位于秘密提要 URL 内。麻省理工学院许可，因此任何人都可以运行自己的副本；托管实例是免费的。"
+    },
+    {
+     "k": "p",
+     "en": "Paste a public Instagram, Facebook, LinkedIn, X, TikTok, YouTube, Substack, Mastodon, Bluesky or Threads profile and get a hosted feed back: it surfaces the platform's own feed when one exists and builds one when it doesn't. Free, tip-funded one-person project.",
+     "zh": "粘贴公共 Instagram、Facebook、LinkedIn、X、TikTok、YouTube、Substack、Mastodon、Bluesky 或 Threads 个人资料并获取托管反馈：当存在平台自己的反馈时，它会显示平台自己的反馈，而当不存在时，它会构建一个反馈。免费、小费资助的单人项目。"
+    },
+    {
+     "k": "p",
+     "en": "Rust CLI tool meant to run on a cron schedule: scrapes websites into RSS 2.0 feeds using CSS selectors in a TOML config, or processes existing feeds with regex include/exclude filters, redirect resolution and Readability full-article extraction. GPL-3.0, installs via Cargo.",
+     "zh": "Rust CLI 工具旨在按 cron 计划运行：使用 TOML 配置中的 CSS 选择器将网站抓取到 RSS 2.0 提要中，或使用正则表达式包含/排除过滤器、重定向解析和可读性全文提取来处理现有提要。 GPL-3.0，通过 Cargo 安装。"
+    },
+    {
+     "k": "h",
+     "en": "Monitoring & alerts",
+     "zh": "监控和警报"
+    },
+    {
+     "k": "p",
+     "en": "Watch pages, feeds and JSON for changes; alert across 85+ channels (Discord, Slack, Telegram, email…). Self-host or use the cloud.",
+     "zh": "监视页面、提要和 JSON 的更改；跨 85 个以上渠道（Discord、Slack、Telegram、电子邮件……）发出警报。自托管或使用云。"
+    },
+    {
+     "k": "p",
+     "en": "Commercial visual change monitoring: browser extension plus web app that watches any part of any page.",
+     "zh": "商业视觉变化监控：浏览器扩展加上网络应用程序，可监控任何页面的任何部分。"
+    },
+    {
+     "k": "p",
+     "en": "Feed-to-email with schedules, digests, filters and webhooks — plus a REST API for managing subscriptions programmatically.",
+     "zh": "包含计划、摘要、过滤器和 Webhooks 的 Feed-to-email，以及用于以编程方式管理订阅的 REST API。"
+    },
+    {
+     "k": "p",
+     "en": "The classic glue: new feed item triggers everything from email and notifications to smart home actions.",
+     "zh": "经典的粘合剂：新的提要项目可以触发从电子邮件和通知到智能家居操作的所有内容。"
+    },
+    {
+     "k": "p",
+     "en": "Automation platform with RSS triggers — push feed items into thousands of apps.",
+     "zh": "具有 RSS 触发器的自动化平台 — 将提要项目推送到数千个应用程序中。"
+    },
+    {
+     "k": "p",
+     "en": "Auto-posts RSS feeds to social networks on a schedule — the feed-to-social pipe.",
+     "zh": "按计划自动将 RSS 源发布到社交网络 - 源到社交管道。"
+    },
+    {
+     "k": "p",
+     "en": "GitHub Actions framework that turns feeds into a daily AI-ranked digest: dedupes near-identical stories, ranks with Gemini, and delivers Markdown or email — $0/month on free tiers.",
+     "zh": "GitHub Actions 框架将提要转化为每日 AI 排名摘要：删除几乎相同的故事的重复数据，与 Gemini 排名，并提供 Markdown 或电子邮件 - 免费套餐每月 0 美元。"
+    },
+    {
+     "k": "p",
+     "en": "Watches your feeds and emails you when one goes missing or breaks: it checks that the XML or JSON actually parses, not just that the URL returns 200. Free, open source, checked roughly every ten minutes, and one click removes a monitor.",
+     "zh": "监视您的提要，并在信息丢失或损坏时向您发送电子邮件：它检查 XML 或 JSON 是否实际解析，而不仅仅是 URL 返回 200。免费、开源，大约每十分钟检查一次，单击即可删除监视器。"
+    },
+    {
+     "k": "p",
+     "en": "Elgato Stream Deck plugin: assign one public RSS or Atom feed to each key and it shows a badge with the new-item count over the source artwork, then opens the site on press. Paste a YouTube channel, GitHub release page or Mastodon profile and it finds the feed for you.",
+     "zh": "Elgato Stream Deck 插件：为每个键分配一个公共 RSS 或 Atom 提要，它会在源艺术品上显示一个带有新项目计数的徽章，然后在按下时打开该网站。粘贴 YouTube 频道、GitHub 发布页面或 Mastodon 个人资料，它就会为您找到提要。"
+    },
+    {
+     "k": "h",
+     "en": "Search & discovery",
+     "zh": "搜索与发现"
+    },
+    {
+     "k": "p",
+     "en": "A search engine for blogs and podcasts — and every search itself is an RSS feed you can subscribe to.",
+     "zh": "博客和播客的搜索引擎 - 每个搜索本身都是您可以订阅的 RSS 提要。"
+    },
+    {
+     "k": "p",
+     "en": "Big open directory: 11,000+ publishers, 61,000+ feeds, full-text searchable.",
+     "zh": "大型开放目录：11,000 多个出版商、61,000 多个提要、全文可搜索。"
+    },
+    {
+     "k": "p",
+     "en": "Massive curated directory of blogs and podcasts by topic, with RSS links on every list.",
+     "zh": "按主题分类的大量博客和播客目录，每个列表上都有 RSS 链接。"
+    },
+    {
+     "k": "p",
+     "en": "One of the longest-running blog directories, still accepting submissions.",
+     "zh": "运行时间最长的博客目录之一，仍在接受提交。"
+    },
+    {
+     "k": "p",
+     "en": "Search engine that deliberately favors the small, independent, and interesting web — where RSS lives.",
+     "zh": "故意偏爱小型、独立且有趣的网络的搜索引擎——RSS 就在其中。"
+    },
+    {
+     "k": "p",
+     "en": "Curated directory of active, working RSS feed submission sites and podcast directories for bloggers, publishers and podcasters, maintained as an up-to-date alternative to defunct link lists.",
+     "zh": "为博主、出版商和播客提供的活跃、有效的 RSS 提要提交站点和播客目录的精选目录，作为失效链接列表的最新替代方案进行维护。"
+    },
+    {
+     "k": "h",
+     "en": "Standards & formats",
+     "zh": "标准和格式"
+    },
+    {
+     "k": "p",
+     "en": "The canonical RSS 2.0 spec, maintained by the RSS Advisory Board.",
+     "zh": "规范的 RSS 2.0 规范，由 RSS 顾问委员会维护。"
+    },
+    {
+     "k": "p",
+     "en": "The org that maintains RSS 2.0, plus a feed validator and assorted tools.",
+     "zh": "该组织维护 RSS 2.0，以及提要验证器和各种工具。"
+    },
+    {
+     "k": "p",
+     "en": "Validate your RSS and Atom feeds before you ship them to the world.",
+     "zh": "在将您的 RSS 和 Atom 提要发送到世界各地之前验证它们。"
+    },
+    {
+     "k": "p",
+     "en": "The JSON syndication format (v1.1) from Manton Reece and Brent Simmons — same idea as RSS, no XML.",
+     "zh": "Manton Reece 和 Brent Simmons 的 JSON 聚合格式 (v1.1) — 与 RSS 相同，没有 XML。"
+    },
+    {
+     "k": "p",
+     "en": "Check a JSON Feed document against the spec.",
+     "zh": "根据规范检查 JSON Feed 文档。"
+    },
+    {
+     "k": "p",
+     "en": "The outline format every reader uses to import/export subscriptions. Your feeds, portable.",
+     "zh": "每个读者用于导入/导出订阅的大纲格式。您的提要，便携式。"
+    },
+    {
+     "k": "p",
+     "en": "The W3C standard for real-time feed push: hubs ping subscribers the instant something publishes.",
+     "zh": "实时提要推送的 W3C 标准：集线器在发布内容后立即对订阅者进行 ping 操作。"
+    },
+    {
+     "k": "p",
+     "en": "The Atom Syndication Format — the more rigorously specified cousin of RSS.",
+     "zh": "Atom Syndicate 格式 — RSS 的更严格指定的表亲。"
+    },
+    {
+     "k": "p",
+     "en": "An open RSS namespace extending feeds for transcripts, chapters, funding, and more — backwards compatible.",
+     "zh": "一个开放的 RSS 命名空间，可扩展文本、章节、资金等内容 — 向后兼容。"
+    },
+    {
+     "k": "p",
+     "en": "The open, free podcast feed index and search API — podcasting without the platform.",
+     "zh": "开放、免费的播客提要索引和搜索 API — 无需平台即可播客。"
+    },
+    {
+     "k": "p",
+     "en": "The <podcast:> namespace spec, released to the public domain (CC0).",
+     "zh": "<podcast:> 命名空间规范，发布到公共域 (CC0)。"
+    },
+    {
+     "k": "h",
+     "en": "Libraries, APIs & dev tools",
+     "zh": "库、API 和开发工具"
+    },
+    {
+     "k": "p",
+     "en": "The Python universal feed parser — RSS 0.9x/1.0/2.0, Atom 0.3/1.0, RDF. The standard answer.",
+     "zh": "Python 通用提要解析器 — RSS 0.9x/1.0/2.0、Atom 0.3/1.0、RDF。标准答案。"
+    },
+    {
+     "k": "p",
+     "en": "The PHP feed parser that put the \"simple\" back in RSS.",
+     "zh": "PHP 提要解析器将“简单”带回到 RSS 中。"
+    },
+    {
+     "k": "p",
+     "en": "Generate Atom and RSS 2.0 feeds from Python.",
+     "zh": "从 Python 生成 Atom 和 RSS 2.0 提要。"
+    },
+    {
+     "k": "p",
+     "en": "The full Feedbin Rails app, open source — run the whole thing yourself if you want.",
+     "zh": "完整的 Feedbin Rails 应用程序是开源的 - 如果您愿意，可以自己运行整个应用程序。"
+    },
+    {
+     "k": "p",
+     "en": "Free API that converts any feed to JSON — handy for embedding feeds in JavaScript.",
+     "zh": "可将任何提要转换为 JSON 的免费 API — 方便在 JavaScript 中嵌入提要。"
+    },
+    {
+     "k": "p",
+     "en": "REST API to create, list and delete feeds programmatically from any URL.",
+     "zh": "REST API 可通过编程方式从任何 URL 创建、列出和删除提要。"
+    },
+    {
+     "k": "p",
+     "en": "JavaScript library that tidies the HTML inside feed items — lazy-loaded images, relative URLs, tracking pixels, broken embeds — so ugly feeds render properly.",
+     "zh": "JavaScript 库可以整理提要项中的 HTML（延迟加载的图像、相对 URL、跟踪像素、损坏的嵌入），以便正确呈现丑陋的提要。"
+    },
+    {
+     "k": "p",
+     "en": "The PHP aggregator from 2004, rebuilt for 2026 (v2.0): RSS/Atom/JSON in, templated HTML out, one line of PHP to embed. OPML subscriptions, caching, no database, no build step.",
+     "zh": "2004 年的 PHP 聚合器，为 2026 年重建 (v2.0)：RSS/Atom/JSON 输入，模板化 HTML 输出，嵌入一行 PHP。 OPML 订阅、缓存、无数据库、无构建步骤。"
+    },
+    {
+     "k": "h",
+     "en": "Browser extensions",
+     "zh": "浏览器扩展"
+    },
+    {
+     "k": "p",
+     "en": "Browser extension that detects RSS feeds — and RSSHub routes — on any site you visit.",
+     "zh": "检测您访问的任何站点上的 RSS 源和 RSSHub 路由的浏览器扩展。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a80877ee85",
+   "topic": "tech",
+   "url": "https://www.openbridge.no",
+   "source": "openbridge.no",
+   "image": "http://static1.squarespace.com/static/6849ac014efe446e56d1407f/t/6887660ae232ea3d9350a3bb/1753703946170/openbridge-1.jpg?format=1500w",
+   "lang": "en",
+   "score": 2.092,
+   "status": "full",
+   "title_en": "OpenBridge, a modern standard for industrial UIs",
+   "title_zh": "OpenBridge，工业 UI 的现代标准",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "A modern standard for industrial user interfaces",
+     "zh": "工业用户界面的现代标准"
+    },
+    {
+     "k": "p",
+     "en": "OpenBridge is an open-source design system and guideline for building safe, efficient, and scalable interfaces in maritime and industrial workplaces.",
+     "zh": "OpenBridge 是一个开源设计系统和指南，用于在海事和工业工作场所构建安全、高效和可扩展的接口。"
+    },
+    {
+     "k": "h",
+     "en": "OpenBridge Library",
+     "zh": "OpenBridge 库"
+    },
+    {
+     "k": "p",
+     "en": "OpenBridge provides designers with a comprehensive, open-source design toolkit for industrial workplaces. This is the core library for designing OpenBridge interfaces.",
+     "zh": "OpenBridge 为设计人员提供了适用于工业工作场所的全面的开源设计工具包。这是设计 OpenBridge 接口的核心库。"
+    },
+    {
+     "k": "h",
+     "en": "Code Repository",
+     "zh": "代码库"
+    },
+    {
+     "k": "p",
+     "en": "OpenBridge equips developers with a structured, open-source foundation for building industrial interfaces. Everything you need is available in our code libraries.",
+     "zh": "OpenBridge 为开发人员提供了构建工业接口的结构化开源基础。您需要的一切都可以在我们的代码库中找到。"
+    },
+    {
+     "k": "h",
+     "en": "Icons",
+     "zh": "图标"
+    },
+    {
+     "k": "p",
+     "en": "OpenBridge provides a dedicated icon set designed for clarity, readability, and maritime use. Includes functional and semantic icons optimized for industrial HMI.",
+     "zh": "OpenBridge 提供了专门的图标集，旨在提高清晰度、可读性和航海用途。包括针对工业 HMI 优化的功能和语义图标。"
+    },
+    {
+     "k": "h",
+     "en": "Design Cases",
+     "zh": "设计案例"
+    },
+    {
+     "k": "p",
+     "en": "Explore real-world design challenges and how to solve them using the OpenBridge system. Each case highlights a specific issue and demonstrates practical solutions.",
+     "zh": "探索现实世界的设计挑战以及如何使用 OpenBridge 系统解决这些挑战。每个案例都突出了一个具体问题并展示了实际的解决方案。"
+    },
+    {
+     "k": "h",
+     "en": "Research",
+     "zh": "研究"
+    },
+    {
+     "k": "p",
+     "en": "Since 2017, OpenBridge has evolved through a series of research projects funded by The Norwegian Research Council and EU. We are building a safer workplace through academic and cross-industry collaboration.",
+     "zh": "自 2017 年以来，OpenBridge 通过挪威研究委员会和欧盟资助的一系列研究项目不断发展。我们正在通过学​​术和跨行业合作建立一个更安全的工作场所。"
+    },
+    {
+     "k": "h",
+     "en": "The value of OpenBridge",
+     "zh": "OpenBridge 的价值"
+    },
+    {
+     "k": "p",
+     "en": "Each benefit of using OpenBridge comes together to form a design system that’s more than the sum of its parts.",
+     "zh": "使用 OpenBridge 的每项优势共同构成一个设计系统，该系统的作用大于其各个部分的总和。"
+    },
+    {
+     "k": "p",
+     "en": "Lower cost",
+     "zh": "成本更低"
+    },
+    {
+     "k": "p",
+     "en": "Standardized interfaces reduce training, development, and procurement costs.",
+     "zh": "标准化接口降低了培训、开发和采购成本。"
+    },
+    {
+     "k": "p",
+     "en": "Enhanced Safety",
+     "zh": "增强安全性"
+    },
+    {
+     "k": "p",
+     "en": "Consistent, user-centered UI reduces human error and improves operator efficiency.",
+     "zh": "一致的、以用户为中心的用户界面减少了人为错误并提高了操作员效率。"
+    },
+    {
+     "k": "p",
+     "en": "Faster Learning",
+     "zh": "更快的学习"
+    },
+    {
+     "k": "p",
+     "en": "Uniform design makes it easier for users to work across different systems.",
+     "zh": "统一的设计使用户可以更轻松地跨不同系统工作。"
+    },
+    {
+     "k": "p",
+     "en": "Future Ready",
+     "zh": "未来就绪"
+    },
+    {
+     "k": "p",
+     "en": "Scales for your needs, enables AR, remote ops, and cross-vendor integration.",
+     "zh": "根据您的需求进行扩展，支持 AR、远程操作和跨供应商集成。"
+    },
+    {
+     "k": "p",
+     "en": "Simple, clear, and beautiful",
+     "zh": "简单、清晰、美观"
+    },
+    {
+     "k": "p",
+     "en": "Emphasize readability and clarity while maintaining an aesthetically pleasing design.",
+     "zh": "强调可读性和清晰度，同时保持美观的设计。"
+    },
+    {
+     "k": "p",
+     "en": "Faster design process",
+     "zh": "更快的设计过程"
+    },
+    {
+     "k": "p",
+     "en": "Utilize pre-made, nested components to build entire interfaces efficiently.",
+     "zh": "利用预制的嵌套组件有效地构建整个界面。"
+    },
+    {
+     "k": "p",
+     "en": "Easy handoff to developers",
+     "zh": "轻松移交给开发人员"
+    },
+    {
+     "k": "p",
+     "en": "With coded components available in GitHub and Storybook implementations is swift.",
+     "zh": "通过 GitHub 中提供的编码组件，Storybook 的实现速度非常快。"
+    },
+    {
+     "k": "p",
+     "en": "Scalable and Modular",
+     "zh": "可扩展和模块化"
+    },
+    {
+     "k": "p",
+     "en": "Flexible, modular components adapt to different screen sizes, setups, and operational needs.",
+     "zh": "灵活的模块化组件可适应不同的屏幕尺寸、设置和操作需求。"
+    },
+    {
+     "k": "p",
+     "en": "Compliance with regulations",
+     "zh": "遵守法规"
+    },
+    {
+     "k": "p",
+     "en": "The design guideline aligns with existing maritime standards to ensure approvable interfaces.",
+     "zh": "该设计指南与现有海事标准保持一致，以确保接口得到批准。"
+    },
+    {
+     "k": "h",
+     "en": "Get in touch",
+     "zh": "联系我们"
+    },
+    {
+     "k": "p",
+     "en": "Need support, got feedback, or want to contribute? Reach out to us!",
+     "zh": "需要支持、获得反馈或想要做出贡献？联系我们！"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Slack Collaborate, ask questions, and share ideas with the community.",
+      "LinkedIn Link up with Kjetil Nordby and see what OpenBridge is up to.",
+      "Mail Sign up to receive news, resources and info on upcoming events."
+     ],
+     "zh": [
+      "Slack 与社区协作、提出问题并分享想法。",
+      "LinkedIn 与 Kjetil Nordby 建立联系，了解 OpenBridge 的动态。",
+      "邮件 注册以接收有关即将举行的活动的新闻、资源和信息。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "c77199a95d",
+   "topic": "tech",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "source": "int08h.com",
+   "image": "http://localhost:1313/images/prince_tweet.png",
+   "lang": "en",
+   "score": 1.986,
+   "status": "full",
+   "title_en": "Yes, P-256 is probably cooked",
+   "title_zh": "是的，P-256 可能已经煮熟了",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "There was a LOT to take in this week in cryptography. I’ve put together a timeline below.",
+     "zh": "本周密码学领域有很多值得学习的内容。我在下面整理了一个时间表。"
+    },
+    {
+     "k": "p",
+     "en": "Reading between the lines, the consensus is that P-256 probably offers significantly less than the 128 bits of security we’ve counted on. We don’t know how far that weakness extends. What about other curves? What about ECC goodies like FROST, VOPRFs, VRFs, BLS signatures, and pairings?",
+     "zh": "从字里行间看出，共识是 P-256 提供的安全性可能远低于我们所期望的 128 位安全性。我们不知道这种弱点会延伸到什么程度。其他曲线呢？ FROST、VOPRF、VRF、BLS 签名和配对等 ECC 功能怎么样？"
+    },
+    {
+     "k": "p",
+     "en": "Be sure to read the other responses from around the net: see Appendix 1.",
+     "zh": "请务必阅读网上的其他回复：参见附录 1。"
+    },
+    {
+     "k": "h",
+     "en": "How badly is P-256 cooked?",
+     "zh": "P-256 煮得有多烂？"
+    },
+    {
+     "k": "p",
+     "en": "No idea. No public paper spells out what’s happening to P-256 (or elliptic curves in general). So far, we have hints and secondhand reports. In Part 2 (sorry, this is Part 1), I’ll model the cookage under a few different scenarios.1",
+     "zh": "不知道。没有公开论文详细说明 P-256（或一般椭圆曲线）发生了什么。到目前为止，我们有线索和二手报告。在第 2 部分（抱歉，这是第 1 部分）中，我将在几个不同的场景下对烹饪进行建模。1"
+    },
+    {
+     "k": "p",
+     "en": "First, let’s recap the week’s excitement.",
+     "zh": "首先，让我们回顾一下本周的精彩内容。"
+    },
+    {
+     "k": "h",
+     "en": "What kicked this all off?",
+     "zh": "是什么引发了这一切？"
+    },
+    {
+     "k": "p",
+     "en": "Enough people have covered “December 2 Doom Day” and the NSA’s newfound love of hybrid post-quantum and classical systems, so I’ll skip the recap.",
+     "zh": "足够多的人已经报道了“12 月 2 日世界末日”以及美国国家安全局对混合后量子和经典系统的新喜爱，所以我将跳过重述。"
+    },
+    {
+     "k": "p",
+     "en": "There are still a few developments worth pointing out:",
+     "zh": "还有一些进展值得指出："
+    },
+    {
+     "k": "h",
+     "en": "November 30: “OpenAI Tells Researchers to Steer Clear of Cryptography-Breaking Math”",
+     "zh": "11 月 30 日：“OpenAI 告诉研究人员避开破解密码的数学”"
+    },
+    {
+     "k": "p",
+     "en": "On November 30, 2026, Stephanie Palazzolo and Amir Efrati published this gem in The Information.",
+     "zh": "2026 年 11 月 30 日，Stephanie Palazzolo 和 Amir Efrati 在 The Information 上发表了这颗宝石。"
+    },
+    {
+     "k": "quote",
+     "en": "OpenAI Chief Research Officer Mark Chen recently told researchers at the ChatGPT maker to stop using the company’s AI to solve mathematical or algorithmic problems that might break cryptography, … Chen told employees the company needed to “tread carefully,” as a breakthrough involving encryption could “melt the internet” even more than recent vulnerabilities that numerous websites have scrambled to fix, He warned researchers about using AI, including models available only to OpenAI employees, to conduct research in fields important to protecting information, including integer factorization, discrete logarithms, lattice problems and Boolean satisfiability …",
+     "zh": "OpenAI 首席研究官 Mark Chen 最近告诉 ChatGPT 制造商的研究人员，停止使用该公司的人工智能来解决可能破坏密码学的数学或算法问题……陈告诉员工，该公司需要“谨慎行事”，因为涉及加密的突破可能会“融化互联网”，甚至比许多网站争先恐后修复的最近漏洞还要严重。格子问题和布尔可满足性......"
+    },
+    {
+     "k": "p",
+     "en": "(Emphasis mine)",
+     "zh": "（强调我的）"
+    },
+    {
+     "k": "h",
+     "en": "December 2: Matthew Prince weighs in and makes us more scared",
+     "zh": "12 月 2 日：马修·普林斯 (Matthew Prince) 的介入让我们更加害怕"
+    },
+    {
+     "k": "p",
+     "en": "You caught the juicy part, right? “…maybe more appropriately called post-AI…standards”.",
+     "zh": "你抓住了多汁的部分，对吧？ “……也许更恰当地称为后人工智能……标准”。"
+    },
+    {
+     "k": "p",
+     "en": "We were promised a quantum apocalypse. Instead, AI showed up and marked 2^128 down to 2^64. Some restrictions may apply.",
+     "zh": "我们被许诺会出现量子启示录。相反，AI 出现了，并将 2^128 标记为 2^64。可能存在一些限制。"
+    },
+    {
+     "k": "h",
+     "en": "December 2: The internet piles on",
+     "zh": "12 月 2 日：互联网上的流量激增"
+    },
+    {
+     "k": "p",
+     "en": "All your internet friends issue the same joint statement on post-quantum cryptography: Anthropic, OpenAI, Google, Amazon, and Cloudflare.",
+     "zh": "您所有的互联网朋友都就后量子密码学发表了相同的联合声明：Anthropic、OpenAI、Google、Amazon 和 Cloudflare。"
+    },
+    {
+     "k": "p",
+     "en": "How cute. They’re really on the same page for once.",
+     "zh": "多可爱啊。他们这一次真的达成了共识。"
+    },
+    {
+     "k": "h",
+     "en": "December 3: Bruce Schneier tries to calm us down and somehow makes it worse",
+     "zh": "12 月 3 日：布鲁斯·施奈尔 (Bruce Schneier) 试图让我们平静下来，结果却让事情变得更糟"
+    },
+    {
+     "k": "p",
+     "en": "In his post on the NSA advisory, Bruce pulls together a few reassuring updates. Then he adds this:",
+     "zh": "布鲁斯在他关于美国国家安全局咨询的帖子中汇总了一些令人放心的最新信息。然后他补充道："
+    },
+    {
+     "k": "quote",
+     "en": "I just heard from a reliable source that ECC P-256 was broken. (Remember that cryptographers have a different definition of “broken” than normal people do.) I don’t know the details (and they matter), but other things are safe (for now). So that matches the collective hunches of the cryptographers.",
+     "zh": "我刚刚从可靠消息来源听说 ECC P-256 已损坏。 （请记住，密码学家对“损坏”的定义与普通人不同。）我不知道细节（它们很重要），但其他东西（目前）是安全的。这符合密码学家的集体预感。"
+    },
+    {
+     "k": "p",
+     "en": "Bruce is entirely correct: there is a big difference between a “big-B Break” and a “little-b break”; see this footnote.2",
+     "zh": "Bruce 是完全正确的：“big-B Break”和“little-bbreak”之间有很大的区别；参见脚注2"
+    },
+    {
+     "k": "h",
+     "en": "What does this all point to?",
+     "zh": "这一切说明了什么？"
+    },
+    {
+     "k": "h",
+     "en": "What’s coming?",
+     "zh": "即将发生什么？"
+    },
+    {
+     "k": "p",
+     "en": "You couldn’t have missed the past month’s unrelenting AI progress on Math’s decades-long hard problems.",
+     "zh": "你不可能错过过去一个月人工智能在解决数学数十年难题上的不懈进展。"
+    },
+    {
+     "k": "p",
+     "en": "Well, it’s our turn. Any self-imposed pause on crypto research will be temporary. The question is: what structure results? Past vibes were not good:",
+     "zh": "好吧，轮到我们了。对加密货币研究的任何自我暂停都将是暂时的。问题是：结果是什么结构？过去的氛围并不好："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "In the 1980s, the NSA sought a standing committee for pre-publication/censorship of cryptographic academic manuscripts.",
+      "In the 1990s, the U.S. treated strong encryption software as a munition, and Phil Zimmermann spent three years under federal investigation after PGP spread overseas. Before the rules eased in 2000, Phil Karn found the perfect illustration of their absurdity: he could export the book version of Bruce Schneier’s Applied Cryptography, but he needed a license to send the same code on a floppy disk."
+     ],
+     "zh": [
+      "20 世纪 80 年代，美国国家安全局寻求成立一个常设委员会来负责密码学学术手稿的预出版/审查。",
+      "20世纪90年代，美国将强加密软件视为军火，PGP传播到海外后，菲尔·齐默尔曼(Phil Zimmermann)接受了三年的联邦调查。在 2000 年规则放宽之前，菲尔·卡恩 (Phil Karn) 找到了其荒谬性的完美例证：他可以导出布鲁斯·施奈尔 (Bruce Schneier) 的《应用密码学》的书籍版本，但他需要许可证才能在软盘上发送相同的代码。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The new joint announcements seem like good news. They point to a pragmatic relationship between the NSA and the AI community. But they still admit potential self-censorship/throttling between the two. We’ll see.",
+     "zh": "新的联合声明似乎是个好消息。他们指出美国国家安全局和人工智能界之间存在务实的关系。但他们仍然承认两者之间存在潜在的自我审查/限制。我们会看到的。"
+    },
+    {
+     "k": "h",
+     "en": "Specific to the past week",
+     "zh": "具体到过去一周"
+    },
+    {
+     "k": "p",
+     "en": "I suspect we’re seeing crisis communications ahead of news that’s going to be hard to explain outside the technical community. Whatever the technical details turn out to be, I’d bet on a three-word headline: “AI breaks encryption”.",
+     "zh": "我怀疑我们在新闻发布之前就看到了危机沟通，这在技术界之外很难解释。无论技术细节如何，我都押注于一个三个字的标题：“人工智能破解加密”。"
+    },
+    {
+     "k": "p",
+     "en": "P-256 is the only curve named consistently so far; one anonymous source also named Curve25519. The question I wonder is: what else do you have to give the attack besides the public key? If the answer is “a pile of signatures from one device,” that’s one story. If it’s “a giant precomputed table we built once,” that’s another. If it’s “nothing, and it works on Curve25519 and pairings too,” head for the bunkers.",
+     "zh": "P-256 是迄今为止唯一一致命名的曲线；一位匿名消息来源也名为 Curve25519。我想知道的问题是：除了公钥之外，你还需要什么来进行攻击？如果答案是“来自一台设备的一堆签名”，那就是一个故事。如果它是“我们曾经构建过的一个巨大的预计算表”，那就是另一回事了。如果“没什么，而且它对 Curve25519 和配对也有效”，那就前往沙坑。"
+    },
+    {
+     "k": "p",
+     "en": "As Bruce says, “Attacks always get better, they never get worse.” The wildcard? Is AI doing to Cryptography what it’s done to Math: decades of progress in a year or two? Is this the beginning for us?",
+     "zh": "正如布鲁斯所说：“攻击总是会变得更好，而永远不会变得更糟。”通配符？人工智能对密码学的作用是否就像它对数学的作用一样：在一两年内取得数十年的进步？这对我们来说是一个开始吗？"
+    },
+    {
+     "k": "h",
+     "en": "Appendix 1: Other responses to this conundrum",
+     "zh": "附录 1：对此难题的其他回应"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Date (2026)",
+       "Source",
+       "Takeaway"
+      ],
+      [
+       "Dec 2",
+       "Filippo Valsorda",
+       "Valsorda reads the advisory as evidence that classical attacks may have weakened P-256 and Curve25519. He urges a faster move to ML-KEM and ML-DSA."
+      ],
+      [
+       "Dec 2",
+       "Nadim Kobeissi / Symbolic Software",
+       "The NSA dropped P-256 from its suite a decade ago. Its omission alone is weak evidence of a new break."
+      ],
+      [
+       "Dec 3",
+       "Chrome Security Team",
+       "Chrome plans to distrust P-256 CA keys on March 15, 2027. It also encourages sites to replace their own P-256 keys."
+      ],
+      [
+       "Dec 3",
+       "UK NCSC briefing, via The Record",
+       "The NCSC confirmed a separate discovery affecting cryptography already in use. It distinguished that finding from Anthropic’s published lattice research and did not name the affected algorithms."
+      ],
+      [
+       "Dec 3",
+       "Let’s Encrypt",
+       "Let’s Encrypt recommends P-384 and RSA-3072 as client defaults and aims to offer ML-DSA Merkle Tree Certificates in early February 2027."
+      ],
+      [
+       "Dec 3",
+       "NBC News, via Yahoo",
+       "An anonymous source named both P-256 and Curve25519, saying the research shortened the expected timeline for attacks."
+      ],
+      [
+       "Dec 3",
+       "Steven Bellovin",
+       "Some national-security secrets must stay secret for 75 years. That helps explain the NSA’s urgency even while attack costs remain unknown."
+      ],
+      [
+       "Dec 3",
+       "OpenSSH",
+       "OpenSSH changed the default for new keys generated by ssh-keygen from Ed25519 to ECDSA on P-384."
+      ],
+      [
+       "Dec 4",
+       "Nick Rogers",
+       "Rogers identifies roughly 256-bit subgroup orders as a common thread. His estimate of 2^64 to 2^85 operations is conjectural."
+      ]
+     ],
+     "zh": [
+      [
+       "日期 (2026)",
+       "来源",
+       "外卖"
+      ],
+      [
+       "12 月 2 日",
+       "菲利波·瓦尔索达",
+       "瓦尔索达将该建议视为经典攻击可能削弱 P-256 和 Curve25519 的证据。他敦促更快地转向 ML-KEM 和 ML-DSA。"
+      ],
+      [
+       "12 月 2 日",
+       "Nadim Koheissi / 符号软件",
+       "十年前，美国国家安全局 (NSA) 从其套件中删除了 P-256。它的遗漏本身就不足以证明新的突破。"
+      ],
+      [
+       "12 月 3 日",
+       "Chrome 安全团队",
+       "Chrome 计划于 2027 年 3 月 15 日不再信任 P-256 CA 密钥。 它还鼓励网站更换自己的 P-256 密钥。"
+      ],
+      [
+       "12 月 3 日",
+       "英国 NCSC 简报，来自 The Record",
+       "NCSC 确认了一项影响已在使用的密码学的单独发现。它区分了 Anthropic 已发表的晶格研究的发现，但没有命名受影响的算法。"
+      ],
+      [
+       "12 月 3 日",
+       "让我们加密",
+       "Let’s Encrypt 建议将 P-384 和 RSA-3072 作为客户端默认值，并计划于 2027 年 2 月上旬提供 ML-DSA Merkle Tree 证书。"
+      ],
+      [
+       "12 月 3 日",
+       "NBC 新闻，来自雅虎",
+       "一位匿名消息人士将 P-256 和 Curve25519 命名为 P-256 和 Curve25519，称该研究缩短了攻击的预期时间。"
+      ],
+      [
+       "12 月 3 日",
+       "史蒂文·贝洛文",
+       "一些国家安全秘密必须保密75年。这有助于解释美国国家安全局的紧迫性，即使攻击成本仍然未知。"
+      ],
+      [
+       "12 月 3 日",
+       "开放SSH",
+       "OpenSSH 将 ssh-keygen 生成的新密钥的默认值从 Ed25519 更改为 P-384 上的 ECDSA。"
+      ],
+      [
+       "12 月 4 日",
+       "尼克·罗杰斯",
+       "Rogers 将大约 256 位的子组顺序识别为公共线程。他对 2^64 到 2^85 次操作的估计是推测性的。"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Appendix 2: While the NSA was futzing around, the tech industry shipped",
+     "zh": "附录 2：当美国国家安全局 (NSA) 无所事事时，科技行业却在发力"
+    },
+    {
+     "k": "p",
+     "en": "Hybrids everywhere. Companies shipped them early and kept updating them as the field evolved.",
+     "zh": "混合动力无处不在。公司很早就推出了它们，并随着该领域的发展不断更新它们。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "When",
+       "System",
+       "Hybrid deployed"
+      ],
+      [
+       "2021–25",
+       "OpenSSH / GitHub",
+       "OpenSSH shipped X25519 + NTRU Prime in 2021, made it the default in 2022, and switched the default to X25519 + ML-KEM-768 in 2025. GitHub deployed the NTRU Prime hybrid in 2025."
+      ],
+      [
+       "2022–26",
+       "Cloudflare, Chrome, Firefox",
+       "Hybrid TLS became a Cloudflare default in 2022 and a browser default in 2024. By 2026, hybrid ML-KEM protected about 70% of browser traffic reaching Cloudflare."
+      ],
+      [
+       "2022–26",
+       "AWS",
+       "KMS and ACM offered opt-in ECDH + Kyber, BIKE, or SIKE in 2022. ECDH + ML-KEM later reached S3, IAM, and CloudFront."
+      ],
+      [
+       "2022–25",
+       "Mullvad VPN",
+       "Added a PQ-derived preshared key to WireGuard. The 2022 beta became a desktop default by 2025, using Classic McEliece + ML-KEM."
+      ],
+      [
+       "2023, 2025",
+       "Signal",
+       "PQXDH combined X25519 + Kyber for new chats in 2023. The Triple Ratchet rollout added PQ rekeying during conversations in 2025."
+      ],
+      [
+       "Mar 2024",
+       "Apple iMessage",
+       "PQ3 shipped in iOS 17.4 with P-256 + Kyber-1024 at setup and Kyber-768 for periodic rekeying. Authentication remained ECDSA."
+      ],
+      [
+       "By May 2024",
+       "Meta",
+       "X25519 + Kyber protected most internal service traffic."
+      ],
+      [
+       "May 2024",
+       "Zoom Meetings",
+       "Shipped X25519 + Kyber768 for end-to-end encrypted meetings when all participants used compatible clients."
+      ]
+     ],
+     "zh": [
+      [
+       "当",
+       "系统",
+       "混合部署"
+      ],
+      [
+       "2021–25",
+       "OpenSSH / GitHub",
+       "OpenSSH shipped X25519 + NTRU Prime in 2021, made it the default in 2022, and switched the default to X25519 + ML-KEM-768 in 2025. GitHub deployed the NTRU Prime hybrid in 2025."
+      ],
+      [
+       "2022–26",
+       "Cloudflare、Chrome、火狐",
+       "Hybrid TLS became a Cloudflare default in 2022 and a browser default in 2024. By 2026, hybrid ML-KEM protected about 70% of browser traffic reaching Cloudflare."
+      ],
+      [
+       "2022–26",
+       "AWS",
+       "KMS 和 ACM 在 2022 年提供了可选的 ECDH + Kyber、BIKE 或 SIKE。ECDH + ML-KEM 后来到达了 S3、IAM 和 CloudFront。"
+      ],
+      [
+       "2022–25",
+       "穆尔瓦德 VPN",
+       "向 WireGuard 添加了源自 PQ 的预共享密钥。 2022 年测试版到 2025 年成为桌面默认版本，使用 Classic McEliece + ML-KEM。"
+      ],
+      [
+       "2023, 2025",
+       "信号",
+       "PQXDH 将 X25519 + Kyber 组合起来，用于 2023 年的新聊天。Triple Ratchet 的推出在 2025 年的对话中添加了 PQ 重新密钥。"
+      ],
+      [
+       "2024 年 3 月",
+       "苹果 iMessage",
+       "PQ3 在 iOS 17.4 中附带 P-256 + Kyber-1024 设置和 Kyber-768 用于定期重新加密。身份验证仍然是 ECDSA。"
+      ],
+      [
+       "到 2024 年 5 月",
+       "元",
+       "X25519 + Kyber 保护大部分内部服务流量。"
+      ],
+      [
+       "2024年5月",
+       "缩放会议",
+       "当所有参与者都使用兼容客户端时，交付 X25519 + Kyber768 用于端到端加密会议。"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "AI Disclosure",
+     "zh": "人工智能披露"
+    },
+    {
+     "k": "p",
+     "en": "I wrote all the words.",
+     "zh": "所有的字都是我写的。"
+    },
+    {
+     "k": "p",
+     "en": "AI was used to help locate references, to check facts, and to assemble the Appendix tables. I used AI for light editing (typos, word choice, tighter phrasing).",
+     "zh": "人工智能被用来帮助查找参考文献、检查事实以及组装附录表。我使用人工智能进行轻微编辑（打字错误、单词选择、更严格的措辞）。"
+    },
+    {
+     "k": "p",
+     "en": "The conclusions (correct, stupid, or brilliant) are mine alone.",
+     "zh": "结论（正确、愚蠢或精彩）仅属于我个人。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "And why does P-384 seem to be holding up? Koblitz and Menezes were asking a version of that question in 2015. ↩︎",
+      "He’s absolutely right about distinguishing the specifics of a “break”:A little-b “break” might cut work from 2^128 operations to 2^98. That’s a billionfold speedup. It’s bad, but it still leaves us time to move to something better. Hopefully.A big-B “Break” is like what happened to the SIKE PQ candidate. It was designed at the highest NIST quantum computer resistance level (~2^256), but apparently nobody told the laptop that broke it in 2 hours. ↩︎",
+      "A little-b “break” might cut work from 2^128 operations to 2^98. That’s a billionfold speedup. It’s bad, but it still leaves us time to move to something better. Hopefully.",
+      "A big-B “Break” is like what happened to the SIKE PQ candidate. It was designed at the highest NIST quantum computer resistance level (~2^256), but apparently nobody told the laptop that broke it in 2 hours."
+     ],
+     "zh": [
+      "为什么 P-384 似乎能经受住考验？ Koblitz 和 Menezes 在 2015 年提出了这个问题的一个版本。↩︎",
+      "他对于区分“中断”的细节是绝对正确的：一个小 b“中断”可能会将工作量从 2^128 次操作减少到 2^98 次。这是十亿倍的加速。这很糟糕，但它仍然让我们有时间去做更好的事情。希望。一个大 B 的“突破”就像发生在 SIKE PQ 候选人身上的事情一样。它是按照 NIST 量子计算机最高电阻级别（~2^256）设计的，但显然没有人告诉笔记本电脑在 2 小时内就损坏了它。 ↩︎",
+      "一个小小的 b“中断”可能会将工作量从 2^128 次操作减少到 2^98 次。这是十亿倍的加速。这很糟糕，但它仍然让我们有时间去做更好的事情。希望如此。",
+      "大B“突破”就像发生在SIKE PQ 候选人身上的事情一样。它是按照 NIST 量子计算机最高电阻级别（~2^256）设计的，但显然没有人告诉笔记本电脑在 2 小时内就损坏了它。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0ff6fe705a",
+   "topic": "tech",
+   "url": "https://github.com/eslint/eslint/discussions/21626",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/cfb193bde6953fc738e0ec7891dabd2e6dd8385e2d0319d7bdc56c1124a681fa/eslint/eslint/discussions/21626",
+   "lang": "en",
+   "score": 1.87,
+   "status": "full",
+   "title_en": "Why not rewrite ESLint in Rust?",
+   "title_zh": "为什么不用 Rust 重写 ESLint？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I’ve been asked this question multiple times over the last couple of years, which is natural considering Rust-based alternatives keep popping up. Unfortunately, most people who ask haven’t thought through what such a change would entail. They see that Rust-based linters are significantly faster than ESLint and they just think, “if ESLint did that, then ESLint would be faster too.” Reality, as is often the case, is a lot more complicated than the question indicates.",
+     "zh": "在过去的几年里，我多次被问到这个问题，考虑到基于 Rust 的替代方案不断出现，这是很自然的。不幸的是，大多数提出这个问题的人都没有考虑过这样的改变会带来什么。他们发现基于 Rust 的 linter 比 ESLint 快得多，他们只是想，“如果 ESLint 这样做了，那么 ESLint 也会更快。”通常情况下，现实比问题所表明的要复杂得多。"
+    },
+    {
+     "k": "h",
+     "en": "Team availability",
+     "zh": "团队可用性"
+    },
+    {
+     "k": "p",
+     "en": "The first thing to understand about ESLint is the team: everyone is a volunteer who is working in their spare time. ESLint doesn’t have, and has never had, full-time maintainers. The most prolific team members might work 10 hours a week on the project; most work significantly less. That alone makes it challenging to make large scale changes that require coordination and validation.",
+     "zh": "关于 ESLint 首先要了解的是团队：每个人都是业余时间工作的志愿者。 ESLint 没有、也从来没有全职维护人员。最多产的团队成员可能每周在该项目上工作 10 个小时；大多数人的工作量明显减少。仅此一点就使得进行需要协调和验证的大规模变革变得具有挑战性。"
+    },
+    {
+     "k": "p",
+     "en": "Doing a complete rewrite of ESLint, regardless of target language, is a lot of work even when using AI. And that work would be in addition to the regular ongoing maintenance work that the project requires. The team doesn’t have the bandwidth available for such a significant project.",
+     "zh": "无论目标语言如何，完全重写 ESLint 都是一项艰巨的工作，即使使用 AI 也是如此。这项工作是项目所需的定期持续维护工作之外的工作。该团队没有足够的带宽来完成如此重要的项目。"
+    },
+    {
+     "k": "h",
+     "en": "Team and contributor knowledge",
+     "zh": "团队和贡献者知识"
+    },
+    {
+     "k": "p",
+     "en": "Another thing about the ESLint team: these are folks who have deep knowledge of JavaScript and TypeScript. They live and breathe it every day. Part of what attracted them to the project was the ability to meaningfully contribute by writing JavaScript. They enjoy writing JavaScript and figuring out problems in JavaScript.",
+     "zh": "ESLint 团队的另一件事是：这些人对 JavaScript 和 TypeScript 有着深入的了解。他们每天都生活和呼吸它。该项目吸引他们的部分原因是能够通过编写 JavaScript 做出有意义的贡献。他们喜欢编写 JavaScript 并解决 JavaScript 中的问题。"
+    },
+    {
+     "k": "p",
+     "en": "New contributors are frequently JavaScript developers who use ESLint, find a problem or a feature gap, and are excited to implement it themselves in JavaScript. There’s no context switch, they just take the knowledge they already have and use it to make ESLint better.",
+     "zh": "新贡献者通常是 JavaScript 开发人员，他们使用 ESLint，发现问题或功能差距，并很高兴自己用 JavaScript 实现它。没有上下文切换，他们只是利用已有的知识来使 ESLint 变得更好。"
+    },
+    {
+     "k": "p",
+     "en": "Switching to Rust would mean alienating a large portion of the existing team and contributor base. The number of people who know Rust well enough to meaningfully contribute to the project is much smaller than those who know JavaScript. Again, for everyone working in their spare time, asking them to take the time to learn Rust is a huge lift.",
+     "zh": "转向 Rust 意味着疏远现有团队和贡献者群体的很大一部分。熟悉 Rust 并能为该项目做出有意义贡献的人数比了解 JavaScript 的人数少得多。同样，对于每个在业余时间工作的人来说，要求他们花时间学习 Rust 是一个巨大的提升。"
+    },
+    {
+     "k": "p",
+     "en": "As an aside: I did take the time to learn Rust a couple of years ago and it was an arduous journey. I eventually came to appreciate the language, but I was happy to switch back to JavaScript once that project was finished.",
+     "zh": "顺便说一句：几年前我确实花了时间学习 Rust，这是一段艰难的旅程。我最终开始欣赏这门语言，但我很高兴在该项目完成后切换回 JavaScript。"
+    },
+    {
+     "k": "h",
+     "en": "Dogfooding",
+     "zh": "内部测试"
+    },
+    {
+     "k": "p",
+     "en": "Part of why ESLint is so good is because we use ESLint to lint the ESLint code base itself. We enable as many rules as possible and use as many plugins and features as we can to thoroughly test ESLint. We are feeling the pain of every ESLint user when something takes too long, or there’s a confusing error message, or there’s a crash. A lot of bug reports are internally generated through this process and feature requests follow team members’ actual pain points as they’re trying to maintain ESLint.",
+     "zh": "ESLint 如此优秀的部分原因是我们使用 ESLint 来检查 ESLint 代码库本身。我们启用尽可能多的规则并使用尽可能多的插件和功能来彻底测试 ESLint。当某些事情花费太长时间，或者出现令人困惑的错误消息，或者出现崩溃时，我们感受到每个 ESLint 用户的痛苦。许多错误报告都是通过这个过程在内部生成的，并且功能请求遵循团队成员在尝试维护 ESLint 时的实际痛点。"
+    },
+    {
+     "k": "p",
+     "en": "Switching to Rust would mean losing all of those extra testing loops that naturally occur as part of ESLint development. Writing Rust all the time means losing touch with what JavaScript developers are experiencing on a day-to-day basis.",
+     "zh": "切换到 Rust 意味着失去 ESLint 开发过程中自然发生的所有额外测试循环。一直编写 Rust 意味着无法了解 JavaScript 开发人员每天所经历的事情。"
+    },
+    {
+     "k": "h",
+     "en": "The JavaScript-based ecosystem",
+     "zh": "基于 JavaScript 的生态系统"
+    },
+    {
+     "k": "p",
+     "en": "The whole ESLint ecosystem is based on JavaScript: custom rules, parsers, plugins, and processors. Unless we want to completely alienate the ecosystem, a Rust rewrite would need to somehow find a way to run all of the existing npm packages that people rely on. Figuring out this Rust-JavaScript interaction is no small feat, which is why JavaScript-based plugins came late in the development of Rust-based linters. Yes, it’s technically possible, but it’s also technically challenging just to get back to the baseline we already have.",
+     "zh": "整个 ESLint 生态系统基于 JavaScript：自定义规则、解析器、插件和处理器。除非我们想完全疏远生态系统，否则 Rust 重写需要以某种方式找到一种方法来运行人们依赖的所有现有 npm 包。弄清楚 Rust-JavaScript 交互绝非易事，这就是为什么基于 JavaScript 的插件在基于 Rust 的 linter 的开发中姗姗来迟。是的，这在技术上是可行的，但要回到我们已有的基线在技术上也具有挑战性。"
+    },
+    {
+     "k": "h",
+     "en": "The performance question",
+     "zh": "性能问题"
+    },
+    {
+     "k": "p",
+     "en": "When someone asks, “why don’t you rewrite ESLint in Rust?” what they’re really asking is, “why can’t ESLint be faster?” As an ESLint user, you shouldn’t care what language ESLint is written in so long as it gets the job done in a reasonable amount of time. People have equated Rust with fast executables, so instead of asking the real question, they jump directly to what they believe is the solution. Rust is fast, ESLint is not, therefore ESLint built on Rust is the answer.",
+     "zh": "当有人问：“为什么不用 Rust 重写 ESLint？”他们真正想问的是，“为什么 ESLint 不能更快？”作为 ESLint 用户，您不应该关心 ESLint 是用什么语言编写的，只要它能在合理的时间内完成工作即可。人们将 Rust 等同于快速可执行文件，因此他们没有提出真正的问题，而是直接跳到他们认为的解决方案。 Rust 很快，而 ESLint 则不然，因此基于 Rust 构建的 ESLint 就是答案。"
+    },
+    {
+     "k": "p",
+     "en": "Here’s the thing: JavaScript isn’t actually slow. V8 is ridiculously fast and compiles JavaScript into machine code. In Node.js, you can enable the V8 compile cache so JavaScript doesn’t have to be recompiled when it hasn’t changed. The challenge is the many performance footguns that JavaScript has:",
+     "zh": "事情是这样的：JavaScript 实际上并不慢。 V8 速度快得离谱，并将 JavaScript 编译成机器代码。在 Node.js 中，您可以启用 V8 编译缓存，这样 JavaScript 在未更改时就不必重新编译。挑战在于 JavaScript 拥有许多性能优势："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Deoptimizations: When the code does something unexpected, V8 can’t compile the code and switches back to interpreting the JavaScript itself. Avoiding deoptimizations is a big part of making JavaScript fast.",
+      "Garbage collection: The biggest time sink is often V8 cleaning up old memory references. To me, this is Rust’s real advantage: you write code and never need to worry about garbage collection. In JavaScript, every object you make tips you closer to another GC cycle, and that means you have to be a lot more careful when creating large amounts of objects.",
+      "Slow paths: There are often multiple ways to do things in JavaScript and you can accidentally take the slowest option if you’re not careful. For instance, a regular for loop is a much faster way to iterate over an array’s elements compared to a for-of loop that uses the iterator protocol. For small datasets this doesn’t matter, but it becomes a big issue for large datasets."
+     ],
+     "zh": [
+      "去优化：当代码执行意外操作时，V8 无法编译代码并切换回解释 JavaScript 本身。避免去优化是提高 JavaScript 速度的一个重要部分。",
+      "垃圾收集：最大的时间消耗通常是 V8 清理旧内存引用。对我来说，这是 Rust 的真正优势：你编写代码而无需担心垃圾收集。在 JavaScript 中，您创建的每个对象都会提示您更接近另一个 GC 周期，这意味着您在创建大量对象时必须更加小心。",
+      "慢速路径：在 JavaScript 中通常有多种方法可以完成任务，如果不小心，您可能会意外地采用最慢的选项。例如，与使用迭代器协议的 for-of 循​​环相比，常规 for 循环是迭代数组元素的更快方法。对于小型数据集来说这并不重要，但对于大型数据集来说这却是一个大问题。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I’ve found recently by addressing these issues ESLint’s performance improves substantially. We’re working on rolling out changes related to these bottlenecks. As an example, this new way of traversing ASTs reduced ESLint’s runtime by 9-10% on large codebases in my own tests.",
+     "zh": "我最近发现，通过解决这些问题，ESLint 的性能得到了显着提高。我们正在努力推出与这些瓶颈相关的变革。举个例子，在我自己的测试中，这种遍历 AST 的新方法使 ESLint 在大型代码库上的运行时间减少了 9-10%。"
+    },
+    {
+     "k": "p",
+     "en": "I think there’s a lot we can still do to speed up ESLint by writing more efficient JavaScript, and AI tools have made it easier than ever to identify problems and prototype multiple solutions to find the best path forward. I believe we’ll see overall ESLint performance improve noticeably over the next few months as we roll out a series of changes.",
+     "zh": "我认为我们仍然可以通过编写更高效的 JavaScript 来加速 ESLint，并且人工智能工具使识别问题和构建多个解决方案原型以找到最佳前进路径变得比以往任何时候都更加容易。我相信，随着我们推出一系列更改，我们将在接下来的几个月中看到 ESLint 的整体性能显着提高。"
+    },
+    {
+     "k": "h",
+     "en": "When is ESLint not ESLint anymore?",
+     "zh": "ESLint 什么时候不再是 ESLint 了？"
+    },
+    {
+     "k": "p",
+     "en": "On a philosophical level, I think it’s also worth asking what it would mean for ESLint to rewrite into Rust. It would mean:",
+     "zh": "在哲学层面上，我认为也值得问一下，将 ESLint 重写为 Rust 意味着什么。这意味着："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "A different team. I’m not sure how many of the current team members would stick around.",
+      "A different core. New, untested, untrusted code running everything. ESLint benefits from years of development and testing that would all be lost.",
+      "Ecosystem turbulence. If we make it a goal that we need to support all existing ESLint ecosystem packages then that will take a lot of work before a new version can ship. Shipping without this would produce a curiosity rather than a usable tool. Of course, we could decide not to support existing packages, which brings its own challenges."
+     ],
+     "zh": [
+      "一支不同的球队。我不确定目前的团队成员中有多少人会留下来。",
+      "不同的核心。新的、未经测试、不受信任的代码运行所有内容。 ESLint 从多年的开发和测试中受益，但这些都将丢失。",
+      "生态系统动荡。如果我们的目标是支持所有现有的 ESLint 生态系统包，那么在新版本发布之前将需要做大量的工作。没有这个的运输会产生好奇心而不是可用的工具。当然，我们可以决定不支持现有的软件包，这也带来了挑战。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "With all of these changes, could we really call this project “ESLint” anymore? The project name means something to people, and if we change what it means this significantly, should we really continue using the name?",
+     "zh": "有了所有这些变化，我们真的可以再称这个项目为“ESLint”吗？项目名称对人们来说意味着某种意义，如果我们显着改变它的含义，我们真的应该继续使用这个名称吗？"
+    },
+    {
+     "k": "h",
+     "en": "Why not create a completely new project?",
+     "zh": "为什么不创建一个全新的项目呢？"
+    },
+    {
+     "k": "p",
+     "en": "If ESLint would no longer be ESLint after a Rust rewrite, then why not start a completely new project and leave the current ESLint codebase behind? Starting new would certainly be easier than trying to retrofit everything from the current ESLint codebase. It would allow us the opportunity to explore different approaches that just can’t work with ESLint.",
+     "zh": "如果 Rust 重写后 ESLint 将不再是 ESLint，那么为什么不启动一个全新的项目并保留当前的 ​​ESLint 代码库呢？开始新的肯定比尝试改造当前 ESLint 代码库中的所有内容更容易。它将使我们有机会探索 ESLint 无法使用的不同方法。"
+    },
+    {
+     "k": "p",
+     "en": "After 13 years of maintaining ESLint, I can’t start up an ambitious new project from scratch again. I just don’t have it in me. I’ve been dealing with chronic health issues for over a decade that have left me without the stability of a full time salary let alone the ability to lead a normal life. Starting over from scratch would require both full time effort and full time financial support, and neither is available to me at the moment.",
+     "zh": "在维护 ESLint 13 年之后，我无法再从头开始一个雄心勃勃的新项目。我只是没有这样的能力。十多年来，我一直在处理慢性健康问题，这让我没有稳定的全职工资，更不用说有能力过正常的生活了。从头开始需要全职的努力和全职的经济支持，而我目前无法获得这两者。"
+    },
+    {
+     "k": "h",
+     "en": "Not closing the door on Rust...",
+     "zh": "没有关闭 Rust 的大门......"
+    },
+    {
+     "k": "p",
+     "en": "While I don’t see a Rust rewrite in the future, I do think there are strategic ways to use Rust within ESLint, primarily in the creation of native Node.js modules via napi-rs. For example, the new TypeScript parser is written in both TypeScript and Rust, allowing us to determine if the Rust version gives additional benefits over the TypeScript version. Because writing parsers is a solved problem and no one really likes writing them by hand, using AI to create a Rust version of the parser gives us a good area for exploration without rewriting all of ESLint. If this approach works well, I can see us expanding to the use of native Node.js modules in the project.",
+     "zh": "虽然我未来不会看到 Rust 重写，但我确实认为在 ESLint 中使用 Rust 有一些策略性的方法，主要是通过napi-rs 创建原生 Node.js 模块。例如，新的 TypeScript 解析器是用 TypeScript 和 Rust 编写的，使我们能够确定 Rust 版本是否比 TypeScript 版本具有更多优势。因为编写解析器是一个已解决的问题，而且没有人真正喜欢手工编写它们，所以使用 AI 创建 Rust 版本的解析器为我们提供了一个很好的探索领域，而无需重写所有 ESLint。如果这种方法运作良好，我可以看到我们在项目中扩展使用原生 Node.js 模块。"
+    },
+    {
+     "k": "h",
+     "en": "Replies: 15 comments 1 reply",
+     "zh": "回复: 15 条评论 1 条回复"
+    },
+    {
+     "k": "p",
+     "en": "Thanks, just want to say that whatever you decide is fine, I'm grateful for your work. Everything is changing so fast that who knows in 1 year... 🫡",
+     "zh": "谢谢，我只想说，无论你决定如何，都很好，我很感谢你的工作。一切都变化如此之快，谁知道一年后...🫡"
+    },
+    {
+     "k": "p",
+     "en": "Thank you, Nicholas, for 13 years of maintaining ESLint. It's part of everyday work for so many JavaScript developers, and I'm grateful for all the work you and the team do behind the scenes to keep it going.",
+     "zh": "感谢 Nicholas 13 年来对 ESLint 的维护。这是许多 JavaScript 开发人员日常工作的一部分，我感谢您和团队在幕后所做的所有工作，以使其继续下去。"
+    },
+    {
+     "k": "p",
+     "en": "why not rewrite it in LEAN?",
+     "zh": "为什么不以精益方式重写它呢？"
+    },
+    {
+     "k": "p",
+     "en": "It is getting really popular and you can actually prove everything in the linter is correct with it. Everything would be safe, not just the memory",
+     "zh": "它变得非常流行，你实际上可以用它来证明 linter 中的所有内容都是正确的。一切都会安全，不仅仅是记忆"
+    },
+    {
+     "k": "p",
+     "en": "@nzakas I know we've never quite seen eye to eye, but our differences in the past were mostly about whether to try to undertake this work, work that would be disruptive to the existing plugin ecosystem.",
+     "zh": "@nzakas 我知道我们从来没有完全达成一致，但我们过去的分歧主要在于是否尝试承担这项工作，这项工作会破坏现有的插件生态系统。"
+    },
+    {
+     "k": "p",
+     "en": "Like you I badly want to see Javascript stay competitive as a tooling platform. Because my beliefs are strongly-held, I've worked on that problem full-time without pay for the last four years.",
+     "zh": "和你一样，我非常希望看到 Javascript 作为工具平台保持竞争力。因为我的信念坚定，所以在过去的四年里我一直无薪全职研究这个问题。"
+    },
+    {
+     "k": "p",
+     "en": "The result is that I am able to offer a mature replacement for ESTree and a way to completely unify the core architecture of ESLint, Babel, and Prettier. Having a unified data representation in JS would be the first serious step to making JS competitive with Rust-ecosystem projects like Biome which offer a toolchain built entirely on top of a uniform data representation.",
+     "zh": "结果是我能够提供 ESTree 的成熟替代品，以及完全统一 ESLint、Babel 和 Prettier 核心架构的方法。在 JS 中拥有统一的数据表示将是使 JS 与 Rust 生态系统项目（例如 Biome）竞争的第一步，Biome 提供了完全构建在统一数据表示之上的工具链。"
+    },
+    {
+     "k": "p",
+     "en": "If you'd be willing to provide me the opportunity to present my learnings and concrete proposals to the steering committee, I would be exceedingly grateful.",
+     "zh": "如果您愿意为我提供向指导委​​员会展示我的经验和具体建议的机会，我将不胜感激。"
+    },
+    {
+     "k": "p",
+     "en": "Thanks a lot for not migrating to Rust as is the trend nowadays, I, myself, am a diehard JS developer and can't see myself writing in any different language to lint my JS code. Thanks again for all your work!",
+     "zh": "非常感谢您没有像当今的趋势那样迁移到 Rust，我自己是一名顽固的 JS 开发人员，无法看到自己用任何不同的语言编写来检查我的 JS 代码。再次感谢您所做的一切工作！"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "203a76cb98",
+   "topic": "tech",
+   "url": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/sy-33_vantor-1152x648.jpg",
+   "lang": "en",
+   "score": 1.79,
+   "status": "full",
+   "title_en": "US official: China tested a new kind of space weapon nobody else has",
+   "title_zh": "美国官员：中国测试了一种其他国家没有测试过的新型太空武器",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The circumstances of China’s recent test of a space-based weapon, first revealed earlier this week, was surprising to US officials tracking the Chinese military’s rapid buildup in orbit.",
+     "zh": "中国最近测试天基武器的情况于本周早些时候首次披露，令追踪中国军队在轨道上快速集结的美国官员感到惊讶。"
+    },
+    {
+     "k": "p",
+     "en": "Adm. Samuel Paparo, commander of US Pacific Command, confirmed the unprecedented missile defense test in remarks at the Reagan National Defense Forum on Saturday.",
+     "zh": "美国太平洋司令部司令塞缪尔·帕帕罗上将周六在里根国防论坛上发表讲话，证实了这次史无前例的导弹防御试验。"
+    },
+    {
+     "k": "p",
+     "en": "“I was surprised by the brazenness of China’s employment of a weapon from space, the first ever, and the veil has been taken off,” Paparo said. “While I wasn’t necessarily surprised by the capability, I was surprised by the brazenness of it, and it presents a challenge to all of us, a challenge we must answer.”",
+     "zh": "帕帕罗说：“我对中国首次使用太空武器的厚颜无耻感到惊讶，而且面纱已经被揭开了。” “虽然我不一定对这种能力感到惊讶，但我对它的厚颜无耻感到惊讶，它对我们所有人提出了挑战，我们必须应对这一挑战。”"
+    },
+    {
+     "k": "p",
+     "en": "The comments were the first public statements from a US military official on the nature of the test. “I saw the employment of a space-based payload for integrated air and missile defense,” Paparo said. China attempted to obscure the test using a “surface to air launch” at the same time, he said.",
+     "zh": "这是美国军方官员首次就此次试验的性质发表公开声明。 “我看到天基有效载荷用于综合防空和导弹防御，”帕帕罗说。他说，中国试图同时使用“地对空发射”来掩盖这次试验。"
+    },
+    {
+     "k": "p",
+     "en": "Citing three people familiar with the test, Reuters reported Friday that a Chinese satellite named Shiyan-33 fired a weapon from low-Earth orbit in October to intercept a ground-launched missile in mid-flight. The details add important context to a story Reuters first published on the test Tuesday.",
+     "zh": "路透社周五援引三名知情人士的话报道称，一颗名为“实验三号”的中国卫星于 10 月从近地轨道发射了一枚武器，拦截了一枚飞行中的地面发射导弹。这些细节为路透社周二首次在测试中发布的故事增添了重要背景。"
+    },
+    {
+     "k": "p",
+     "en": "A spokesperson from the Chinese Foreign Ministry said Wednesday that China opposes the “weaponization” of space, and that the country has “always upheld the peaceful use” of it.",
+     "zh": "中国外交部发言人周三表示，中国反对太空“武器化”，并称中国“一贯主张和平利用”太空。"
+    },
+    {
+     "k": "p",
+     "en": "US officials have not said whether the intercept was successful, but the demonstration is the first publicly known test of a space-based missile defense capability, vaulting Beijing ahead of Washington in a key race for the militarization of space.",
+     "zh": "美国官员尚未透露拦截是否成功，但这次演示是首次公开的天基导弹防御能力测试，使北京在太空军事化的关键竞赛中领先于华盛顿。"
+    },
+    {
+     "k": "p",
+     "en": "“They’re moving very fast,” said Secretary of the Air Force Troy Meink. “It’s not that it was surprising to us that they’re working on these capabilities, but the pace they’re delivering them is the surprising part.”",
+     "zh": "“他们的行动非常快，”空军部长特洛伊·梅克说。 “我们对他们正在开发这些功能并不感到惊讶，但他们提供这些功能的速度才是令人惊讶的部分。”"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "25ada52f25",
+   "topic": "bio",
+   "url": "https://www.nature.com/articles/d41586-026-03994-0",
+   "source": "Nature",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-03994-0/d41586-026-03994-0_54063442.jpg",
+   "lang": "en",
+   "score": 1.509,
+   "status": "full",
+   "title_en": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+   "title_zh": "OpenAI 声称庞加莱猜想落到 AI 手中，又一项数学突破",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.",
+     "zh": "感谢您访问 nature.com。您使用的浏览器版本对 CSS 支持有限。为了获得最佳体验，我们建议您使用更新的浏览器（或关闭 Internet Explorer 中的兼容模式）。与此同时，为了确保持续的支持，我们显示的网站不带样式和 JavaScript。"
+    },
+    {
+     "k": "p",
+     "en": "This is a developing story that will be updated as more information becomes available.",
+     "zh": "这是一个正在发展的故事，将随着更多信息的出现而更新。"
+    },
+    {
+     "k": "p",
+     "en": "The generalized Poincaré conjecture, another one of the grandest open questions in mathematics, has fallen to AI.",
+     "zh": "数学领域另一个最重大的开放性问题之一——广义庞加莱猜想已经落到了人工智能的手中。"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI, the AI company in San Francisco, California, announced on 4 December that it had proven the conjecture to be false. If confirmed, this proof is the closing chapter in a saga that lasted more than a century and which has occupied a central role in the mathematical field called topology. The announcement ranks among the biggest problems in mathematics that AI has solved this year, alongside the Riemann Hypothesis and Navier-Stokes challenge.",
+     "zh": "位于加利福尼亚州旧金山的人工智能公司OpenAI于12月4日宣布，已证明该猜想是错误的。如果得到证实，这个证明将是一个持续了一个多世纪的传奇故事的最后一章，这个传奇故事在拓扑学数学领域占据了核心地位。该公告与黎曼假设和纳维-斯托克斯挑战一起被列为人工智能今年解决的最大数学问题之一。"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI says it has shown that there are infinite distinct ways for a four-dimensional sphere to exist – resolving a problem that mathematicians had been unable to settle for decades. Its AI model constructed infinitely many 4D spaces that — although they are spherical in shape — cannot be mapped onto one another without developing any kinks.",
+     "zh": "OpenAI 表示，它已经表明，四维球体存在无限种不同的方式，解决了数学家几十年来一直无法解决的问题。它的人工智能模型构建了无限多个 4D 空间，尽管它们是球形的，但无法在不产生任何扭结的情况下相互映射。"
+    },
+    {
+     "k": "p",
+     "en": "The findings were posted as six manuscripts, with a lead preprint posted on alphaXiv1. They are yet to be independently verified. “We've just started to look at the details,” says Paul Wedrich, a mathematician at the University of Hamburg in Germany. “My understanding is that there are two proposed proofs,” he adds, and that one of the constructions appeared to have been verified by translating it into the formal language Lean.",
+     "zh": "研究结果以六份手稿的形式发布，其中主要预印本发布在 alphaXiv1 上。它们尚未得到独立验证。 “我们才刚刚开始研究细节，”德国汉堡大学数学家保罗·韦德里奇 (Paul Wedrich) 说。 “我的理解是，有两个提议的证明，”他补充道，其中一个结构似乎已经通过将其翻译成正式语言精益而得到了验证。"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI posted multiple papers with at least two independent constructions of such 'exotic' spheres. One of the papers constructs an infinite family of spaces using variations on tried-and-tested techniques. It then proves that each one can be mapped onto a standard 4D sphere.",
+     "zh": "OpenAI 发表了多篇论文，其中至少有两种独立的这种“奇异”领域的构造。其中一篇论文使用经过尝试和测试的技术的变体构建了无限的空间族。然后证明每个都可以映射到标准 4D 球体上。"
+    },
+    {
+     "k": "p",
+     "en": "But crucially, the paper then shows that these spaces are not ordinary spheres. A calculation invented in the 1990s by Mikhail Khovanov, a topologist now at Johns Hopkins University in Baltimore, Maryland, shows that all these spaces have different ‘Khovanov homology’ than the standard sphere — something that would be impossible if they were smoothly equivalent to it.",
+     "zh": "但至关重要的是，论文随后表明这些空间不是普通的球体。现供职于马里兰州巴尔的摩约翰·霍普金斯大学的拓扑学家米哈伊尔·霍瓦诺夫 (Mikhail Khovanov) 在 20 世纪 90 年代发明的一项计算表明，所有这些空间都具有与标准球体不同的“霍瓦诺夫同调性”——如果它们平滑地等价于标准球体，这是不可能的。"
+    },
+    {
+     "k": "p",
+     "en": "The possible existence of such ‘exotic spheres’ was perhaps the most notorious open problem in the mathematical field of topology. It was the last remaining analogue of a question about 3D spheres first asked by the French mathematician Henri Poincaré (1854–1912), often described to be topology’s founder. The reclusive Russian mathematician Grigori Perelman solved the original Poincaré conjecture in the early 2000s2, and then famously turned down a Fields Medal and a US$1 million Millennium Prize.",
+     "zh": "这种“奇异球体”的可能存在可能是拓扑学数学领域中最臭名昭著的悬而未决的问题。这是法国数学家亨利·庞加莱（Henri Poincaré，1854-1912 年）首次提出的关于 3D 球体问题的最后一个类比，他通常被描述为拓扑学的创始人。隐居的俄罗斯数学家格里戈里·佩雷尔曼 (Grigori Perelman) 在 2000 年代初解决了最初的庞加莱猜想，然后著名地拒绝了菲尔兹奖和 100 万美元的千年奖。"
+    },
+    {
+     "k": "p",
+     "en": "Ciprian Manolescu, a mathematician at Stanford University in California, says that he is “excited” in part because OpenAI’s proof involves some new ideas, but also because it builds in part on his own work.",
+     "zh": "加州斯坦福大学数学家 Ciprian Manolescu 表示，他感到“兴奋”，部分原因是 OpenAI 的证明涉及一些新想法，部分原因是它部分建立在他自己的工作基础上。"
+    },
+    {
+     "k": "p",
+     "en": "Nature has learned that Levent Alpöge, a mathematician at OpenAI's competitor Anthropic, also based in San Francisco, obtained similar results on the Poincaré conjecture, but opted not to post them online.",
+     "zh": "Nature 获悉，同样位于旧金山的 OpenAI 竞争对手 Anthropic 的数学家 Levent Alpöge 在庞加莱猜想上获得了类似的结果，但选择不将其发布到网上。"
+    },
+    {
+     "k": "h",
+     "en": "What is the Poincaré conjecture?",
+     "zh": "什么是庞加莱猜想？"
+    },
+    {
+     "k": "p",
+     "en": "Ordinary spherical surfaces are 2D objects, but mathematicians study spheres with any number of dimensions. Just like in our 3D space the set of points at a given distance from a centre point is a 2D spherical surface, the ‘standard’ way of getting an n-dimensional sphere is to take all points that are at the same distance from a central point within a space with n+1 dimensions. (Albert Einstein famously suggested that our 3D Universe could in fact be a 3D sphere — something that could yet turn out to be true).",
+     "zh": "普通球面是二维物体，但数学家研究任意维数的球体。就像在我们的 3D 空间中，距中心点给定距离的点集是一个 2D 球面一样，获得 n 维球体的“标准”方法是获取 n+1 维空间内距中心点相同距离的所有点。 （阿尔伯特·爱因斯坦提出了一个著名的观点，即我们的 3D 宇宙实际上可能是一个 3D 球体——这一点仍有可能被证明是正确的）。"
+    },
+    {
+     "k": "p",
+     "en": "In 1904, Poincaré asked3 whether all spaces that ‘look’ like a 3D sphere must be equivalent to one. More precisely, he asked whether the standard 3D sphere is unique among all finite 3D spaces in having the property that any thread that loops into itself can be shrunk to a point, without leaving that 3D space. A similar question can be asked for spheres of any number of dimensions, and is known as the generalized (topological) Poincaré conjecture (See 'History at a glance: Poincaré's conjecture and it analogues').",
+     "zh": "1904 年，庞加莱提出问题3：是否所有“看起来”像 3D 球体的空间都必须等同于 3D 球体。更准确地说，他询问标准 3D 球体在所有有限 3D 空间中是否是唯一的，因为它具有以下属性：任何循环到自身的线程都可以收缩到一个点，而不离开该 3D 空间。对于任何维数的球体都可以提出类似的问题，这被称为广义（拓扑）庞加莱猜想（参见“历史概览：庞加莱猜想及其类似物”）。"
+    },
+    {
+     "k": "p",
+     "en": "That question has played a central role in topology, which is the branch of mathematics that studies spaces and mappings between them that are ‘continuous’, like the stretching of a sheet of rubber.",
+     "zh": "这个问题在拓扑学中发挥了核心作用，拓扑学是数学的一个分支，研究“连续”的空间和空间之间的映射，就像一张橡胶的拉伸一样。"
+    },
+    {
+     "k": "h",
+     "en": "History at a glance: Poincaré's conjecture and it analogues",
+     "zh": "历史概览：庞加莱猜想及其类比"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "994037f8ec",
+   "topic": "bio",
+   "url": "https://www.fiercebiotech.com/biotech/top-line-what-went-down-london-life-sciences-week",
+   "source": "Fierce Biotech",
+   "image": "https://qtxasset.com/quartz/qcloud5/media/image/Life%20Science%20-%20Top%20Line%20Podcast%20Hero%20Image%20-%20ZS.png?VersionId=RFvWKW.2hhQIIEFw5UC89_3qT49dJ8.L",
+   "lang": "en",
+   "score": 1.425,
+   "status": "full",
+   "title_en": "'The Top Line': What went down at London Life Sciences Week?",
+   "title_zh": "“The Top Line”：伦敦生命科学周发生了什么？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The biopharma world descended on London once again in November, and Fierce’s James Waldron and Ben Adams were both there to take the temperature of the industry.",
+     "zh": "11 月，生物制药界再次降临伦敦，Fierce 的 James Waldron 和 Ben Adams 都来现​​场感受该行业的温度。"
+    },
+    {
+     "k": "p",
+     "en": "For this week’s podcast, they discuss how biopharma execs and investors are viewing the past year, their expectations for deal-making and fundraising in 2027—and what went down at Fierce’s packed-out side event.",
+     "zh": "在本周的播客中，他们讨论了生物制药高管和投资者如何看待过去的一年、他们对 2027 年交易和筹款的预期，以及 Fierce 的场外活动发生了什么。"
+    },
+    {
+     "k": "p",
+     "en": "To learn more about the topics in this episode:",
+     "zh": "要了解有关本集主题的更多信息："
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "82bc0f511b",
+   "topic": "bio",
+   "url": "https://www.fiercebiotech.com/biotech/bms-cuts-ribbon-new-530m-rd-home-san-diego",
+   "source": "Fierce Biotech",
+   "image": "https://qtxasset.com/quartz/qcloud5/media/image/bms_3.jpg?VersionId=WUS3mLPCsS1fDySOhbcU5O6ryUqdxbVE",
+   "lang": "en",
+   "score": 1.425,
+   "status": "full",
+   "title_en": "BMS cuts ribbon at new $530M cancer R&D facility in San Diego",
+   "title_zh": "BMS 为位于圣地亚哥的价值 5.3 亿美元的新癌症研发设施举行剪彩",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Bristol Myers Squibb has opened the doors to its brand-new $530 million R&D campus in San Diego, which will serve as the pharma giant’s flagship facility for scientific discovery.",
+     "zh": "百时美施贵宝 (Bristol Myers Squibb) 在圣地亚哥开设了耗资 5.3 亿美元的全新研发园区，该园区将作为这家制药巨头的科学发现旗舰设施。"
+    },
+    {
+     "k": "p",
+     "en": "The 427,000-square-foot complex at Campus Point Court will house BMS’ targeted protein degradation discovery efforts as well as newer fields the company is exploring on the R&D front. The Big Pharma said in a Dec. 3 release that the facility is “purpose-built for cancer research” with capabilities in discovery biology, medicinal chemistry and translational research.",
+     "zh": "Campus Point Court 占地 427,000 平方英尺的综合体将容纳 BMS 的有针对性的蛋白质降解发现工作以及该公司正在研发方面探索的新领域。这家大型制药公司在 12 月 3 日发布的新闻稿中表示，该设施“专为癌症研究而建造”，具有发现生物学、药物化学和转化研究的能力。"
+    },
+    {
+     "k": "p",
+     "en": "The five-story building comes with high-tech outfitting, including cryo-electron microscopy, advanced cancer disease models and automated testing, as well as digital and AI capabilities.",
+     "zh": "这座五层楼的建筑配备了高科技装备，包括冷冻电子显微镜、先进的癌症疾病模型和自动化测试，以及数字和人工智能功能。"
+    },
+    {
+     "k": "p",
+     "en": "The opening is part of the company’s $40 billion U.S. investment in R&D, technology and domestic manufacturing announced last year.",
+     "zh": "此次开业是该公司去年宣布的 400 亿美元研发、技术和国内制造投资的一部分。"
+    },
+    {
+     "k": "p",
+     "en": "The lease was disclosed in 2022, continuing a long-standing association with Alexandria Real Estate Equities, which has helped establish many of the company’s other U.S. locations and has a particularly strong presence in San Diego. The BMS facility is part of a 2 million-square-foot Alexandria Point complex with amenities that include a five-story indoor atrium.",
+     "zh": "该租约于 2022 年披露，延续了与 Alexandria Real Estate Equities 的长期合作关系，该合作帮助该公司在美国其他许多地点建立了业务，并在圣地亚哥拥有特别强大的影响力。 BMS 设施是 200 万平方英尺的 Alexandria Point 综合体的一部分，该综合体的设施包括一个五层的室内中庭。"
+    },
+    {
+     "k": "p",
+     "en": "BMS CEO Christopher Boerner, Ph.D., sang the praises of the San Diego R&D cluster as the company settled into its new campus.",
+     "zh": "当公司落户新园区时，BMS 首席执行官 Christopher Boerner 博士对圣地亚哥研发集群大加赞扬。"
+    },
+    {
+     "k": "p",
+     "en": "“San Diego has long been a leader in life sciences, bringing together exceptional scientific talent and research, and has played an important role in Bristol Myers Squibb’s innovation for decades,” Boerner said in the release. “By continuing to invest here, we can build on those strengths to advance our pipeline and ultimately deliver more medicines for patients.”",
+     "zh": "博纳在新闻稿中表示：“圣地亚哥长期以来一直是生命科学领域的领导者，汇集了杰出的科学人才和研究成果，数十年来在百时美施贵宝的创新中发挥了重要作用。” “通过继续在这里投资，我们可以利用这些优势来推进我们的产品线，并最终为患者提供更多药物。”"
+    },
+    {
+     "k": "p",
+     "en": "In the same release, San Diego Mayor Todd Gloria said the city was “proud to welcome this investment and continue building an innovation economy that creates opportunities for San Diegans while shaping the future of healthcare.”",
+     "zh": "在同一份新闻稿中，圣地亚哥市长托德·格洛丽亚表示，该市“自豪地欢迎这项投资，并继续建设创新经济，为圣地亚哥人创造机会，同时塑造医疗保健的未来。”"
+    },
+    {
+     "k": "p",
+     "en": "The opening comes the same week that real estate company JLL reported a rebound in life sciences occupancy rates across biopharma hubs including San Diego, driven by early-stage biotechs and manufacturing needs.",
+     "zh": "就在开业之际，房地产公司仲量联行报告称，在早期生物技术和制造需求的推动下，包括圣地亚哥在内的生物制药中心的生命科学入住率出现反弹。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "18ab270c26",
+   "topic": "bio",
+   "url": "https://www.fiercebiotech.com/biotech/chutes-ladders-biogen-vet-tapped-steer-alnylam-through-rough-waters",
+   "source": "Fierce Biotech",
+   "image": "https://qtxasset.com/quartz/qcloud5/media/image/Chutes%20%26%20Ladders%20%281%29.png?VersionId=N3T9_lgRb4TLm.ne5LrejRSLs3AnYw_x",
+   "lang": "en",
+   "score": 1.425,
+   "status": "full",
+   "title_en": "Chutes & Ladders—Biogen vet tapped to steer Alnylam through market challenges",
+   "title_zh": "滑道和梯子——Biogen 兽医被任命引导 Alnylam 应对市场挑战",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Welcome to this week's Chutes & Ladders, our roundup of significant leadership hirings, firings and retirings across the industry. Please send the good word—or the bad—from your shop to Darren Incorvaia, Marissa Russo or Donavyn Coffey, and it will be featured here at the end of each week.",
+     "zh": "欢迎来到本周的《Chutes & Ladders》，这是我们对整个行业的重要领导层招聘、解雇和退休的综述。请将您商店中的好话或坏话发送给 Darren Incorvaia、Marissa Russo 或 Donavyn Coffey，我们会在每周结束时在此处进行专题报道。"
+    },
+    {
+     "k": "p",
+     "en": "Biogen vet tapped as Alnylam’s new commercial lead",
+     "zh": "Biogen 兽医被任命为 Alnylam 的新商业负责人"
+    },
+    {
+     "k": "p",
+     "en": "Alnylam Pharmaceuticals",
+     "zh": "阿尔尼拉姆制药公司"
+    },
+    {
+     "k": "p",
+     "en": "RNAi pharma Alnylam has tapped Biogen’s president and North America lead as its new chief commercialization officer. Alisha Alaimo will assume the company’s top commercial spot on Dec. 14, filling the gap left by former CCO Tolga Tanguler, who recently left Alnylam after six years.",
+     "zh": "RNAi 制药公司 Alnylam 任命百健 (Biogen) 总裁兼北美负责人为其新任首席商业化官。 Alisha Alaimo 将于 12 月 14 日接任公司首席商业职位，填补前 CCO Tolga Tanguler 留下的空缺，后者在任职六年后最近离开了 Alnylam。"
+    },
+    {
+     "k": "p",
+     "en": "Before becoming Biogen’s president and head of North America, Alaimo spent 17 years at Novartis, where she led both the neuroscience and cardiovascular business units.",
+     "zh": "在成为百健 (Biogen) 总裁兼北美区负责人之前，阿莱莫在诺华 (Novartis) 工作了 17 年，领导神经科学和心血管业务部门。"
+    },
+    {
+     "k": "p",
+     "en": "She takes the commercial lead at Alnylam at a critical moment. Disappointing sales from the company’s lead commercial drug, Amvuttra, have driven severe stock slips after the company announced its Q2 and Q3 results this year.",
+     "zh": "她在关键时刻占据了 Alnylam 的商业领先地位。在该公司公布今年第二季度和第三季度业绩后，该公司的主要商业药物 Amvuttra 的销售令人失望，导致股价严重下滑。"
+    },
+    {
+     "k": "p",
+     "en": "“What drew me to Alnylam is the magnitude of the opportunity ahead,\" Alaimo said. \"With a differentiated portfolio of medicines and a pipeline that has the potential to fundamentally change how we treat some of the world’s most prevalent diseases, Alnylam is exceptionally well positioned for its next phase of growth.” Story",
+     "zh": "“吸引我来到 Alnylam 的是未来巨大的机遇，”阿莱莫说。 “凭借差异化的药物组合和有可能从根本上改变我们治疗世界上一些最流行疾病的方式的管道，Alnylam 为其下一阶段的增长做好了准备。”故事"
+    },
+    {
+     "k": "p",
+     "en": "Novartis reshuffles top cancer team",
+     "zh": "诺华重组顶级癌症团队"
+    },
+    {
+     "k": "p",
+     "en": "Novartis",
+     "zh": "诺华公司"
+    },
+    {
+     "k": "p",
+     "en": "Mark Rutstein, M.D., who came from Daiichi Sankyo in October 2025 to lead Novartis’ oncology development unit, is transitioning again to a new role as executive advisor to chief medical officer Shreeram Aradhye, M.D.",
+     "zh": "医学博士 Mark Rutstein 于 2025 年 10 月从第一三共调任诺华肿瘤开发部门负责人，他将再次担任新角色，担任首席医疗官 Shreeram Aradhye 医学博士的执行顾问。"
+    },
+    {
+     "k": "p",
+     "en": "Despite Rutstein changing roles again after just 14 months, a company spokesperson told Fierce that Novartis’ “oncology strategy and priorities remain unchanged.”",
+     "zh": "尽管 Rutstein 在短短 14 个月后再次更换角色，但公司发言人告诉 Fierce，诺华的“肿瘤战略和优先事项保持不变”。"
+    },
+    {
+     "k": "p",
+     "en": "Rutstein will be replaced as head of the pharma’s oncology development unit by Andrea Myers, M.D., Ph.D., who currently serves as clinical development head for oncology at Novartis. Myers has been in that role since August 2024, and her previous career includes a decade at Novartis in various other clinical and cancer-focused positions, interspersed with a stint overseeing early clinical development for solid tumors at Bristol Myers Squibb. Story",
+     "zh": "Rutstein 将由 Andrea Myers 博士接替，担任该制药公司肿瘤学开发部门的负责人，后者目前担任诺华肿瘤学临床开发负责人。迈尔斯自 2024 年 8 月起一直担任该职位，她之前的职业生涯包括在诺华 (Novartis) 担任十年的各种其他临床和癌症重点职位，期间还曾在百时美施贵宝 (Bristol Myers Squibb) 监督实体瘤的早期临床开发。故事"
+    },
+    {
+     "k": "p",
+     "en": "GSK oncology chief heads for BioNTech",
+     "zh": "葛兰素史克 (GSK) 肿瘤学负责人领导 BioNTech"
+    },
+    {
+     "k": "p",
+     "en": "BioNTech",
+     "zh": "生物科技"
+    },
+    {
+     "k": "p",
+     "en": "After a solid run as GSK’s global head of oncology R&D, Hesham Abdullah is pivoting for BioNTech, where he will adopt the chief medical officer and chief R&D officer titles.",
+     "zh": "在担任 GSK 全球肿瘤研发主管后，Hesham Abdullah 即将转向 BioNTech，在那里他将担任首席医疗官和首席研发官头衔。"
+    },
+    {
+     "k": "p",
+     "en": "Abdullah will start his new role at Germany-based BioNTech shortly after the company’s new CEO, Guido Oelkers, Ph.D., takes over in February.",
+     "zh": "在德国 BioNTech 公司新任首席执行官 Guido Oelkers 博士于 2 月份接任后不久，Abdullah 将开始在该公司担任新职务。"
+    },
+    {
+     "k": "p",
+     "en": "Abdullah joins BioNTech as the drugmaker is looking to expand its oncology footprint, a feat he helped GSK achieve over the last six years. Under Abdullah’s leadership, the British pharma picked up six oncology approvals in six years, including its first ever lung cancer treatment earlier this summer.",
+     "zh": "阿卜杜拉加入 BioNTech 之际，这家制药商正在寻求扩大其肿瘤学业务，他在过去六年中帮助葛兰素史克实现了这一壮举。在阿卜杜拉的领导下，这家英国制药公司在六年内获得了六项肿瘤学批准，包括今年夏天早些时候的首个肺癌治疗药物。"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile, GSK already appears to have a successor lined up: Simon Hollingsworth, global franchise head of oncology for fellow British Big Pharma AstraZeneca is slated to take over GSK’s oncology program at some point next year, Fierce understands. Story",
+     "zh": "与此同时，葛兰素史克似乎已经有了继任者：Fierce 了解到，英国大型制药公司阿斯利康 (AstraZeneca) 的肿瘤学全球特许经营负责人 Simon Hollingsworth 预计将于明年某个时候接管葛兰素史克的肿瘤学项目。故事"
+    },
+    {
+     "k": "p",
+     "en": "> Takeda has announced multiple additions to its executive team. Former Teva CMO Eric Hughes, M.D., Ph.D., will succeed long-time R&D chief Andy Plump, M.D., Ph.D., as president of research and development. And Moderna’s Brian Gladsden will become Takeda’s chief strategy and portfolio development officer. Release",
+     "zh": "> 武田宣布对其管理团队进行多项补充。 Teva 前首席营销官 Eric Hughes（医学博士、哲学博士）将接替长期担任研发主管的 Andy Plump（医学博士、哲学博士），担任研发总裁。 Moderna 的 Brian Gladsden 将成为武田的首席战略和产品组合开发官。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Seven-year Bristol Myers Squibb vet David Elkins is stepping down as chief financial officer to head up finances at The Coca-Cola Company. BMS has tapped insider Kevin Dillon, its current SVP and head of corporate finance and business operations, to pick up the torch from Elkins. Story",
+     "zh": "> 在百时美施贵宝 (Bristol Myers Squibb) 工作七年的资深人士戴维·埃尔金斯 (David Elkins) 将辞去首席财务官一职，转而负责可口可乐公司的财务事务。 BMS 已聘请内部人士、现任高级副总裁兼企业财务和业务运营主管凯文·狄龙 (Kevin Dillon) 从埃尔金斯手中接过火炬。故事"
+    },
+    {
+     "k": "p",
+     "en": ">Erik Ingelsson, M.D., Ph.D., formerly chief scientific officer at Wave Life Sciences, is set to become the new chief scientific officer at cardiovascular specialist Kardigan. Release",
+     "zh": ">Erik Ingelsson，医学博士，博士，Wave Life Sciences 前首席科学官，将成为心血管专家 Kardigan 的新首席科学官。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Bay area biotech ALX Oncology appointed Siddhartha Mitra, M.D., Ph.D., as its new chief medical officer as the company prepares for critical data readouts for its EGFR-targeted antibody-drug conjugate. Release",
+     "zh": "> 湾区生物技术公司 ALX Oncology 任命 Siddhartha Mitra 博士为其新任首席医疗官，该公司正在为其 EGFR 靶向抗体药物偶联物的关键数据读出做准备。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Vision biotech Ray Therapeutics tapped Phillip Lai, M.D., an ophthalmologist with two decades of experience in clinical development, as its new chief medical officer. Release",
+     "zh": "> 视觉生物技术公司 Ray Therapeutics 任命拥有二十年临床开发经验的眼科医生 Phillip Lai 博士为其新任首席医疗官。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Oncology-focused Zetagen Therapeutics tapped Debasish Tripathy, M.D., as chief medical officer as the upstate New York-based biotech advances its lead cancer therapeutic to phase 3 studies. Release",
+     "zh": "> 专注于肿瘤学的 Zetagen Therapeutics 任命医学博士 Debasish Tripathy 担任首席医疗官，这家总部位于纽约州北部的生物技术公司将其领先的癌症治疗药物推进到了 3 期研究。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Acadia Pharmaceuticals welcomed Anna Windle, Ph.D., as its new chief science officer and head of research and development. Windle will focus on expanding the company’s neuroscience and rare disease pipeline. Release",
+     "zh": "> Acadia Pharmaceuticals 欢迎 Anna Windle 博士担任其新任首席科学官兼研发主管。 Windle 将专注于扩大公司的神经科学和罕见疾病产品线。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Pfizer appointed AstraZeneca and AbbVie vet David Carruthers as its new head of clinical development and operations. LinkedIn",
+     "zh": "> 辉瑞任命阿斯利康和艾伯维兽医 David Carruthers 为其新的临床开发和运营主管。领英"
+    },
+    {
+     "k": "p",
+     "en": "> Ex-Pfizer virologist Elaine Thomas, Ph.D., has joined U.K. flu biotech RQ Bio as its new head of R&D as the company advances its lead antibody RQB01 to the clinic. Release",
+     "zh": "> 前辉瑞病毒学家 Elaine Thomas 博士已加入英国流感生物技术公司 RQ Bio，担任该公司新的研发主管，该公司将其先导抗体 RQB01 推向临床。发布"
+    },
+    {
+     "k": "p",
+     "en": ">Greg Mayes is stepping into the CEO role at Radiant Biotherapeutics to advance the biotech's pipeline of next-generation antibody therapeutics. Release",
+     "zh": ">Greg Mayes 将担任 Radiant Biotherapeutics 的首席执行官，以推进该生物技术公司的下一代抗体疗法的研发管线。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Tris Pharma subsidiary Adneuris Therapeutics appointed Abigail Jenkins as chief commercial officer as the company prepares for the possible launch of its dual-NMR receptor agonist cebranopadol for to treat moderate-to-severe acute pain in adults. Release",
+     "zh": "> Tris Pharma 子公司 Adneuris Therapeutics 任命 Abigail Jenkins 为首席商务官，该公司正在准备可能推出其双 NMR 受体激动剂 cebranopadol，用于治疗成人中度至重度急性疼痛。发布"
+    },
+    {
+     "k": "p",
+     "en": ">Kawa Chiu joined Claris Biotherapeutics as chief technical officer as it prepares its lead candidate for limbal stem cell deficiency, a sight-threatening disease, for FDA submission. Release",
+     "zh": ">Kawa Chiu 加入 Claris Biotherapeutics 担任首席技术官，该公司正在准备其针对角膜缘干细胞缺乏症（一种威胁视力的疾病）的主要候选药物，以供 FDA 提交。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Cascade Prodrug appointed Stephen From, previously CEO at Vicarious Surgical and Aruna Bio, as its new chief executive officer. Release",
+     "zh": "> Cascade Prodrug 任命 Vicarious Surgical 和 Aruna Bio 前首席执行官 Stephen From 为其新首席执行官。发布"
+    },
+    {
+     "k": "p",
+     "en": "> Swedish biotech AnaCardio added Novo alum Mads Frederik Rasmussen, M.D., Ph.D., as its new CEO, replacing Patrik Strömberg, who will remain at the company as chief business officer. Release",
+     "zh": "> 瑞典生物技术 AnaCardio 任命 Novo 校友 Mads Frederik Rasmussen 博士为新任首席执行官，接替 Patrik Strömberg，后者将继续担任公司首席商务官。发布"
+    },
+    {
+     "k": "p",
+     "en": ">Lara Sullivan, M.D., has been appointed as the new CEO of Austin-based cancer biotech MycRx Pharma. Release",
+     "zh": ">医学博士拉拉·沙利文 (Lara Sullivan) 被任命为奥斯汀癌症生物技术公司 MycRx Pharma 的新首席执行官。发布"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "2aea81164c",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/defi/morpho-sees-118-million-in-cbbtc-seized-in-a-day",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/5add35069313e3d603fd1aba92a7991ca5326889-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.639,
+   "status": "excerpt",
+   "title_en": "Morpho Sees $118 Million in cbBTC Seized in a Day",
+   "title_zh": "Morpho 一天内查获价值 1.18 亿美元的 cbBTC",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Liquidations hit 5,750 borrower wallets on Base on Dec. 4 as bitcoin fell below $48,000. The day before, 326 wallets accounted for 85% of the collateral seized.... Read the full story at The Defiant",
+     "zh": "12 月 4 日，随着比特币跌破 48,000 美元，Base 上的 5,750 个借款人钱包遭到清算。前一天，326 个钱包占查获抵押品的 85%……阅读 The Defiant 全文"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f650e6c399",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/security/okx-plans-custody-changes-after-ai-cryptography-warning",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/d4eec82f97bbb6ad1a73d3727bacc1688088f63e-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.583,
+   "status": "excerpt",
+   "title_en": "OKX Plans Custody Changes After AI Cryptography Warning",
+   "title_zh": "OKX 计划在 AI 密码学警告后更改托管方式",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The exchange plans to limit how much any one wallet or key can put at risk and use addresses with unexposed public keys for deep cold storage where possible.... Read the full story at The Defiant",
+     "zh": "该交易所计划限制任何一个钱包或密钥可能面临风险的金额，并在可能的情况下使用具有未公开公钥的地址进行深度冷存储......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f66f7dff36",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/markets/starknet-s-strk-jumps-67-as-bitcoin-and-ether-slide",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/f469e70cd6c93cdf1486b34ec2ba99841ecf4eb8-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.55,
+   "status": "excerpt",
+   "title_en": "Starknet’s STRK Jumps 67% as Bitcoin and Ether Slide",
+   "title_zh": "随着比特币和以太币的下滑，Starknet 的 STRK 飙升 67%",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The token traded 19% above its Dec. 3 high on Binance. It had already cleared that mark before Anthropic shared its joint cryptography statement with OpenAI on X.... Read the full story at The Defiant",
+     "zh": "该代币在币安上的交易价格比 12 月 3 日高点高出 19%。在 Anthropic 在 X 上与 OpenAI 分享其联合密码学声明之前，它已经清除了这一标记……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "d2374744a0",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/markets/algorand-extends-rally-to-71-in-a-week-as-bitcoin-sinks",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/46fa44828ea1c6035bcfaa4de663c5266271c735-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.538,
+   "status": "excerpt",
+   "title_en": "Algorand Extends Rally to 71% in a Week as Bitcoin Sinks",
+   "title_zh": "随着比特币下跌，Algorand 一周内涨幅扩大至 71%",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "ALGO rose 39% in the 24 hours through Saturday afternoon on Coinbase, while bitcoin fell 10% and the total crypto market lost nearly 9% of its value.... Read the full story at The Defiant",
+     "zh": "截至周六下午的 24 小时内，Coinbase 上的 ALGO 上涨了 39%，而比特币下跌了 10%，整个加密市场价值损失了近 9%。"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
