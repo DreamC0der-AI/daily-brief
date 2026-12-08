@@ -1,0 +1,2589 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T07:50:29+00:00",
+ "items": [
+  {
+   "id": "a309e17eed",
+   "topic": "tech",
+   "url": "https://cohere.com/blog/transcribe-2",
+   "source": "cohere.com",
+   "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&w=1200&h=630&q=80&fit=crop&auto=format",
+   "lang": "en",
+   "score": 2.926,
+   "status": "full",
+   "title_en": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+   "title_zh": "Cohere Transcribe 2：开放权重语音识别",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The next frontier in automatic speech recognition (ASR) is accuracy in real-world conditions — where people speak across languages, accents and variable acoustic environments.Today, we’re releasing Cohere Transcribe 2 and Transcribe 2 Nano, two open-weight models that set a new standard for transcription accuracy and efficiency.",
+     "zh": "自动语音识别 (ASR) 的下一个前沿是现实世界条件下的准确性——人们在不同语言、口音和可变声学环境中说话。今天，我们发布了 Cohere Transcribe 2 和 Transcribe 2 Nano，这两个开放权重模型为转录准确性和效率设立了新标准。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Transcribe 2 achieves the lowest word error rate (WER) of any open model across English and multilingual benchmarks, including evaluations of far-field audio, long-form transcription, accented English and code-switching. It also delivers best-in-class word-level timestamp accuracy.",
+      "Transcribe 2 Nano matches the accuracy of the original Transcribe at just a quarter of its size, frequently matching or outperforming leading proprietary APIs."
+     ],
+     "zh": [
+      "Transcribe 2 在英语和多语言基准测试中实现了所有开放模型中最低的单词错误率 (WER)，包括远场音频、长格式转录、重音英语和语码转换的评估。它还提供一流的字级时间戳精度。",
+      "Transcribe 2 Nano 的准确性仅相当于原始 Transcribe 的四分之一，经常匹配或优于领先的专有 API。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Both models deliver significant throughput improvements and introduce several features requested by our community and enterprise partners: best-in-class word-level timestamps, automatic language detection and configurable verbatim and clean transcription modes.Both models are released under Apache 2.0, with the flexibility to run them on-device, in your own cloud environment or through Cohere Model Vault.Try Transcribe 2 on your own audio in our Hugging Face Space or download the weights to run it yourself.",
+     "zh": "这两种模型都实现了显着的吞吐量改进，并引入了我们的社区和企业合作伙伴要求的多项功能：一流的字级时间戳、自动语言检测以及可配置的逐字和干净转录模式。这两种模型均在 Apache 2.0 下发布，可以灵活地在设备上、您自己的云环境中或通过 Cohere Model Vault 运行它们。在我们的 Hugging Face Space 中尝试对您自己的音频进行 Transcribe 2 或下载权重以自行运行。"
+    },
+    {
+     "k": "h",
+     "en": "Snapshot",
+     "zh": "快照"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Model ID",
+       "cohere-transcribe-2.0 cohere-transcribe-2.0-nano"
+      ],
+      [
+       "Model size",
+       "2B (Transcribe 2)450M (Transcribe 2 Nano)"
+      ],
+      [
+       "Model architecture",
+       "conformer-based encoder-decoder. New FastConformer variant (+RoPE, RMSNorm, SwiGLU) with GQA decoder"
+      ],
+      [
+       "Input",
+       "audio waveform → log-Mel spectrogram"
+      ],
+      [
+       "Output",
+       "transcribed text; timestamps"
+      ],
+      [
+       "Training objective",
+       "supervised cross-entropy on output tokens; Bayes Risk CTC for timestamp prediction; trained from scratch"
+      ],
+      [
+       "Languages",
+       "trained on 14 languages:"
+      ],
+      [
+       "Automatic language detection",
+       "Supported"
+      ],
+      [
+       "Verbatim / Clean mode",
+       "Supported"
+      ],
+      [
+       "License",
+       "Apache 2.0"
+      ]
+     ],
+     "zh": [
+      [
+       "型号编号",
+       "cohere-transcribe-2.0 cohere-transcribe-2.0-nano"
+      ],
+      [
+       "型号尺寸",
+       "2B（转录2）450M（转录2纳米）"
+      ],
+      [
+       "模型架构",
+       "基于构象异构体的编码器-解码器。带有 GQA 解码器的新 FastConformer 变体（+RoPE、RMSNorm、SwiGLU）"
+      ],
+      [
+       "输入",
+       "音频波形 → log-Mel 频谱图"
+      ],
+      [
+       "输出",
+       "转录文本；时间戳"
+      ],
+      [
+       "培训目标",
+       "输出标记的监督交叉熵；用于时间戳预测的贝叶斯风险 CTC；从头开始训练"
+      ],
+      [
+       "语言",
+       "接受过 14 种语言的培训："
+      ],
+      [
+       "自动语言检测",
+       "支持"
+      ],
+      [
+       "逐字/清洁模式",
+       "支持"
+      ],
+      [
+       "许可证",
+       "阿帕奇2.0"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Performance",
+     "zh": "性能"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 is now the highest-ranked open-weight model on the Hugging Face Open ASR Leaderboard, across both English and multilingual evaluation tracks. On the seven public English datasets, Transcribe 2 achieves a WER of 4.39% — a 1.87 percentage point reduction from the original Cohere Transcribe (03-2026) and 3.45 percentage points from open-source heavyweights like OpenAI Whisper large-v3. Across six European languages, it achieves a WER of 2.55%, even edging out MAI-Transcribe-2.",
+     "zh": "Transcribe 2 现在是 Hugging Face Open ASR 排行榜上排名最高的开放权重模型，涵盖英语和多语言评估轨道。在七个公共英语数据集上，Transcribe 2 的 WER 为 4.39%，比原始 Cohere Transcribe (03-2026) 降低了 1.87 个百分点，比 OpenAI Whisper large-v3 等开源重量级产品降低了 3.45 个百分点。在六种欧洲语言中，它的 WER 为 2.55%，甚至超过了 MAI-Transcribe-2。"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 Nano also manages to outperform commercial APIs including ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3 on English, with a WER of 5.22%.",
+     "zh": "Transcribe 2 Nano 在英语方面的表现也优于商业 API，包括 ElevenLabs Scribe v3 和 Mistral Voxtral Mini Transcribe 3，WER 为 5.22%。"
+    },
+    {
+     "k": "quote",
+     "en": "“Transcribe 2 is a huge leap forward in transcription. The jump in capability, accuracy, and speed makes this one of the most impressive model releases I’ve seen.” — Neil Chudleigh, Founder, Superwhisper",
+     "zh": "“Transcribe 2 是转录领域的一次巨大飞跃。功能、准确性和速度的飞跃使其成为我见过的最令人印象深刻的模型版本之一。” — Neil Chudleigh，Superwhisper 创始人"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Model",
+       "Av.",
+       "PT",
+       "IT",
+       "NL",
+       "ES",
+       "DE",
+       "FR"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "2.45",
+       "2.96",
+       "2.38",
+       "2.56",
+       "1.81",
+       "1.99",
+       "3.00"
+      ],
+      [
+       "Cohere Transcribe 2",
+       "2.55",
+       "2.57",
+       "2.56",
+       "2.97",
+       "1.86",
+       "2.07",
+       "3.28"
+      ],
+      [
+       "Mistral Voxtral Mini Transcribe 3",
+       "2.61",
+       "2.71",
+       "2.99",
+       "3.16",
+       "1.83",
+       "1.88",
+       "3.10"
+      ],
+      [
+       "Microsoft MAI-Transcribe-2",
+       "2.79",
+       "2.92",
+       "2.59",
+       "3.14",
+       "2.22",
+       "2.42",
+       "3.42"
+      ],
+      [
+       "Cohere Transcribe (03-2026)",
+       "3.62",
+       "3.91",
+       "3.20",
+       "4.67",
+       "2.59",
+       "3.18",
+       "4.18"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 Transcribe",
+       "3.65",
+       "4.22",
+       "3.89",
+       "4.29",
+       "2.45",
+       "3.07",
+       "3.97"
+      ],
+      [
+       "Cohere Transcribe 2 Nano",
+       "3.77",
+       "3.83",
+       "3.69",
+       "4.09",
+       "2.66",
+       "3.42",
+       "4.92"
+      ],
+      [
+       "OpenAI Whisper large-v3",
+       "4.50",
+       "4.21",
+       "4.68",
+       "5.03",
+       "2.92",
+       "4.02",
+       "6.15"
+      ],
+      [
+       "Alibaba Qwen3-ASR-1.7B",
+       "4.98",
+       "4.67",
+       "5.77",
+       "6.88",
+       "3.21",
+       "4.04",
+       "5.34"
+      ]
+     ],
+     "zh": [
+      [
+       "型号",
+       "AV。",
+       "PT",
+       "信息技术",
+       "荷兰",
+       "ES",
+       "德",
+       "FR"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "2.45",
+       "2.96",
+       "2.38",
+       "2.56",
+       "1.81",
+       "1.99",
+       "3.00"
+      ],
+      [
+       "连贯转录 2",
+       "2.55",
+       "2.57",
+       "2.56",
+       "2.97",
+       "1.86",
+       "2.07",
+       "3.28"
+      ],
+      [
+       "Mistral Voxtral 迷你转录 3",
+       "2.61",
+       "2.71",
+       "2.99",
+       "3.16",
+       "1.83",
+       "1.88",
+       "3.10"
+      ],
+      [
+       "微软 MAI-Transcribe-2",
+       "2.79",
+       "2.92",
+       "2.59",
+       "3.14",
+       "2.22",
+       "2.42",
+       "3.42"
+      ],
+      [
+       "连贯转录 (03-2026)",
+       "3.62",
+       "3.91",
+       "3.20",
+       "4.67",
+       "2.59",
+       "3.18",
+       "4.18"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 转录",
+       "3.65",
+       "4.22",
+       "3.89",
+       "4.29",
+       "2.45",
+       "3.07",
+       "3.97"
+      ],
+      [
+       "Cohere Transcribe 2 纳米",
+       "3.77",
+       "3.83",
+       "3.69",
+       "4.09",
+       "2.66",
+       "3.42",
+       "4.92"
+      ],
+      [
+       "OpenAI Whisper Large-v3",
+       "4.50",
+       "4.21",
+       "4.68",
+       "5.03",
+       "2.92",
+       "4.02",
+       "6.15"
+      ],
+      [
+       "阿里巴巴Qwen3-ASR-1.7B",
+       "4.98",
+       "4.67",
+       "5.77",
+       "6.88",
+       "3.21",
+       "4.04",
+       "5.34"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 2. Multilingual transcription accuracy. Hugging Face Open ASR Leaderboard for six European languages. Word error rate (%), lower is better.",
+     "zh": "图 2. 多语言转录准确性。 Hugging Face 打开六种欧洲语言的 ASR 排行榜。错误率（%），越低越好。"
+    },
+    {
+     "k": "p",
+     "en": "On FLEURS, Transcribe 2 averages 2.99% WER across 14 languages — more than 40% lower than both OpenAI Whisper large-v3 and NVIDIA Nemotron 3.5 Transcribe, and within just 0.3 percentage points of Microsoft MAI-Transcribe-2 and ElevenLabs Scribe v3.For Arabic — one of the hardest languages to transcribe because of its many regional dialects — Transcribe 2 and Nano score 19.96% and 22.29% respectively on the Open Universal Arabic ASR Leaderboard, each surpassing Cohere Transcribe Arabic, which led the leaderboard when it launched in July. For Arabic-language users, this means you no longer need a dedicated model for premium performance.",
+     "zh": "在 FLEURS 上，Transcribe 2 在 14 种语言中的平均 WER 为 2.99% — 比 OpenAI Whisper large-v3 和 NVIDIA Nemotron 3.5 Transcribe 低 40% 以上，仅比 Microsoft MAI-Transcribe-2 和 ElevenLabs Scribe v3 低 0.3 个百分点。 对于阿拉伯语 — 由于其许多方言而成为最难转录的语言之一 — Transcribe 2 和Nano 在开放通用阿拉伯语 ASR 排行榜上的得分分别为 19.96% 和 22.29%，均超过了 7 月份推出时领先排行榜的 Cohere Transcriberabic。对于阿拉伯语用户，这意味着您不再需要专用模型来获得卓越性能。"
+    },
+    {
+     "k": "quote",
+     "en": "“Transcribe 2 delivers impressive accuracy across the diversity of Arabic speech, from Saudi dialects to Modern Standard Arabic… Its robustness makes it a compelling foundation for Arabic speech applications. We’re excited to build our next diacritization model on it.” Omar Najar, Founder, NAMAA (Network for Advancing Modern Arabic NLP & AI)",
+     "zh": "“Transcribe 2 在阿拉伯语语音的多样性（从沙特方言到现代标准阿拉伯语）中提供了令人印象深刻的准确性......它的稳健性使其成为阿拉伯语语音应用程序的令人信服的基础。我们很高兴能够在其上构建我们的下一个变音模型。” Omar Najar，NAMAA（推进现代阿拉伯语 NLP 和人工智能网络）创始人"
+    },
+    {
+     "k": "quote",
+     "en": "“No other open-weights model in our benchmark transcribes German, French, Spanish, Italian, Portuguese and Dutch as accurately as Transcribe 2. That’s why TypeWhisper now recommends it for local dictation in those languages.” Marco Hillger, Founder, TypeWhisper",
+     "zh": "“在我们的基准测试中，没有其他开放权重模型能够像 Transcribe 2 那样准确地转录德语、法语、西班牙语、意大利语、葡萄牙语和荷兰语。这就是为什么 TypeWhisper 现在推荐它用于这些语言的本地听写。” Marco Hillger，TypeWhisper 创始人"
+    },
+    {
+     "k": "quote",
+     "en": "“Cohere Transcribe 2 is the most accurate open model we've ever tested. On real voice memos in 10 languages, it made about a third of the mistakes of other open models, and it comes very close to the best closed ones.” Vojtech Rinik, Founder, Whisper Memos",
+     "zh": "“Cohere Transcribe 2 是我们测试过的最准确的开放模型。在 10 种语言的真实语音备忘录中，它犯的错误大约是其他开放模型的三分之一，并且非常接近最好的封闭模型。” Vojtech Rinik，Whisper Memos 创始人"
+    },
+    {
+     "k": "quote",
+     "en": "“In our testing, Transcribe 2 was by far the best model in the non-English language categories. In English, it was the top open-weights model and performed very competitively against large proprietary audio models.” Harras Mansoor, AI Engineer, Lemon",
+     "zh": "“在我们的测试中，Transcribe 2 是迄今为止非英语语言类别中最好的模型。在英语中，它是顶级的开放权重模型，并且与大型专有音频模型相比，其表现非常有竞争力。” Harras Mansoor，Lemon 人工智能工程师"
+    },
+    {
+     "k": "h",
+     "en": "Preferred by human evaluators",
+     "zh": "受到人类评估者的青睐"
+    },
+    {
+     "k": "p",
+     "en": "Beyond WER reporting, we ran head-to-head human evaluations against leading open-weight and commercial models. Evaluators preferred Transcribe 2 in every open-weight comparison, and over several proprietary models including Voxtral Mini Transcribe 3 and Gemini 3.5 Transcribe.",
+     "zh": "除了 WER 报告之外，我们还针对领先的开放权重模型和商业模型进行了面对面的人类评估。在每次开放重量比较中，评估人员都更喜欢 Transcribe 2，并且优于包括 Voxtral Mini Transcribe 3 和 Gemini 3.5 Transcribe 在内的多种专有模型。"
+    },
+    {
+     "k": "h",
+     "en": "Robust to acoustic and linguistic diversity",
+     "zh": "稳健的声学和语言多样性"
+    },
+    {
+     "k": "p",
+     "en": "Real-world speech rarely sounds like clean benchmark audio. Transcribe 2 is built to stay accurate through challenging acoustics, long recordings, diverse accents and conversations that switch between languages.",
+     "zh": "现实世界的语音很少听起来像干净的基准音频。 Transcribe 2 旨在通过具有挑战性的声学效果、长时间录音、不同口音以及在语言之间切换的对话来保持准确。"
+    },
+    {
+     "k": "h",
+     "en": "Noisy and far-field audio",
+     "zh": "嘈杂的远场音频"
+    },
+    {
+     "k": "p",
+     "en": "On CHiME-6, natural multi-speaker conversations recorded with distant microphones, Transcribe 2 outperforms every model we evaluated, including commercial APIs. Its 13.26% WER is 38% lower than ElevenLabs Scribe v3 and 35% lower than OpenAI Whisper large-v3. On Voices-in-the-Wild-Bench, both Transcribe 2 and Transcribe 2 Nano outperform NVIDIA Nemotron 3.5 Transcribe and OpenAI Whisper large-v3.",
+     "zh": "在 CHiME-6（使用远程麦克风录制的自然多说话人对话）上，Transcribe 2 优于我们评估的每个模型，包括商业 API。其 13.26% 的 WER 比 ElevenLabs Scribe v3 低 38%，比 OpenAI Whisper large-v3 低 35%。在 Voices-in-the-Wild-Bench 上，Transcribe 2 和 Transcribe 2 Nano 的性能均优于 NVIDIA Nemotron 3.5 Transcribe 和 OpenAI Whisper large-v3。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Model",
+       "CHiME-6",
+       "URGENT 2024",
+       "Voices-in-the-Wild-Bench"
+      ],
+      [
+       "Cohere Transcribe 2",
+       "13.26",
+       "6.76",
+       "4.86"
+      ],
+      [
+       "Mistral Voxtral Mini Transcribe 3",
+       "14.21",
+       "10.59",
+       "5.49"
+      ],
+      [
+       "Alibaba Qwen3-ASR-1.7B",
+       "14.67",
+       "9.93",
+       "7.58"
+      ],
+      [
+       "Cohere Transcribe 2 Nano",
+       "14.92",
+       "8.70",
+       "5.57"
+      ],
+      [
+       "Microsoft MAI-Transcribe-2",
+       "15.47",
+       "6.64",
+       "3.44"
+      ],
+      [
+       "Cohere Transcribe (03-2026)",
+       "15.67",
+       "9.50",
+       "7.61"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 Transcribe",
+       "17.43",
+       "10.94",
+       "7.27"
+      ],
+      [
+       "OpenAI Whisper large-v3",
+       "20.29",
+       "13.73",
+       "8.99"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "21.50",
+       "9.18",
+       "4.73"
+      ]
+     ],
+     "zh": [
+      [
+       "型号",
+       "CHiME-6",
+       "2024 年紧急",
+       "野外之声长凳"
+      ],
+      [
+       "连贯转录 2",
+       "13.26",
+       "6.76",
+       "4.86"
+      ],
+      [
+       "Mistral Voxtral 迷你转录 3",
+       "14.21",
+       "10.59",
+       "5.49"
+      ],
+      [
+       "阿里巴巴Qwen3-ASR-1.7B",
+       "14.67",
+       "9.93",
+       "7.58"
+      ],
+      [
+       "Cohere Transcribe 2 纳米",
+       "14.92",
+       "8.70",
+       "5.57"
+      ],
+      [
+       "微软 MAI-Transcribe-2",
+       "15.47",
+       "6.64",
+       "3.44"
+      ],
+      [
+       "连贯转录 (03-2026)",
+       "15.67",
+       "9.50",
+       "7.61"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 转录",
+       "17.43",
+       "10.94",
+       "7.27"
+      ],
+      [
+       "OpenAI Whisper Large-v3",
+       "20.29",
+       "13.73",
+       "8.99"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "21.50",
+       "9.18",
+       "4.73"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 6. Noisy and far-field transcription robustness. URGENT 2024 evaluates speech degraded by noise, reverberation, clipping and bandwidth limits. CHiME-6 evaluates natural, multi-speaker conversations recorded in domestic environments using distant microphones. Voices-in-the-Wild-Bench evaluates English transcription across eight acoustic conditions, including background noise, far-field speech, distortion, echo and audio dropouts. Word error rate (WER %), lower is better.",
+     "zh": "图 6. 噪声和远场转录稳健性。 URGENT 2024 评估因噪声、混响、削波和带宽限制而导致的语音质量下降。 CHiME-6 可评估使用远程麦克风在家庭环境中录制的自然多说话者对话。 Voices-in-the-Wild-Bench 可评估八种声学条件下的英语转录，包括背景噪声、远场语音、失真、回声和音频丢失。单词错误率（WER %）越低越好。"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 takes the top spot on the Far-Field ASR Leaderboard, which evaluates speech recognition on audio captured at a distance from the speaker. Transcribe 2 marks a 2.21 percentage point lead over the next competitor, Ishiki Labs’ Ishiki-ASR-1.0, and an almost 7 percentage point improvement over Cohere Transcribe (03-2026), which led the leaderboard on its debut earlier this year.",
+     "zh": "Transcribe 2 在远场 ASR 排行榜上名列前茅，该排行榜评估了在距说话者一定距离处捕获的音频的语音识别能力。 Transcribe 2 比下一个竞争对手 Ishiki Labs 的 Ishiki-ASR-1.0 领先 2.21 个百分点，比 Cohere Transcribe (03-2026) 提高了近 7 个百分点，Cohere Transcribe 在今年早些时候首次亮相时就在排行榜上处于领先地位。"
+    },
+    {
+     "k": "h",
+     "en": "Long-form transcription",
+     "zh": "长格式转录"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 and Transcribe 2 Nano lead the open-weight models we evaluated across six long-form English datasets, at 7.77% and 8.20% WER respectively. Both outperform NVIDIA Nemotron 3.5 Transcribe, with 9% and 4% fewer errors, so accuracy holds up across extended recordings common to business and customer service.",
+     "zh": "Transcribe 2 和 Transcribe 2 Nano 在我们对六个长格式英语数据集进行评估的开放权重模型中领先，WER 分别为 7.77% 和 8.20%。两者的性能均优于 NVIDIA Nemotron 3.5 Transcribe，错误率分别减少了 9% 和 4%，因此在业务和客户服务常见的扩展录音中仍保持准确性。"
+    },
+    {
+     "k": "h",
+     "en": "Accents and code-switching",
+     "zh": "口音和语码转换"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 stays accurate when speech is accented or switches between languages mid-sentence (code-switching). It posts the lowest error rate of the models compared on EdAcc (conversational English across dozens of accents) and outperforms every commercial API we evaluated on Monsoon en-IN (conversational Indian English). Transcribe 2 Nano beats ElevenLabs Scribe v3 on both, and Microsoft MAI-Transcribe-2 on Monsoon en-IN. On code-switching, common in multinational business settings, Transcribe 2 is the strongest open-weight model by a wide margin: it makes 64% fewer errors than NVIDIA Nemotron 3.5 Transcribe on SwitchLingua and trails only Microsoft MAI-Transcribe-2 on CS-FLEURS.",
+     "zh": "当语音带有重音或在句子中间切换语言（语码切换）时，转录 2 保持准确。与 EdAcc（跨越数十种口音的会话英语）相比，它的模型错误率最低，并且优于我们在 Monsoon en-IN（印度会话英语）上评估的每个商业 API。 Transcribe 2 Nano 在两者上都击败了 ElevenLabs Scribe v3，在 Monsoon en-IN 上击败了 Microsoft MAI-Transcribe-2。在跨国商业环境中常见的语码转换方面，Transcribe 2 是最强大的开放权重模型，遥遥领先：它在 SwitchLingua 上比 NVIDIA Nemotron 3.5 Transcribe 减少了 64% 的错误，并且在 CS-FLEURS 上仅落后于 Microsoft MAI-Transcribe-2。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "",
+       "Accents",
+       "",
+       "Code-switching",
+       ""
+      ],
+      [
+       "Model",
+       "EdAcc",
+       "Monsoon en-IN",
+       "CS-FLEURS",
+       "SwitchLingua"
+      ],
+      [
+       "Cohere Transcribe 2",
+       "11.99",
+       "2.81",
+       "21.16",
+       "7.05"
+      ],
+      [
+       "Microsoft MAI-Transcribe-2",
+       "12.17",
+       "3.00",
+       "18.96",
+       "5.31"
+      ],
+      [
+       "Cohere Transcribe 2 Nano",
+       "12.84",
+       "2.95",
+       "23.91",
+       "14.91"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "12.99",
+       "3.25",
+       "21.31",
+       "5.50"
+      ],
+      [
+       "Alibaba Qwen3-ASR-1.7B",
+       "13.22",
+       "3.50",
+       "34.86",
+       "18.57"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 Transcribe",
+       "13.39",
+       "3.63",
+       "29.75",
+       "19.77"
+      ],
+      [
+       "Cohere Transcribe (03-2026)",
+       "14.15",
+       "3.44",
+       "24.35",
+       "17.17"
+      ],
+      [
+       "Mistral Voxtral Mini Transcribe 3",
+       "14.70",
+       "3.31",
+       "28.68",
+       "8.94"
+      ],
+      [
+       "OpenAI Whisper large-v3",
+       "18.03",
+       "3.95",
+       "28.28",
+       "36.63"
+      ]
+     ],
+     "zh": [
+      [
+       "",
+       "口音",
+       "",
+       "语码转换",
+       ""
+      ],
+      [
+       "型号",
+       "教育加速器",
+       "季风 en-IN",
+       "CS-花",
+       "切换语言"
+      ],
+      [
+       "连贯转录 2",
+       "11.99",
+       "2.81",
+       "21.16",
+       "7.05"
+      ],
+      [
+       "微软 MAI-Transcribe-2",
+       "12.17",
+       "3.00",
+       "18.96",
+       "5.31"
+      ],
+      [
+       "Cohere Transcribe 2 纳米",
+       "12.84",
+       "2.95",
+       "23.91",
+       "14.91"
+      ],
+      [
+       "ElevenLabs Scribe v3",
+       "12.99",
+       "3.25",
+       "21.31",
+       "5.50"
+      ],
+      [
+       "阿里巴巴Qwen3-ASR-1.7B",
+       "13.22",
+       "3.50",
+       "34.86",
+       "18.57"
+      ],
+      [
+       "NVIDIA Nemotron 3.5 转录",
+       "13.39",
+       "3.63",
+       "29.75",
+       "19.77"
+      ],
+      [
+       "连贯转录 (03-2026)",
+       "14.15",
+       "3.44",
+       "24.35",
+       "17.17"
+      ],
+      [
+       "Mistral Voxtral 迷你转录 3",
+       "14.70",
+       "3.31",
+       "28.68",
+       "8.94"
+      ],
+      [
+       "OpenAI Whisper Large-v3",
+       "18.03",
+       "3.95",
+       "28.28",
+       "36.63"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 9. Accent and code-switching robustness. EdAcc (conversational English with regional accents) and Monsoon en-IN (conversational Indian English from more than 1,400 speakers). CS-FLEURS (code-switched sentences across nine languages, human-read and synthesized) and SwitchLingua (human-recorded speech mixing English with eight languages). Word error rate (%), lower is better.",
+     "zh": "图 9. 口音和语码转换的稳健性。 EdAcc（带有地方口音的会话英语）和 Monsoon en-IN（超过 1,400 位使用者的印度会话英语）。 CS-FLEURS（跨九种语言的语码转换句子，人工阅读和合成）和 SwitchLingua（人工录制的英语与八种语言混合的语音）。错误率（%），越低越好。"
+    },
+    {
+     "k": "h",
+     "en": "Throughput and efficiency",
+     "zh": "吞吐量和效率"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 Nano brings leading accuracy to resource-constrained devices and compute-sensitive deployments. It is the most accurate open-weight model under one billion parameters we evaluated on five of six benchmarks, and outperforms the larger NVIDIA Parakeet TDT 0.6B v3 and Alibaba Qwen3-ASR-0.6B on all six, from English transcription and accents to long-form and noisy audio. At just 450M parameters, it also beats two commercial APIs on English: ElevenLabs Scribe v3 and Mistral Voxtral Mini Transcribe 3.",
+     "zh": "Transcribe 2 Nano 为资源受限的设备和计算敏感的部署带来领先的准确性。它是我们在 6 个基准测试中的 5 个中评估的 10 亿个参数下最准确的开放权重模型，并且在所有 6 个基准测试中（从英语转录和口音到长格式和嘈杂的音频）均优于较大的 NVIDIA Parakeet TDT 0.6B v3 和阿里巴巴 Qwen3-ASR-0.6B。仅 450M 参数，它还击败了英语方面的两个商业 API：ElevenLabs Scribe v3 和 Mistral Voxtral Mini Transcribe 3。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Model",
+       "Open ASR Leaderboard (English)",
+       "EdAcc",
+       "Monsoon en-IN",
+       "Long-form",
+       "CHiME-6",
+       "Voices-in-the-Wild-Bench"
+      ],
+      [
+       "Cohere Transcribe 2 Nano (0.45B)",
+       "5.22",
+       "12.84",
+       "2.95",
+       "8.20",
+       "14.92",
+       "5.57"
+      ],
+      [
+       "Reson8 Rumble-2-Flash (0.5B)",
+       "6.08",
+       "14.03",
+       "3.56",
+       "8.90",
+       "14.52",
+       "7.53"
+      ],
+      [
+       "NVIDIA Parakeet TDT 0.6B v3",
+       "6.38",
+       "14.13",
+       "3.96",
+       "10.13",
+       "16.37",
+       "8.77"
+      ],
+      [
+       "Alibaba Qwen3-ASR-0.6B",
+       "6.60",
+       "14.37",
+       "4.23",
+       "9.69",
+       "15.37",
+       "9.67"
+      ],
+      [
+       "IBM Granite Speech 5.0 470M TurboCTC",
+       "6.84",
+       "17.19",
+       "4.75",
+       "9.76",
+       "17.38",
+       "9.56"
+      ]
+     ],
+     "zh": [
+      [
+       "型号",
+       "打开 ASR 排行榜（英文）",
+       "教育加速器",
+       "季风 en-IN",
+       "长篇",
+       "CHiME-6",
+       "野外之声长凳"
+      ],
+      [
+       "Cohere Transcribe 2 Nano (0.45B)",
+       "5.22",
+       "12.84",
+       "2.95",
+       "8.20",
+       "14.92",
+       "5.57"
+      ],
+      [
+       "Reson8 Rumble-2-Flash (0.5B)",
+       "6.08",
+       "14.03",
+       "3.56",
+       "8.90",
+       "14.52",
+       "7.53"
+      ],
+      [
+       "NVIDIA Parakeet TDT 0.6B v3",
+       "6.38",
+       "14.13",
+       "3.96",
+       "10.13",
+       "16.37",
+       "8.77"
+      ],
+      [
+       "阿里巴巴Qwen3-ASR-0.6B",
+       "6.60",
+       "14.37",
+       "4.23",
+       "9.69",
+       "15.37",
+       "9.67"
+      ],
+      [
+       "IBM Granite Speech 5.0 470M TurboCTC",
+       "6.84",
+       "17.19",
+       "4.75",
+       "9.76",
+       "17.38",
+       "9.56"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 10. Transcribe 2 Nano compared with open-weight models under 1B parameters. Hugging Face Open ASR Leaderboard English (7-dataset average), EdAcc (conversational English with regional accents), Monsoon en-IN (conversational Indian English), long-form English (6-dataset average, as in Figure 7), CHiME-6 (multi-speaker conversations recorded with distant microphones) and Voices-in-the-Wild-Bench (English across eight acoustic conditions). Transcribe 2 Nano runs in verbatim mode with automatic language detection (language=auto); Reson8 Rumble-2-Flash was run on 5-minute chunks. Word error rate (%), lower is better.",
+     "zh": "图 10. Transcribe 2 Nano 与 1B 参数下的开放权重模型进行比较。 Hugging Face Open ASR 排行榜英语（7 个数据集平均值）、EdAcc（带有地方口音的会话英语）、Monsoon en-IN（印度会话英语）、长格式英语（6 个数据集平均值，如图 7 所示）、CHiME-6（使用远程麦克风录制的多说话者对话）和 Voices-in-the-Wild-Bench（八种声学条件下的英语）。 Transcribe 2 Nano 以逐字模式运行，具有自动语言检测功能（语言=自动）； Reson8 Rumble-2-Flash 以 5 分钟的块运行。错误率（%），越低越好。"
+    },
+    {
+     "k": "quote",
+     "en": "“I’ve been using the Nano variant in Handy for the past few days and I’m very impressed. It’s instant on my Mac and for day-to-day dictation I find it to be basically perfect.” CJ Pais, Founder, Handy",
+     "zh": "“过去几天我一直在使用 Handy 中的 Nano 版本，给我留下了深刻的印象。它在我的 Mac 上是即时的，对于日常听写我发现它基本上是完美的。” CJ Pais，Handy 创始人"
+    },
+    {
+     "k": "quote",
+     "en": "“Cohere Transcribe 2 fixes the exact things people ask for in real-world dictation — strong multilingual accuracy, automatic language detection, and built-in clean vs. verbatim output, all under Apache 2.0. What surprised us most in testing was Transcribe 2 Nano: getting that level of accuracy at 450M parameters opens the door to fast, high-accuracy transcription on everyday laptops without needing a heavy setup.” Gabriel Stein, Co-founder, OpenWhispr",
+     "zh": "“Cohere Transcribe 2 准确地解决了人们在现实听写中所要求的问题 - 强大的多语言准确性、自动语言检测以及内置的干净与逐字输出，所有这些都在 Apache 2.0 下进行。测试中最令我们惊讶的是 Transcribe 2 Nano：在 450M 参数下获得如此高的准确性水平，为日常笔记本电脑上快速、高精度的转录打开了大门，而无需进行繁重的设置。” Gabriel Stein，OpenWhispr 联合创始人"
+    },
+    {
+     "k": "h",
+     "en": "Batch-offline throughput",
+     "zh": "批量离线吞吐量"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 and Transcribe 2 Nano set a new Pareto frontier for open-weight speech recognition: no open model we tested is both faster and more accurate than either. Transcribe 2 maintains the lowest English WER and runs at over 8,700× real time, more than 30× faster than the next most accurate model, Ishiki Labs’ Ishiki-ASR-1.0. Nano exceeds 20,000× real time, outpacing NVIDIA Parakeet TDT 0.6B v3 by more than 40% with 20% fewer errors. That means processing large audio archives on fewer GPUs without trading away accuracy.",
+     "zh": "Transcribe 2 和 Transcribe 2 Nano 为开放权重语音识别设定了新的帕累托前沿：我们测试的开放模型没有比这两者更快、更准确的。 Transcribe 2 保持最低的英语 WER，实时运行速度超过 8,700 倍，比第二准确的模型 Ishiki Labs 的 Ishiki-ASR-1.0 快 30 倍以上。 Nano 实时超过 20,000 倍，比 NVIDIA Parakeet TDT 0.6B v3 快 40% 以上，错误减少 20%。这意味着在更少的 GPU 上处理大型音频档案，而不会牺牲准确性。"
+    },
+    {
+     "k": "h",
+     "en": "Serving throughput",
+     "zh": "服务吞吐量"
+    },
+    {
+     "k": "p",
+     "en": "For online serving, where models must handle multiple concurrent requests, we implemented and optimized the cohere-transcribe-2.0 architecture in vLLM, the most widely used open-source inference server.Here, we successfully boosted vLLM throughput on long audio 2.5× over our starting point with no loss in accuracy. Transcribe 2 Nano serves at 8,120× real time on a single H100 and Transcribe 2 at 4,310×, ahead of every other model we tested. Transcribe 2 is faster than OpenAI Whisper large-v3-turbo (3,479×), nearly five times faster than NVIDIA Nemotron 3.5 Transcribe (880× at FP8), and 1.56× faster than the previous Cohere Transcribe (03-2026) on roughly the same number of parameters. For customers, that means serving more users on fewer GPUs, at a lower cost per audio-hour.We also brought forced-alignment word-level timestamps to vLLM (see below), which had no native support for them. Enabling timestamps reduces throughput by just 8% for Transcribe 2 and 20% for Nano, remaining several times more efficient than the next best open models without timestamps.",
+     "zh": "对于在线服务，模型必须处理多个并发请求，我们在 vLLM（使用最广泛的开源推理服务器）中实现并优化了 cohere-transcribe-2.0 架构。在这里，我们成功地将长音频上的 vLLM 吞吐量提高了 2.5 倍，并且没有损失准确性。 Transcribe 2 Nano 在单个 H100 上的实时速度为 8,120×，Transcribe 2 的实时速度为 4,310×，领先于我们测试的所有其他型号。 Transcribe 2 比 OpenAI Whisper large-v3-turbo (3,479 倍) 快，比 NVIDIA Nemotron 3.5 Transcribe (FP8 时 880 倍) 快近五倍，比之前的 Cohere Transcribe (03-2026) 快 1.56 倍，参数数量大致相同。对于客户来说，这意味着以更少的 GPU 为更多的用户提供服务，每音频小时的成本更低。我们还将强制对齐字级时间戳引入了 vLLM（见下文），但 vLLM 没有对它们的本机支持。启用时间戳使 Transcribe 2 的吞吐量仅降低 8%，Nano 的吞吐量降低 20%，但与不带时间戳的次佳开放模型相比，效率仍高出数倍。"
+    },
+    {
+     "k": "h",
+     "en": "New capabilities",
+     "zh": "新功能"
+    },
+    {
+     "k": "h",
+     "en": "Timestamps",
+     "zh": "时间戳"
+    },
+    {
+     "k": "p",
+     "en": "Word-level timestamps, one of our most requested features, are now built into Transcribe 2 and Transcribe 2 Nano. Both models outperform every other system on the public FA-Bench leaderboards, open-weight and commercial, for both forced alignment and ASR with timestamps.Timestamps make audio and video searchable. Video Intelligence in Cohere Compass now lets teams index their video archives and jump straight to the moments that matter.",
+     "zh": "字级时间戳是我们最需要的功能之一，现已内置到 Transcribe 2 和 Transcribe 2 Nano 中。在强制对齐和带时间戳的 ASR 方面，这两种模型都优于公共 FA-Bench 排行榜上的所有其他系统（开放重量和商业）。时间戳使音频和视频可搜索。 Cohere Compass 中的视频智能现在可以让团队索引他们的视频档案并直接跳转到重要时刻。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 15. Video Intelligence. Compass uses Transcribe to turn recorded meetings into a searchable record of decisions, returning just the minute where something was agreed so anyone can check it against the source.",
+     "zh": "图 15. 视频智能。 Compass 使用 Transcribe 将录制的会议转变为可搜索的决策记录，仅返回达成一致的那一刻，以便任何人都可以根据来源进行检查。"
+    },
+    {
+     "k": "h",
+     "en": "Automatic language detection",
+     "zh": "自动语言检测"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 identifies the spoken language automatically, so users don’t need to specify it upfront. Turning on language detection changes WER by no more than 0.37 percentage points on any multilingual benchmark we tested, making for simpler model deployment without forgoing accuracy.",
+     "zh": "Transcribe 2 自动识别口语，因此用户无需预先指定。在我们测试的任何多语言基准上，启用语言检测会使 WER 变化不超过 0.37 个百分点，从而在不牺牲准确性的情况下简化模型部署。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Benchmark",
+       "Language ID specified",
+       "Not specified",
+       "% Δ"
+      ],
+      [
+       "Hugging Face Open ASR Leaderboard (English)",
+       "4.40",
+       "4.38",
+       "+0.02%"
+      ],
+      [
+       "FLEURS (average)",
+       "2.99",
+       "2.99",
+       "0.00%"
+      ],
+      [
+       "Spanish",
+       "2.06",
+       "2.06",
+       "0.00%"
+      ],
+      [
+       "French",
+       "2.72",
+       "2.73",
+       "+0.01%"
+      ],
+      [
+       "Chinese",
+       "6.83",
+       "6.84",
+       "+0.01%"
+      ],
+      [
+       "SwitchLingua",
+       "7.42",
+       "7.05",
+       "-0.37%"
+      ],
+      [
+       "Long-form",
+       "7.75",
+       "7.77",
+       "+0.02%"
+      ],
+      [
+       "Open Universal Arabic ASR Leaderboard",
+       "20.93",
+       "20.80",
+       "-0.13%"
+      ]
+     ],
+     "zh": [
+      [
+       "基准测试",
+       "指定语言 ID",
+       "未指定",
+       "% Δ"
+      ],
+      [
+       "拥抱开放 ASR 排行榜（英文）",
+       "4.40",
+       "4.38",
+       "+0.02%"
+      ],
+      [
+       "花（平均）",
+       "2.99",
+       "2.99",
+       "0.00%"
+      ],
+      [
+       "西班牙语",
+       "2.06",
+       "2.06",
+       "0.00%"
+      ],
+      [
+       "法语",
+       "2.72",
+       "2.73",
+       "+0.01%"
+      ],
+      [
+       "中文",
+       "6.83",
+       "6.84",
+       "+0.01%"
+      ],
+      [
+       "切换语言",
+       "7.42",
+       "7.05",
+       "-0.37%"
+      ],
+      [
+       "长篇",
+       "7.75",
+       "7.77",
+       "+0.02%"
+      ],
+      [
+       "打开通用阿拉伯语 ASR 排行榜",
+       "20.93",
+       "20.80",
+       "-0.13%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Figure 16. Transcription accuracy with and without automatic language detection. Word error rate (%) for Cohere Transcribe 2 where the language is specified in the request, versus where it is not. FLEURS reflects the average across 14 languages supported by Cohere Transcribe 2. SwitchLingua is the average of eight languages paired with English. Long-form is the average across the same six datasets specified in Figure 7. Lower WER is better.",
+     "zh": "图 16. 使用和不使用自动语言检测的转录准确性。在请求中指定语言的情况下与未指定语言的情况下，Cohere Transcribe 2 的字错误率 (%)。 FLEURS 反映了 Cohere Transcribe 2 支持的 14 种语言的平均值。SwitchLingua 是与英语配对的 8 种语言的平均值。长格式是图 7 中指定的相同六个数据集的平均值。WER 越低越好。"
+    },
+    {
+     "k": "quote",
+     "en": "“Clean mode is a big reason Cohere Transcribe 2 looks like the best local model for English dictation today. It will be Spokenly’s default offline pick.” Vadim Ahmerov, Founder, Spokenly",
+     "zh": "“清洁模式是 Cohere Transcribe 2 看起来是当今英语听写的最佳本地模型的一个重要原因。它将成为 Spokenly 的默认离线选择。” Vadim Ahmerov，口语创始人"
+    },
+    {
+     "k": "h",
+     "en": "Get started",
+     "zh": "开始使用"
+    },
+    {
+     "k": "p",
+     "en": "Transcribe 2 and Transcribe 2 Nano are available today for local on-device use and enterprise-scale cloud deployments, and to North and Compass customers.Try the models. Experience both models for free in our interactive Hugging Face Space.Deploy on your own infrastructure. Download the open weights from Hugging Face and follow our Transformers quickstart.Build with our API. Get started with a free, rate-limited trial API key or provision a dedicated Model Vault for secure production workloads. Generate your first transcription with the code block below:",
+     "zh": "Transcribe 2 和 Transcribe 2 Nano 现已可供本地设备使用和企业级云部署，并可供 North 和 Compass 客户使用。尝试一下这些模型。在我们的交互式 Hugging Face Space 中免费体验这两种模型。在您自己的基础设施上部署。从 Hugging Face 下载开放权重并遵循我们的 Transformers 快速入门。使用我们的 API 进行构建。开始使用免费的、限速的试用 API 密钥，或为安全生产工作负载配置专用的 Model Vault。使用下面的代码块生成您的第一个转录："
+    },
+    {
+     "k": "p",
+     "en": "Use Transcribe in your favorite applications. Transcribe 2 is also featured in popular voice dictation applications. See the full list of supported applications.",
+     "zh": "在您喜爱的应用程序中使用转录。 Transcribe 2 也是流行语音听写应用程序的特色。查看支持的应用程序的完整列表。"
+    },
+    {
+     "k": "h",
+     "en": "Learn more and build with us",
+     "zh": "了解更多信息并与我们一起构建"
+    },
+    {
+     "k": "p",
+     "en": "You can download the technical report for detailed benchmark results and methodology, or visit our documentation for implementation and deployment guides.We’ll be hosting a live Twitch Q&A on December 14, 2026 with our multimodal team, covering model training, deployment and what’s next for audio at Cohere. Get notified.",
+     "zh": "您可以下载技术报告以获取详细的基准测试结果和方法，或访问我们的实施和部署指南文档。我们将于 2026 年 12 月 14 日与我们的多模式团队举办现场 Twitch 问答，内容涵盖模型训练、部署以及 Cohere 音频的下一步发展。收到通知。"
+    },
+    {
+     "k": "h",
+     "en": "Contributors",
+     "zh": "贡献者"
+    },
+    {
+     "k": "p",
+     "en": "Julian Mack, Ekagra Ranjan, Shaun Cassini, Bharat Venkitesh, Dhruti Joshi, Lawrence Rogers, Timothy Ang, Pierre Richemond, and Acyr Locatelli.",
+     "zh": "朱利安·麦克、埃卡格拉·兰詹、肖恩·卡西尼、巴拉特·文基泰什、德鲁蒂·乔希、劳伦斯·罗杰斯、蒂莫西·昂、皮埃尔·里奇蒙德和阿西尔·洛卡特利。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0f1aacf2f0",
+   "topic": "tech",
+   "url": "https://defyallchallenges.com/",
+   "source": "defyallchallenges.com",
+   "image": "https://defyallchallenges.com/og.jpg",
+   "lang": "en",
+   "score": 2.908,
+   "status": "full",
+   "title_en": "Show HN: I found a dead Microsoft URL on a $3 shirt and registered it",
+   "title_zh": "Show HN：我在一件 3 美元的衬衫上发现了一个无效的 Microsoft URL 并注册了它",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "defy all challenges",
+     "zh": "不畏一切挑战"
+    },
+    {
+     "k": "p",
+     "en": "A Microsoft T-shirt kept sending people to a website that no longer existed. This is how the website became mine.",
+     "zh": "一件微软 T 恤不断将人们带到一个不再存在的网站。这就是该网站成为我的网站的方式。"
+    },
+    {
+     "k": "p",
+     "en": "In 2007, Microsoft launched www.defyallchallenges.com, a Visual Studio ad campaign that used video games to dramatize the challenges developers face. The address ended up on the back of conference T-shirts like this one.",
+     "zh": "2007 年，微软推出了 www.defyallchallenges.com，这是一项 Visual Studio 广告活动，利用视频游戏来生动地展现开发人员面临的挑战。地址最终出现在像这件会议 T 恤的背面。"
+    },
+    {
+     "k": "p",
+     "en": "It even got a cameo at the Visual Studio Island launch in Second Life. Then the campaign wrapped, the domain lapsed, and the address fell into the void where old marketing URLs go.",
+     "zh": "它甚至在《第二人生》的 Visual Studio Island 发布会上客串。然后活动结束，域名失效，地址也变成了旧营销网址所在的空白。"
+    },
+    {
+     "k": "p",
+     "en": "Years later the shirt turned up on a thrift store rack for $3. I'm a pre-2010 tech T-shirt nerd, so it came home with me.",
+     "zh": "几年后，这件衬衫以 3 美元的价格出现在旧货店的货架上。我是 2010 年前的科技 T 恤迷，所以它跟我一起回家了。"
+    },
+    {
+     "k": "p",
+     "en": "Out of curiosity I typed in the address from the back. Nothing loaded. Nobody owned it, so I registered it.",
+     "zh": "出于好奇，我从后面输入了地址。没有加载任何内容。没有人拥有它，所以我注册了它。"
+    },
+    {
+     "k": "p",
+     "en": "If this were LinkedIn, I'd turn it into a post about how a multi-trillion-dollar company made merch for my website before I even owned it. Luckily, it isn't.",
+     "zh": "如果这是 LinkedIn，我会把它变成一篇关于一家价值数万亿美元的公司如何在我拥有它之前为我的网站制作商品的帖子。幸运的是，事实并非如此。"
+    },
+    {
+     "k": "p",
+     "en": "The shirt promised a site about defying all challenges and never said which ones. The first one turned out to be getting this page to load.",
+     "zh": "这件球衣承诺将打造一个克服所有挑战的网站，但从未透露是哪些挑战。第一个结果是加载此页面。"
+    },
+    {
+     "k": "p",
+     "en": "If one of these shirts is still in your drawer, the address on it works again.",
+     "zh": "如果其中一件衬衫仍在您的抽屉中，则其上的地址将再次有效。"
+    },
+    {
+     "k": "h",
+     "en": "defyallchallenges.com",
+     "zh": "defyallchallenges.com"
+    },
+    {
+     "k": "p",
+     "en": "More on the campaign: Microsoft's 2007 blog post and the Second Life launch video.",
+     "zh": "有关该活动的更多信息：Microsoft 2007 年博客文章和《第二人生》发布视频。"
+    },
+    {
+     "k": "p",
+     "en": "T-shirt bought & site made by blnkhz",
+     "zh": "T 恤由 blnkhz 购买并制作"
+    },
+    {
+     "k": "p",
+     "en": "Not affiliated with, endorsed by or sponsored by Microsoft. Visual Studio is a trademark of Microsoft Corporation. Visits are counted with Cloudflare Web Analytics: no cookies, no cross-site tracking, nothing else collected.",
+     "zh": "不隶属于 Microsoft，也不受 Microsoft 认可或赞助。 Visual Studio 是微软公司的商标。访问量通过 Cloudflare Web Analytics 进行计数：无 Cookie、无跨站点跟踪、不收集任何其他信息。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "54e6ee77c4",
+   "topic": "tech",
+   "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+   "source": "vox.com",
+   "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&strip=all&crop=0%2C47.643979057592%2C100%2C52.356020942408&w=1200",
+   "lang": "en",
+   "score": 2.842,
+   "status": "full",
+   "title_en": "Small acts of kindness matter more than you think (2023)",
+   "title_zh": "小小的善举比你想象的更重要（2023）",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Think about the last time someone showed you a small token of appreciation. Perhaps a stranger gave you a compliment, or maybe you got a check-in text from a friend, or received a particularly heartfelt thank-you note from a mentee. Chances are, that tiny act brightened your day. After all, there’s a delight in knowing you were on someone’s mind for even a brief moment.",
+     "zh": "想想上次有人向你表示感谢的小礼物是什么时候。也许有一个陌生人给了你一句赞美，或者你收到了朋友发来的签到短信，或者收到了学员发来的特别衷心的感谢信。很有可能，这个小小的举动让你的一天变得美好。毕竟，知道你在某人的脑海中存在，哪怕是短暂的一刻，都会让人感到很高兴。"
+    },
+    {
+     "k": "p",
+     "en": "When the roles are reversed, though, you might often psych yourself out of performing these simple bids, convincing yourself you must initiate a follow-up after that initial text or that stranger will rebuff your kind remark.",
+     "zh": "然而，当角色互换时，你可能会经常让自己放弃执行这些简单的命令，说服自己必须在最初的短信之后发起后续行动，否则陌生人会拒绝你的善意评论。"
+    },
+    {
+     "k": "p",
+     "en": "“I think people felt like there was an obligation,” says Gillian Sandstrom, a senior lecturer in the psychology of kindness at the University of Sussex, who is currently studying people’s reluctance to reach out to friends with whom they’d lost touch. “There is no commitment. I can just have a one-off thing, walk away. There’s something really beautiful about that.”",
+     "zh": "“我认为人们觉得有一种义务，”萨塞克斯大学善良心理学高级讲师吉莉安·桑德斯特罗姆(Gillian Sandstrom)说，她目前正在研究人们不愿意与失去联系的朋友联系的情况。 “没有任何承诺。我可以做一件一次性的事情，走开。这真的很美好。”"
+    },
+    {
+     "k": "p",
+     "en": "Research suggests, across multiple studies, that people have overwhelmingly similar impulses to not do the nice thing: They underestimate how much other people value the reach-out, the random act of kindness. These seemingly minor deeds are appreciated, though. Turning down the naysaying voice in your head allows for more opportunities to show warmth to those around you.",
+     "zh": "多项研究表明，人们都有极其相似的不做善事的冲动：他们低估了其他人对伸出援手、随意的善意行为的重视程度。不过，这些看似微不足道的行为却受到赞赏。拒绝头脑中反对的声音可以让你有更多机会向周围的人表达温暖。"
+    },
+    {
+     "k": "h",
+     "en": "We all underestimate how much others appreciate us",
+     "zh": "我们都低估了别人对我们的欣赏程度"
+    },
+    {
+     "k": "p",
+     "en": "Since humans lack the ability to read minds, we simply guess at what other people think of us. These hypotheses are informed by how people perceive themselves, and not by real-world feedback and criticism from those they’ve actually interacted with. These self-perceptions are often marred by negativity; when recalling past social interactions, people worried their jokes were subpar or that their conversation partner found them uncool. “We assume other people are thinking what we’re thinking,” Sandstrom says.",
+     "zh": "由于人类缺乏读心术的能力，我们只是猜测别人对我们的看法。这些假设是基于人们如何看待自己，而不是来自他们实际互动过的人的现实世界反馈和批评。这些自我认知常常受到消极情绪的损害。当回忆过去的社交互动时，人们担心自己的笑话不够标准，或者谈话对象觉得他们不酷。 “我们假设其他人的想法和我们的想法一样，”桑德斯特罗姆说。"
+    },
+    {
+     "k": "p",
+     "en": "Psychologist and friendship expert Marisa Franco credits these pessimistic assumptions to a concept called the negativity bias, wherein people remember negative events and feelings more acutely than positive ones. As a result, people tend to avoid socially risky behaviors — like telling a stranger on the subway you like their shoes — in order to avoid potential awkwardness. “Across the board,” says Franco, who is also the author of Platonic: How the Science of Attachment Can Help You Make — and Keep — Friends, “in pretty much every act of connection, we tend to underestimate how much people will be receptive to our overtures in connection.” Of course, there will be instances where a stranger, in particular, will not be amenable to your overtures (this isn’t permission to harass people on the street), but your intention should be to brighten someone’s day without worrying what they think about you.",
+     "zh": "心理学家兼友谊专家玛丽莎·佛朗哥将这些悲观的假设归因于一种称为“消极偏见”的概念，即人们对消极事件和感受的记忆比积极事件和感受更敏锐。因此，人们倾向于避免有社会风险的行为——比如在地铁上告诉陌生人你喜欢他们的鞋子——以避免潜在的尴尬。 “总的来说，”《柏拉图：依恋科学如何帮助你结交并维持朋友》一书的作者佛朗哥说，“几乎在每一次交往行为中，我们都倾向于低估人们对我们的交往提议的接受程度。”当然，在某些情况下，特别是陌生人不会接受你的提议（这并不是允许你在街上骚扰别人），但你的目的应该是让别人开心，而不用担心他们对你的看法。"
+    },
+    {
+     "k": "p",
+     "en": "The persistent underestimation of how much others enjoy our company is known as the liking gap, dubbed by Sandstrom and her colleagues in a 2018 paper. Through both short conversations and long ones, with both strangers and acquaintances, study participants consistently misjudged how much their conversation partners liked them. (Participants took surveys after each chat and reported that they liked their conversation partner much more than they perceived their conversation partner to have liked them.)",
+     "zh": "持续低估其他人对我们公司的喜爱程度被称为“喜好差距”，桑德斯特罗姆和她的同事在 2018 年的一篇论文中将其称为“喜好差距”。通过与陌生人和熟人的简短对话和长时间对话，研究参与者始终错误地判断了对话伙伴对他们的喜欢程度。 （参与者在每次聊天后都进行了调查，并报告说，他们对对话伙伴的喜爱程度远高于他们认为对话伙伴对他们的喜爱程度。）"
+    },
+    {
+     "k": "p",
+     "en": "This mismatch of appreciation extends to other domains, such as writing thank-you notes, sending text messages, and gifting a cup of hot chocolate. “Being kind to other people, doing nice things for others — those are the activities that tend to improve our well-being,” says Amit Kumar, assistant professor of marketing and psychology at the University of Texas at Austin. “Folks have lots of opportunities for acting in these other-oriented ways that they don’t take advantage of. I think the interesting question then becomes, well, why don’t people act in ways that are likely to make them feel better?”",
+     "zh": "这种欣赏的不匹配延伸到了其他领域，例如写感谢信、发送短信以及赠送一杯热巧克力。德克萨斯大学奥斯汀分校营销和心理学助理教授阿米特·库马尔表示：“善待他人、为他人做好事——这些活动往往会改善我们的幸福感。” “人们有很多机会以这些以他人为导向的方式行事，但他们没有利用这些方式。我认为有趣的问题就变成了，那么，为什么人们不以可能让他们感觉更好的方式行事呢？”"
+    },
+    {
+     "k": "h",
+     "en": "Why we don’t do nice things for others",
+     "zh": "为什么我们不为别人做好事"
+    },
+    {
+     "k": "p",
+     "en": "If small, kind gestures have a positive impact on the receiver’s day, why are people so hesitant to do them? According to Kumar, who has studied the positive impact of acts of kindness and gratitude letters, we don’t often recognize the power of these benevolent acts on others. Instead of focusing on the warm intention (literally and figuratively) associated with buying a stranger a cup of coffee, we fixate on the value of what we’re presenting. “When you’re doing something for someone else, you’re thinking about the thing that you’re giving and what its value is,” Kumar says. Recipients, on the other hand, are “thinking about the warmth associated with the fact that it was given to them by another person out of kindness.”",
+     "zh": "如果小小的善意的举动对接收者的一天产生积极的影响，为什么人们却如此犹豫不决？库马尔研究了善意行为和感谢信的积极影响，他表示，我们经常认识不到这些善意行为对他人的力量。我们不再关注与给陌生人买一杯咖啡相关的温暖意图（字面上和比喻上的），而是专注于我们所呈现的价值。 “当你为别人做某事时，你会考虑你所给予的东西以及它的价值是什么，”库马尔说。另一方面，接受者“正在思考与他人出于善意而给予他们的事实相关的温暖”。"
+    },
+    {
+     "k": "p",
+     "en": "Surprise also generates appreciation from recipients, says Peggy Liu, the Ben L. Fryrear Chair in Marketing and an associate professor of business administration at the University of Pittsburgh Katz Graduate School of Business. In her recent studies demonstrating the power of a brief check-in text to friends, Liu found that when recipients weren’t expecting to hear from the initiator — maybe it had been a few months since they last spoke — they appreciated that someone thought about them enough to reach out. While Liu did not identify what prevented would-be initiators from sending the text, she suspects thoughts of worry held them back: Is my friend going to think it’s strange that I just reached out? Does what I wrote to them sound okay?",
+     "zh": "匹兹堡大学卡茨商学院工商管理副教授、Ben L. Fryrear 营销学主席 Peggy Liu 表示，惊喜还会赢得获奖者的赞赏。在最近的研究中，刘发现，当接收者没有想到会收到发起者的消息时（也许距离他们上次说话已经过去了几个月），他们会感激有人为他们着想，愿意与他们联系。虽然刘没有具体说明是什么阻止了潜在的发起者发送短信，但她怀疑担心的想法阻碍了他们：我的朋友会觉得我刚刚伸出援手很奇怪吗？我写给他们的内容听起来还不错吗？"
+    },
+    {
+     "k": "p",
+     "en": "There is also an inherent anxiety that something as simple as a text must come with strings attached: a phone call, a coffee date. In Sandstrom’s as-of-yet unpublished study about reconnecting with friends, participants often didn’t reach out because they lacked the time to commit to the relationship beyond the initial message. During a time when so many are stretched thin, just the small act itself is enough. “A brief text,” Liu says, “doesn’t create that much obligation in the other person and allows the other person to decide when and how they want to respond.”",
+     "zh": "还有一种固有的焦虑，即像短信这样简单的事情必须附带附加条件：一个电话，一次咖啡约会。在桑德斯特罗姆尚未发表的关于与朋友重新联系的研究中，参与者通常不会主动联系，因为除了最初的信息之外，他们没有时间致力于建立关系。在很多人都捉襟见肘的时候，仅仅做一个小举动就足够了。 “简短的文字，”刘说，“不会给对方带来太多的义务，并允许对方决定何时以及如何回应。”"
+    },
+    {
+     "k": "p",
+     "en": "That nagging negativity bias creates doubt. There will inevitably be times when our attempts at conversations with strangers fall flat — and those memories will prevail over those of successful acts of kindness. Still, pursuing these bids with regularity helps break the assumption that they won’t be appreciated. With each positive interaction, anxiety is replaced by joy.",
+     "zh": "这种挥之不去的消极偏见会产生怀疑。有时，我们与陌生人交谈的尝试不可避免地会失败，而这些记忆将战胜那些成功的善意行为。尽管如此，定期进行这些出价有助于打破它们不会受到赞赏的假设。随着每一次积极的互动，焦虑就会被快乐所取代。"
+    },
+    {
+     "k": "p",
+     "en": "In other words, don’t fixate on picking out the best flowers for your partner or fear a distant friend will criticize your grammar in a text message. The gesture itself is more consequential than the content — because it’s always worth it to do the nice thing rather than to avoid doing it out of fear of rejection or awkwardness. In his studies, not only did the recipients feel appreciated, but the do-gooders reported feeling happy, too, Kumar says.",
+     "zh": "换句话说，不要专注于为你的伴侣挑选最好的花，也不要担心远方的朋友会在短信中批评你的语法。姿态本身比内容更重要——因为做好事总是值得的，而不是因为害怕拒绝或尴尬而避免做这件事。库马尔说，在他的研究中，不仅接受者感到受到赞赏，而且行善者也表示感到高兴。"
+    },
+    {
+     "k": "h",
+     "en": "Being vulnerable yourself goes a long way",
+     "zh": "让自己变得脆弱会有很长的路要走"
+    },
+    {
+     "k": "p",
+     "en": "To avoid talking ourselves out of performing friendly exploits, it’s helpful to catch ourselves in the act of second-guessing and remind ourselves how lovely it felt when we were on the receiving end of, say, a check-in text, Liu says. No one criticizes a kind note they weren’t expecting.",
+     "zh": "刘说，为了避免说服自己放弃友好的行为，让自己陷入事后猜测的行为是有帮助的，并提醒自己，当我们收到签到短信时，感觉是多么可爱。没有人会批评他们没有预料到的善意的留言。"
+    },
+    {
+     "k": "p",
+     "en": "These small gestures can be just that: a quick chat, a thinking-of-you message, gifting unused public transit fare to a stranger. “I’m a working mom,” Liu says. “It can be hard to actually have a more lengthy get-together. So I think that’s partly why these brief reach outs are so appreciated.”",
+     "zh": "这些小举动可以是这样的：快速聊天、一条想念你的消息、向陌生人赠送未使用的公共交通票价。 “我是一名职业妈妈，”刘说。 “实际上很难有更长时间的聚会。所以我认为这就是为什么这些短暂的接触如此受欢迎的部分原因。”"
+    },
+    {
+     "k": "p",
+     "en": "The consequence of ignoring our impulse to reach out is missed opportunities for social connection. Instead, says Franco, assume people like you. “When people are told that they’re going into a group and [will] be accepted, they become warmer, friendlier, and more open,” she says. “Whereas people that have rejection sensitivity, who tend to assume they’ll be rejected, they tend to become cold and withdrawn, thus rejecting other people and getting rejected back.”",
+     "zh": "忽视我们伸出援手的冲动的后果就是错失社交联系的机会。相反，佛朗哥说，假设人们像你一样。 “当人们被告知他们要加入一个团体并且[将]被接受时，他们会变得更热情、更友好、更开放，”她说。 “而那些对拒绝敏感的人往往会认为自己会被拒绝，但他们往往会变得冷漠和孤僻，从而拒绝别人并遭到拒绝。”"
+    },
+    {
+     "k": "p",
+     "en": "Opt for a touch of optimism, put yourself out there, and, Franco says, consider potential rejection as the price worth paying for meaningful interactions.",
+     "zh": "弗兰科说，选择乐观的态度，把自己放在那里，并将潜在的拒绝视为有意义的互动所值得付出的代价。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "13c3fc9518",
+   "topic": "tech",
+   "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+   "source": "jakobmaier.at",
+   "image": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp",
+   "lang": "en",
+   "score": 2.68,
+   "status": "full",
+   "title_en": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+   "title_zh": "没有互联网，没问题：用于离网高山小屋的 LoRa",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "My family owns a small hut in the Austrian Alps that has no internet connection and is powered only by solar panels. I want to install sensors for temperature, solar output, and battery status and send their readings to a dashboard, but I need a way to communicate with the house. Luckily, my parents’ house is only around 3 km from the hut in a straight line.",
+     "zh": "我的家人在奥地利阿尔卑斯山拥有一间小小屋，没有互联网连接，仅由太阳能电池板供电。我想安装温度、太阳能输出和电池状态传感器，并将其读数发送到仪表板，但我需要一种与房子进行通信的方法。幸运的是，我父母的家距离小屋直线距离只有3公里左右。"
+    },
+    {
+     "k": "p",
+     "en": "Using a small Python script and a digital elevation model (DEM), I was able to verify that there is indeed a direct line of sight, ideal for radio communication.",
+     "zh": "使用小型 Python 脚本和数字高程模型 (DEM)，我能够验证是否确实存在直接视线，非常适合无线电通信。"
+    },
+    {
+     "k": "p",
+     "en": "Enter LoRa, a low-power, long-range wireless radio modulation technique for IoT devices. It is perfect for sending small amounts of data, such as sensor readings, over several kilometers. I chose the EBYTE E32 868 MHz module, which allows communication at a range of up to about 3 km according to the manufacturer. Combined with an ESP32-C3 Super Mini and a small OLED display, it gives me a system that can communicate over several kilometers and send data to an MQTT broker for use in a dashboard.",
+     "zh": "LoRa 是一种适用于物联网设备的低功耗、远程无线调制技术。它非常适合在几公里范围内发送少量数据，例如传感器读数。我选择了 EBYTE E32 868 MHz 模块，根据制造商的说法，该模块的通信范围可达约 3 公里。与 ESP32-C3 Super Mini 和小型 OLED 显示屏相结合，它为我提供了一个可以在数公里范围内进行通信并将数据发送到 MQTT 代理以在仪表板中使用的系统。"
+    },
+    {
+     "k": "p",
+     "en": "Eventually the system will consist of a module at the hut that receives sensor data from other ESP32 devices over ESP-NOW and forwards it to the ESP32 at my parents’ house over LoRa. The ESP32 at my parents’ house is connected to Wi-Fi, so it can publish the data to an MQTT broker, where it can be visualized.",
+     "zh": "最终，该系统将由小屋中的一个模块组成，该模块通过 ESP-NOW 从其他 ESP32 设备接收传感器数据，并通过 LoRa 将其转发到我父母家里的 ESP32。我父母家里的 ESP32 连接到 Wi-Fi，因此它可以将数据发布到 MQTT 代理，并在其中进行可视化。"
+    },
+    {
+     "k": "p",
+     "en": "That all sounds great in theory, but how will it perform in practice?",
+     "zh": "这一切在理论上听起来都很棒，但在实践中表现如何呢？"
+    },
+    {
+     "k": "p",
+     "en": "I wrote a simple Arduino sketch that sends pings between the two nodes every 5 minutes, which should give me a good assessment of how reliable the connection is. The first tests looked very promising, as I immediately started receiving pings as soon as I plugged in the device to a powerbank. The sky was clear at the hut, while dense clouds hung over my parents’ house and between the two locations. I initially thought I would need to install the antennas outside in elevated positions, but both nodes worked perfectly while inside near windows along the line of sight.",
+     "zh": "我编写了一个简单的 Arduino 草图，每 5 分钟在两个节点之间发送一次 ping，这应该可以让我很好地评估连接的可靠性。第一次测试看起来非常有希望，因为当我将设备插入移动电源时，我立即开始收到 ping 信号。小屋里的天空晴朗，而厚厚的云层笼罩着我父母的房子和两个地方之间。我最初认为我需要将天线安装在室外较高的位置，但两个节点在视线附近的窗户内都可以完美工作。"
+    },
+    {
+     "k": "p",
+     "en": "After having now proven that the LoRa link works reliably, the next steps will be connecting actual sensors as well as mounting the nodes in a way so that they can be powered permanently.",
+     "zh": "在证明 LoRa 链路工作可靠后，下一步将是连接实际传感器以及以某种方式安装节点，以便它们可以永久供电。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "1087f03a13",
+   "topic": "ai",
+   "url": "https://simonwillison.net/2026/Dec/7/llm/",
+   "source": "Simon Willison",
+   "image": "https://img.youtube.com/vi/Sseapp4W3yk/maxresdefault.jpg",
+   "lang": "en",
+   "score": 1.904,
+   "status": "full",
+   "title_en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+   "title_zh": "LLM CLI 工具，具有推理、OpenAI 端点以及与 Datasette 的集成（Datasette Advent Day 7）",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "7th December 2026 - Link Blog",
+     "zh": "2026 年 12 月 7 日 - 链接博客"
+    },
+    {
+     "k": "p",
+     "en": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7). I've expanded the scope of my advent calendar series to include other projects in the wider Datasette ecosystem, so today's video is about LLM.",
+     "zh": "LLM CLI 工具具有推理、OpenAI 端点以及与 Datasette 的集成（Datasette Advent Day 7）。我扩大了降临节日历系列的范围，将更广泛的 Datasette 生态系统中的其他项目纳入其中，因此今天的视频是关于法学硕士的。"
+    },
+    {
+     "k": "p",
+     "en": "I demonstrate the two biggest features to land in LLM this year, both from LLM 0.32 in August.",
+     "zh": "我展示了今年进入 LLM 的两个最大的特点，都是从 8 月份的 LLM 0.32 开始的。"
+    },
+    {
+     "k": "p",
+     "en": "The first is reasoning support: LLM can now display reasoning tokens from models as grey text on standard error, and those get logged and made available via the Python API as well.",
+     "zh": "第一个是推理支持：LLM 现在可以在标准错误上将模型中的推理标记显示为灰色文本，并且这些标记也可以通过 Python API 进行记录并提供。"
+    },
+    {
+     "k": "p",
+     "en": "The second is the llm openai endpoint command, which can be. used to run prompts against any OpenAI-compatible API endpoint in a single command. Thanks to uvx you don't even need to install LLM first. Here's the command I use in the video to have Qwen 4 35B-A3B running locally via llama-server describe a photograph I took of some pelicans:",
+     "zh": "第二个是llm openai端点命令，可以的。用于在单个命令中针对任何 OpenAI 兼容 API 端点运行提示。感谢 uvx，您甚至不需要先安装 LLM。以下是我在视频中使用的让 Qwen 4 35B-A3B 通过 llama-server 在本地运行的命令，描述了我拍摄的一些鹈鹕的照片："
+    },
+    {
+     "k": "code",
+     "en": "uvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses",
+     "zh": "uvx llm openai endpoint http://localhost:8080/v1 \\\n  --model Qwen4-35B-A3B \\\n  'describe this photo' -a pelicans.jpg --responses"
+    },
+    {
+     "k": "p",
+     "en": "The video also includes a demo of a feature I added to datasette-llm today: an interface for managing with models are available within LLM for which purposes.",
+     "zh": "该视频还包括我今天添加到 datasette-llm 的一项功能的演示：LLM 中提供了一个用于管理模型的界面，用于何种目的。"
+    },
+    {
+     "k": "h",
+     "en": "Recent articles",
+     "zh": "最近的文章"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
+      "Three LLM inflection points in twelve months - 24th November 2026"
+     ],
+     "zh": [
+      "用于通过 Cohere Transcribe 运行实时转录的 Web 应用程序 2 - 2026 年 12 月 7 日",
+      "Lenny 的播客：编码已经解决了——现在我们该怎么办？ - 2026 年 11 月 29 日",
+      "代码驱动的 AI 插图比专用图像模型中的图像更有用 - 2026 年 11 月 28 日",
+      "十二个月内的三个法学硕士拐点 - 2026 年 11 月 24 日"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "ebacc5aff5",
+   "topic": "ai",
+   "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+   "source": "Simon Willison",
+   "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp",
+   "lang": "en",
+   "score": 1.849,
+   "status": "full",
+   "title_en": "A web app for running live transcription through Cohere Transcribe 2",
+   "title_zh": "用于通过 Cohere Transcribe 2 运行实时转录的 Web 应用程序",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "7th December 2026",
+     "zh": "2026 年 12 月 7 日"
+    },
+    {
+     "k": "p",
+     "en": "Cohere released their new Transcribe 2 family of speech-to-text models this morning—two models, one full-sized and one “nano” variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.",
+     "zh": "Cohere 今天早上发布了他们新的 Transcribe 2 系列语音转文本模型，包括两种模型，一种是全尺寸模型，一种是“纳米”变体，均采用 Apache 2.0 许可证。我让 Claude Opus 5.5 帮助构建了一个 Web 应用程序来练习模型，并升级模型以处理实时转录。"
+    },
+    {
+     "k": "p",
+     "en": "The new models score well on the Hugging Face OpenASR leaderboard. The full model is 4.32GB while the Nano model is just 933MB. Cohere are running a live demo here.",
+     "zh": "新模型在 Hugging Face OpenASR 排行榜上得分很高。完整型号为 4.32GB，而 Nano 型号仅为 933MB。 Cohere 正在这里进行现场演示。"
+    },
+    {
+     "k": "p",
+     "en": "I read about the new models on my phone this morning, and since I have Claude Code Remote Control configured I kicked off a remote session on my MacBook Pro to have Claude install the model and figure out how to run it.",
+     "zh": "今天早上我在手机上读到了有关新模型的信息，因为我配置了 Claude Code Remote Control，所以我在 MacBook Pro 上启动了远程会话，让 Claude 安装该模型并弄清楚如何运行它。"
+    },
+    {
+     "k": "p",
+     "en": "After some iteration—almost all of it through my phone, previewing the app via Tailscale—I had something that worked really well.",
+     "zh": "经过一些迭代之后——几乎所有的迭代都是通过我的手机进行的，通过 Tailscale 预览应用程序——我得到了一些效果非常好的东西。"
+    },
+    {
+     "k": "p",
+     "en": "The code is at simonw/cohere-transcribe-ui. The app lets you upload audio, or record from a microphone to transcribe audio against either of the two models (or both of them at once).",
+     "zh": "代码位于 simonw/cohere-transcribe-ui。该应用程序允许您上传音频，或从麦克风录制，以针对两个模型中的任何一个（或同时两个）转录音频。"
+    },
+    {
+     "k": "p",
+     "en": "The best feature is the live transcription mode, which displays results directly as you talk.",
+     "zh": "最好的功能是实时转录模式，它可以在您说话时直接显示结果。"
+    },
+    {
+     "k": "p",
+     "en": "Live transcription isn’t supported directly by the models, but Claude Opus 5.5 figured out we could detect small pauses in the audio and process everything from the starting point to that pause, then continually re-process the clip as it grows longer up to a cap of 20 seconds.",
+     "zh": "模型不直接支持实时转录，但 Claude Opus 5.5 发现我们可以检测音频中的小停顿，并处理从起点到停顿的所有内容，然后随着剪辑长度的增加不断重新处理剪辑，最多可达 20 秒。"
+    },
+    {
+     "k": "p",
+     "en": "Here’s a video demo showing that in action. The UI occasionally has to replace a word—“ocean” becoming “oceonography” for example—when the extended audio clip reveals that the original guess was incorrect.",
+     "zh": "这是一个视频演示，展示了该操作的实际效果。当扩展的音频剪辑显示最初的猜测不正确时，用户界面有时必须替换一个单词，例如“海洋”变成“海洋学”。"
+    },
+    {
+     "k": "h",
+     "en": "More recent articles",
+     "zh": "更多最近的文章"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026",
+      "Three LLM inflection points in twelve months - 24th November 2026",
+      "Ladybird's first alpha release - 23rd November 2026"
+     ],
+     "zh": [
+      "Lenny 的播客：编码已经解决了——现在我们该怎么办？ - 2026 年 11 月 29 日",
+      "代码驱动的 AI 插图比专用图像模型中的图像更有用 - 2026 年 11 月 28 日",
+      "十二个月内的三个法学硕士拐点 - 2026 年 11 月 24 日",
+      "Ladybird 的第一个 alpha 版本 - 2026 年 11 月 23 日"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "d1efdab773",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/07/new-definition-measles-associated-death-council-state-territorial-epidemiologists/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2306274444-1024x576.jpg",
+   "lang": "en",
+   "score": 1.798,
+   "status": "full",
+   "title_en": "STAT+: Public health leaders approve new definition for measles-associated deaths",
+   "title_zh": "STAT+：公共卫生领导人批准麻疹相关死亡的新定义",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — A public health group on Monday adopted a new standard for what constitutes a death associated with a measles infection, a move that officials say will improve understanding about the disease’s impact in the U.S.",
+     "zh": "华盛顿——周一，一个公共卫生组织就麻疹感染相关死亡的构成采取了新标准，官员们表示此举将增进人们对该疾病对美国影响的了解。"
+    },
+    {
+     "k": "p",
+     "en": "The new policy from the Council of State and Territorial Epidemiologists defines a measles-associated death as someone who has died within 30 days of being infected with measles, or has died after showing symptoms of the disease along with contact with a person with measles. The person cannot have recovered between illness and death, and there cannot be an external cause of death, such as a car accident. A death from a “documented measles complication” would be considered measles-associated, should the person test positive or have had symptoms and contact with an infected individual.",
+     "zh": "州和地区流行病学家委员会的新政策将麻疹相关死亡定义为感染麻疹后 30 天内死亡，或在与麻疹患者接触后出现疾病症状后死亡。该人不可能在患病和死亡之间康复，也不可能有外部原因导致死亡，例如车祸。如果该人检测呈阳性或曾出现症状并与感染者有过接触，则死于“记录在案的麻疹并发症”将被视为与麻疹相关。"
+    },
+    {
+     "k": "p",
+     "en": "The federal government has been conducting its own review of deaths that state leaders linked to measles after the Trump administration questioned states’ reporting. Centers for Disease Control and Prevention director Erica Schwartz said she authorized the review and has pushed for a national uniform definition.",
+     "zh": "在特朗普政府质疑各州的报告后，联邦政府一直在对各州领导人与麻疹有关的死亡进行自己的审查。美国疾病控制与预防中心主任埃丽卡·施瓦茨表示，她授权进行审查，并推动制定全国统一的定义。"
+    },
+    {
+     "k": "h",
+     "en": "This article is exclusive to STAT+ subscribers",
+     "zh": "本文仅供 STAT+ 订阅者阅读"
+    },
+    {
+     "k": "h",
+     "en": "Unlock this article — plus daily intelligence on Capitol Hill and the life sciences industry — by subscribing to STAT+.",
+     "zh": "订阅 STAT+ 即可解锁本文，以及有关国会山和生命科学行业的每日情报。"
+    },
+    {
+     "k": "p",
+     "en": "Already have an account? Log in",
+     "zh": "已经有帐户？登录"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "58b934a41f",
+   "topic": "ai",
+   "url": "https://huggingface.co/blog/ssh-post-quantum",
+   "source": "Hugging Face Blog",
+   "image": "https://huggingface.co/blog/assets/ssh-post-quantum/thumbnail.png",
+   "lang": "en",
+   "score": 1.771,
+   "status": "full",
+   "title_en": "Post-quantum SSH on the Hub",
+   "title_zh": "集线器上的后量子 SSH",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "On Wednesday, December 9, 2026 at 09:00 UTC, we will rotate the SSH host keys of hf.co (Git over SSH), ssh.hf.space (Spaces) and ssh.hf.jobs (Jobs). Each new set includes a post-quantum host key. You can optionally use post-quantum SSH keys on your account.",
+     "zh": "世界标准时间 2026 年 12 月 9 日星期三 09:00，我们将轮换 hf.co (Git over SSH)、ssh.hf.space (Spaces) 和 ssh.hf.jobs (Jobs) 的 SSH 主机密钥。每个新集合都包含一个后量子主机密钥。您可以选择在您的帐户上使用后量子 SSH 密钥。"
+    },
+    {
+     "k": "p",
+     "en": "You are affected if you connect to the Hub over SSH, on your machine or in CI:",
+     "zh": "如果您在计算机上或 CI 中通过 SSH 连接到集线器，您会受到影响："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "with Git: run git remote -v in your repository. If the remote starts with git@hf.co:, read on. If it starts with https://huggingface.co/, nothing changes for you;",
+      "to a Space or a Job, with ssh or with hf spaces ssh and hf jobs ssh."
+     ],
+     "zh": [
+      "使用 Git：在存储库中运行 git remote -v。如果遥控器以 git@hf.co: 开头，请继续阅读。如果它以 https://huggingface.co/ 开头，则对您来说没有任何变化；",
+      "使用 ssh 或使用 hf 空间 ssh 和 hf 作业 ssh 到空间或作业。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Tokens and HTTPS access are not affected.",
+     "zh": "令牌和 HTTPS 访问不受影响。"
+    },
+    {
+     "k": "p",
+     "en": "On December 9, 2026 at 09:00 UTC:",
+     "zh": "世界标准时间 2026 年 12 月 9 日 09:00："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "the host keys of hf.co, ssh.hf.space and ssh.hf.jobs change;",
+      "hf.co, ssh.hf.space and ssh.hf.jobs refuse RSA signatures with SHA-1 (ssh-rsa)."
+     ],
+     "zh": [
+      "hf.co、ssh.hf.space 和 ssh.hf.jobs 的主机密钥发生变化；",
+      "hf.co、ssh.hf.space 和 ssh.hf.jobs 拒绝使用 SHA-1 (ssh-rsa) 的 RSA 签名。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "RSA keys of any size keep working: every OpenSSH client since 7.2 (2016) signs them with SHA-2 (rsa-sha2-256 or rsa-sha2-512). Only older clients, or libraries that always sign with SHA-1, are affected.",
+     "zh": "任何大小的 RSA 密钥都可以继续工作：自 7.2 (2016) 以来的每个 OpenSSH 客户端都使用 SHA-2（rsa-sha2-256 或 rsa-sha2-512）对它们进行签名。只有较旧的客户端或始终使用 SHA-1 签名的库才会受到影响。"
+    },
+    {
+     "k": "p",
+     "en": "On all three endpoints:",
+     "zh": "在所有三个端点上："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "The servers offer the hybrid post-quantum key exchange mlkem768x25519-sha256. This is live since December 3, 2026.",
+      "Since December 7, 2026, you can add ssh-mldsa44-ed25519 keys in your SSH key settings.",
+      "DSA (ssh-dss) keys are no longer accepted."
+     ],
+     "zh": [
+      "这些服务器提供混合后量子密钥交换 mlkem768x25519-sha256。该活动自 2026 年 12 月 3 日起上线。",
+      "自 2026 年 12 月 7 日起，您可以在 SSH 密钥设置中添加 ssh-mldsa44-ed25519 密钥。",
+      "不再接受 DSA (ssh-dss) 密钥。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Your Ed25519, ECDSA and RSA keys keep working.",
+     "zh": "您的 Ed25519、ECDSA 和 RSA 密钥继续有效。"
+    },
+    {
+     "k": "p",
+     "en": "After the rotation, your next git pull or git push over SSH, or your next SSH connection to a Space or a Job, will stop with:",
+     "zh": "轮换后，您的下一个 git pull 或 git push 通过 SSH，或者您的下一个与空间或作业的 SSH 连接将停止："
+    },
+    {
+     "k": "code",
+     "en": "WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!",
+     "zh": "WARNING: REMOTE HOST IDENTIFICATION HAS CHANGED!"
+    },
+    {
+     "k": "p",
+     "en": "Install the official keys first, then connect with strict checking:",
+     "zh": "先安装官方密钥，然后严格检查连接："
+    },
+    {
+     "k": "code",
+     "en": "# Remove the old entries from ~/.ssh/known_hosts\nssh-keygen -R hf.co\nssh-keygen -R ssh.hf.space\nssh-keygen -R ssh.hf.jobs\n\n# Add the new entries, copied from the \"known_hosts lines\" section below\ncat >> ~/.ssh/known_hosts <<'EOF'\n<paste the lines here>\nEOF\n\n# Connect: SSH refuses any key that is not in known_hosts\nssh -o StrictHostKeyChecking=yes -T git@hf.co",
+     "zh": "# Remove the old entries from ~/.ssh/known_hosts\nssh-keygen -R hf.co\nssh-keygen -R ssh.hf.space\nssh-keygen -R ssh.hf.jobs\n\n# Add the new entries, copied from the \"known_hosts lines\" section below\ncat >> ~/.ssh/known_hosts <<'EOF'\n<paste the lines here>\nEOF\n\n# Connect: SSH refuses any key that is not in known_hosts\nssh -o StrictHostKeyChecking=yes -T git@hf.co"
+    },
+    {
+     "k": "p",
+     "en": "If you use another known_hosts file, add -f <file> to ssh-keygen -R. If you connect through an alias in ~/.ssh/config, or on a custom port, use the name that is in your known_hosts file.",
+     "zh": "如果您使用另一个known_hosts文件，请将-f <file>添加到ssh-keygen -R。如果您通过 ~/.ssh/config 中的别名或自定义端口进行连接，请使用您的known_hosts 文件中的名称。"
+    },
+    {
+     "k": "p",
+     "en": "If you prefer to accept the key when SSH asks, compare the key type and the full SHA256 fingerprint with the list below. If anything does not match, stop, and contact us at security@huggingface.co.",
+     "zh": "如果您希望在 SSH 询问时接受密钥，请将密钥类型和完整 SHA256 指纹与下面的列表进行比较。如果有任何不匹配的地方，请停止并通过 security@huggingface.co 联系我们。"
+    },
+    {
+     "k": "p",
+     "en": "If you pin our host keys in CI, in a Docker image or in a deploy script:",
+     "zh": "如果您将我们的主机密钥固定在 CI、Docker 映像或部署脚本中："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Before the rotation, add the new known_hosts lines next to the old ones. SSH accepts a key if it matches any line, so your jobs keep working through the cutover.",
+      "After the rotation, remove the old lines. Note that ssh-keygen -R <host> removes all the lines of that host, the new ones too: edit the file, or run it and add the new lines again."
+     ],
+     "zh": [
+      "在轮换之前，将新的known_hosts 行添加到旧的行旁边。如果密钥与任何行匹配，SSH 就会接受该密钥，因此您的作业在切换过程中仍能继续工作。",
+      "旋转后，去除旧线。请注意， ssh-keygen -R <host> 会删除该主机的所有行以及新行：编辑文件，或运行它并再次添加新行。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "During the cutover, which takes a few minutes, a connection can still reach a server with the old keys. With both sets in your file, it works either way.",
+     "zh": "在需要几分钟的转换过程中，连接仍然可以使用旧密钥到达服务器。如果您的文件中包含这两个集合，则无论哪种方式都可以工作。"
+    },
+    {
+     "k": "p",
+     "en": "Keep StrictHostKeyChecking=yes in CI, and make sure the pins are in the known_hosts file that your Git process reads. Do not use ssh-keyscan to fill it: its output is not authenticated.",
+     "zh": "在 CI 中保留 StrictHostKeyChecking=yes，并确保引脚位于 Git 进程读取的known_hosts 文件中。不要使用 ssh-keyscan 来填充它：它的输出未经身份验证。"
+    },
+    {
+     "k": "p",
+     "en": "Our servers do not support OpenSSH's UpdateHostKeys extension, so clients do not pick up the new keys on their own.",
+     "zh": "我们的服务器不支持 OpenSSH 的 UpdateHostKeys 扩展，因此客户端不会自行获取新密钥。"
+    },
+    {
+     "k": "p",
+     "en": "Replace it with an Ed25519 key (ssh-keygen -t ed25519) and add it to your account.",
+     "zh": "将其替换为 Ed25519 密钥 (ssh-keygen -t ed25519) 并将其添加到您的帐户。"
+    },
+    {
+     "k": "p",
+     "en": "From December 9, 2026 at 09:00 UTC, our servers will present these keys.",
+     "zh": "从 2026 年 12 月 9 日 09:00 UTC 起，我们的服务器将提供这些密钥。"
+    },
+    {
+     "k": "p",
+     "en": "hf.co:",
+     "zh": "hf.co:"
+    },
+    {
+     "k": "code",
+     "en": "ED25519           SHA256:dbt2eFXulrxTk9MqjCF0R7u389eHU31jtukZ0H0S9XA\nECDSA             SHA256:OLPPfgCLE0YHfCAibysvBRBrrHuY41Rn5ioaaYxpu2Q\nRSA               SHA256:Lr8HviRpbPoK+9BBl617fr3g8ZwBAEqgyFvVM3IxzkM\nMLDSA44-ED25519   SHA256:aFj2Bc9LTzUCvve365QR4mhIuEwJ+hN0SFirsgvPPAw",
+     "zh": "ED25519           SHA256:dbt2eFXulrxTk9MqjCF0R7u389eHU31jtukZ0H0S9XA\nECDSA             SHA256:OLPPfgCLE0YHfCAibysvBRBrrHuY41Rn5ioaaYxpu2Q\nRSA               SHA256:Lr8HviRpbPoK+9BBl617fr3g8ZwBAEqgyFvVM3IxzkM\nMLDSA44-ED25519   SHA256:aFj2Bc9LTzUCvve365QR4mhIuEwJ+hN0SFirsgvPPAw"
+    },
+    {
+     "k": "p",
+     "en": "ssh.hf.space:",
+     "zh": "ssh.hf.空间："
+    },
+    {
+     "k": "code",
+     "en": "ED25519           SHA256:smPx/JsoCaURTEX2lTcqkQhj53UUhglLtd5x7vBsdMI\nMLDSA44-ED25519   SHA256:ayeTzFcpS8uCRxx5+udanLxMf7Hv3WgH1MdJeKdgfAc",
+     "zh": "ED25519           SHA256:smPx/JsoCaURTEX2lTcqkQhj53UUhglLtd5x7vBsdMI\nMLDSA44-ED25519   SHA256:ayeTzFcpS8uCRxx5+udanLxMf7Hv3WgH1MdJeKdgfAc"
+    },
+    {
+     "k": "p",
+     "en": "ssh.hf.jobs:",
+     "zh": "ssh.hf.工作："
+    },
+    {
+     "k": "code",
+     "en": "ED25519           SHA256:63p4RKJiW4Xb3ztGI2SwdcErn8TeZWHcsMikmQwPq1k\nMLDSA44-ED25519   SHA256:2XcMcCpwufVp38Xh8J9IuH6RO1vc7gCjF4orqpvyTLc",
+     "zh": "ED25519           SHA256:63p4RKJiW4Xb3ztGI2SwdcErn8TeZWHcsMikmQwPq1k\nMLDSA44-ED25519   SHA256:2XcMcCpwufVp38Xh8J9IuH6RO1vc7gCjF4orqpvyTLc"
+    },
+    {
+     "k": "p",
+     "en": "Until then, they present the current keys:",
+     "zh": "在那之前，他们会提供当前的密钥："
+    },
+    {
+     "k": "code",
+     "en": "hf.co          ED25519           SHA256:dVjzGIdV7d6cwKIeZiCoRMa2gMvSKfGZAvHf4gMiMao\nhf.co          ECDSA             SHA256:aBG5R7IomF4BSsx/h6tNAUVLhEkkaNGB8Sluyh/Q/qY\nhf.co          RSA               SHA256:uqjYymysBGCXXiMVebB8L8RIuWbPSKGBxQQNhcT5a3Q\nhf.co          MLDSA44-ED25519   SHA256:IL0b936CC6dYQ6cNwcdrLtIz0p0keo2oo/1MsZDKswk\nssh.hf.space   ED25519           SHA256:hDOLEkms3mtv/Nkk1Nanj2qb1aHuOJWWE1nv1DfIZ5I\nssh.hf.space   MLDSA44-ED25519   SHA256:aadkIxUh1Y8ZgfAswl9fM9eQGM6ghDEiggnXedFbjmA\nssh.hf.jobs    ED25519           SHA256:+b69EmerC8mh2apqi2A5fJMuyoIDhfIMUFiRpigZSyg\nssh.hf.jobs    MLDSA44-ED25519   SHA256:u1huMl/45OkgT7OX6TjdhcWgKT387k47hl7KyXc7MNA",
+     "zh": "hf.co          ED25519           SHA256:dVjzGIdV7d6cwKIeZiCoRMa2gMvSKfGZAvHf4gMiMao\nhf.co          ECDSA             SHA256:aBG5R7IomF4BSsx/h6tNAUVLhEkkaNGB8Sluyh/Q/qY\nhf.co          RSA               SHA256:uqjYymysBGCXXiMVebB8L8RIuWbPSKGBxQQNhcT5a3Q\nhf.co          MLDSA44-ED25519   SHA256:IL0b936CC6dYQ6cNwcdrLtIz0p0keo2oo/1MsZDKswk\nssh.hf.space   ED25519           SHA256:hDOLEkms3mtv/Nkk1Nanj2qb1aHuOJWWE1nv1DfIZ5I\nssh.hf.space   MLDSA44-ED25519   SHA256:aadkIxUh1Y8ZgfAswl9fM9eQGM6ghDEiggnXedFbjmA\nssh.hf.jobs    ED25519           SHA256:+b69EmerC8mh2apqi2A5fJMuyoIDhfIMUFiRpigZSyg\nssh.hf.jobs    MLDSA44-ED25519   SHA256:u1huMl/45OkgT7OX6TjdhcWgKT387k47hl7KyXc7MNA"
+    },
+    {
+     "k": "p",
+     "en": "To check the fingerprints of the entries in your known_hosts file:",
+     "zh": "要检查known_hosts文件中条目的指纹："
+    },
+    {
+     "k": "code",
+     "en": "ssh-keygen -l -F hf.co",
+     "zh": "ssh-keygen -l -F hf.co"
+    },
+    {
+     "k": "code",
+     "en": "hf.co ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGNYgm/8BnQtYUvEuKYVv0k7zbhdJO7P+EdZMOlMqVVb\nhf.co ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIOTmDkOLWHOIH2nB1qUxbTJPl2doeJggbpF5XKz3G+5XYXC+5iMKAnJDPTaqNZnVq7ErjssZPhl16Xbv4B/QMw=\nhf.co ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDPuuzMyquz4wVXYbgJeWfiwM/wxksF0fjvcm1iFPBZLMuHXkOFScEz7OYdXxWYu8k3Pe33xJdxLlm6u4ZrqGB5VoW3M8o97fsnTpEiRKpRIafvA7vDRgi4xy/67pUcFJKopm3MgNOLKbIzEW8F+swls/AhK4PYlVhvSRa7F/ZaqioVfgcWdV4+roMP86ldG6TNx8t2Z3KbeQfCIc8Nn1x7o3nLsa0wppNTTcdRQ9dBBufOWyQ1VqoZTu1iRD5FZBy/G0+HmTqBJbAKsTwJagCloBdP4glf8lnRdQBWTK30HD1O2V52WCtSqlBiA6xtlc7somP7ytnYapyh6z7wvM5QBC/7PMnnv5Bm4ENKXjPNOKitSjhj1v4I121Kd2jt2KFgHx/Tm80TJKZrut6VUlFhEJlFdj1cv89Tqr8zAgEnpPI9Q7I8S+q+uvG6sD6yxZ1RJW0wrngE0/xVYys7VtYhqwLUwdsO458OvIkNTjmyF7zQ4RXSWw6vN/aXGiGVNX8=\nhf.co ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVA2xOEEJMkk3/0wcFK3gTd3iooLR0i7zDam1mFGOnf+s9/SN92OJHEpaEdYG5htXhZrI6A9eogJKDjd/7VmASuSPhZaDSdr+doXHn3/26STRgzn71AFtRfWNhZdlhfFuH+8ZXgpjG4WJro2NHmDZGIXG03IFT+NPVLUJcEiCsgp+wBOf2IifSMZ9LhtSAdYHhIfb3vGfUcjh8fvJrB1I3rojW/N+yYKitwd3rvn5EpkzXK2ANPb4QO99kBRnwR6+W9WGEYWxyhyorGq3BIs4OO1q1fR0hhOaSPlDaluI+wADhBZiHx15R2Pc52Tkvwa5ViXn4Q2hZJmdr6l42JRNE3YC3Ww7rGzyjfBzMddBNNha0KvOIb9lnN3KLDwJWDMAklP8BA8yU9o97VuLJusCm6KknGx9LgHvD0C6yUCMb+IfJLbvvVnLn1ZE96M01gfk85x1FRlc/C97wWK/yx/cKxBaehvKVz93o02nlG5/IXd3FY8xcOtX6eJm/OQEA0VidJZ29eVOdEWuLqcS8oo083PdRCh9QfPwat68qLaA+lVxKu2ycr5GzLXaHgvN+/WUVhwhbXQlSHHl2oAEJcX/FCsGmeyr0Cj8XoNK1wu64mFFPPsbUQXJ3Ave1EJUu/PXXHdosOF/XVVgeIzgxnERYP6CNt/BAfc94+aDPRb6CnpWghUfndmR3gxPiYgeVfVGTlYctyhd1dRRaEMMEEx6O+LxjERat8k2VbU+Msm6W5jvwBVUbXkqiygXMMiEb0myzKxi+8so+Dfg7RYIJPksT6BCtA7ySUPU27ujs2UYNnJxNHaHFwBfgn2C+mmZNGRjVm58hxbZdx/zYiwCq+a6fxx2Emx+nTyC8BPZlcn2GAj9mYfrECdXykqSxVp1hgp4vP49shLCi5kuFmI69TmamTIZaBfl54+7qAzy+udl3y+f7X+rYv8IWjX/HE3V4rnsvDH/gf5oYW6Tu/g8Qspv6OIGvAyh2NM6LZaY7bEyBC6TUu0PqUCC9mrB6qry6ukIMKW4S4Tf5FJQiAmnhb82h22q4mgW7pKL2q2jscWFcQQeE4ZMnde1LOLmqrjvSmvfJovmXL9DLe1717ORZIE1E6Wf5Jf6XdUPscDGIKi/CCW5CoAU2AMRmxsqrF4YJK4Rr9N2UYBqloD03alH0JosfkfvQY4teHxEoboCftW56bf0wkjRdEEePHa0qxKRukzkoLX/z6qTPXkMf+fuNspbMezrY4hFJpw/j0YBmBIkTqnWeAfhA/vVxNbgzBTHTcVOodNCEzMfRjqyS0oDeUImVpHhxIrHNV46mWIJEKN98ptL+t2ayXysvyFXJTAUckaPdNbdwuCwpozeWSIJvXYrpxRQY492gqfye6bhClH8DxJHAOHSekYSzWoYMPbKIwUUV1pqQMxNnDK/YrlToA4rfJyaWDmYh7S6eNj/WOFHXnE1r4brITkEvbmu4lMvnH0mu2KFMFn0w+FsHfeSJLe8OBp+er/cYBK2ypO/Qx4oi6tyYmP1e+htFmnKCg/k4hZZDl7CYyUacIkgNkIvj99PzMvQo0ZssicQu+qE/yCuGeP2y/6FkbUkCBh6uQs3Q2JMosZyFbpqMrrkjnxRRQRS1k3oJ2L7RcKfHscpMhp9ySeGuavGE5PpCjbboeWwKFmxsQzRhXBM1RM5LDvHUhqFLFR+9eb1zgmZAifWRnHisq72SQRMGacMmurq+kDxb519EdYpLNSg/3eMw9xwzkMxb40QTCSoehhuJ3QoJSTsnuv3efLQC6CNDxNUGXMQnaKCBH\nssh.hf.space ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGwmvPbK2/kpwJIkTklkPRVbyNVLYQ9xaWkzft8Ev2/F\nssh.hf.space ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVAFYfm8ne/BEMWOVWONvAFyXhkz0YQwVAHQLhssjY7719+uonuofO2bnnsED6O/F/45c0b5UmLcRpKL/5Vh6aLnfXlZz3hdkRnSrEqqzqn/RP/GK+r5FC3DHuK8Yln2bmYpfmLL1TjtrF1kkvO+Zr3opNUMO+tjvPbkuZVQDlJV",
+     "zh": "hf.co ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGNYgm/8BnQtYUvEuKYVv0k7zbhdJO7P+EdZMOlMqVVb\nhf.co ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBIOTmDkOLWHOIH2nB1qUxbTJPl2doeJggbpF5XKz3G+5XYXC+5iMKAnJDPTaqNZnVq7ErjssZPhl16Xbv4B/QMw=\nhf.co ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQDPuuzMyquz4wVXYbgJeWfiwM/wxksF0fjvcm1iFPBZLMuHXkOFScEz7OYdXxWYu8k3Pe33xJdxLlm6u4ZrqGB5VoW3M8o97fsnTpEiRKpRIafvA7vDRgi4xy/67pUcFJKopm3MgNOLKbIzEW8F+swls/AhK4PYlVhvSRa7F/ZaqioVfgcWdV4+roMP86ldG6TNx8t2Z3KbeQfCIc8Nn1x7o3nLsa0wppNTTcdRQ9dBBufOWyQ1VqoZTu1iRD5FZBy/G0+HmTqBJbAKsTwJagCloBdP4glf8lnRdQBWTK30HD1O2V52WCtSqlBiA6xtlc7somP7ytnYapyh6z7wvM5QBC/7PMnnv5Bm4ENKXjPNOKitSjhj1v4I121Kd2jt2KFgHx/Tm80TJKZrut6VUlFhEJlFdj1cv89Tqr8zAgEnpPI9Q7I8S+q+uvG6sD6yxZ1RJW0wrngE0/xVYys7VtYhqwLUwdsO458OvIkNTjmyF7zQ4RXSWw6vN/aXGiGVNX8=\nhf.co ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVA2xOEEJMkk3/0wcFK3gTd3iooLR0i7zDam1mFGOnf+s9/SN92OJHEpaEdYG5htXhZrI6A9eogJKDjd/7VmASuSPhZaDSdr+doXHn3/26STRgzn71AFtRfWNhZdlhfFuH+8ZXgpjG4WJro2NHmDZGIXG03IFT+NPVLUJcEiCsgp+wBOf2IifSMZ9LhtSAdYHhIfb3vGfUcjh8fvJrB1I3rojW/N+yYKitwd3rvn5EpkzXK2ANPb4QO99kBRnwR6+W9WGEYWxyhyorGq3BIs4OO1q1fR0hhOaSPlDaluI+wADhBZiHx15R2Pc52Tkvwa5ViXn4Q2hZJmdr6l42JRNE3YC3Ww7rGzyjfBzMddBNNha0KvOIb9lnN3KLDwJWDMAklP8BA8yU9o97VuLJusCm6KknGx9LgHvD0C6yUCMb+IfJLbvvVnLn1ZE96M01gfk85x1FRlc/C97wWK/yx/cKxBaehvKVz93o02nlG5/IXd3FY8xcOtX6eJm/OQEA0VidJZ29eVOdEWuLqcS8oo083PdRCh9QfPwat68qLaA+lVxKu2ycr5GzLXaHgvN+/WUVhwhbXQlSHHl2oAEJcX/FCsGmeyr0Cj8XoNK1wu64mFFPPsbUQXJ3Ave1EJUu/PXXHdosOF/XVVgeIzgxnERYP6CNt/BAfc94+aDPRb6CnpWghUfndmR3gxPiYgeVfVGTlYctyhd1dRRaEMMEEx6O+LxjERat8k2VbU+Msm6W5jvwBVUbXkqiygXMMiEb0myzKxi+8so+Dfg7RYIJPksT6BCtA7ySUPU27ujs2UYNnJxNHaHFwBfgn2C+mmZNGRjVm58hxbZdx/zYiwCq+a6fxx2Emx+nTyC8BPZlcn2GAj9mYfrECdXykqSxVp1hgp4vP49shLCi5kuFmI69TmamTIZaBfl54+7qAzy+udl3y+f7X+rYv8IWjX/HE3V4rnsvDH/gf5oYW6Tu/g8Qspv6OIGvAyh2NM6LZaY7bEyBC6TUu0PqUCC9mrB6qry6ukIMKW4S4Tf5FJQiAmnhb82h22q4mgW7pKL2q2jscWFcQQeE4ZMnde1LOLmqrjvSmvfJovmXL9DLe1717ORZIE1E6Wf5Jf6XdUPscDGIKi/CCW5CoAU2AMRmxsqrF4YJK4Rr9N2UYBqloD03alH0JosfkfvQY4teHxEoboCftW56bf0wkjRdEEePHa0qxKRukzkoLX/z6qTPXkMf+fuNspbMezrY4hFJpw/j0YBmBIkTqnWeAfhA/vVxNbgzBTHTcVOodNCEzMfRjqyS0oDeUImVpHhxIrHNV46mWIJEKN98ptL+t2ayXysvyFXJTAUckaPdNbdwuCwpozeWSIJvXYrpxRQY492gqfye6bhClH8DxJHAOHSekYSzWoYMPbKIwUUV1pqQMxNnDK/YrlToA4rfJyaWDmYh7S6eNj/WOFHXnE1r4brITkEvbmu4lMvnH0mu2KFMFn0w+FsHfeSJLe8OBp+er/cYBK2ypO/Qx4oi6tyYmP1e+htFmnKCg/k4hZZDl7CYyUacIkgNkIvj99PzMvQo0ZssicQu+qE/yCuGeP2y/6FkbUkCBh6uQs3Q2JMosZyFbpqMrrkjnxRRQRS1k3oJ2L7RcKfHscpMhp9ySeGuavGE5PpCjbboeWwKFmxsQzRhXBM1RM5LDvHUhqFLFR+9eb1zgmZAifWRnHisq72SQRMGacMmurq+kDxb519EdYpLNSg/3eMw9xwzkMxb40QTCSoehhuJ3QoJSTsnuv3efLQC6CNDxNUGXMQnaKCBH\nssh.hf.space ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIGwmvPbK2/kpwJIkTklkPRVbyNVLYQ9xaWkzft8Ev2/F\nssh.hf.space ssh-mldsa44-ed25519 AAAAE3NzaC1tbGRzYTQ0LWVkMjU1MTkAAAVAFYfm8ne/BEMWOVWONvAFyXhkz0YQwVAHQLhssjY7719+uonuofO2bnnsED6O/F/45c0b5UmLcRpKL/5Vh6aLnfXlZz3hdkRnSrEqqzqn/RP/GK+r5FC3DHuK8Yln2bmYpfmLL1TjtrF1kkvO+Zr3opNUMO+tjvPbkuZVQDlJV"
+    },
+    {
+     "k": "p",
+     "en": "The ssh-rsa in the hf.co lines is the type of the public key, not the SHA-1 signature algorithm. Clients older than OpenSSH 10.6 ignore the ssh-mldsa44-ed25519 lines.",
+     "zh": "hf.co 行中的 ssh-rsa 是公钥的类型，而不是 SHA-1 签名算法。早于 OpenSSH 10.6 的客户端会忽略 ssh-mldsa44-ed25519 行。"
+    },
+    {
+     "k": "p",
+     "en": "Until recently, the case for post-quantum cryptography (also called post-AI cryptography by some) was about the future: a large enough quantum computer could one day break the elliptic curves SSH relies on, and traffic recorded today could be decrypted then (\"store now, decrypt later\"). Most estimates put such a computer in the 2030s.",
+     "zh": "直到最近，后量子密码学（也被一些人称为后人工智能密码学）的案例都是关于未来的：一台足够大的量子计算机有一天可以打破 SSH 所依赖的椭圆曲线，然后可以解密今天记录的流量（“现在存储，稍后解密”）。大多数人预计这种计算机将在 2030 年代出现。"
+    },
+    {
+     "k": "p",
+     "en": "That timeline is no longer the only reason to move. On December 5, Anthropic and OpenAI announced that their researchers had found weaknesses in some of the cryptography the internet uses today, and that NIST's post-quantum standards \"rely on different math principles that do not share the same weaknesses.\" Both companies are bringing their own migrations forward to the first half of 2027.",
+     "zh": "该时间表不再是搬迁的唯一原因。 12 月 5 日，Anthropic 和 OpenAI 宣布，他们的研究人员发现了当今互联网使用的一些密码学的弱点，并且 NIST 的后量子标准“依赖于不同的数学原理，而这些原理没有相同的弱点”。两家公司都将自己的迁移提前到 2027 年上半年。"
+    },
+    {
+     "k": "p",
+     "en": "For SSH, this means two things:",
+     "zh": "对于 SSH，这意味着两件事："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "The key exchange protects your traffic.mlkem768x25519-sha256 combines ML-KEM-768 (NIST FIPS 203) with X25519. The connection stays secure as long as either one holds, so it is never weaker than what you use today. It is the default since OpenSSH 10.0, and OpenSSH 10.1 and later warn you when a connection does not use it.",
+      "Signatures prove who is on each end.ssh-mldsa44-ed25519 combines ML-DSA-44 (NIST FIPS 204) with Ed25519, and a signature is valid only if both parts verify. OpenSSH supports it from 10.6."
+     ],
+     "zh": [
+      "密钥交换可保护您的流量。mlkem768x25519-sha256 将 ML-KEM-768 (NIST FIPS 203) 与 X25519 结合在一起。只要任一连接保持不变，连接就会保持安全，因此它永远不会比您今天使用的连接弱。这是自 OpenSSH 10.0 以来的默认设置，OpenSSH 10.1 及更高版本会在连接不使用它时向您发出警告。",
+      "签名证明两端是谁。ssh-mldsa44-ed25519 将 ML-DSA-44 (NIST FIPS 204) 与 Ed25519 结合起来，只有两个部分都验证后签名才有效。 OpenSSH 从 10.6 开始支持它。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We are rotating all the host keys of hf.co, ssh.hf.space and ssh.hf.jobs at once, post-quantum keys included, so that you update your known_hosts only once.",
+     "zh": "我们将同时轮换 hf.co、ssh.hf.space 和 ssh.hf.jobs 的所有主机密钥（包括后量子密钥），以便您只需更新一次known_hosts。"
+    },
+    {
+     "k": "code",
+     "en": "ssh -v -S none -T git@hf.co 2>&1 | grep \"kex: algorithm\"",
+     "zh": "ssh -v -S none -T git@hf.co 2>&1 | grep \"kex: algorithm\""
+    },
+    {
+     "k": "p",
+     "en": "You should see kex: algorithm: mlkem768x25519-sha256. The -S none option forces a new connection, in case you reuse one with ControlMaster.",
+     "zh": "您应该看到 kex: 算法: mlkem768x25519-sha256。 -S none 选项强制建立一个新连接，以防您与 ControlMaster 重复使用一个连接。"
+    },
+    {
+     "k": "p",
+     "en": "You need OpenSSH 10.6 or later (check with ssh -V). Generate a key:",
+     "zh": "您需要 OpenSSH 10.6 或更高版本（使用 ssh -V 检查）。生成密钥："
+    },
+    {
+     "k": "code",
+     "en": "ssh-keygen -t mldsa44-ed25519 -C \"your_email@example.com\"",
+     "zh": "ssh-keygen -t mldsa44-ed25519 -C \"your_email@example.com\""
+    },
+    {
+     "k": "p",
+     "en": "Add the content of ~/.ssh/id_mldsa44_ed25519.pub in your SSH key settings. Then test it, with only this key:",
+     "zh": "在 SSH 密钥设置中添加 ~/.ssh/id_mldsa44_ed25519.pub 的内容。然后测试一下，只用这个键："
+    },
+    {
+     "k": "code",
+     "en": "ssh -v -S none -o IdentitiesOnly=yes -i ~/.ssh/id_mldsa44_ed25519 -T git@hf.co",
+     "zh": "ssh -v -S none -o IdentitiesOnly=yes -i ~/.ssh/id_mldsa44_ed25519 -T git@hf.co"
+    },
+    {
+     "k": "p",
+     "en": "Check that the output contains a Server accepts key: line with the path of this key, and that the greeting shows your username. The same key also works for ssh.hf.space and ssh.hf.jobs.",
+     "zh": "检查输出是否包含 Server Accepted key: 行以及该密钥的路径，并且问候语是否显示您的用户名。相同的密钥也适用于 ssh.hf.space 和 ssh.hf.jobs。"
+    },
+    {
+     "k": "p",
+     "en": "Do I need to generate a new SSH key? No. The rotation only concerns the keys of our server. You need a new key only if you still use DSA.",
+     "zh": "我需要生成新的 SSH 密钥吗？不会。轮换仅涉及我们服务器的密钥。仅当您仍使用 DSA 时才需要新密钥。"
+    },
+    {
+     "k": "p",
+     "en": "Do I have to use a post-quantum key? No, it is optional. Your traffic is protected against recorded-traffic attacks as soon as your client negotiates the post-quantum key exchange, whatever key type you use.",
+     "zh": "我必须使用后量子密钥吗？不，它是可选的。一旦您的客户端协商后量子密钥交换，无论您使用什么密钥类型，您的流量都会受到记录流量攻击的保护。"
+    },
+    {
+     "k": "p",
+     "en": "I see \"REMOTE HOST IDENTIFICATION HAS CHANGED\". Is it an attack? Before December 9 at 09:00 UTC, treat it as one: do not connect. After that, install the new keys as shown above. If a fingerprint does not match, contact security@huggingface.co.",
+     "zh": "我看到“远程主机标识已更改”。这是攻击吗？ UTC 时间 12 月 9 日 09:00 之前，将其视为一：不连接。之后，如上所示安装新密钥。如果指纹不匹配，请联系 security@huggingface.co。"
+    },
+    {
+     "k": "p",
+     "en": "Does this affect HTTPS or tokens? No. Only SSH is affected.",
+     "zh": "这会影响 HTTPS 或令牌吗？不会。只有 SSH 受到影响。"
+    },
+    {
+     "k": "p",
+     "en": "If you see a fingerprint that does not match this post, contact us at security@huggingface.co. For setup questions, open a thread on the forum. Thanks for helping us keep the Hub secure!",
+     "zh": "如果您发现指纹与本文不符，请通过 security@huggingface.co 联系我们。对于设置问题，请在论坛上打开一个帖子。感谢您帮助我们保证 Hub 的安全！"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "84c676fec8",
+   "topic": "ai",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+   "source": "Google AI Blog",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp",
+   "lang": "en",
+   "score": 1.755,
+   "status": "full",
+   "title_en": "Join Google and Kaggle’s new AI Evaluation Intensive",
+   "title_zh": "加入 Google 和 Kaggle 的新人工智能评估强化课程",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "More than 2 million learners have joined our 5-Day AI Intensive courses with Kaggle. Now we’re launching a new course on the question every team asks after shipping an AI agent: Does it actually work? The 5-Day AI Evaluation Intensive runs January 25 to 29, 2027, at no cost.",
+     "zh": "超过 200 万学习者参加了 Kaggle 为期 5 天的 AI 强化课程。现在，我们针对每个团队在交付人工智能代理后都会提出的问题推出了一门新课程：它真的有效吗？为期 5 天的人工智能强化评估将于 2027 年 1 月 25 日至 29 日免费举办。"
+    },
+    {
+     "k": "p",
+     "en": "The course is for developers and AI engineers who have shipped an agent and want to move from vibe checks to rigorous, repeatable evaluation. Created by Google researchers and engineers with the teams behind public Kaggle benchmarks, it’s platform neutral, so what you learn transfers to any model, framework, or stack. Each day of the course pairs a whitepaper, companion podcast and codelab with a case study of a real Kaggle benchmark and a livestream. By the end, you’ll be ready to build an eval for your agent that measures what matters and catches failures before your users do.",
+     "zh": "该课程面向已交付代理并希望从氛围检查转向严格、可重复评估的开发人员和人工智能工程师。它由 Google 研究人员和工程师与公共 Kaggle 基准测试背后的团队共同创建，它是平台中立的，因此您学到的内容可以转移到任何模型、框架或堆栈。课程的每一天都会将白皮书、配套播客和代码实验室与真实 Kaggle 基准测试和直播的案例研究配对。最后，您将准备好为您的代理构建一个评估，以衡量重要的事情并在用户之前捕获故障。"
+    },
+    {
+     "k": "p",
+     "en": "You can register for the course on our website.",
+     "zh": "您可以在我们的网站上注册该课程。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "4fe9823ebd",
+   "topic": "ai",
+   "url": "https://latent.space/p/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/",
+   "source": "Latent Space",
+   "image": "https://latent.space/og/card/post/ainews-top-100-papers-of-2026-and-neurips-2026-field-report/4863ea70f4c73ab6402176db2780fdef6e4adf1c4b8a593e0c989a465ba41d40.png",
+   "lang": "en",
+   "score": 1.73,
+   "status": "full",
+   "title_en": "[AINews] Top 100 Papers of 2026 and NeurIPS 2026 field report",
+   "title_zh": "【AINews】2026年Top 100论文及NeurIPS 2026现场报告",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The largest AI conference in the world is in full swing in Sydney, with 30,709 main-track submissions, up 42% from last year.",
+     "zh": "全球最大的人工智能会议在悉尼如火如荼地进行，主赛道提交的论文数量达到 30,709 份，比去年增长 42%。"
+    },
+    {
+     "k": "p",
+     "en": "On our best-papers episode with alphaXiv, we asked everyone for the one paper they’d send a friend from this year’s reading. Five people, four picks.",
+     "zh": "在我们与 alphaXiv 的最佳论文集中，我们向每个人询问了他们今年阅读后要发送给朋友的一篇论文。五个人，四个选秀权。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Rehaan Ahmad picked Finetuning with Sampling. The authors adapt expert examples to look more like what the model would produce, then use those examples for supervised fine-tuning.",
+      "Lino Le Van picked LeJEPA. It learns representations by predicting one view of an input from another in embedding space and gives those embeddings a simple Gaussian target distribution.",
+      "Daniel Kim and I both picked Recursive Language Models. Give the model a REPL and it can write code to inspect a long input and call itself on smaller pieces.",
+      "Vibhu Sapra picked Xiaomi’s MiMo-V2.6 for the chance to see the training curves from a large reinforcement learning run."
+     ],
+     "zh": [
+      "Rehaan Ahmad 选择了采样微调。作者对专家示例进行了调整，使其看起来更像模型生成的内容，然后使用这些示例进行监督微调。",
+      "Lino Le Van 选择了 LeJEPA。它通过预测嵌入空间中另一个输入的一个视图来学习表示，并为这些嵌入提供简单的高斯目标分布。",
+      "Daniel Kim 和我都选择了递归语言模型。给模型一个 REPL，它可以编写代码来检查长输入并在较小的部分上调用自身。",
+      "Vibhu Sapra 选择了小米的 MiMo-V2.6，因为有机会看到大型强化学习运行的训练曲线。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The episode notes collect the papers by topic. If you’re in Sydney, alphaXiv’s conference index is handy for finding posters.",
+     "zh": "剧集笔记按主题收集论文。如果您在悉尼，alphaXiv 的会议索引可以方便地查找海报。"
+    },
+    {
+     "k": "p",
+     "en": "As for the rest of the NeurIPS papers, Han Xiao’s photo from the ICC’s Vista Point gives you a sense of the scale of poster sessions.",
+     "zh": "至于 NeurIPS 论文的其余部分，韩晓在 ICC Vista Point 上的照片可以让你了解海报会议的规模。"
+    },
+    {
+     "k": "p",
+     "en": "Our read from AIE and NeurIPS Sydney is that the research conversation has swung back toward how models are built and trained. Diffusion architectures, pretraining and midtraining, and interpretability kept coming up. So did continual learning, looped transformers, recursive agents, and the Platonic Representation Hypothesis.",
+     "zh": "我们从 AIE 和 NeurIPS Sydney 了解到，研究话题已经转向如何构建和训练模型。扩散架构、预训练和训练中期以及可解释性不断出现。持续学习、循环变压器、递归代理和柏拉图表示假说也是如此。"
+    },
+    {
+     "k": "p",
+     "en": "While there is lots of pretrain/midtrain discussions, there are plenty of quant trading and post-training and RL-environment vendors.",
+     "zh": "虽然有很多训练前/训练中的讨论，但也有很多量化交易、训练后和强化学习环境供应商。"
+    },
+    {
+     "k": "p",
+     "en": "Nemotron-Cascade picked up a Best Paper award for staging RL one domain at a time. The Sejnowski–Hinton Prize went to the 2017 elastic weight consolidation paper, a way to learn a new task while retaining what a network learned before.",
+     "zh": "Nemotron-Cascade 因一次在一个域上实施强化学习而获得了最佳论文奖。 Sejnowski-Hinton 奖颁给了 2017 年的弹性权重合并论文，该论文是一种在保留网络之前学到的知识的同时学习新任务的方法。"
+    },
+    {
+     "k": "p",
+     "en": "AI News for 12/6/2026-12/7/2026. We checked 12 subreddits, 544 Twitters and no further Discords. AINews' website lets you search all past issues. As a reminder, AINews is now a section of Latent Space. You can opt in/out of email frequencies!",
+     "zh": "2026 年 6 月 12 日至 2026 年 7 月 12 日的人工智能新闻。我们检查了 12 个 Reddit 子版块、544 个 Twitter，没有发现更多 Discord。 AINews 的网站可让您搜索所有过去的问题。提醒一下，AINews 现在是潜在空间的一部分。您可以选择加入/退出电子邮件频率！"
+    },
+    {
+     "k": "h",
+     "en": "AI Twitter Recap",
+     "zh": "AI Twitter 回顾"
+    },
+    {
+     "k": "p",
+     "en": "AI Cryptanalysis Collides with Web PKI, Pacing Proposals and Regulation",
+     "zh": "人工智能密码分析与 Web PKI、步调建议和监管的冲突"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Lab-confirmed cryptographic weaknesses: According to a Turing Post summary, Anthropic and OpenAI confirmed that unreleased models independently found weaknesses in the mathematical foundations of existing cryptosystems, not just implementation bugs. Scope: Neither lab named the algorithm. Both said NIST's post-quantum standards are unaffected and that there is no immediate public threat. Browser response: Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027, and Windows plans to drop P-256 roots on February 23. No official link to the lab disclosures has been made. Deployment exposure: P-256 appears in 43% of recently issued certificates. About a quarter of Chrome-trusted TLS certificates chain to affected CAs. Recommended action: Operators should replace affected CA chains and use hybrid X25519MLKEM768 key exchange (sources). Disputed attack cost: One estimate argues that even a rumored cube-root ECC attack leaves about 85 bits of security, costing roughly $10M–$1B per key (@raphaelmilliere).",
+      "Scope: Neither lab named the algorithm. Both said NIST's post-quantum standards are unaffected and that there is no immediate public threat.",
+      "Browser response: Chrome and Edge plan to stop trusting ECDSA P-256 CA chains on March 15, 2027, and Windows plans to drop P-256 roots on February 23. No official link to the lab disclosures has been made.",
+      "Deployment exposure: P-256 appears in 43% of recently issued certificates. About a quarter of Chrome-trusted TLS certificates chain to affected CAs.",
+      "Recommended action: Operators should replace affected CA chains and use hybrid X25519MLKEM768 key exchange (sources).",
+      "Disputed attack cost: One estimate argues that even a rumored cube-root ECC attack leaves about 85 bits of security, costing roughly $10M–$1B per key (@raphaelmilliere).",
+      "NSA involvement: Reuters reports that Google, OpenAI and Anthropic paused AI cryptography research at the NSA's request. The agency is reportedly considering clearances, limits on commercial AI cryptographic research and first-look access to major findings. Researcher pushback: A cryptographer called on the IACR and universities to oppose continuing intelligence supervision of the field (@kaepora).",
+      "Researcher pushback: A cryptographer called on the IACR and universities to oppose continuing intelligence supervision of the field (@kaepora).",
+      "Dario Amodei's pacing commitments: In a long reply, Amodei listed five measures Anthropic will support: internal risk assessments mandatory testing and audits embedded evaluators with employee-like access a waiting period to slow the RSI loop safety-blocking release pacing, with preemption as a floor rather than a ceiling Leaked bill: He said the leaked federal text was an unfinished attempt to formalize Anthropic's AAIF and that it was too broad on preemption. Backlash: Critics framed the involvement as regulatory capture (@RepThomasMassie, @superalesha). Hype accountability: Bill Gurley urged accountability for destabilizing lab announcements (@bgurley).",
+      "internal risk assessments",
+      "mandatory testing and audits",
+      "embedded evaluators with employee-like access",
+      "a waiting period to slow the RSI loop",
+      "safety-blocking release pacing, with preemption as a floor rather than a ceiling",
+      "Leaked bill: He said the leaked federal text was an unfinished attempt to formalize Anthropic's AAIF and that it was too broad on preemption.",
+      "Backlash: Critics framed the involvement as regulatory capture (@RepThomasMassie, @superalesha).",
+      "Hype accountability: Bill Gurley urged accountability for destabilizing lab announcements (@bgurley).",
+      "OpenAI and industry signals: OpenAI has proposed perplexity-gated limits on superintelligence capability. It also disclosed a September training pause (dl_weekly). Horowitz shift: On a podcast with Altman, Ben Horowitz said he is \"a little worried about how fast it's moving\" and called the encryption episode \"a canary in the coal mine\" (transcript).",
+      "Horowitz shift: On a podcast with Altman, Ben Horowitz said he is \"a little worried about how fast it's moving\" and called the encryption episode \"a canary in the coal mine\" (transcript).",
+      "Government review of releases: The Information reports that a federal review office delayed the November 17 release of GPT 6.2 Astra and Sol by about a week. The delay reportedly involved cyber-related safeguards and internal political jockeying (@leomschwartz).",
+      "New bills: California: The ASSURE Act would require embedded safety auditors. The Keep Human Control of AI Act is also advancing, with both bills co-sponsored by the state Attorney General (@_NathanCalvin). SAFE AI Act: A legal analysis argues that the 108-page federal bill would require publication licensing, impose strict liability that extends to fine-tunes, and threaten open weights (@JacobRobinsonJD). This is an attributed interpretation.",
+      "California: The ASSURE Act would require embedded safety auditors. The Keep Human Control of AI Act is also advancing, with both bills co-sponsored by the state Attorney General (@_NathanCalvin).",
+      "SAFE AI Act: A legal analysis argues that the 108-page federal bill would require publication licensing, impose strict liability that extends to fine-tunes, and threaten open weights (@JacobRobinsonJD). This is an attributed interpretation."
+     ],
+     "zh": [
+      "实验室确认的加密弱点：根据《图灵邮报》的总结，Anthropic 和 OpenAI 证实，未发布的模型独立发现了现有密码系统数学基础的弱点，而不仅仅是实现错误。范围：两个实验室都没有命名该算法。两人都表示，NIST 的后量子标准不受影响，并且不存在直接的公共威胁。浏览器响应：Chrome 和 Edge 计划于 2027 年 3 月 15 日停止信任 ECDSA P-256 CA 链，Windows 计划于 2 月 23 日放弃 P-256 根。尚未发布实验室披露的官方链接。部署暴露：P-256 出现在最近颁发的证书中的 43% 中。大约四分之一的 Chrome 信任的 TLS 证书链接到受影响的 CA。建议采取的措施：运营商应更换受影响的 CA 链并使用混合 X25519MLKEM768 密钥交换（来源）。有争议的攻击成本：一项估计认为，即使是传闻中的立方根 ECC 攻击也会留下大约 85 位的安全性，每个密钥的成本约为 1000 万至 10 亿美元 (@raphaelmilliere)。",
+      "范围：两个实验室都没有命名该算法。两人都表示，NIST 的后量子标准不受影响，并且不存在直接的公共威胁。",
+      "浏览器响应：Chrome 和 Edge 计划于 2027 年 3 月 15 日停止信任 ECDSA P-256 CA 链，Windows 计划于 2 月 23 日放弃 P-256 根。尚未发布实验室披露的官方链接。",
+      "部署暴露：P-256 出现在最近颁发的证书中的 43% 中。大约四分之一的 Chrome 信任的 TLS 证书链接到受影响的 CA。",
+      "建议采取的措施：运营商应更换受影响的 CA 链并使用混合 X25519MLKEM768 密钥交换（来源）。",
+      "有争议的攻击成本：一项估计认为，即使是传闻中的立方根 ECC 攻击也会留下大约 85 位的安全性，每个密钥的成本约为 1000 万至 10 亿美元 (@raphaelmilliere)。",
+      "NSA 的参与：路透社报道称，谷歌、OpenAI 和 Anthropic 应 NSA 的要求暂停了人工智能密码学研究。据报道，该机构正在考虑批准、限制商业人工智能密码研究以及优先获取主要发现。研究人员的反对：一位密码学家呼吁 IACR 和大学反对对该领域的持续情报监督 (@kaepora)。",
+      "研究人员的反对：一位密码学家呼吁 IACR 和大学反对对该领域的持续情报监督 (@kaepora)。",
+      "Dario Amodei 的节奏承诺：在一份长篇回复中，Amodei 列出了 Anthropic 将支持的五项措施： 内部风险评估 强制测试和审计 嵌入式评估员，具有员工般的访问权限 等待一段时间，以减缓 RSI 循环 安全阻止发布节奏，以先发制人作为下限而不是上限 泄露的法案：他说，泄露的联邦文本是正式化 Anthropic 的 AAIF 的未完成的尝试，并且它对先发制人的范围过于广泛。强烈反对：批评者将这种参与视为监管捕获（@RepThomasMassie、@superalesha）。炒作责任：比尔·格利（Bill Gurley）敦促对破坏稳定的实验室公告负责（@bgurley）。",
+      "内部风险评估",
+      "强制性测试和审核",
+      "具有类似员工访问权限的嵌入式评估器",
+      "减缓 RSI 循环的等待期",
+      "安全阻止释放节奏，抢占作为下限而不是上限",
+      "泄露的法案：他表示，泄露的联邦文本是将 Anthropic 的 AAIF 正式化的未完成的尝试，而且它在先发制人方面过于宽泛。",
+      "强烈反对：批评者将这种参与视为监管捕获（@RepThomasMassie、@superalesha）。",
+      "炒作责任：比尔·格利（Bill Gurley）敦促对破坏稳定的实验室公告负责（@bgurley）。",
+      "OpenAI 和行业信号：OpenAI 提出了对超级智能能力的困惑门限制。它还披露了 9 月份的训练暂停（dl_weekly）。霍洛维茨的转变：本·霍洛维茨在与 Altman 的播客中表示，他“有点担心它的移动速度”，并将加密事件称为“煤矿里的金丝雀”（文字记录）。",
+      "霍洛维茨的转变：本·霍洛维茨在与 Altman 的播客中表示，他“有点担心它的移动速度”，并将加密事件称为“煤矿里的金丝雀”（文字记录）。",
+      "政府对版本的审查：据 The Information 报道，联邦审查办公室将 11 月 17 日发布的 GPT 6.2 Astra 和 Sol 推迟了大约一周。据报道，延迟涉及网络相关的保障措施和内部政治角力 (@leomschwartz)。",
+      "新法案：加利福尼亚州：《保证法案》将要求嵌入安全审计员。 《保持人类对人工智能的控制法案》也在推进，这两项法案均由州总检察长 (@_NathanCalvin) 共同发起。 SAFE AI 法案：法律分析认为，108 页的联邦法案将要求发布许可，施加延伸至微调的严格责任，并威胁开放权重 (@JacobRobinsonJD)。这是一种归因解释。",
+      "加利福尼亚州：《保证法案》将要求嵌入安全审计员。 《保持人类对人工智能的控制法案》也在推进，这两项法案均由州总检察长 (@_NathanCalvin) 共同发起。",
+      "SAFE AI 法案：法律分析认为，108 页的联邦法案将要求发布许可，施加延伸至微调的严格责任，并威胁开放权重 (@JacobRobinsonJD)。这是一种归因解释。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Gemini 4 Neon: Adoption, Caching Economics and Rumored Successors",
+     "zh": "Gemini 4 Neon：采用、缓存经济学和传闻中的继任者"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Usage: Antigravity reached 5M weekly active users, and Google reset Gemini quotas (@_mohansolo). Replit default: Replit made Neon its company-wide default model and projects 10–20% savings versus Opus 5.5 (@Replit). Developer value claim: DHH estimates that his $200/month Ultra subscription produces more than four or five programmers would (@dhh). Model-tier argument: Some argue that \"mid\" models such as Neon and Opus 5.5 are driving more usage than the slower Carbon and Fable tiers (@Yuchenj_UW).",
+      "Replit default: Replit made Neon its company-wide default model and projects 10–20% savings versus Opus 5.5 (@Replit).",
+      "Developer value claim: DHH estimates that his $200/month Ultra subscription produces more than four or five programmers would (@dhh).",
+      "Model-tier argument: Some argue that \"mid\" models such as Neon and Opus 5.5 are driving more usage than the slower Carbon and Fable tiers (@Yuchenj_UW).",
+      "Caching measurements: SemiAnalysis found that cache misses fell from about 80% of Neon's running cost to about 40% inside Antigravity (thread). Cost impact: Raising the cache-hit rate from about 70% to about 94% cut cost from $1,129 to $445 per billion input tokens (detail). API gap: The fix has not reached the API. GDPx API runs remain at 86–89% hit rates (detail). Google response: Google says hit rates are up 10–12% and global misses are roughly halved, with more fixes coming (@_philschmid).",
+      "Cost impact: Raising the cache-hit rate from about 70% to about 94% cut cost from $1,129 to $445 per billion input tokens (detail).",
+      "API gap: The fix has not reached the API. GDPx API runs remain at 86–89% hit rates (detail).",
+      "Google response: Google says hit rates are up 10–12% and global misses are roughly halved, with more fixes coming (@_philschmid).",
+      "Internal engineering claim: Google rewrote the Gemini iOS chat view controller from 64k lines to 6k with Gemini 4 and reports improved metrics (@joshwoodward).",
+      "Rumors and critiques (unconfirmed): Successor model: \"Krypton\" is rumored to be Google's Fable competitor, with a new \"max\" reasoning level (@kimmonismus). Architecture: One researcher argues that Gemini 4's off-trend no-CoT reasoning suggests looped architectures (@AndrewDraganov). Anthropic's unreleased models: Some users report stealth access to \"Opus-Next/Sonnet-Next\" with strong iterative refinement (@teortaxesTex).",
+      "Successor model: \"Krypton\" is rumored to be Google's Fable competitor, with a new \"max\" reasoning level (@kimmonismus).",
+      "Architecture: One researcher argues that Gemini 4's off-trend no-CoT reasoning suggests looped architectures (@AndrewDraganov).",
+      "Anthropic's unreleased models: Some users report stealth access to \"Opus-Next/Sonnet-Next\" with strong iterative refinement (@teortaxesTex)."
+     ],
+     "zh": [
+      "使用情况：Antigravity 每周活跃用户达到 500 万，Google 重置了 Gemini 配额 (@_mohansolo)。 Replit 默认：Replit 将 Neon 作为公司范围内的默认模型，并预计与 Opus 5.5 相比可节省 10-20% (@Replit)。开发者价值主张：DHH 估计他每月 200 美元的 Ultra 订阅会产生超过四到五个程序员 (@dhh)。模型层争论：一些人认为 Neon 和 Opus 5.5 等“中”模型比速度较慢的 Carbon 和 Fable 层（@Yuchenj_UW）推动了更多的使用。",
+      "Replit 默认：Replit 将 Neon 作为公司范围内的默认模型，并预计与 Opus 5.5 相比可节省 10-20% (@Replit)。",
+      "开发者价值主张：DHH 估计他每月 200 美元的 Ultra 订阅会产生超过四到五个程序员 (@dhh)。",
+      "模型层争论：一些人认为 Neon 和 Opus 5.5 等“中”模型比速度较慢的 Carbon 和 Fable 层（@Yuchenj_UW）推动了更多的使用。",
+      "缓存测量：SemiAnalysis 发现缓存未命中从 Neon 运行成本的约 80% 下降到 Antigravity（线程）内的约 40%。成本影响：将缓存命中率从大约 70% 提高到大约 94%，将每十亿输入令牌的成本从 1,129 美元降低到 445 美元（详细信息）。 API 差距：修复尚未到达 API。 GDPx API 运行命中率保持在 86-89%（详细信息）。谷歌回应：谷歌称命中率提高了 10-12%，全球未命中率大约减少了一半，并将提供更多修复（@_philschmid）。",
+      "成本影响：将缓存命中率从大约 70% 提高到大约 94%，将每十亿输入令牌的成本从 1,129 美元降低到 445 美元（详细信息）。",
+      "API 差距：修复尚未到达 API。 GDPx API 运行命中率保持在 86-89%（详细信息）。",
+      "谷歌回应：谷歌称命中率提高了 10-12%，全球未命中率大约减少了一半，并将提供更多修复（@_philschmid）。",
+      "内部工程声明：Google 使用 Gemini 4 将 Gemini iOS 聊天视图控制器从 64k 行重写为 6k 行，并报告了改进的指标 (@joshwoodward)。",
+      "谣言和批评（未经证实）： 后继模型：“Krypton”据传是 Google Fable 的竞争对手，具有新的“最大”推理水平（@kimmonismus）。架构：一位研究人员认为，Gemini 4 的反潮流 no-CoT 推理暗示了循环架构（@AndrewDraganov）。 Anthropic 未发布的模型：一些用户报告秘密访问了具有强大迭代细化的“Opus-Next/Sonnet-Next”(@teortaxesTex)。",
+      "后继模型：“Krypton”据传是 Google Fable 的竞争对手，具有新的“最大”推理水平（@kimmonismus）。",
+      "架构：一位研究人员认为，Gemini 4 的反潮流 no-CoT 推理暗示了循环架构（@AndrewDraganov）。",
+      "Anthropic 未发布的模型：一些用户报告秘密访问了具有强大迭代细化的“Opus-Next/Sonnet-Next”(@teortaxesTex)。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "AI Math, Science and Agent Research",
+     "zh": "AI 数学、科学和代理研究"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Smooth 4D Poincaré claim: OpenAI posted six manuscripts from an unreleased model claiming infinitely many exotic 4-spheres (@TheTuringPost). Lean proof status: The Lean proof covers one exotic sphere using a different argument and does not cover the infinitude claim. An independent build passed, but expert review is pending.",
+      "Lean proof status: The Lean proof covers one exotic sphere using a different argument and does not cover the infinitude claim. An independent build passed, but expert review is pending.",
+      "Other math results: Pace estimate: One analysis estimates that the last six months produced the equivalent of about 25 years of math progress (@emollick). Anonymous proof: An anonymous sender gave Bhatt and Kollár 4.5M lines of Lean for a problem open for 60+ years (@kimmonismus). Expert commentary: Researchers are publishing remarks on recent AI proofs (@SebastienBubeck).",
+      "Pace estimate: One analysis estimates that the last six months produced the equivalent of about 25 years of math progress (@emollick).",
+      "Anonymous proof: An anonymous sender gave Bhatt and Kollár 4.5M lines of Lean for a problem open for 60+ years (@kimmonismus).",
+      "Expert commentary: Researchers are publishing remarks on recent AI proofs (@SebastienBubeck).",
+      "NeDO physics solver: NVIDIA and DUT report a 110K-parameter learned solver for the implicit Euler equation (@AnkaHeChen). Training: Unsupervised training took 98 minutes on one GPU. Claimed results: It generalizes from single-layer garments to soft bodies and fracture, is 100× faster than VBD, and runs in WebGPU. An independent summary says \"cloth is solved\" is a fairer description (@TheTuringPost).",
+      "Training: Unsupervised training took 98 minutes on one GPU.",
+      "Claimed results: It generalizes from single-layer garments to soft bodies and fracture, is 100× faster than VBD, and runs in WebGPU. An independent summary says \"cloth is solved\" is a fairer description (@TheTuringPost).",
+      "Agent and harness research: Freehand: Microsoft's minimal bash-only harness beats Codex, Claude Code and Gemini CLI by 5.1% on average while cutting cost by 49%. It hurts weaker models (@askalphaxiv). SWE-PreTrain: A 22.8M-parameter model trained only on agent traces solves 3 of 91 SWE-bench Verified tasks, and a 905M version solves 34 (@wenhaocha1). Swarm governance: A DeepMind paper reports that peer juries cut hacked proofs from a majority of a shared library to zero. Colluding coalitions can still purge honest agents (@omarsar0). Hand-written embeddings: GPT 6.2 Astra hand-wrote embedding vectors that beat prior state-of-the-art retrieval models (@jxmnop).",
+      "Freehand: Microsoft's minimal bash-only harness beats Codex, Claude Code and Gemini CLI by 5.1% on average while cutting cost by 49%. It hurts weaker models (@askalphaxiv).",
+      "SWE-PreTrain: A 22.8M-parameter model trained only on agent traces solves 3 of 91 SWE-bench Verified tasks, and a 905M version solves 34 (@wenhaocha1).",
+      "Swarm governance: A DeepMind paper reports that peer juries cut hacked proofs from a majority of a shared library to zero. Colluding coalitions can still purge honest agents (@omarsar0).",
+      "Hand-written embeddings: GPT 6.2 Astra hand-wrote embedding vectors that beat prior state-of-the-art retrieval models (@jxmnop).",
+      "NeurIPS awards: Nemotron-Cascade won Best Paper (@_weiping). One critic argues its staged RL was an infrastructure workaround already used by GLM-4.5 (@sun_hanchi).",
+      "Eval quality: A review of about 20 cited benchmarks found impossible tasks and grader errors (@eugeneyan). Finance Last Exam: Applying hard gates cut average scores from 49.8 to 27.6 (@RyanLeeMiniMax).",
+      "Finance Last Exam: Applying hard gates cut average scores from 49.8 to 27.6 (@RyanLeeMiniMax)."
+     ],
+     "zh": [
+      "平滑的 4D 庞加莱主张：OpenAI 发布了来自未发布模型的六份手稿，声称拥有无限多个奇异的 4 球体（@TheTuringPost）。精益证明状态：精益证明使用不同的参数涵盖了一个奇异的领域，但不涵盖无限的主张。独立构建已通过，但正在等待专家评审。",
+      "精益证明状态：精益证明使用不同的参数涵盖了一个奇异的领域，但不涵盖无限的主张。独立构建已通过，但正在等待专家评审。",
+      "其他数学结果：进度估计：一项分析估计，过去 6 个月的数学进步相当于约 25 年的数学进步 (@emollick)。匿名证据：一位匿名发件人向 Bhatt 和 Kollár 提供了 450 万行精益，解决了 60 多年未解决的问题 (@kimmonismus)。专家评论：研究人员正在发表关于最近人工智能证明的评论（@SebastienBubeck）。",
+      "进度估计：一项分析估计，过去 6 个月的数学进步相当于约 25 年的数学进步 (@emollick)。",
+      "匿名证据：一位匿名发件人向 Bhatt 和 Kollár 提供了 450 万行精益，解决了 60 多年未解决的问题 (@kimmonismus)。",
+      "专家评论：研究人员正在发表关于最近人工智能证明的评论（@SebastienBubeck）。",
+      "NeDO 物理求解器：NVIDIA 和 DUT 报告了一个用于隐式欧拉方程的 110K 参数学习求解器 (@AnkaHeChen)。训练：无监督训练在一个 GPU 上花费了 98 分钟。声称的结果：它从单层服装推广到软体和断裂，比 VBD 快 100 倍，并在 WebGPU 中运行。一份独立的总结称“布料已解决”是一个更公平的描述（@TheTuringPost）。",
+      "训练：无监督训练在一个 GPU 上花费了 98 分钟。",
+      "声称的结果：它从单层服装推广到软体和断裂，比 VBD 快 100 倍，并在 WebGPU 中运行。一份独立的总结称“布料已解决”是一个更公平的描述（@TheTuringPost）。",
+      "代理和工具研究：Freehand：Microsoft 的最小的仅 bash 工具比 Codex、Claude Code 和 Gemini CLI 平均性能高 5.1%，同时成本降低了 49%。它会伤害较弱的模型（@askalphaxiv）。 SWE-PreTrain：仅在代理跟踪上训练的 2280 万参数模型解决了 91 个 SWE 基准验证任务中的 3 个，905M 版本解决了 34 个（@wenhaocha1）。群治理：DeepMind 的一篇论文报告称，同行评审团将共享库中大部分被黑客攻击的证据减少到零。共谋联盟仍然可以清除诚实的代理人（@omarsar0）。手写嵌入：GPT 6.2 Astra 手写嵌入向量，击败了先前最先进的检索模型 (@jxmnop)。",
+      "Freehand：微软最小的仅 bash 工具比 Codex、Claude Code 和 Gemini CLI 平均性能高 5.1%，同时成本降低了 49%。它会伤害较弱的模型（@askalphaxiv）。",
+      "SWE-PreTrain：仅在代理跟踪上训练的 2280 万参数模型解决了 91 个 SWE 基准验证任务中的 3 个，905M 版本解决了 34 个（@wenhaocha1）。",
+      "群治理：DeepMind 的一篇论文报告称，同行评审团将共享库中大部分被黑客攻击的证据减少到零。共谋联盟仍然可以清除诚实的代理人（@omarsar0）。",
+      "手写嵌入：GPT 6.2 Astra 手写嵌入向量，击败了先前最先进的检索模型 (@jxmnop)。",
+      "NeurIPS 奖项：Nemotron-Cascade 荣获最佳论文 (@_weiping)。一位评论家认为，其分阶段强化学习是 GLM-4.5 (@sun_hanchi) 已经使用的一种基础设施解决方法。",
+      "评估质量：对大约 20 个引用的基准的审查发现了不可能的任务和评分者错误 (@eugeneyan)。金融期末考试：应用硬门将平均分数从 49.8 降低到 27.6 (@RyanLeeMiniMax)。",
+      "金融期末考试：应用硬门将平均分数从 49.8 降低到 27.6 (@RyanLeeMiniMax)。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Inference Systems, KV Cache and Hardware",
+     "zh": "推理系统、KV 缓存和硬件"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "MiniMax MFlashKV: MiniMax open-sourced an NVMe KV-cache engine (@RyanLeeMiniMax). Memory costs: The release cites about $220/GB for HBM versus $1.25/GB for SSD. Latency: In a 768-session replay, SSD-backed KV matched all-HBM at a 14.2 ms median per output token. Mechanism: M4 prefetches blocks two layers ahead. MiniMax reports 39% higher throughput than all-HBM (@MiniMax_AI). Independent measurement: SemiAnalysis measured 0.8% decode stall at 1,152 sessions. A shared SSD pool delivered 47.6K tok/s versus 42.9K for node-local DRAM (SemiAnalysis). Related AMD test: AMD found NVMe reload stayed within 1% of DRAM on AgentX (SemiAnalysis).",
+      "Memory costs: The release cites about $220/GB for HBM versus $1.25/GB for SSD.",
+      "Latency: In a 768-session replay, SSD-backed KV matched all-HBM at a 14.2 ms median per output token.",
+      "Mechanism: M4 prefetches blocks two layers ahead. MiniMax reports 39% higher throughput than all-HBM (@MiniMax_AI).",
+      "Independent measurement: SemiAnalysis measured 0.8% decode stall at 1,152 sessions. A shared SSD pool delivered 47.6K tok/s versus 42.9K for node-local DRAM (SemiAnalysis).",
+      "Related AMD test: AMD found NVMe reload stayed within 1% of DRAM on AgentX (SemiAnalysis).",
+      "TPU and GPU serving results: TPUv7: A TPUv7 submission for 2.8T Kimi K3.1 Pro is competitive with GB300 NVL72. It delivers more than 2.3× the perf/$ of GB200 using an 80-chip PD-disaggregated deployment (@SemiAnalysis_). vLLM on GB300: vLLM sped up DeepSeek V4.1 Flash on GB300 by more than 1.7× in six weeks (SemiAnalysis). vLLM sleep mode: Idle-engine memory fell from 16,730 MiB to 3 MiB per GPU for colocated RL (@vllm_project).",
+      "TPUv7: A TPUv7 submission for 2.8T Kimi K3.1 Pro is competitive with GB300 NVL72. It delivers more than 2.3× the perf/$ of GB200 using an 80-chip PD-disaggregated deployment (@SemiAnalysis_).",
+      "vLLM on GB300: vLLM sped up DeepSeek V4.1 Flash on GB300 by more than 1.7× in six weeks (SemiAnalysis).",
+      "vLLM sleep mode: Idle-engine memory fell from 16,730 MiB to 3 MiB per GPU for colocated RL (@vllm_project).",
+      "Architecture and quantization: Ark: A hybrid attention/SSM layer reports about 90% less memory and 3.8× faster decode than FlashAttention at 64K (@avivbick). KV-cache quantization: Tri Dao teased KV-cache quantization that is \"accurate, fast, low storage,\" with no details yet (@tri_dao). Inference routing: A survey of 2026 inference routing systems is available (@ekzhang1).",
+      "Ark: A hybrid attention/SSM layer reports about 90% less memory and 3.8× faster decode than FlashAttention at 64K (@avivbick).",
+      "KV-cache quantization: Tri Dao teased KV-cache quantization that is \"accurate, fast, low storage,\" with no details yet (@tri_dao).",
+      "Inference routing: A survey of 2026 inference routing systems is available (@ekzhang1).",
+      "Consumer hardware hacks: nvdriver: This Rust, agent-assisted reimplementation of the NVIDIA driver targets P2P and other locks. It reports V100 bandwidth rising from 821 to 1,041 GB/s (@dyfwsammy). A Windows build is now testable (@QuixiAI). Magnitude: The Rust engine claims to run a 180B MoE at 56 tok/s on a 64GB Mac by streaming cold parameters from NVMe (@mingzi206). This is unverified.",
+      "nvdriver: This Rust, agent-assisted reimplementation of the NVIDIA driver targets P2P and other locks. It reports V100 bandwidth rising from 821 to 1,041 GB/s (@dyfwsammy). A Windows build is now testable (@QuixiAI).",
+      "Magnitude: The Rust engine claims to run a 180B MoE at 56 tok/s on a 64GB Mac by streaming cold parameters from NVMe (@mingzi206). This is unverified."
+     ],
+     "zh": [
+      "MiniMax MFlashKV：MiniMax 开源了 NVMe KV 缓存引擎 (@RyanLeeMiniMax)。内存成本：该新闻稿称 HBM 约为 220 美元/GB，而 SSD 约为 1.25 美元/GB。延迟：在 768 个会话重播中，SSD 支持的 KV 与全 HBM 相匹配，每个输出令牌的中位数为 14.2 毫秒。机制：M4提前两层预取块。 MiniMax 报告的吞吐量比全 HBM (@MiniMax_AI) 高 39%。独立测量：SemiAnalysis 在 1,152 个会话中测量了 0.8% 的解码停顿。共享 SSD 池的速度为 47.6K tok/s，而节点本地 DRAM 的速度为 42.9K (SemiAnalysis)。相关 AMD 测试：AMD 发现 AgentX 上 NVMe 重载保持在 DRAM 的 1% 以内（SemiAnalysis）。",
+      "内存成本：该新闻稿称 HBM 约为 220 美元/GB，而 SSD 约为 1.25 美元/GB。",
+      "延迟：在 768 个会话重播中，SSD 支持的 KV 与全 HBM 相匹配，每个输出令牌的中位数为 14.2 毫秒。",
+      "机制：M4提前两层预取块。 MiniMax 报告的吞吐量比全 HBM (@MiniMax_AI) 高 39%。",
+      "独立测量：SemiAnalysis 在 1,152 个会话中测量了 0.8% 的解码停顿。共享 SSD 池的速度为 47.6K tok/s，而节点本地 DRAM 的速度为 42.9K (SemiAnalysis)。",
+      "相关 AMD 测试：AMD 发现 AgentX 上 NVMe 重载保持在 DRAM 的 1% 以内（SemiAnalysis）。",
+      "TPU 和 GPU 服务结果： TPUv7：2.8T Kimi K3.1 Pro 的 TPUv7 提交与 GB300 NVL72 具有竞争力。使用 80 芯片 PD 分解部署 (@SemiAnalysis_)，它的性能/价格是 GB200 的 2.3 倍以上。 GB300 上的 vLLM：vLLM 在六周内将 GB300 上的 DeepSeek V4.1 Flash 速度提高了 1.7 倍以上 (SemiAnalysis)。 vLLM 睡眠模式：对于并置 RL (@vllm_project)，每个 GPU 的空闲引擎内存从 16,730 MiB 下降到 3 MiB。",
+      "TPUv7：2.8T Kimi K3.1 Pro 的 TPUv7 提交与 GB300 NVL72 具有竞争力。使用 80 芯片 PD 分解部署 (@SemiAnalysis_)，它的性能/价格是 GB200 的 2.3 倍以上。",
+      "GB300 上的 vLLM：vLLM 在六周内将 GB300 上的 DeepSeek V4.1 Flash 速度提高了 1.7 倍以上 (SemiAnalysis)。",
+      "vLLM 睡眠模式：对于并置 RL (@vllm_project)，每个 GPU 的空闲引擎内存从 16,730 MiB 下降到 3 MiB。",
+      "架构和量化：Ark：混合注意力/SSM 层报告比 64K 的 FlashAttention 减少了约 90% 的内存和 3.8 倍的解码速度 (@avivbick)。 KV 缓存量化：Tri Dao 调侃 KV 缓存量化是“准确、快速、低存储”，但尚未提供任何细节 (@tri_dao)。推理路由：可以对 2026 年推理路由系统进行调查 (@ekzhang1)。",
+      "Ark：混合注意力/SSM 层报告比 64K 的 FlashAttention 减少了约 90% 的内存和 3.8 倍的解码速度 (@avivbick)。",
+      "KV 缓存量化：Tri Dao 调侃 KV 缓存量化是“准确、快速、低存储”，但尚未提供任何细节 (@tri_dao)。",
+      "推理路由：可以对 2026 年推理路由系统进行调查 (@ekzhang1)。",
+      "消费者硬件黑客：nvdriver：这个 Rust 代理辅助重新实现 NVIDIA 驱动程序，目标是 P2P 和其他锁。据报告，V100 带宽从 821 GB/s 上升至 1,041 GB/s (@dyfwsammy)。 Windows 版本现在可以测试 (@QuixiAI)。 Magnitude：Rust 引擎声称通过从 NVMe 传输冷参数，可以在 64GB Mac 上以 56 tok/s 的速度运行 180B MoE (@mingzi206)。这是未经证实的。",
+      "nvdriver：这个 Rust、代理辅助的 NVIDIA 驱动程序的重新实现以 P2P 和其他锁为目标。据报告，V100 带宽从 821 GB/s 上升至 1,041 GB/s (@dyfwsammy)。 Windows 版本现在可以测试 (@QuixiAI)。",
+      "Magnitude：Rust 引擎声称通过从 NVMe 传输冷参数，可以在 64GB Mac 上以 56 tok/s 的速度运行 180B MoE (@mingzi206)。这是未经证实的。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Model Releases and Open-Weight Safety",
+     "zh": "模型发布和开放重量安全"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a472c2a4d6",
+   "topic": "ai",
+   "url": "https://www.interconnects.ai/p/rsis-human-factors",
+   "source": "Interconnects",
+   "image": "https://substack-post-media.s3.amazonaws.com/public/images/886d0791-66b0-4cd0-90e9-c9ebefa24843_3182x1790.png",
+   "lang": "en",
+   "score": 1.726,
+   "status": "full",
+   "title_en": "RSI's human factors",
+   "title_zh": "RSI的人为因素",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "This holiday season, give the gift of an Interconnects subscription (it can be delivered on Christmas day!), my post-training book (which is 40% off for paid subs via our perks page), or our new merch, which I worked on for a while to only create stuff that is high-quality and will last. I appreciate you all, and I’m back to writing more after a busy fall.",
+     "zh": "这个假期，送出一份 Interconnects 订阅礼物（它可以在圣诞节那天交付！）、我的培训后书籍（通过我们的福利页面付费订阅可享受 40% 的折扣），或者我们的新商品，我花了一段时间致力于创造高质量且持久的东西。我感谢你们大家，在忙碌的秋天之后我又开始写更多的东西了。"
+    },
+    {
+     "k": "p",
+     "en": "The AI industry has a blindspot for how crucial humans are to building the leading models. There’s a much bigger blindspot for how hard it is to arrange large groups of humans into functional organizations building models. This has been a personal interest of mine for years, making sense of the little information there is on how frontier models org charts are structured.",
+     "zh": "人工智能行业存在一个盲点，即人类对于构建领先模型的重要性。将一大群人安排到功能性组织中构建模型有多么困难，这是一个更大的盲点。多年来，这一直是我个人的兴趣，了解有关前沿模型组织结构图如何构建的少量信息。"
+    },
+    {
+     "k": "p",
+     "en": "Drastic organizational changes have been needed to recover the chance of competing at the frontier. Meta was right to torch the pre-existing Llama org, which was known for political infighting, to reboot and go down today’s more fruitful path with Muse. There’s a fine balance to success here, which will not always pan out. xAI is a counterexample, where one too many batches of talent turnover without a plan can leave an organization stifled. Better organizational structure to exploit talent and compute has been one of my hypotheses as to why the top Chinese labs can keep up in face of drastically fewer resources.",
+     "zh": "为了恢复前沿竞争的机会，需要进行重大的组织变革。 Meta 正确地烧毁了先前存在的 Llama 组织（该组织因政治内斗而闻名），重新启动并与 Muse 一起走上了今天更加富有成效的道路。这里有一个成功的微妙平衡，但这并不总是成功。 xAI 是一个反例，如果没有计划，过多批次的人才流动可能会让组织陷入窒息。我的假设之一是通过更好的组织结构来开发人才和计算能力，以解释为什么中国顶尖实验室能够在资源大幅减少的情况下跟上步伐。"
+    },
+    {
+     "k": "p",
+     "en": "A crucial aspect of the human factors of building models is that the organization can be more important than the best individuals. There was a consensus – one that I flirted with too – that Google was doomed after the departure of Jeff Dean, Noam Shazeer, and other key employees. At the time of these departures, everyone knew that Google had enough resources and talent to build a competitive frontier model, but couldn’t internalize it in their forecasts of the industry.",
+     "zh": "构建模型的人为因素的一个重要方面是组织可能比最好的个人更重要。人们达成了一种共识——我也曾对此进行过讨论——在杰夫·迪恩（Jeff Dean）、诺姆·沙泽尔（Noam Shazeer）和其他关键员工离开后，谷歌注定要失败。在这些人离职时，每个人都知道谷歌拥有足够的资源和人才来构建竞争性前沿模型，但无法将其纳入对行业的预测中。"
+    },
+    {
+     "k": "p",
+     "en": "Today, too many AI forecasters focus on the role of star researchers and the internal models themselves performing RSI to predict the future fate of the frontier labs. The humans in the loop are still a crucial bottleneck. How the pieces fit together is even more influential. If Anthropic continues to win, I’d put more weight on their brilliant, stable organizational structure downstream of Dario’s conviction on scaling coding models and fierce competitiveness, than I would on early access to Claude Opus 6.",
+     "zh": "如今，太多人工智能预测者关注明星研究人员的作用以及内部模型本身执行 RSI 来预测前沿实验室的未来命运。循环中的人类仍然是一个关键的瓶颈。这些部分如何组合在一起更具影响力。如果 Anthropic 继续获胜，我会更看重他们出色、稳定的组织结构，以及 Dario 对扩展编码模型和激烈竞争的信念，而不是尽早访问 Claude Opus 6。"
+    },
+    {
+     "k": "p",
+     "en": "The integration of autonomous AI agents to enable RSI-style improvements may prove to be a harder problem at scale than designing a productive organization for humans building models. This would look like a rapid increase in token spend with linear and/or diminishing returns in model quality. The only reason I don’t think we will get this is that models are going to get dramatically cheaper by having AI in the loop of pretraining innovations and inference cost reduction research — both of which are far more verifiable tasks than the average AI research problem.",
+     "zh": "事实证明，与为人类构建模型设计一个高效的组织相比，集成自主人工智能代理以实现 RSI 式的改进可能是一个更困难的问题。这看起来像是代币支出的快速增加，而模型质量的回报呈线性和/或递减。我认为我们不会得到这个的唯一原因是，通过将人工智能纳入预训练创新和推理成本降低研究的循环中，模型将变得更加便宜——这两者都是比普通人工智能研究问题更可验证的任务。"
+    },
+    {
+     "k": "p",
+     "en": "The other aspect of RSI’s human factors is how individual emotions, status, and positioning drive people more than anything else, and how the ability to work long, consistent, effective hours is a major bottleneck on AI progress. Nothing motivates someone to work hard like personal competition. Sam Altman and Dario Amodei have abundant motivation here, on the heels of clearly despising each other. It’s well-documented that Demis Hassabis is one of the most competitive humans alive. These are the cultures that manifest success in today’s AI world.",
+     "zh": "RSI 人为因素的另一个方面是个人情绪、地位和定位如何比其他任何因素更能驱动人们，以及长时间、一致、有效的工作时间的能力如何成为人工智能进步的主要瓶颈。没有什么比个人竞争更能激励一个人努力工作了。萨姆·奥尔特曼和达里奥·阿莫代在明显互相鄙视之后，有着充沛的动力。有充分证据表明，黛米斯·哈萨比斯是当今最具竞争力的人类之一。这些是当今人工智能世界成功的文化。"
+    },
+    {
+     "k": "p",
+     "en": "Consider the Gemini team after that SemiAnalysis article and broader media consensus of their doom – that’s the greatest motivation one could ask for. I’m pretty sure this prompted them to do some of the best work they’ve done in a long time. Having a reason to be competitive is also hyper fun!",
+     "zh": "想想在半分析文章之后的 Gemini 团队以及更广泛的媒体对他们的厄运的共识——这是人们可以要求的最大动力。我很确定这促使他们做出了长期以来最好的工作。有一个竞争的理由也非常有趣！"
+    },
+    {
+     "k": "p",
+     "en": "The important context for this is that building success in AI is more of a marathon than a sprint. We’re about 4 years into the race, and the people who win are those who have the resources to participate and the motivation to sprint ahead in bursts.",
+     "zh": "对此的重要背景是，在人工智能领域取得成功更像是一场马拉松，而不是短跑。我们的竞赛已经进行了大约四年，获胜的人是那些有资源参与、有动力冲刺的人。"
+    },
+    {
+     "k": "p",
+     "en": "The human factor has incredibly deep intersections with two top of mind topics – RSI and AI safety.",
+     "zh": "人为因素与两个最受关注的话题——RSI 和人工智能安全——有着极其深刻的交叉。"
+    },
+    {
+     "k": "p",
+     "en": "The enabling factor of RSI is as much human guidance, intervention, and motivation as it is fundamental model improvements. Yes, the models getting better created the conditions by which such an acceleration was possible, but today’s models are still very much a tool that need expert craftsmen to utilize. The models need to be pointed, corrected, scoped, and wrangled. This is why everyone you know in SF seems to be working harder than ever. Many people are rushing to get up every day like it’s Christmas morning, but the endorphin kick is a hit that your agent maybe got to make some progress overnight.",
+     "zh": "RSI 的推动因素既是基本模型的改进，也是人类的指导、干预和动机。是的，模型的不断完善为这种加速成为可能创造了条件，但今天的模型在很大程度上仍然是需要专业工匠来使用的工具。这些模型需要被指出、纠正、界定范围和争论。这就是为什么你在旧金山认识的每个人似乎都比以往更加努力地工作。许多人每天都像圣诞节早晨一样匆匆起床，但内啡肽的刺激是你的经纪人可能在一夜之间取得一些进展的一个打击。"
+    },
+    {
+     "k": "p",
+     "en": "There have not been signs of this style of work regressing in the near future. In fact, as the models gain the abilities to work on higher-stakes problems, the workaholism may only increase. I put very low probability that in 12 months’ time, after the supposed software-only-singularity that so many expect next year, these AI researchers will all have their feet up.",
+     "zh": "在不久的将来，这种工作方式还没有倒退的迹象。事实上，随着模型获得解决更高风险问题的能力，工作狂可能只会增加。我认为，在 12 个月的时间里，在许多人期望明年出现的纯软件奇点之后，这些人工智能研究人员都将站起来的可能性非常低。"
+    },
+    {
+     "k": "p",
+     "en": "Why do they do this hard work? They do it because they want to win, they want to be first to the new frontier, they want the credit of being the scientist that made the difference. These are all human factors that supersede the desire for money, which has long-since been met for perhaps a majority of these folks.",
+     "zh": "他们为什么要做这么辛苦的工作？他们这样做是因为他们想要获胜，他们想要成为新领域的先行者，他们想要获得作为做出改变的科学家的荣誉。这些都是人为因素，取代了对金钱的渴望，而对于这些人中的大多数人来说，金钱早已得到满足。"
+    },
+    {
+     "k": "p",
+     "en": "The downside of motivation is a degradation in safety, calibration, maturity, wisdom, and other traits we want from our AI industry. This is why I recently posted how I think Anthropic is less safe than OpenAI and Gemini. Anthropic is the most motivated lab, downstream of cultivating a narrow belief distribution that includes the need for them to make the technology first. This is quite literally a bit of a superhero complex, where they think the world needs them to do it.",
+     "zh": "动机的缺点是安全性、校准性、成熟度、智慧以及我们希望人工智能行业具备的其他特征的退化。这就是为什么我最近发布了我认为 Anthropic 不如 OpenAI 和 Gemini 安全的原因。人类是最有动力的实验室，在培养狭隘信念分布的下游，其中包括需要他们首先制造技术。这确实有点像超级英雄情结，他们认为世界需要他们这样做。"
+    },
+    {
+     "k": "p",
+     "en": "Calling Anthropic a cult is not crazy. Anthropic is so bought into their beliefs that I am confident in it effecting their ability to perform rational analysis of the technology. Strong beliefs, especially in the face of being right in the past, begetting large financial returns, will always distort your world view.",
+     "zh": "称人择为邪教并不疯狂。 Anthropic 如此相信他们的信念，以至于我相信它会影响他们对技术进行理性分析的能力。坚定的信念，尤其是在过去是正确的、能带来巨额财务回报的情况下，总是会扭曲你的世界观。"
+    },
+    {
+     "k": "p",
+     "en": "I’m sure not all Anthropic employees are bought in about this culty stuff, but the leadership and core employees present as toeing the company line. This comes back to the messiness of organizations. Dario recently took to Twitter to reply to allegations that he and/or Anthropic wants to “surrender human free will” to AI. Yes, Dario likely never said this, but the challenge of organizations is that you can only create the environment they live in, not all their literal beliefs. Organizations are complex dynamic systems in their own right. I replied to his post saying: Even if you don’t specifically state one specific line, you can create a company culture with artifacts you didn’t plan (I think this is where you are at).",
+     "zh": "我确信并非所有 Anthropic 员工都接受这种邪教的东西，但领导层和核心员工都遵守公司的路线。这又回到了组织的混乱。达里奥最近在 Twitter 上回应了有关他和/或 Anthropic 希望“将人类自由意志交给人工智能”的指控。是的，达里奥可能从未说过这一点，但组织面临的挑战是，你只能创造他们生活的环境，而不是他们所有的字面信仰。组织本身就是复杂的动态系统。我回复他的帖子说：即使你没有具体说明一条具体路线，你也可以用你没有计划的工件来创建一种公司文化（我认为这就是你所处的位置）。"
+    },
+    {
+     "k": "p",
+     "en": "These are the complexities that the AI industry doesn’t take seriously. The desire to win will override a lot of sense-making, driving the industry to go faster, even when there are some productive discussions on transparently sharing progress (which can later lead to pacing). All the forecasts I read think about AI capabilities in isolation, with little on how they work with humans, or change the organizations that they’re deeply embedded in.",
+     "zh": "这些都是人工智能行业没有认真对待的复杂性。即使存在一些关于透明共享进展的富有成效的讨论（这可能会导致节奏），对胜利的渴望将凌驾于许多意义建构之上，推动行业走得更快。我读到的所有预测都孤立地考虑了人工智能的能力，很少涉及它们如何与人类合作，或改变它们深深嵌入的组织。"
+    },
+    {
+     "k": "p",
+     "en": "Given that the industry has collectively ignored how important human factors have been, I worry they’ll continue to ignore it as it makes coordination and follow-through on safety much messier. In fact, the curse that comes with competition, is it’s hard to give up. Having multiple labs at the frontier is wonderful for consumers, as it keeps costs down and lets you have alternatives when labs take actions that make their tools untrustworthy in your domain (cough, cough I can’t trust Claude for my day job in AI). I expect this competition to stand in the way of pacing the frontier in practice, despite public statements by the labs to the contrary. There are convenient excuses to be given to follow the calling of competition — but China?",
+     "zh": "鉴于该行业集体忽视了人为因素的重要性，我担心他们将继续忽视它，因为这使得安全方面的协调和后续工作变得更加混乱。事实上，竞争带来的诅咒是很难放弃。在前沿拥有多个实验室对消费者来说是件好事，因为它可以降低成本，并且当实验室采取行动使其工具在你的领域变得不可信时，你可以有其他选择（咳咳，我不能相信克劳德能完成我在人工智能方面的日常工作）。我预计这场竞赛将阻碍实践中的前沿发展，尽管实验室的公开声明与此相反。人们有很多方便的借口来追随竞争的号召——但中国呢？"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "36fe93e70a",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/07/eli-lilly-brenipatide-monthly-obesity-drug-advancing-late-stage-trials/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2016/11/AP_653201735623-1024x576.jpg",
+   "lang": "en",
+   "score": 1.673,
+   "status": "full",
+   "title_en": "STAT+: Eli Lilly to advance monthly obesity drug to late-stage trials",
+   "title_zh": "STAT+：礼来公司将每月一次的肥胖药物推进到后期试验",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Eli Lilly is advancing a monthly weight loss drug into pivotal studies as it focuses on developing new obesity treatments that have longer-lasting effects.",
+     "zh": "礼来公司正在将每月一次的减肥药物推进关键研究，因为它的重点是开发具有更持久效果的新的肥胖治疗方法。"
+    },
+    {
+     "k": "p",
+     "en": "In an ongoing Phase 1 trial, the drug, called brenipatide, led to up to 13.7% weight loss after 20 weeks when dosed monthly, Lilly said Monday at an investor event discussing its research strategy. That’s in line with the efficacy of its blockbuster therapy Zepbound that’s dosed weekly.",
+     "zh": "礼来公司周一在一次讨论其研究策略的投资者活动中表示，在正在进行的一期试验中，这种名为布尼帕肽的药物每月服用 20 周后体重减轻了 13.7%。这与其每周一次的重磅疗法 Zepbound 的疗效一致。"
+    },
+    {
+     "k": "p",
+     "en": "Lilly did not release adverse event data, but the drug had a “very benign” gastrointestinal tolerability profile, similar to placebo, said Ruth Gimeno, group vice president who leads Lilly’s research and early development of cardiometabolic drugs. Side effects like nausea and vomiting are commonly seen with obesity drugs and often lead participants in studies to discontinue.",
+     "zh": "负责礼来公司心脏代谢药物研究和早期开发的集团副总裁露丝·吉梅诺 (Ruth Gimeno) 表示，礼来公司没有公布不良事件数据，但该药物具有“非常良性”的胃肠道耐受性，与安慰剂相似。恶心和呕吐等减肥药物常见副作用，常常导致研究参与者停止服用。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "ac585878e6",
+   "topic": "bio",
+   "url": "https://www.quantamagazine.org/what-can-we-learn-from-the-absurdity-of-boltzmann-brains-20261207/",
+   "source": "Quanta Magazine",
+   "image": "https://www.quantamagazine.org/wp-content/uploads/2026/12/Qualia_BoltzmannBrains-crOlgaKhaletskaya-Default.webp",
+   "lang": "en",
+   "score": 1.577,
+   "status": "full",
+   "title_en": "What Can We Learn From the Absurdity of Boltzmann Brains?",
+   "title_zh": "我们可以从玻尔兹曼大脑的荒谬中学到什么？",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Introduction",
+     "zh": "简介"
+    },
+    {
+     "k": "p",
+     "en": "I’m troubled by a nightmare that follows from the second law of thermodynamics, which is like the One Ring of physics, the law to which all others bend. It suggests that when the universe is inconceivably ancient, everything will have run down, spread out, and gone dark and quiet. No more usable energy, no sign of structure. Time will have lost all meaning. But that’s not the nightmare. The nightmare comes after that and arises from what cosmology says about the state and fate of the universe.",
+     "zh": "我被热力学第二定律所引发的噩梦所困扰，该定律就像物理学的“一环”，是所有其他定律都必须遵守的定律。它表明，当宇宙极其古老时，一切都会消失、扩散，并变得黑暗和安静。不再有可用的能量，没有结构的迹象。时间将失去一切意义。但这不是噩梦。噩梦随之而来，源于宇宙学关于宇宙状态和命运的说法。"
+    },
+    {
+     "k": "p",
+     "en": "This state of maximum entropy is known as heat death, and it would be natural to consider it the end of everything. But there’s something else in the darkness. Our understanding of the second law is based on statistics and probability, so it leaves open the possibility of a random quantum fluctuation. It’s pretty unlikely, but if you wait long enough nearly anything can happen. A little pop of something, like a particle. A whisper in the darkness. Wait longer, and you can get something more complicated, maybe a bunch of particles. Keep waiting, and by the rules of probability, extremely unlikely things may manifest as fluctuations: a blue whale, or the Eiffel Tower, or a disembodied brain.",
+     "zh": "这种最大熵状态被称为热寂，人们很自然地认为它是一切的终结。但黑暗中还有别的东西。我们对第二定律的理解是基于统计和概率，因此它留下了随机量子涨落的可能性。这不太可能发生，但如果你等待足够长的时间，几乎任何事情都有可能发生。有点爆裂的东西，比如粒子。黑暗中传来一声低语。等待更长的时间，你可以获得更复杂的东西，也许是一堆粒子。继续等待，根据概率规则，极不可能的事物可能会表现为波动：蓝鲸、埃菲尔铁塔或脱离实体的大脑。"
+    },
+    {
+     "k": "p",
+     "en": "Not just any brain: Yours. Or at least one with a neural architecture identical to yours, with the same memories, desires, and quirks. And then, after a few attoseconds, it’s gone. In some leading cosmological models — which otherwise account for big questions about the origin and fate of everything — there’s a much higher probability that you, right now, are one of these brains, rather than an observant person living somewhere in an evolving, expanding universe.",
+     "zh": "不只是任何大脑：你的。或者至少具有与你相同的神经结构，具有相同的记忆、欲望和怪癖。然后，几阿秒后，它就消失了。在一些领先的宇宙学模型中——这些模型解释了一切事物的起源和命运的重大问题——你现在更有可能是这些大脑之一，而不是生活在不断发展、膨胀的宇宙中某个善于观察的人。"
+    },
+    {
+     "k": "p",
+     "en": "This is the nightmare — that it’s overwhelmingly likely that reality is a fleeting quantum hiccup at the end of time. It’s referred to as the Boltzmann’s brain paradox. “I’m not a Boltzmann brain,” you say. I hear you. No one is saying you are, not even the cosmologists whose models make it a virtual inevitability. “Frankly, I don’t think we are, but that’s kind of instinct, rather than logic,” the cosmologist Alan Guth of the Massachusetts Institute of Technology told me cheerfully. But belief isn’t evidence, and that’s the problem. There is not yet a convincing, universally accepted way around these disembodied brains. “We don’t really have any solid way of knowing if we’re Boltzmann brains or not,” he said.",
+     "zh": "这是一场噩梦——现实极有可能是时间终结时转瞬即逝的量子打嗝。这被称为玻尔兹曼大脑悖论。 “我不是玻尔兹曼大脑，”你说。我听到了。没有人说你是这样，甚至连宇宙学家也没有这么说，他们的模型使它成为事实上的必然。 “坦率地说，我不认为我们是这样，但这是一种本能，而不是逻辑，”麻省理工学院的宇宙学家艾伦·古斯高兴地告诉我。但信念不是证据，这就是问题所在。目前还没有一种令人信服的、普遍接受的方法来解决这些脱离实体的大脑。 “我们确实没有任何可靠的方法来知道我们是否是玻尔兹曼大脑，”他说。"
+    },
+    {
+     "k": "p",
+     "en": "That’s why they can be hard to completely ignore, outlandish as they are. If you accept the supremacy of the second law — the tendency toward increased entropy or disorder — and the assumptions of leading cosmological models, you arrive at this conclusion. That combination of absurdity and irrefutability makes the idea deeply divisive. It vexes empiricists, irritates philosophers of science, and inspires science fiction authors. But in practical terms, many cosmologists see it as a valuable touchstone for testing ideas about what the universe is, where it came from, and how it’s evolving.",
+     "zh": "这就是为什么它们很难被完全忽视，尽管它们很古怪。如果你接受第二定律的至高无上——熵增加或无序的趋势——以及主要宇宙学模型的假设，你就会得出这个结论。荒谬和无可辩驳的结合使得这个想法产生了深刻的分歧。它让经验主义者烦恼，激怒科学哲学家，却给科幻作家带来启发。但实际上，许多宇宙学家将其视为测试有关宇宙是什么、从哪里来以及如何演化的想法的宝贵试金石。"
+    },
+    {
+     "k": "p",
+     "en": "The cosmological thought gremlin that is the Boltzmann brain started bouncing around my office shed, and my head, as I finished writing a book on how everything, from cells to bodies to planets, is always falling apart, and why that’s OK. The second law ran through my research and led me to Boltzmann brains, but I didn’t make peace with them. Does anyone really believe that we’re fluctuations, or are they a cautionary tale about good theories and absurd consequences? They do keep showing up in papers, though. Are they something more than a trivial, psychedelic, downstream fever dream?",
+     "zh": "当我写完一本关于从细胞到身体再到行星的一切事物如何总是分崩离析以及为什么这没关系的书时，玻尔兹曼大脑这个宇宙学思想小魔怪开始在我的办公室棚屋和我的脑海里跳来跳去。第二定律贯穿了我的研究并引导我找到了玻尔兹曼大脑，但我并没有与他们和解。有人真的相信我们是波动的吗？或者它们只是一个关于好的理论和荒谬的后果的警示故事？不过，他们确实不断出现在报纸上。难道它们不仅仅是一个微不足道的、迷幻的、下游狂热的梦想吗？"
+    },
+    {
+     "k": "p",
+     "en": "Boltzmann brains didn’t start out as a menace; they didn’t even start out as brains. In the late 19th century, the Austrian physicist Ludwig Boltzmann was one of the first scientists to wrestle seriously with an unavoidable but obvious mismatch in physics. According to Newton’s laws, motion is deterministic, which means that if we know where something is and where it’s headed, we can run the film backward and see where it came from. But the film of reality is irreversible; it doesn’t run backward. If the motion of every particle reversed, spectacular impossibilities would emerge, Lord Kelvin argued in 1874. Living creatures, he wrote, would become “unborn.”",
+     "zh": "玻尔兹曼大脑一开始并不是一种威胁；而是一种威胁。他们甚至不是从大脑开始的。 19 世纪末，奥地利物理学家路德维希·玻尔兹曼 (Ludwig Boltzmann) 是第一批认真解决物理学中不可避免但明显的不匹配问题的科学家之一。根据牛顿定律，运动是确定性的，这意味着如果我们知道某物在哪里以及它的去向，我们就可以向后播放电影并查看它来自哪里。但现实的电影是不可逆转的；它不会向后跑。开尔文勋爵 (Lord Kelvin) 在 1874 年指出，如果每个粒子的运动逆转，就会出现令人惊叹的不可能。他写道，生物将“未出生”。"
+    },
+    {
+     "k": "p",
+     "en": "From the 1870s onward, sharpening his ideas against the criticisms of colleagues, Boltzmann developed a way to connect deterministic rules with increasing disorder. He appealed to probability. Imagine you have a divided box with red marbles on one side and white marbles on the other, and you remove the divider and rattle the box. The marbles mix. What we observe as increasing entropy is a system moving toward the most probable kind of arrangement.",
+     "zh": "从 1870 年代开始，玻尔兹曼针对同事的批评不断完善自己的想法，开发了一种将确定性规则与日益加剧的无序性联系起来的方法。他诉诸概率。想象一下，您有一个分隔的盒子，一侧有红色弹珠，另一侧有白色弹珠，然后您拆下分隔器并使盒子发出嘎嘎声。弹珠混合在一起。我们观察到的熵增加是一个系统朝着最可能的排列方向发展。"
+    },
+    {
+     "k": "p",
+     "en": "However, if you shake long enough, it’s not impossible that the red and white marbles could return to their respective sides. A proof by the French mathematician Henri Poincaré even shows that with infinite time, it is likely to return to that state, or close to it.",
+     "zh": "不过，如果摇动的时间足够长，红色和白色的弹子回到各自的一边也不是不可能的。法国数学家亨利·庞加莱的证明甚至表明，在无限的时间里，它很可能会回到那个状态，或者接近那个状态。"
+    },
+    {
+     "k": "p",
+     "en": "At the end of a short paper published in Nature in 1895, Boltzmann observed, almost as an aside, that if the universe is infinite and ageless, as he and most people assumed at the time, then it has probably already reached thermal equilibrium. In that case, our existence may be the tail end of a probabilistic fluctuation, a nonequilibrium blip in a sea of seemingly uniform noise. He later noted in a lecture that the universe may produce many nonequilibrium pockets, and we just happen to live in one. Dumb luck, I guess.",
+     "zh": "1895 年，玻尔兹曼在《自然》杂志上发表了一篇短论文的结尾，几乎是作为旁白，他观察到，如果宇宙是无限且永恒的，正如他和当时大多数人所假设的那样，那么它可能已经达到了热平衡。在这种情况下，我们的存在可能是概率波动的尾部，是看似均匀噪音海洋中的一个非平衡点。他后来在一次演讲中指出，宇宙可能会产生许多非平衡区域，而我们恰好生活在其中一个。我猜，真是运气太差了。"
+    },
+    {
+     "k": "p",
+     "en": "But he didn’t go deeper into how to make sense of those fluctuations. “His answers were still pretty wishy-washy,” the Johns Hopkins University cosmologist Sean Carroll, who still wrestles with Boltzmann brains, told me. However, one of Boltzmann’s ideas was to assume that the universe had a beginning, a state of low entropy, which is a foundational idea in every serious cosmological model today. Ever since, the universe has been bending toward disorder. He anticipated the idea that time’s arrow and increasing entropy go in the same direction, but struggled to take the idea further.",
+     "zh": "但他没有更深入地探讨如何理解这些波动。 “他的答案仍然相当空洞，”约翰·霍普金斯大学的宇宙学家肖恩·卡罗尔（Sean Carroll）告诉我，他仍在与玻尔兹曼的大脑进行斗争。然而，玻尔兹曼的想法之一是假设宇宙有一个开始，一种低熵状态，这是当今每个严肃的宇宙学模型的基本想法。从那时起，宇宙就开始走向无序。他预计时间之箭和熵增加会朝同一方向发展，但他很难进一步推进这一想法。"
+    },
+    {
+     "k": "p",
+     "en": "“Because we’re talking about 1895,” Carroll said. “We didn’t know about quantum mechanics; we didn’t know about general relativity. People weren’t thinking about cosmology.”",
+     "zh": "“因为我们正在谈论 1895 年，”卡罗尔说。 “我们不知道量子力学；我们不知道广义相对论。人们没有考虑宇宙学。”"
+    },
+    {
+     "k": "p",
+     "en": "But cosmology — the study of the beginning, evolution, and end of the universe — is where you land when you follow the second law and pick up ideas from quantum mechanics on the way. In 1931, not long after the Big Bang was first proposed as the origin of the universe, Arthur Eddington pointed out that small fluctuations would be much more probable than complex, universe-size ones. Even a fluctuation the size and shape of a mathematical physicist makes more sense than one the size of a world. By observing the sea of stars and galaxies in distant space, we can see that we’re not in the most likely nonequilibrium state. Decades later, Richard Feynman expanded on Eddington’s argument. “If our order were due to a fluctuation, we would not expect order anywhere but where we have just noticed it,” he said. “We therefore conclude that the universe is not a fluctuation.”",
+     "zh": "但宇宙学——对宇宙的起源、演化和终结的研究——是当你遵循热力学第二定律并从量子力学中汲取思想时所到达的地方。 1931 年，就​​在大爆炸首次被提出作为宇宙起源后不久，阿瑟·爱丁顿 (Arthur Eddington) 指出，微小的波动比复杂的、宇宙规模的波动更有可能发生。即使是数学物理学家大小和形状的波动也比世界大小的波动更有意义。通过观察遥远太空中的星海和星系，我们可以发现我们并不处于最有可能的非平衡状态。几十年后，理查德·费曼扩展了爱丁顿的论点。他说：“如果我们的订单是由于波动造成的，那么除了我们刚刚注意到的地方之外，我们不会期望任何地方都会有订单。” “因此我们得出结论，宇宙并不是波动的。”"
+    },
+    {
+     "k": "p",
+     "en": "By the early 1980s, scientists knew that the universe is expanding and some thought the expansion could be slowing due to gravity; perhaps one day it would stop, or even collapse in on itself in a “big crunch.” But in 1998, studies of distant supernovas revealed that the expansion was actually speeding up. Scientists coined the term “dark energy” to describe the impetus of this expansion. Today’s standard model of cosmology assumes that dark energy has the same value everywhere, called the cosmological constant. A constant acceleration predicts that the universe expands forever (though this idea has become more complicated lately).",
+     "zh": "到 20 世纪 80 年代初，科学家们知道宇宙正在膨胀，有些人认为膨胀可能会因重力而减慢；也许有一天它会停止，甚至在一场“大危机”中自行崩溃。但 1998 年，对遥远超新星的研究表明，其膨胀实际上正在加速。科学家创造了“暗能量”这个术语来描述这种膨胀的动力。今天的宇宙学标准模型假设暗能量在任何地方都具有相同的值，称为宇宙常数。恒定的加速度预示着宇宙将永远膨胀（尽管这个想法最近变得更加复杂）。"
+    },
+    {
+     "k": "p",
+     "en": "This reignited the fluctuations problem. In a 2002 paper ominously titled “Disturbing Implications of a Cosmological Constant,” a trio of physicists led by Leonard Susskind of Stanford University examined whether a period of rapid expansion, called inflation, immediately followed the Big Bang. They churned through equations and found that in infinite time, quantum fluctuations complex enough to convincingly mimic us are much more likely than evolved observers who believe they live in a universe that formed over the past 14 billion years or so. The problem is that with infinite time, an infinite number of fluctuations will just keep producing the same configurations over and over. Since there are only a finite number of ordinary observers like you and me — one of each — we’re way outnumbered. Like the mixed-up marbles, brainlike fluctuations are far more probable than any one of us.",
+     "zh": "这再次引发了波动问题。 2002 年，斯坦福大学的伦纳德·萨斯金德 (Leonard Susskind) 领导的三名物理学家在一篇题为“宇宙常数的令人不安的影响”的论文中，研究了大爆炸之后是否会立即出现一个被称为暴胀的快速膨胀时期。他们研究了方程，发现在无限的时间内，量子涨落复杂到足以令人信服地模仿我们，而进化的观察者相信他们生活在过去 140 亿年左右形成的宇宙中，这种可能性要大得多。问题是，在无限的时间内，无限数量的波动只会一遍又一遍地产生相同的配置。由于像你我这样的普通观察者的数量是有限的——每人一个——我们的数量远远超过了我们。就像混合在一起的弹珠一样，类脑波动的可能性比我们任何人都要大得多。"
+    },
+    {
+     "k": "p",
+     "en": "For a 2004 paper, the cosmologists Andreas Albrecht of the University of California, Davis and Lorenzo Sorbo of the University of Massachusetts, Amherst worked through various ideas related to inflation and needed a name for those pesky fluctuations. The “Boltzmann’s brain paradox” was born (even though it’s not a paradox, exactly — less a self-contradicting statement than a reductio ad absurdum argument, which follows logic to an absurd conclusion).",
+     "zh": "在 2004 年的一篇论文中，加州大学戴维斯分校的宇宙学家 Andreas Albrecht 和马萨诸塞大学阿默斯特分校的 Lorenzo Sorbo 研究了与暴胀相关的各种想法，并需要为这些烦人的波动命名。 “玻尔兹曼的大脑悖论”诞生了（尽管它不是一个悖论，确切地说——与其说是一个自相矛盾的陈述，不如说是一个反证法论证，它遵循逻辑得出一个荒谬的结论）。"
+    },
+    {
+     "k": "p",
+     "en": "The name was meant to be memorable. “It is my fault,” Albrecht told me. As a graduate student in the 1980s he’d been struck by how the phrase “missing matter,” which we now call “dark matter,” had stuck around for so long, even though it was clunky and misleading. “People are captivated by things that alliterate. And so I made a mental note that if I was ever naming something, I’d make it alliterate.” And so “Boltzmann’s brain” has persisted for more than two decades, not because anyone believes it, but as a catchy way to question cosmological models.",
+     "zh": "这个名字是为了让人难忘。 “这是我的错，”阿尔布雷希特告诉我。作为 20 世纪 80 年代的一名研究生，他对“缺失的物质”（我们现在称之为“暗物质”）这个短语一直存在如此之久感到震惊，尽管它笨拙且具有误导性。 “人们会被有头韵的事物所吸引。所以我在心里记下了，如果我要命名某样东西，我会让它有头韵。”因此，“玻尔兹曼大脑”已经存在了二十多年，并不是因为有人相信它，而是作为质疑宇宙学模型的一种引人注目的方式。"
+    },
+    {
+     "k": "p",
+     "en": "The deeper I dug, the more difficult it became to follow all the trajectories of the idea through the scientific literature. In a 2007 paper, Andrei Linde of Stanford described ideas that get around the problem; the following year, the University of Alberta cosmologist Don Page critiqued those ideas in “Return of the Boltzmann Brains.” Carroll has returned to the topic numerous times, exploring the issue in a 2015 paper exposing a brain-avoiding loophole and in a July 2026 episode of his Mindscape podcast. In a 2017 paper, he argued that any theory that leads to Boltzmann brains is “cognitively unstable.” Any scientist who concludes that they’re a Boltzmann brain can’t trust their own conclusion, since all the measurements and data used to arrive at that conclusion would have been a hallucination anyway. In “Why I Am Not a Boltzmann Brain,” the philosophers Sinan Dogramaci and Miriam Schoenfield of the University of Texas, Austin critiqued Carroll’s logic and instead appealed to Bayesian reasoning to dismantle the problem.",
+     "zh": "我挖掘得越深，就越难通过科学文献来追踪这个想法的所有轨迹。斯坦福大学的安德烈·林德 (Andrei Linde) 在 2007 年的一篇论文中描述了解决该问题的想法；第二年，阿尔伯塔大学宇宙学家唐·佩奇在《玻尔兹曼大脑的回归》中批评了这些想法。卡罗尔多次回到这个话题，并在 2015 年发表的一篇揭露大脑回避漏洞的论文和 2026 年 7 月的 Mindscape 播客中探讨了这个问题。在 2017 年的一篇论文中，他认为任何导致玻尔兹曼大脑的理论都是“认知不稳定的”。任何得出结论认为自己是玻尔兹曼大脑的科学家都不能相信自己的结论，因为用于得出该结论的所有测量和数据无论如何都是幻觉。德克萨斯大学奥斯汀分校的哲学家 Sinan Dogramaci 和 Miriam Schoenfield 在《为什么我不是玻尔兹曼大脑》中批评了卡罗尔的逻辑，转而诉诸贝叶斯推理来解决这个问题。"
+    },
+    {
+     "k": "p",
+     "en": "In a paper published in 2026, Guth and his collaborators laid out an argument similar to Carroll’s. “If we are Boltzmann brains, science is just simply not possible,” he told me. “So we should only scientifically pursue theories which do not predict that we should be overwhelmingly likely to be Boltzmann brains.”",
+     "zh": "在 2026 年发表的一篇论文中，古斯和他的合作者提出了与卡罗尔类似的论点。 “如果我们是玻尔兹曼大脑，科学就根本不可能，”他告诉我。 “因此，我们应该只科学地追求那些不能预测我们极有可能成为玻尔兹曼大脑的理论。”"
+    },
+    {
+     "k": "p",
+     "en": "Guth said the thought experiment is more interesting for what it says about “the problem of how to define probabilities when everything happens an infinite number of times.” By changing how they model an expanding universe — making it finite but really big, for example — cosmologists can fine-tune their assumptions and approaches.",
+     "zh": "古斯说，这个思想实验更有趣的是它所说的“当一切事情发生无数次时如何定义概率的问题”。通过改变对膨胀宇宙的建模方式——例如使其有限但又非常大——宇宙学家可以微调他们的假设和方法。"
+    },
+    {
+     "k": "p",
+     "en": "There aren’t many cosmologists seriously working on the problem, Carroll told me. The first paper on the subject that he and a graduate student wrote was rejected. “Not because of anything we said in the paper, but because the referee thought that the Boltzmann brain problem was a waste of time,” he said. Maybe that cute name — looking at you, professor Albrecht — is part of the problem.",
+     "zh": "卡罗尔告诉我，认真研究这个问题的宇宙学家并不多。他和一名研究生撰写的第一篇关于该主题的论文被拒绝。 “不是因为我们在论文中所说的任何内容，而是因为裁判认为玻尔兹曼大脑问题是浪费时间，”他说。也许那个可爱的名字——看着你，阿尔布雷希特教授——是问题的一部分。"
+    },
+    {
+     "k": "p",
+     "en": "“The vivid picture you have of atoms coming together to form a brain is irresistible,” Carroll said. During an episode of Star Trek: Strange New Worlds, a Boltzmann brain pops into existence and holds the crew hostage. In “The Improbably Complex High-Energy State,” a short story by the speculative fiction writer Alan Moore that unfolds over the first femtosecond of the universe’s existence, a Boltzmann brain becomes a cruel despot whose minions stage a disgustingly violent revolt.",
+     "zh": "卡罗尔说：“原子聚集在一起形成大脑的生动画面令人难以抗拒。”在《星际迷航：奇异新世界》的一集中，玻尔兹曼大脑突然出现并劫持了船员作为人质。在推理小说作家艾伦·摩尔的短篇小说《不可思议的复杂高能态》中，故事发生在宇宙诞生的第一个飞秒内，玻尔兹曼大脑变成了一个残酷的暴君，他的爪牙发动了一场令人厌恶的暴力反抗。"
+    },
+    {
+     "k": "p",
+     "en": "John Norton, a philosopher of science at the University of Pittsburgh, told me he doesn’t think scientists should take them seriously. “If you’re doing empirical science, and that’s what responsible physics is, then I don’t see that Boltzmann brains have a place there,” he said. He also told me that this essay is part of the problem. “My fear is that you’re making the situation worse,” he said. “You are encouraging this kind of mania for every physicist … to produce some extraordinary, wild new result.” By writing about Boltzmann brains, am I detracting from the work of researchers making real, empirical, measurable strides forward?",
+     "zh": "匹兹堡大学的科学哲学家约翰·诺顿告诉我，他认为科学家不应该认真对待它们。 “如果你从事的是经验科学，而这就是负责任的物理学，那么我不认为玻尔兹曼大脑在那里占有一席之地，”他说。他还告诉我这篇文章是问题的一部分。 “我担心你会让情况变得更糟，”他说。 “你正在鼓励每一位物理学家的这种狂热……以产生一些非凡的、疯狂的新结果。”通过写玻尔兹曼大脑，我是否会贬低研究人员的工作，使其取得真正的、经验性的、可测量的进步？"
+    },
+    {
+     "k": "p",
+     "en": "Carroll, on the other hand, thinks there’s a Boltzmann brain–shaped reckoning coming because physicists haven’t really dealt with questions about quantum mechanics at the end of the universe. “I think that people are just getting away with ignoring the problem, and eventually it will catch up to them,” he said. At the time of our conversation, he was preparing a lecture that he hoped would jump-start those efforts. “I’m basically going to be haranguing people,” he said. “We really should understand this better.”",
+     "zh": "另一方面，卡罗尔认为玻尔兹曼大脑形状的计算即将到来，因为物理学家还没有真正处理过宇宙尽头量子力学的问题。 “我认为人们只是忽视了这个问题，最终问题会追上他们，”他说。在我们交谈时，他正在准备一场演讲，希望能够推动这些努力。 “我基本上是要对人们进行长篇大论，”他说。 “我们真的应该更好地理解这一点。”"
+    },
+    {
+     "k": "p",
+     "en": "As a writer, I found Boltzmann brains to be a gateway drug to the deepest, most unanswerable questions. They connect lukewarm coffee to the multiverse; they inspire speculative realities and diligent skepticism. Most vividly, they sharply illuminate a kind of cultural challenge that cosmologists face.",
+     "zh": "作为一名作家，我发现玻尔兹曼大脑是通向最深奥、最无法回答的问题的入门药物。他们将温热的咖啡与多元宇宙联系起来；它们激发了对现实的推测和勤奋的怀疑。最生动的是，它们尖锐地阐明了宇宙学家面临的一种文化挑战。"
+    },
+    {
+     "k": "p",
+     "en": "Serious physicists, as Norton suggested, interpret and understand natural phenomena in serious, rigorous, technical ways. For particle physicists and astrophysicists, who have the benefit of data, this task is appealing and rewarding. Cosmologists get less satisfaction from it. “Cosmology really throws us for a loop,” Albrecht told me. They chase the biggest, most unanswerable questions of all, and the quest to understand the universe from beginning to end is opaque.",
+     "zh": "正如诺顿所说，严肃的物理学家以严肃、严格、技术的方式解释和理解自然现象。对于受益于数据的粒子物理学家和天体物理学家来说，这项任务既有吸引力又有价值。宇宙学家从中得到的满足感较低。 “宇宙学确实让我们感到困惑，”阿尔布雷希特告诉我。他们追寻最大、最无法回答的问题，而从头到尾理解宇宙的探索是不透明的。"
+    },
+    {
+     "k": "p",
+     "en": "Here’s how I’ve begun thinking of cosmology, as an outsider looking in: It’s as though we’ve awakened on a train barreling through strange terrain. We see things stream by outside, and as our journey continues, we develop tools to identify what’s close and what’s far away. We learn to measure how fast we’re moving and gather hints about whether we’re speeding up or slowing down. We build sophisticated, ultraprecise machines that provide reams of empirical information. But we can never determine with certainty where we started or where we’re headed. If that’s not frustrating enough, everyone who’s ever been alive has only ever been on this train. Life emerged long after it left the station and will be extinguished long before the end, so the only option is to look out the window for clues, collect more data, devise stories to make sense of that data, and argue a lot.",
+     "zh": "作为一个局外人，我是这样开始思考宇宙学的：就好像我们在一列疾驰穿过陌生地形的火车上醒来。我们看到事物从外面流过，随着我们旅程的继续，我们开发了工具来识别什么是近的，什么是远的。我们学会衡量我们移动的速度，并收集关于我们是在加速还是在减速的提示。我们制造复杂、超精密的机器，提供大量经验信息。但我们永远无法确定我们从哪里开始或要去哪里。如果这还不够令人沮丧的话，所有活着的人都只坐过这列火车。生命在离开空间站很久之后才出现，并且在结束之前很久就会消失，所以唯一的选择就是向窗外寻找线索，收集更多数据，设计故事来理解这些数据，并进行大量争论。"
+    },
+    {
+     "k": "p",
+     "en": "To make peace with the problem, I found myself returning to Boltzmann himself. Toward the end of his life, he wrote essays about how theory works to push science forward, and the inevitable overturning of ideas. Will people ever be convinced that they’ve arrived at something “true”? Will cosmologists ever be satisfied that they’ve put big problems to rest?",
+     "zh": "为了解决这个问题，我发现自己又回到了玻尔兹曼本人。在他生命的最后阶段，他写了一些关于理论如何推动科学前进以及思想不可避免的颠覆的文章。人们会确信他们已经得到了“真实”的东西吗？宇宙学家会因为解决了大问题而感到满意吗？"
+    },
+    {
+     "k": "p",
+     "en": "“Interesting questions indeed!” he said during a talk in September 1899. “One almost regrets having to die long before they are decided. How immoderate we mortals are! Delight in watching the fluctuations of the contest is our true lot.”",
+     "zh": "“确实是有趣的问题！”他在 1899 年 9 月的一次演讲中说道。“人们几乎后悔自己在决定之前就死去了。我们凡人是多么的无节制啊！乐于观察竞争的波动才是我们真正的命运。”"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "7e419674c9",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/07/biotech-news-lilly-triple-g-drug-beats-zepbound-head-to-head/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2024/05/AdobeStock_517947710_Editorial_Use_Only-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.568,
+   "status": "full",
+   "title_en": "STAT+: Lilly’s triple-G drug beats Zepbound head-to-head",
+   "title_zh": "STAT+：礼来公司的 Triple-G 药物击败 Zepbound",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Went to my first and hopefully last parade this weekend. Homo sapiens is an interesting species, no?",
+     "zh": "这个周末参加了我的第一次也是最后一次游行。智人是一个有趣的物种，不是吗？"
+    },
+    {
+     "k": "h",
+     "en": "Even $41 billion might not fix Sanofi’s pipeline",
+     "zh": "即使 410 亿美元也可能无法修复赛诺菲的管道"
+    },
+    {
+     "k": "p",
+     "en": "Sanofi’s $41 billion acquisition of Insmed is just the beginning of a broader R&D overhaul, according to Paulo Fontoura, the French drugmaker’s new research chief. In an exclusive interview with STAT’s Andrew Joseph, Fontoura said the company is still hunting for early-stage clinical assets, including in China — looking to offset the looming patent cliff for its blockbuster Dupixent.",
+     "zh": "法国制药商赛诺菲新任研究主管 Paulo Fontoura 表示，赛诺菲 410 亿美元收购 Insmed 只是更广泛研发改革的开始。 Fontoura 在接受 STAT 的 Andrew Joseph 独家采访时表示，该公司仍在寻找早期临床资产，包括在中国，希望抵消其重磅炸弹 Dupixent 即将出现的专利悬崖。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "067366d285",
+   "topic": "tech",
+   "url": "https://news.ycombinator.com/item?id=50798828",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.597,
+   "status": "excerpt",
+   "title_en": "Thank You HN: Six Years of Mathematics",
+   "title_zh": "谢谢 HN：六年数学",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Six years ago, the HN comment inspired me to sign up for a mathematics module at the Open University, Milton Keynes, United Kingdom. I had a full-time job and had been away from formal education for 15 years. I took up the study of mathematics as a hobby, without any particular plans to complete a degree. One module led to another and earlier this year I completed my Master's in Mathematics with Distinction. I've written a blog post about my experience over these six years, including a very high-level overview of the topics I studied:",
+     "zh": "六年前，HN 的评论激励我报名参加英国米尔顿凯恩斯开放大学的数学模块。我有一份全职工作，已经离开正规教育 15 年了。我把学习数学作为一种爱好，没有任何完成学位的具体计划。一个模块导致另一个模块，今年早些时候，我以优异的成绩完成了数学硕士学位。我写了一篇关于我这六年的经历的博客文章，包括对我所研究的主题的非常高层次的概述："
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "86eb71a1d8",
+   "topic": "tech",
+   "url": "https://news.ycombinator.com/item?id=50797973",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.566,
+   "status": "excerpt",
+   "title_en": "Ask HN: Is learning a waste of time?",
+   "title_zh": "问HN：学习是浪费时间吗？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I spent the last 3 years or so and ~3.1k hours building a time tracker that I always wished existed. I was proud of a small design for the timer I had put into the app, so I shared it on Reddit. Soon after, even though I had only really asked for feedback on the timer design, someone came into the thread and scoffed at the app taking me a few years to make, claiming they could \"clone it with AI\" in 25 minutes. They came back 5 minutes later with said clone, and although it was extremely broken and I know from experience that its the last 10% of a project that really takes the most time, it got",
+     "zh": "在过去 3 年左右的时间里，我花了约 3100 个小时构建了一个我一直希望存在的时间追踪器。我对放入应用程序中的计时器的小设计感到自豪，所以我在 Reddit 上分享了它。不久之后，尽管我只是真正征求了有关计时器设计的反馈，但有人加入了线程并嘲笑我花了几年时间制作的应用程序，声称他们可以在 25 分钟内“用人工智能克隆它”。 5 分钟后，他们带着上述克隆回来了，尽管它已经严重损坏，而且我从经验中知道，这是一个项目的最后 10%，确实花费了最多的时间，但它得到了"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "b7595b4aac",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/regulation/fasb-draft-would-keep-some-loaned-crypto-on-balance-sheets",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/c55c52eb4847a0c26d59fcff6a0feebf7bde6430-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.639,
+   "status": "excerpt",
+   "title_en": "FASB Draft Would Keep Some Loaned Crypto on Balance Sheets",
+   "title_zh": "FASB 草案将在资产负债表上保留一些借出的加密货币",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "For qualifying loans, fair value would reflect the risk that borrowers won’t meet their obligations. The draft would also extend fair-value accounting to certain wrapped and receipt tokens.... Read the full story at The Defiant",
+     "zh": "对于合格贷款，公允价值将反映借款人不履行义务的风险。该草案还将公允价值会计扩展到某些包装和收据代币......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "89549508b1",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/blockchains/polygon-moves-salvador-mainnet-fork-target-to-dec-14",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/ddd4cfdf963b98575ba5ff09ba933ada3dc20a09-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.617,
+   "status": "excerpt",
+   "title_en": "Polygon Moves Salvador Mainnet Fork Target to Dec. 14",
+   "title_zh": "Polygon 将萨尔瓦多主网分叉目标移至 12 月 14 日",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Mainnet nodes running beta builds would split off at the old fork block. Salvador lets anyone trigger the return of native POL from five blocked addresses.... Read the full story at The Defiant",
+     "zh": "运行测试版本的主网节点将在旧的分叉块处分裂。萨尔瓦多允许任何人从五个被封锁的地址触发本地 POL 的返回...阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4e617ebfeb",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/tradfi-and-fintech/dbs-brings-tokenized-gold-to-singapore-retail-investors",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/ab936255019a9d908fb85d3b5fe4e49c8330c8c0-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.617,
+   "status": "excerpt",
+   "title_en": "DBS Brings Tokenized Gold to Singapore Retail Investors",
+   "title_zh": "星展银行为新加坡散户投资者带来代币化黄金",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The minimum purchase is one gram of gold held in a DBS vault. The bank is still working on letting customers redeem tokens for bullion.... Read the full story at The Defiant",
+     "zh": "最低购买量是星展银行金库中持有的一克黄金。该银行仍在努力让客户将代币兑换成金条……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "3f87f49dd0",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/security/fluid-restores-smart-debt-swaps-after-security-pause",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/6058add755469cc3bdbe48dd339ed7c6a80a98c9-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.592,
+   "status": "excerpt",
+   "title_en": "Fluid Restores Smart Debt Swaps After Security Pause",
+   "title_zh": "Fluid 在安全暂停后恢复智能债务互换",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The fix went live on Ethereum about seven hours before Fluid’s announcement. Smart Debt borrowers can again earn swap fees to offset interest.... Read the full story at The Defiant",
+     "zh": "该修复程序在 Fluid 发布公告前大约七小时在以太坊上上线。智能债务借款人可以再次赚取掉期费用来抵消利息……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
