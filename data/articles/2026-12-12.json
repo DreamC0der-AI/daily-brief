@@ -1,0 +1,2519 @@
+{
+ "date": "2026-12-12",
+ "generated_at": "2026-12-12T11:57:24+00:00",
+ "items": [
+  {
+   "id": "8176e92ea4",
+   "topic": "ai",
+   "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+   "source": "artificialanalysis.ai",
+   "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format",
+   "lang": "en",
+   "score": 2.971,
+   "status": "full",
+   "title_en": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+   "title_zh": "GPT-6.3 Astra 落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "OpenAI's GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+     "zh": "OpenAI 的 GPT-6.3 Astra 比 Claude Fable 5.2 落后 1 个百分点，每任务成本降低约 4 倍"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index, 1 point behind Claude Fable 5.2 at ~4x lower Cost per Task",
+     "zh": "OpenAI 的 GPT-6.3 Astra 是人工智能分析指数中排名第二的模型，落后 Claude Fable 5.2 1 个百分点，每项任务的成本降低约 4 倍"
+    },
+    {
+     "k": "p",
+     "en": "Below 272K input tokens, GPT-6.3 Astra is priced at $8/$40, same as GPT-6.2 Astra. GPT-6.3 Astra uses tiered pricing, with requests above 272K input tokens priced at $16/$60 (2× input, 1.5× output), applied to the full request",
+     "zh": "输入代币数量低于 272K 时，GPT-6.3 Astra 的定价为 8 美元/40 美元，与 GPT-6.2 Astra 相同。 GPT-6.3 Astra 使用分层定价，超过 272K 输入代币的请求定价为 16 美元/60 美元（2× 输入，1.5× 输出），应用于完整请求"
+    },
+    {
+     "k": "p",
+     "en": "Key takeaways:",
+     "zh": "要点："
+    },
+    {
+     "k": "p",
+     "en": "➤ Second in the Intelligence Index: With max effort, GPT-6.3 Astra gains 2 points over GPT-6.2 Astra to 64, behind only Claude Fable 5.2 (65) and still ahead of Gemini 4 Neon (62)",
+     "zh": "➤ 智力指数第二：在最大努力下，GPT-6.3 Astra 比 GPT-6.2 Astra 提高 2 分，达到 64，仅落后于 Claude Fable 5.2 (65)，但仍领先于 Gemini 4 Neon (62)"
+    },
+    {
+     "k": "p",
+     "en": "➤ Efficient on cost and tokens: Four of its effort levels sit on the Cost per Task Pareto frontier. At max it costs $6.13 per Intelligence Index task against $26.54 for Claude Fable 5.2, and uses ~6x fewer output tokens",
+     "zh": "➤ 在成本和代币方面高效：其四个工作水平位于每任务成本帕累托前沿。每个智力指数任务的最高成本为 6.13 美元，而克劳德寓言 5.2 的成本为 26.54 美元，并且使用的输出令牌减少了约 6 倍"
+    },
+    {
+     "k": "p",
+     "en": "➤ Leading in science and knowledge work: GPT-6.3 Astra leads Terminal-Bench-Science 0.1 at 83%, and its AA-Briefcase Elo rises 113 points to 1755, the highest of any non-Anthropic model",
+     "zh": "➤ 在科学和知识工作方面领先：GPT-6.3 Astra 以 83% 领先 Terminal-Bench-Science 0.1，其 AA-Briefcase Elo 上升 113 点至 1755，是所有非 Anthropic 模型中最高的"
+    },
+    {
+     "k": "p",
+     "en": "➤ Closing the gap in coding: It scores 48% in FrontierCode-AA 2.0, 1 point behind Claude Fable 5.2. Codex with GPT-6.3 Astra gains 2 points to 55 in the Artificial Analysis Coding Agent Index",
+     "zh": "➤ 缩小编码差距：FrontierCode-AA 2.0 得分为 48%，落后 Claude Fable 5.2 1 分。采用 GPT-6.3 Astra 的 Codex 在人工分析编码剂指数中提升 2 分，达到 55 分"
+    },
+    {
+     "k": "p",
+     "en": "➤ Warmer and more imaginative: In AA-PersonalityBench, GPT-6.3 Astra jumps to the 81st percentile in Warmth (from 63rd for GPT-6.2 Astra) and the 83rd in Imagination (from 59th), with slop still very low",
+     "zh": "➤ 更温暖、更富有想象力：在 AA-PersonalityBench 中，GPT-6.3 Astra 在温暖度中跃升至第 81 位（GPT-6.2 Astra 为第 63 位），在想象力中跃升至第 83 位（从第 59 位），斜率仍然很低"
+    },
+    {
+     "k": "p",
+     "en": "➤ Weaker spots: Its AA-Omniscience hallucination rate rises 5 points to 64%, above GPT-6.2 Astra and Claude Fable 5.2 (59%), and it slips 1 point to 76% in AutomationBench-AA",
+     "zh": "➤ 弱点：其 AA-Omniscience 幻觉率上升 5 个百分点至 64%，高于 GPT-6.2 Astra 和 Claude Fable 5.2（59%），在 AutomationBench-AA 中下滑 1 个百分点至 76%"
+    },
+    {
+     "k": "p",
+     "en": "➤ New persistent reasoning mode: Persistent reasoning replaces effort levels and lets the model work on a task for up to 24 hours. GPT-6.3 Astra scores 63 in this mode, between xhigh and max, at 3x the cost of max",
+     "zh": "➤ 新的持久推理模式：持久推理取代了工作量水平，让模型在一项任务上工作长达 24 小时。 GPT-6.3 Astra 在此模式下得分 63，介于 xhigh 和 max 之间，成本是 max 的 3 倍"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra's 2-point gain over GPT-6.2 Astra costs only ~4k extra output tokens per task. Claude Fable 5.2 spends ~230k more output tokens per task than GPT-6.3 Astra for its 1-point lead",
+     "zh": "GPT-6.3 Astra 比 GPT-6.2 Astra 多了 2 点，每个任务仅花费约 4k 额外的输出令牌。 Claude Fable 5.2 在每个任务上花费的输出代币比 GPT-6.3 Astra 多出约 23 万个，领先 1 分"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra costs $6.13 per Intelligence Index task at max effort, against $26.54 for Claude Fable 5.2 and $6.44 for Gemini 4 Neon. Most of its cost is input: cache reads and writes account for $4.28, against $1.79 for reasoning and answer tokens, because its agentic tasks carry long contexts across many turns",
+     "zh": "GPT-6.3 Astra 在最大努力下每个智力指数任务的成本为 6.13 美元，而 Claude Fable 5.2 的成本为 26.54 美元，Gemini 4 Neon 的成本为 6.44 美元。它的大部分成本是输入：缓存读取和写入成本为 4.28 美元，而推理和答案令牌为 1.79 美元，因为它的代理任务在多个回合中携带长上下文"
+    },
+    {
+     "k": "p",
+     "en": "Finishing ahead of every other lab’s models, OpenAI now holds the top two places in Terminal-Bench-Science: GPT-6.3 Astra (83%) and GPT-6.2 Astra (78%)",
+     "zh": "OpenAI 领先于所有其他实验室的模型，目前在终端科学中占据前两名：GPT-6.3 Astra (83%) 和 GPT-6.2 Astra (78%)"
+    },
+    {
+     "k": "p",
+     "en": "Codex with GPT-6.3 Astra (max) jumps to 5th place on the Coding Agent Index, previously at the 7th spot. Antigravity CLI with Gemini 4 Neon (59) and Claude Code with Claude Fable 5.2 (58) still lead the Artificial Analysis Coding Agent Index",
+     "zh": "带有 GPT-6.3 Astra（最大）的 Codex 在编码代理指数上跃升至第 5 位，此前为第 7 位。反重力 CLI 与 Gemini 4 Neon (59) 和 Claude Code 与 Claude Fable 5.2 (58) 仍然领先人工分析编码代理指数"
+    },
+    {
+     "k": "p",
+     "en": "AA-Omniscience rewards a model for abstaining when it doesn't know an answer, and penalizes it for guessing wrong. GPT-6.3 Astra knows slightly less than GPT-6.2 Astra but abstains less often, so more of its answers are confident guesses that turn out to be wrong",
+     "zh": "AA-Omniscience 在不知道答案时会奖励弃权的模型，并在猜测错误时对其进行惩罚。 GPT-6.3 Astra 的知识略少于 GPT-6.2 Astra，但弃权的次数较少，因此其答案更多是自信的猜测，但最终证明是错误的"
+    },
+    {
+     "k": "p",
+     "en": "In persistent reasoning, the model gets a deadline instead of an effort level. We set the deadline to each evaluation's time limit, which is often below the 24-hour maximum, so these results don't test the mode's longest runs",
+     "zh": "在持续推理中，模型得到的是最后期限而不是努力水平。我们将截止日期设置为每次评估的时间限制，该时间通常低于 24 小时的最大值，因此这些结果不会测试该模式的最长运行时间"
+    },
+    {
+     "k": "p",
+     "en": "Persistent reasoning sees its biggest gain in coding: in FrontierCode-AA 2.0 in the Artificial Analysis Coding Agent Index, Codex with GPT-6.3 Astra scores 48 in persistent reasoning, up 3 points from max (45) and 1 point behind Claude Code with Claude Fable 5.2 (49)",
+     "zh": "持久推理在编码方面取得了最大的进步：在人工分析编码代理索引中的 FrontierCode-AA 2.0 中，使用 GPT-6.3 Astra 的 Codex 在持久推理方面得分为 48，比最高分 (45) 提高了 3 分，落后于 Claude Code with Claude Fable 5.2 (49) 1 分"
+    },
+    {
+     "k": "p",
+     "en": "It doesn't help everywhere: in Terminal-Bench-Science, GPT-6.3 Astra scores 79% in persistent reasoning, 4 points below max (83%), though still ahead of GPT-6.2 Astra (78%)",
+     "zh": "它并不能在所有地方都有帮助：在 Terminal-Bench-Science 中，GPT-6.3 Astra 在持续推理中得分为 79%，比最大值 (83%) 低 4 分，但仍领先于 GPT-6.2 Astra (78%)"
+    },
+    {
+     "k": "p",
+     "en": "AA-PersonalityBench ranks each personality trait as a percentile against the other models we test. GPT-6.3 Astra's gains go beyond Warmth and Imagination: it is also more transparent (33rd → 47th) and more informative (27th → 41st) than GPT-6.2 Astra. Expressiveness and Conviction are unchanged, and slop stays near the bottom (6th → 9th)",
+     "zh": "AA-PersonalityBench 将每个人格特质按照百分位数与我们测试的其他模型进行比较。 GPT-6.3 Astra 的收获超出了温暖和想象力：它也比 GPT-6.2 Astra 更透明（第 33 位→第 47 位）和更多信息（第 27 位→第 41 位）。表现力和信念没有变化，而倾斜度保持在底部附近（第 6 → 9）"
+    },
+    {
+     "k": "p",
+     "en": "Breakdown of the individual evaluations in the Artificial Analysis Intelligence Index v5. GPT-6.3 Astra leads Terminal-Bench-Science 0.1 (83%) and places second only to Claude Fable 5.2 in CritPt v2 (hard subset) (72% vs 77%) and HLE-Diamond (74% vs 80%). It trails Gemini 4 Neon in AutomationBench-AA (76% vs 79%)",
+     "zh": "人工智能分析智能指数 v5 中个人评估的细分。 GPT-6.3 Astra 领先 Terminal-Bench-Science 0.1 (83%)，在 CritPt v2（硬子集）（72% vs 77%）和 HLE-Diamond（74% vs 80%）中仅次于 Claude Fable 5.2。在 AutomationBench-AA 中它落后于 Gemini 4 Neon（76% vs 79%）"
+    },
+    {
+     "k": "h",
+     "en": "Read the latest",
+     "zh": "阅读最新内容"
+    },
+    {
+     "k": "h",
+     "en": "Evaluating a Beam 2.0 Pre-RL Checkpoint",
+     "zh": "评估 Beam 2.0 Pre-RL 检查点"
+    },
+    {
+     "k": "p",
+     "en": "We’ve evaluated a pre-RL checkpoint of Reflection’s upcoming Beam 2.0 model and are seeing substantial Intelligence gains over Beam 1.0, particularly on agentic knowledge work and coding tasks",
+     "zh": "我们已经评估了 Reflection 即将推出的 Beam 2.0 模型的预强化学习检查点，并发现相对于 Beam 1.0，智能方面有了显着的提升，特别是在代理知识工作和编码任务方面"
+    },
+    {
+     "k": "p",
+     "en": "December 11, 2026",
+     "zh": "2026 年 12 月 11 日"
+    },
+    {
+     "k": "h",
+     "en": "Can a model run a calendar consistently: Announcing AA-CalendarBench v0.1",
+     "zh": "模型能否一致地运行日历：发布 AA-CalendarBench v0.1"
+    },
+    {
+     "k": "p",
+     "en": "AA-CalendarBench gives a model one working day as an executive's assistant: clashing meetings, facts it has to find, a calendar to change and emails to write. We run each scenario five times and count it only when all five runs pass.",
+     "zh": "AA-CalendarBench 给出了一个作为高管助理的一个工作日的模型：冲突的会议、必须找到的事实、要更改的日历和要写的电子邮件。我们运行每个场景五次，并且仅当所有五次运行都通过时才进行计数。"
+    },
+    {
+     "k": "p",
+     "en": "December 10, 2026",
+     "zh": "2026 年 12 月 10 日"
+    },
+    {
+     "k": "h",
+     "en": "The Artificial Analysis Diarization Index: ranking Speech to Text APIs on who said each word",
+     "zh": "人工分析二值化指数：根据谁说每个单词对 Speech to Text API 进行排名"
+    },
+    {
+     "k": "p",
+     "en": "The Artificial Analysis Diarization Index ranks Speech to Text APIs on Word Diarization Error Rate (WDER), the share of words given to the wrong speaker or to no speaker.",
+     "zh": "人工分析二值化指数根据单词二值化错误率 (WDER) 对语音转文本 API 进行排名，WDER 是给予错误说话者或没有说话者的单词所占的比例。"
+    },
+    {
+     "k": "p",
+     "en": "December 10, 2026",
+     "zh": "2026 年 12 月 10 日"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a0beaac744",
+   "topic": "ai",
+   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "source": "openai.com",
+   "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg",
+   "lang": "en",
+   "score": 2.906,
+   "status": "full",
+   "title_en": "GPT-6.3 Astra",
+   "title_zh": "GPT-6.3 阿斯特拉",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work. It’s smarter, faster, and a better collaborator.",
+     "zh": "我们推出 GPT‑6.3 Astra，这是我们的新旗舰型号，可满足您最艰苦的工作。它更智能、更快，也是更好的协作者。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra sets a new frontier across coding, visual design, and professional work. Together, these advances unlock the ability to build things end to end that no model could before. On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.",
+     "zh": "GPT-6.3 Astra 在编码、视觉设计和专业工作方面开辟了新的前沿。这些进步共同释放了以前任何模型都无法实现的端到端构建事物的能力。在 Terminal-Bench 4.1 上，GPT-6.3 Astra 的得分高于 Gemini 4 Neon 和 Claude Fable 5.2，而每项任务的成本仅为 Fable 的十分之一。"
+    },
+    {
+     "k": "p",
+     "en": "At medium effort, a setting people more commonly use for day-to-day work, GPT‑6.3 Astra achieves the highest scores and the lowest cost per task across key benchmarks.",
+     "zh": "在中等强度（人们更常用于日常工作的设置）下，GPT-6.3 Astra 在关键基准测试中取得了最高的分数和最低的每项任务成本。"
+    },
+    {
+     "k": "p",
+     "en": "We’re increasing GPT-6.3 Astra usage by 3x compared to GPT-6.2 Astra for ChatGPT Plus, Pro, and Business users to put our frontier model within reach of more people, for more of their work. And in the API, we’re increasing the speeds at which we serve both standard and fast modes by 25%, making GPT-6.3 Astra our fastest frontier model to date.",
+     "zh": "与 GPT-6.2 Astra 相比，我们将 ChatGPT Plus、Pro 和 Business 用户的 GPT-6.3 Astra 使用量增加了 3 倍，让更多人能够使用我们的前沿模型，完成更多工作。在 API 中，我们将标准模式和快速模式的服务速度提高了 25%，使 GPT-6.3 Astra 成为迄今为止最快的前沿模型。"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra is also a better collaborator—it communicates clearly, uses your context effectively, and better gets what you mean. Early testers especially appreciated how approachable it felt, even when working through complex ideas.",
+     "zh": "GPT-6.3 Astra 也是一个更好的协作者——它能够清晰地沟通，有效地利用您的上下文，并且更好地理解您的意思。早期的测试人员特别欣赏它的平易近人的感觉，即使是在处理复杂的想法时也是如此。"
+    },
+    {
+     "k": "p",
+     "en": "And for the first time, Astra can perceive motion and sound directly. This allows it to understand how speech, audio, and action fit together, picking up on details that a transcript or still frames would miss.",
+     "zh": "Astra 第一次可以直接感知运动和声音。这使得它能够理解语音、音频和动作如何组合在一起，拾取文字记录或静止帧可能遗漏的细节。"
+    },
+    {
+     "k": "h",
+     "en": "Software and hardware engineering",
+     "zh": "软件和硬件工程"
+    },
+    {
+     "k": "p",
+     "en": "Internal designers and early testers found GPT-6.3 Astra’s frontend designs to be more stylistically creative and responsive. Across 855 website prompts, reviewers preferred the sites built by GPT‑6.3 Astra over those built by GPT‑6.2 Astra in nearly four out of five comparisons.",
+     "zh": "内部设计师和早期测试人员发现 GPT-6.3 Astra 的前端设计在风格上更具创意和响应能力。在 855 个网站提示中，在五分之四的比较中，审阅者更喜欢由 GPT-6.3 Astra 构建的网站，而不是由 GPT-6.2 Astra 构建的网站。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra is better at learning from how a team has built and tested similar features and following the project’s conventions. It’s also better at judging when to involve a developer. If a test won’t run, Astra is more likely to investigate and resolve the issue on its own.",
+     "zh": "GPT-6.3 Astra 更擅长学习团队如何构建和测试类似功能并遵循项目惯例。它还可以更好地判断何时让开发人员参与进来。如果测试无法运行，Astra 更有可能自行调查并解决问题。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra sets a new high of 89.6% on the Vals AI Code Migration(opens in a new window) benchmark, which measures how well models can rewrite programs in another language without changing how they work. With a single prompt, an early tester used Astra to build a tool for bringing games to Apple devices. It translates shaders—the code behind visual effects like reflections on water—from DirectX and Vulkan to Metal, Apple’s graphics API.",
+     "zh": "GPT-6.3 Astra 在 Vals AI 代码迁移（在新窗口中打开）基准测试中创下了 89.6% 的新高，该基准衡量模型在不改变程序工作方式的情况下用另一种语言重写程序的能力。通过一个提示，早期测试人员使用 Astra 构建了一个将游戏移植到 Apple 设备上的工具。它将着色器（视觉效果（如水面反射）背后的代码）从 DirectX 和 Vulkan 转换为 Apple 的图形 API Metal。"
+    },
+    {
+     "k": "h",
+     "en": "Physical engineering",
+     "zh": "物理工程"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra sets a new standard for professional engineering capabilities across mechanical engineering, electrical engineering, and simulation. Astra can take on more complex engineering tasks and is better at seeing them through. Improvements in 3D visual understanding and engineering knowledge help Astra take on time-intensive tasks like converting 3D models into 2D technical drawings, laying out complex circuit boards, and working with dense assemblies. It’s also better at working across multiple stages of an engineering project, including running simulations and using the results to refine a design for greater efficiency and performance, as we recently highlighted in our work with Mazda.",
+     "zh": "GPT-6.3 Astra 为机械工程、电气工程和仿真领域的专业工程能力设立了新标准。 Astra 可以承担更复杂的工程任务，并且更擅长完成这些任务。 3D 视觉理解和工程知识的改进帮助 Astra 承担时间密集型任务，例如将 3D 模型转换为 2D 技术图纸、布置复杂的电路板以及处理密集的组件。正如我们最近在与马自达的合作中所强调的那样，它也更擅长跨工程项目的多个阶段工作，包括运行模拟并使用结果来完善设计以提高效率和性能。"
+    },
+    {
+     "k": "h",
+     "en": "Visual and audio intelligence",
+     "zh": "视觉和听觉智能"
+    },
+    {
+     "k": "p",
+     "en": "Until now, our models have relied on tools to analyze recordings, for example by transcribing speech or extracting individual frames from a video. GPT‑6.3 Astra can process sound directly as tokens, much as it does text and images, allowing it to pick up on changes in a speaker’s tone and background sounds a transcript might miss. In video, Astra can pick up on movements too subtle to notice in still frames and understand how sounds line up with the action on screen.",
+     "zh": "到目前为止，我们的模型一直依赖工具来分析录音，例如通过转录语音或从视频中提取单个帧。 GPT-6.3 Astra 可以直接将声音作为标记进行处理，就像处理文本和图像一样，使其能够捕捉到抄本可能错过的说话者语气和背景声音的变化。在视频中，Astra 可以捕捉到在静止帧中难以察觉的细微动作，并了解声音如何与屏幕上的动作保持一致。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra can also encode video frames together, a form of compression that uses fewer tokens than processing each frame individually. This makes video analysis faster and less expensive. To catch details it might otherwise miss, Astra can also decide when to revisit a few seconds of an hour-long video at a higher frame rate or listen again to a short exchange.",
+     "zh": "GPT-6.3 Astra 还可以将视频帧编码在一起，这是一种比单独处理每个帧使用更少令牌的压缩形式。这使得视频分析更快、成本更低。为了捕捉可能会错过的细节，Astra 还可以决定何时以更高的帧速率重新观看长达一小时的视频中的几秒钟或再次收听简短的交流。"
+    },
+    {
+     "k": "p",
+     "en": "We gave GPT‑6.3 Astra an AI-generated video of a tennis rally from a single camera angle behind the server. By listening for each racket hit and watching the movements of the players and the ball, Astra reconstructed the ball’s path in three dimensions, including a perspective view showing how high the ball cleared the net, and an overhead view showing where it bounced.",
+     "zh": "我们从服务器后面的单个摄像机角度向 GPT-6.3 Astra 提供了人工智能生成的网球拉力赛视频。通过聆听每次球拍击打并观察球员和球的运动，Astra 在三个维度上重建了球的路径，包括显示球出网高度的透视图，以及显示球弹跳位置的俯视图。"
+    },
+    {
+     "k": "h",
+     "en": "Creating and communicating with video",
+     "zh": "创建视频并进行交流"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra is our best model yet for accelerating creative work, with higher-quality outputs in domains like marketing, design, gaming, and entertainment. This model is substantially better at creating and editing videos and animations—improvements in visual reasoning and coding help it follow a storyboard more closely, create more natural movement, and make precise changes to a scene according to your vision. It’s able to create vivid worlds with a cohesive story, pacing, and dialogue, enabling more people to bring their vision to life.",
+     "zh": "GPT-6.3 Astra 是我们迄今为止加速创意工作的最佳模型，在营销、设计、游戏和娱乐等领域提供更高质量的输出。该模型在创建和编辑视频和动画方面表现得更好，视觉推理和编码方面的改进有助于它更紧密地遵循故事板，创建更自然的运动，并根据您的视觉对场景进行精确的更改。它能够通过连贯的故事、节奏和对话创造生动的世界，让更多的人将他们的愿景变成现实。"
+    },
+    {
+     "k": "p",
+     "en": "At OpenAI, our product teams have been using 6.3 Astra to take ideas end-to-end from message to functional prototypes to narrated walkthroughs, while marketing teams have used it to bring storyboards to life.",
+     "zh": "在 OpenAI，我们的产品团队一直在使用 6.3 Astra 将想法从消息到功能原型再到解说演练，而营销团队则使用它来将故事板变为现实。"
+    },
+    {
+     "k": "h",
+     "en": "Professional work",
+     "zh": "专业工作"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra can solve more difficult problems across disciplines and complete assignments to a higher degree of polish. It’s better at keeping track of important details over the course of a long project and connecting information across documents, images, video, and apps like Slack.",
+     "zh": "GPT-6.3 Astra 可以跨学科解决更困难的问题，并更完美地完成作业。它更擅长在长期项目过程中跟踪重要细节，并跨文档、图像、视频和 Slack 等应用程序连接信息。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra handles complex investment banking and financial modeling work more reliably. It shows stronger judgment in identifying what drives a company’s performance, spotting subtle patterns across financial documents, and explaining what they mean for investors.",
+     "zh": "GPT-6.3 Astra 能够更可靠地处理复杂的投资银行和金融建模工作。它在确定推动公司业绩的因素、发现财务文件中的微妙模式以及解释它们对投资者的意义方面表现出更强的判断力。"
+    },
+    {
+     "k": "p",
+     "en": "It will also power Astra for Law, which pairs the model with specialized instructions and search tools to help legal professionals find relevant case law, draft briefs, and conduct legal research.",
+     "zh": "它还将为 Astra for Law 提供支持，该模型将模型与专门的说明和搜索工具配对，以帮助法律专业人士查找相关判例法、起草摘要并进行法律研究。"
+    },
+    {
+     "k": "h",
+     "en": "Persistent mode",
+     "zh": "持久模式"
+    },
+    {
+     "k": "p",
+     "en": "With GPT‑6.3 Astra, we’re introducing persistent mode in Codex and the Responses API. Persistent mode gives Astra more time to work on a single request than it would typically spend, even at max effort. It can work independently for hours, sometimes for more than a day, questioning its assumptions and using what it learns from each attempt to improve the next.",
+     "zh": "借助 GPT-6.3 Astra，我们在 Codex 和 Responses API 中引入了持久模式。持久模式为 Astra 提供了比通常花费更多的时间来处理单个请求，即使在最大努力下也是如此。它可以独立工作几个小时，有时甚至超过一天，质疑其假设并利用从每次尝试中学到的知识来改进下一次。"
+    },
+    {
+     "k": "p",
+     "en": "For an animation, Astra can build a custom renderer and fine-tune the lighting until it looks perfect. For a game, it can simulate thousands of playthroughs to find and resolve sudden spikes in difficulty.",
+     "zh": "对于动画，Astra 可以构建自定义渲染器并微调照明，直到看起来完美为止。对于游戏来说，它可以模拟数千次游戏，以发现并解决突然出现的难度峰值。"
+    },
+    {
+     "k": "p",
+     "en": "We see the benefits of that extra time on two of our hardest internal evaluations. Given up to 24 hours per problem, GPT‑6.3 Astra in persistent mode scored 78.5% on a set of difficult mathematical research problems that were open when first posed, up from 67.3% at max effort. On our KernelGen 1P benchmark, which tests the ability to write correct, high-performance kernels for custom AI hardware, it scored 76.5%, up from 60.8% at max effort.",
+     "zh": "我们在两项最艰难的内部评估中看到了额外时间的好处。每个问题的处理时间长达 24 小时，在持续模式下，GPT-6.3 Astra 在一系列首次提出时开放的困难数学研究问题上得分为 78.5%，高于最大努力时的 67.3%。在我们的 KernelGen 1P 基准测试中，该基准测试了为定制 AI 硬件编写正确的高性能内核的能力，它的得分为 76.5%，高于最大努力时的 60.8%。"
+    },
+    {
+     "k": "h",
+     "en": "Safety and alignment",
+     "zh": "安全和对准"
+    },
+    {
+     "k": "p",
+     "en": "We’ve expanded our safety evaluations and updated our safeguards to deploy GPT-6.3 Astra and its new capabilities.",
+     "zh": "我们扩大了安全评估并更新了保障措施，以部署 GPT-6.3 Astra 及其新功能。"
+    },
+    {
+     "k": "p",
+     "en": "Since GPT-6.3 Astra can natively understand audio and video, we’ve adapted how we evaluate and safeguard these inputs. Our safety checks review transcripts of audio and video uploads, and selected video frames for biological and cyber-specific risks.",
+     "zh": "由于 GPT-6.3 Astra 本身可以理解音频和视频，因此我们调整了评估和保护这些输入的方式。我们的安全检查会审查音频和视频上传的记录，并选择视频帧以应对生物和网络特定风险。"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra meets the same thresholds as GPT-6.2 Astra under our Preparedness Framework: Critical for cybersecurity and High for both biological and chemical capabilities and AI self-improvement.",
+     "zh": "在我们的准备框架下，GPT-6.3 Astra 符合与 GPT-6.2 Astra 相同的阈值：对于网络安全至关重要，对于生物和化学能力以及人工智能自我完善而言很高。"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6.3 Astra performed similarly to GPT-6.2 Astra on most of our alignment evaluations. We trained GPT-6.3 Astra to be more helpful and better at working through obstacles. In testing, it completed more tasks when alternative approaches were permitted. However, in some evaluations, it was also more likely to continue past warnings or take actions beyond what the user had asked it to do. These regressions were primarily in lower-severity behaviors.",
+     "zh": "在我们的大多数对齐评估中，GPT-6.3 Astra 的表现与 GPT-6.2 Astra 类似。我们对 GPT-6.3 Astra 进行了培训，使其在克服障碍方面更有帮助、更出色。在测试中，当允许使用替代方法时，它完成了更多任务。然而，在一些评估中，它也更有可能继续过去的警告或采取超出用户要求的操作。这些倒退主要发生在严重程度较低的行为中。"
+    },
+    {
+     "k": "p",
+     "en": "We’ve also improved GPT-6.3 Astra’s ability to distinguish between disallowed and allowed requests. In our evaluations of challenging prompts, it achieved a lower rate of unnecessary refusals while handling requests for disallowed content safely at a similar rate to GPT‑6.2 Astra.",
+     "zh": "我们还改进了 GPT-6.3 Astra 区分不允许和允许的请求的能力。在我们对具有挑战性的提示的评估中，它实现了较低的不必要拒绝率，同时以与 GPT-6.2 Astra 类似的速度安全地处理不允许内容的请求。"
+    },
+    {
+     "k": "p",
+     "en": "For cybersecurity requests, our safeguards may still block legitimate work more often than we intend. We’ll continue to calibrate these safeguards to minimize unnecessary disruptions. Individual security researchers can express interest in joining the Daybreak Blue alpha for GPT‑6 Astra(opens in a new window) as we prepare to bring more capable models to more of the security community.",
+     "zh": "对于网络安全请求，我们的保护措施可能仍会比我们预期更频繁地阻止合法工作。我们将继续调整这些保障措施，以尽量减少不必要的干扰。随着我们准备为更多的安全社区带来更强大的模型，个人安全研究人员可以表达加入 GPT-6 Astra(opens in a new window) 的 Daybreak Blue alpha 的兴趣。"
+    },
+    {
+     "k": "h",
+     "en": "Pricing and availability",
+     "zh": "定价和供货情况"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑6.3 Astra is rolling out starting today in ChatGPT and Codex for all Plus, Pro, Business, Edu, and Enterprise users, as well as in the API as gpt-6.3-astra. In the API, prices per million tokens are unchanged from GPT-6.2 Astra ($8 for input, $0.40 for cached input, and $40 for output, all per million tokens).",
+     "zh": "GPT-6.3 Astra 从今天开始在 ChatGPT 和 Codex 中面向所有 Plus、Pro、Business、Edu 和 Enterprise 用户推出，并在 API 中作为 gpt-6.3-astra 推出。在 API 中，每百万代币的价格与 GPT-6.2 Astra 相同（输入为 8 美元，缓存输入为 0.40 美元，输出为 40 美元，均为每百万代币）。"
+    },
+    {
+     "k": "p",
+     "en": "We’re rolling out audio and video understanding with GPT‑6.3 Astra in ChatGPT and Codex. To get started, simply drop in a video or audio recording and ask Astra a question about it. Developers can also access audio and video understanding capabilities through the Responses API and the Agents API.",
+     "zh": "我们正在 ChatGPT 和 Codex 中推出使用 GPT-6.3 Astra 的音频和视频理解功能。首先，只需放入视频或音频录音并向 Astra 询问相关问题即可。开发人员还可以通过Responses API和Agents API访问音频和视频理解功能。"
+    },
+    {
+     "k": "p",
+     "en": "You can enable persistent mode in your Codex settings.",
+     "zh": "您可以在 Codex 设置中启用持久模式。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "8d786372dc",
+   "topic": "tech",
+   "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
+   "lang": "en",
+   "score": 2.905,
+   "status": "full",
+   "title_en": "Cosmopolitan v5.0",
+   "title_zh": "大都会 v5.0",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX-approved polyglot format that runs natively on Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS with the best performance and reliability.",
+     "zh": "Cosmopolitan Libc 使 C/C++ 成为一次构建、随处运行的语言，就像 Java 一样，只不过它不需要解释器或虚拟机。相反，它重新配置现有的 GCC 和 Clang 以输出 POSIX 批准的多语言格式，该格式可在 Linux + Mac + Windows + FreeBSD + OpenBSD 7.3 + NetBSD + BIOS 上本机运行，具有最佳性能和可靠性。"
+    },
+    {
+     "k": "p",
+     "en": "This release elevates the quality of cosmo significantly. For starters, it fixes one of our most embarrassing historical quirks, of using errno values that are symbolic rather than constants. Therefore our changes to the C/C++ language for switching on case symbol: will no longer be necessary and will be removed in the next release. We now have thread scalable malloc() and realloc() functions, thanks to our new restartable sequence dlmalloc wrapper and clever cosmo_mremap() tricks across OSes. APIs like open_memstream() are now available. Our fscanf() impl is now outstandingly perfect and POSIX conformant. On Windows we have much better path handling and a true vfork() implementation. The C11 threads API is now available. The clock_gettime() function now polyfills quirks with BSD OSes calling the monotonic clock boottime. The APE executable format now has better defined notes for BSD OSes. It's no longer needed to morph the binary at startup to support TLS on some OSes, since we now rewrite the GCC/Clang outputted assembly code, to replace TLS operations with function calls to libc that get the TLS value at runtime very fast. Another huge and significant improvement, is that we now have a proper reliable fcntl file lock implementation for windows, needed by SQLite.",
+     "zh": "此版本显着提高了 cosmo 的质量。首先，它解决了我们最尴尬的历史怪癖之一，即使用象征性的而不是常量的 errno 值。因此，我们对 C/C++ 语言进行的用于切换大小写符号的更改：将不再需要，并将在下一版本中删除。我们现在拥有线程可扩展的 malloc() 和 realloc() 函数，这要归功于我们新的可重新启动序列 dlmalloc 包装器和跨操作系统的巧妙的 cosmo_mremap() 技巧。像 open_memstream() 这样的 API 现已可用。我们的 fscanf() impl 现在非常完美并且符合 POSIX 标准。在 Windows 上，我们有更好的路径处理和真正的 vfork() 实现。 C11 线程 API 现已推出。现在，clock_gettime() 函数通过调用单调时钟启动时间的 BSD 操作系统来填充怪癖。 APE 可执行格式现在为 BSD 操作系统提供了更好的定义注释。不再需要在启动时改变二进制文件来支持某些操作系统上的 TLS，因为我们现在重写了 GCC/Clang 输出的汇编代码，用对 libc 的函数调用替换 TLS 操作，从而在运行时非常快速地获取 TLS 值。另一个巨大而显着的改进是，我们现在为 Windows 提供了 SQLite 所需的正确可靠的 fcntl 文件锁实现。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "a520dc7 Upgrade to GCC 16.2 and LLVM 23",
+      "adc7a32 Add pure-DSP audio-to-MIDI transcriber (#1538)",
+      "6d26dd2 Implement fexecve on NetBSD and Windows (#1531)",
+      "aefad27 Add bootstrap binary for elf2pe",
+      "b0cebef Fix GetProgramExecutableName() on NetBSD (#1529)",
+      "34fa4ed Update Fexecve to try execveat first on Linux (#1528)",
+      "c7c9916 Fix (f)execve tests under landlock make (#1527)",
+      "88848af Fix bugs in ctl",
+      "e0c68ba Import some bug fixes from Musl Libc",
+      "bc6f307 Update MaxMind library",
+      "7bc687d Fix warning with my Emacs config",
+      "1bc2a45 Make process initialization go faster",
+      "6ad44a1 Remove dated and incomplete romanize example",
+      "9607bee Make Plinko more hackable",
+      "2143d61 Improve POSIX conformance of freopen()",
+      "fdea248 Rewrite fexecve for better zipos & APE handling (#888)",
+      "c7d64e1 fix(execve-sysv): on shell fallback always terminate argv even when argc == 0 (#1525)",
+      "977d101 fix: include __program_executable_name in stack mapping even if argc == 0 (#1519)",
+      "3293fad cleanup remnants of kErrnoNames (#1507)",
+      "0368456 Fix bug with complex math",
+      "4a47191 Make qsort not depend on malloc",
+      "a831042 Clean up some code",
+      "b4b5af4 Support C11 threads API",
+      "18e3a2e Improve invalid lock timestamp checking",
+      "bc37215 Fix EINTR bug in pthread_cond_timedwait",
+      "7e35bc8 Fix past timestamp lock bug on Windows and XNU",
+      "6eb8da2 Fix NetBSD lock signal bug",
+      "0b80275 Introduce pthread_mutex_clocklock()",
+      "ee883ea Introduce nsync_mu_timedlock",
+      "7666e63 Fix issue with RLIMIT_NOFILE on Windows",
+      "60734c7 Improve smoothsort",
+      "deb866e Remove openmp_test",
+      "ad16ba5 Add llround, llroundf, and llroundl",
+      "db04142 Increase turfwar queue size",
+      "eedf7d2 Add some headers and stubs (#1474)",
+      "9ba2b50 Set PF_INET = 2 on Windows (#1441)",
+      "7ecf16e Remove conflicting defines in windowsesque.h (#1467)",
+      "db617bf Update lsqlite3 documentation link comments (#1428)",
+      "9b1285b Update onError in definition.lua (#1442)",
+      "b444b3a Fix regressions in strcasechr, wcschr, strchr16",
+      "b0fdf97 Syntax highlight .inc files",
+      "2f78645 Fix VSCode",
+      "694ef1a Remove optlinux from github actions",
+      "bc0fc70 Remove more miniaudio.h ifdefs",
+      "bea62f3 Upgrade miniaudio to v0.11.23",
+      "dee2527 Use --std=gnu17 for cosmocc (#1452)",
+      "5ddb5c2 Make improvements Open flags (e.g. O_CREAT) are now constantsError numbers (e.g. EINVAL) are now constantsSignal numbers (e.g. SIGINT) are now constantsfcntl() file locks now work properly on WindowsSignificantly improve Windows path handling codeImplement true vfork() on Windows and make fork() fasterImplement scanf %[charset] support and improve conformanceIntroduce $COSMOSDRIVE so you can use Windows 11 dev drivesFix stdio seek/tell bug and make stdio locks faster and saferChange TLS ABI to use tlscc wrapper that inserts function callsMake malloc() faster on all platforms using new cosmo_shard() apiMake malloc() fast like tcmalloc on Linux using restartable sequencesImprove fsync() and fdatasync() polyfills so they abstract robustnessFix CLOCK_BOOTTIME and CLOCK_MONOTONIC on XNU so it reflects uptimeFix bugs in Windows overlapped code that could possibly cause crashFix bugs in Windows signal code that could possibly cause crashMake symlinks with multiple components work right on WindowsAdd FreeBSD ELF note to remove SIGBUS issue and other quirksSupport symlinks on Windows under non-administrator accountsMake kisdangerous() scalable by adding radix trie to mmap()Make large realloc() operations zero-cost on all platformsFix bugs in readdir() on Windows where d_reclen wasn't setMake all system call wrappers memory safe (raises EFAULT)Fix bugs in poll() and select() on Windows with 64+ fdsFix bug in madvise() on Windows that could cause crashSupport WUNTRACED, SIGSTOP, and SIGCONT on WindowsIncrease x86 image base from 0x400000 to 0x4200000Introduce -msysv and -mtinylinux flags to cosmoccFix issues with siglongjmp() on XNU and NetBSDMake pthread_barrier_wait() work correctlyMake clock_gettime() faster on FreeBSD ARMSupport file mode bits better on WindowsImprove performance of string librariesRaise EILSEQ when creating evil pathsFix std::terminate to not use mallocModernize more c11 and c23 featuresMake pthread_once() exception safeSupport RLIMIT_CPU on WindowsIntroduce HACL* cryptographyIntroduce cosmopolitan makeIntroduce fasterzip programIntroduce open_memstream()Introduce dedupe programIntroduce arc4random()Introduce f2fs support",
+      "Open flags (e.g. O_CREAT) are now constants",
+      "Error numbers (e.g. EINVAL) are now constants",
+      "Signal numbers (e.g. SIGINT) are now constants",
+      "fcntl() file locks now work properly on Windows",
+      "Significantly improve Windows path handling code",
+      "Implement true vfork() on Windows and make fork() faster",
+      "Implement scanf %[charset] support and improve conformance",
+      "Introduce $COSMOSDRIVE so you can use Windows 11 dev drives",
+      "Fix stdio seek/tell bug and make stdio locks faster and safer",
+      "Change TLS ABI to use tlscc wrapper that inserts function calls",
+      "Make malloc() faster on all platforms using new cosmo_shard() api",
+      "Make malloc() fast like tcmalloc on Linux using restartable sequences",
+      "Improve fsync() and fdatasync() polyfills so they abstract robustness",
+      "Fix CLOCK_BOOTTIME and CLOCK_MONOTONIC on XNU so it reflects uptime",
+      "Fix bugs in Windows overlapped code that could possibly cause crash",
+      "Fix bugs in Windows signal code that could possibly cause crash",
+      "Make symlinks with multiple components work right on Windows",
+      "Add FreeBSD ELF note to remove SIGBUS issue and other quirks",
+      "Support symlinks on Windows under non-administrator accounts",
+      "Make kisdangerous() scalable by adding radix trie to mmap()",
+      "Make large realloc() operations zero-cost on all platforms",
+      "Fix bugs in readdir() on Windows where d_reclen wasn't set",
+      "Make all system call wrappers memory safe (raises EFAULT)",
+      "Fix bugs in poll() and select() on Windows with 64+ fds",
+      "Fix bug in madvise() on Windows that could cause crash",
+      "Support WUNTRACED, SIGSTOP, and SIGCONT on Windows",
+      "Increase x86 image base from 0x400000 to 0x4200000",
+      "Introduce -msysv and -mtinylinux flags to cosmocc",
+      "Fix issues with siglongjmp() on XNU and NetBSD",
+      "Make pthread_barrier_wait() work correctly",
+      "Make clock_gettime() faster on FreeBSD ARM",
+      "Support file mode bits better on Windows",
+      "Improve performance of string libraries",
+      "Raise EILSEQ when creating evil paths",
+      "Fix std::terminate to not use malloc",
+      "Modernize more c11 and c23 features",
+      "Make pthread_once() exception safe",
+      "Support RLIMIT_CPU on Windows",
+      "Introduce HACL* cryptography",
+      "Introduce cosmopolitan make",
+      "Introduce fasterzip program",
+      "Introduce open_memstream()",
+      "Introduce dedupe program",
+      "Introduce arc4random()",
+      "Introduce f2fs support",
+      "f1dc5cf Make redbean probe for port on bind failure (#1451)",
+      "f1e83d5 Add IPv6 support to getifaddrs() on Linux (#1415)",
+      "2fe8338 Better mtimes for github workflow build cache (#1421)",
+      "4ca513c Add C++ to README (#1407)",
+      "455910e Make more shared_ptr fixes (#1401)",
+      "9c68bc1 Cache .cosmocc and o for github workflows (#1400)",
+      "66d1050 Correctly implement weak_ptr assignment/copy/moves (#1399)",
+      "fbc4fcb Get GDB working",
+      "afc986f Fix shared_ptr::owner_before (#1390)",
+      "5eb7cd6 Add support for getcpu() system call to pledge() (#1387)",
+      "a8ed4fd Add NetBSD evbarm and fix segfault (#1384)",
+      "7b69652 Add -k OSNAME flag to apelink (#1383)",
+      "b235492 Add usertrust certificate (#1382)",
+      "fc81fd8 Support additional architectures in apelink (#1381)",
+      "38930de Make tool for replacing ELF strings (#1344)",
+      "0e557d0 Check downloaded gcc/clang checksums (#1367)",
+      "1d676b3 Make cosmoranlib executable (#1366)",
+      "10a92ce Support building cosmocc on MacOS (#1365)",
+      "42a9ed0 Adds some NT functions (#1358)",
+      "12cb066 Clarify unix.mapshared versus file locks (#1355)",
+      "7f6a7d6 Fix sigaction example code (#1363)",
+      "21968ac Standard make path (#1353)",
+      "98861b2 Make some style fixes to prng code",
+      "dab6d7a Resolve multiple definition of __sig (fixes #1346) (#1352)"
+     ],
+     "zh": [
+      "a520dc7 升级到 GCC 16.2 和 LLVM 23",
+      "adc7a32 添加纯 DSP 音频到 MIDI 转录器 (#1538)",
+      "6d26dd2 在 NetBSD 和 Windows 上实现 fexecve (#1531)",
+      "aefad27 为 elf2pe 添加引导程序二进制文件",
+      "b0cebef 修复 NetBSD 上的 GetProgramExecutableName() (#1529)",
+      "34fa4ed 更新 Fexecve 以首先在 Linux 上尝试 execveat (#1528)",
+      "c7c9916 修复 landlock make 下的 (f)execve 测试 (#1527)",
+      "88848af 修复 ctl 中的错误",
+      "e0c68ba 从 Musl Libc 导入一些错误修复",
+      "bc6f307 更新 MaxMind 库",
+      "7bc687d 修复我的 Emacs 配置的警告",
+      "1bc2a45 使进程初始化更快",
+      "6ad44a1 删除过时且不完整的罗马化示例",
+      "9607bee 使 Plinko 更容易被黑客攻击",
+      "2143d61 提高 freopen() 的 POSIX 一致性",
+      "fdea248 重写 fexecve 以实现更好的 zipos 和 APE 处理 (#888)",
+      "c7d64e1 修复（execve-sysv）：在 shell 后备上，即使 argc == 0 也始终终止 argv (#1525)",
+      "977d101 修复：即使 argc == 0，也将 __program_executable_name 包含在堆栈映射中 (#1519)",
+      "3293fad 清理 kErrnoNames 的残留物 (#1507)",
+      "0368456 修复复杂数学的错误",
+      "4a47191 使 qsort 不依赖于 malloc",
+      "a831042 清理一些代码",
+      "b4b5af4 支持 C11 线程 API",
+      "18e3a2e 改进无效锁时间戳检查",
+      "bc37215 修复 pthread_cond_timedwait 中的 EINTR 错误",
+      "7e35bc8 修复 Windows 和 XNU 上过去的时间戳锁定错误",
+      "6eb8da2 修复 NetBSD 锁定信号错误",
+      "0b80275 引入pthread_mutex_clocklock()",
+      "ee883ea引入nsync_mu_timedlock",
+      "7666e63 修复 Windows 上的 RLIMIT_NOFILE 问题",
+      "60734c7 改进平滑排序",
+      "deb866e 删除 openmp_test",
+      "ad16ba5 添加 llround、llroundf 和 llroundl",
+      "db04142 增加地盘争夺队列大小",
+      "eedf7d2 添加一些标头和存根 (#1474)",
+      "9ba2b50 在 Windows 上设置 PF_INET = 2 (#1441)",
+      "7ecf16e 删除 windowsesque.h 中冲突的定义 (#1467)",
+      "db617bf 更新 lsqlite3 文档链接注释 (#1428)",
+      "9b1285b 更新定义.lua 中的 onError (#1442)",
+      "b444b3a 修复 strcasechr、wcschr、strchr16 中的回归",
+      "b0fdf97 语法高亮 .inc 文件",
+      "2f78645 修复 VSCode",
+      "694ef1a 从 github 操作中删除 optlinux",
+      "bc0fc70 删除更多 miniaudio.h ifdef",
+      "bea62f3 将miniaudio升级到v0.11.23",
+      "dee2527 对 cosmocc 使用 --std=gnu17 (#1452)",
+      "5ddb5c2 进行改进 打开标志（例如 O_CREAT）现在是常量错误号（例如 EINVAL）现在是常量信号号（例如 SIGINT）现在是常量fcntl() 文件锁现在可以在 Windows 上正常工作显着改进 Windows 路径处理代码在 Windows 上实现真正的 vfork() 并使 fork() 更快实现 scanf %[charset] 支持并提高一致性介绍$COSMOSDRIVE，这样您就可以使用 Windows 11 开发驱动器修复 stdio 查找/告知错误，使 stdio 锁定更快、更安全更改 TLS ABI 以使用插入函数调用的 tlscc 包装器使用新的 cosmo_shard() api 在所有平台上更快地使用 malloc() 使用可重新启动的序列在 Linux 上使 malloc() 像 tcmalloc 一样快速改进 fsync() 和 fdatasync() 多填充，以便抽象稳健性修复XNU 上的 CLOCK_BOOTTIME 和 CLOCK_MONOTONIC 使其反映正常运行时间修复 Windows 重叠代码中可能导致崩溃的错误修复 Windows 信号代码中可能导致崩溃的错误使具有多个组件的符号链接在 Windows 上正常工作添加 FreeBSD ELF 注释以消除 SIGBUS 问题和其他怪癖在非管理员帐户下支持 Windows 上的符号链接通过向 mmap() 添加基数 trie 使 kisdangerous() 可扩展大型 realloc() 操作在所有平台上零成本修复 Windows 上未设置 d_reclen 的 readdir() 中的错误使所有系统调用包装器内存安全（引发 EFAULT）修复 Windows 上 poll() 和 select() 中的错误，并使用 64+ fds修复 Windows 上 madvise() 中可能导致崩溃的错误在 Windows 上支持 WUNTRACED、SIGSTOP 和 SIGCONT 增加 x86 映像库0x400000 至 0x4200000向 cosmocc 引入 -msysv 和 -mtinylinux 标志修复 XNU 和 NetBSD 上 siglongjmp() 的问题使 pthread_barrier_wait() 正常工作使 FreeBSD ARMS 上的clock_gettime() 更快在 Windows 上更好地支持文件模式位提高字符串库的性能创建邪恶路径时提高 EILSEQ 将 std::terminate 修复为不使用 malloc 现代化更多 c11 和 c23 功能使 pthread_once() 异常安全在 Windows 上支持 RLIMIT_CPU 引入 HACL* 加密引入 cosmopolitan make 引入 fastzip 程序引入 open_memstream() 引入重复数据删除程序引入 arc4random() 引入 f2fs 支持",
+      "打开标志（例如 O_CREAT）现在是常量",
+      "错误号（例如 EINVAL）现在是常量",
+      "信号编号（例如 SIGINT）现在是常量",
+      "fcntl() 文件锁现在可以在 Windows 上正常工作",
+      "显着改进 Windows 路径处理代码",
+      "在 Windows 上实现真正的 vfork() 并使 fork() 更快",
+      "实施 scanf %[charset] 支持并提高一致性",
+      "引入 $COSMOSDRIVE，以便您可以使用 Windows 11 开发驱动器",
+      "修复 stdio 查找/告诉错误并使 stdio 锁定更快、更安全",
+      "更改 TLS ABI 以使用插入函数调用的 tlscc 包装器",
+      "使用新的 cosmo_shard() api 使 malloc() 在所有平台上更快",
+      "使用可重新启动序列使 malloc() 像 Linux 上的 tcmalloc 一样快速",
+      "改进 fsync() 和 fdatasync() 填充函数，使其具有鲁棒性",
+      "修复 XNU 上的 CLOCK_BOOTTIME 和 CLOCK_MONOTONIC，使其反映正常运行时间",
+      "修复 Windows 重叠代码中可能导致崩溃的错误",
+      "修复 Windows 信号代码中可能导致崩溃的错误",
+      "使多个组件的符号链接在 Windows 上正常工作",
+      "添加 FreeBSD ELF 注释以消除 SIGBUS 问题和其他怪癖",
+      "支持非管理员帐户下 Windows 上的符号链接",
+      "通过向 mmap() 添加基数 trie 使 kisdangerous() 可扩展",
+      "使大型 realloc() 操作在所有平台上零成本",
+      "修复 Windows 上 readdir() 中未设置 d_reclen 的错误",
+      "使所有系统调用包装器内存安全（引发 EFAULT）",
+      "修复 Windows 上具有 64 个以上 fd 的 poll() 和 select() 中的错误",
+      "修复 Windows 上 madvise() 中可能导致崩溃的错误",
+      "在 Windows 上支持 WUNTRACED、SIGSTOP 和 SIGCONT",
+      "将 x86 映像基数从 0x400000 增加到 0x4200000",
+      "将 -msysv 和 -mtinylinux 标志引入 cosmocc",
+      "修复 XNU 和 NetBSD 上的 siglongjmp() 问题",
+      "使 pthread_barrier_wait() 正常工作",
+      "使 Clock_gettime() 在 FreeBSD ARM 上更快",
+      "在 Windows 上更好地支持文件模式位",
+      "提高字符串库的性能",
+      "创建邪恶路径时提高 EILSEQ",
+      "修复 std::terminate 以不使用 malloc",
+      "对更多 c11 和 c23 功能进行现代化改造",
+      "使 pthread_once() 异常安全",
+      "在 Windows 上支持 RLIMIT_CPU",
+      "引入 HACL* 加密技术",
+      "引入国际化品牌",
+      "引入fasterzip程序",
+      "引入open_memstream()",
+      "引入重复数据删除程序",
+      "引入 arc4random()",
+      "引入 f2fs 支持",
+      "f1dc5cf 在绑定失败时对端口进行 redbean 探测 (#1451)",
+      "f1e83d5 在 Linux 上为 getifaddrs() 添加 IPv6 支持 (#1415)",
+      "2fe8338 更好的 github 工作流构建缓存 mtimes (#1421)",
+      "4ca513c 将 C++ 添加到自述文件 (#1407)",
+      "455910e 进行更多共享指针修复 (#1401)",
+      "9c68bc1 缓存 .cosmocc 和 o 用于 github 工作流程 (#1400)",
+      "66d1050 正确实现weak_ptr赋值/复制/移动(#1399)",
+      "fbc4fcb 让 GDB 工作",
+      "afc986f 修复shared_ptr::owner_before (#1390)",
+      "5eb7cd6 添加对 getcpu() 系统调用对 pledge() 的支持 (#1387)",
+      "a8ed4fd 添加 NetBSD evbarm 并修复段错误 (#1384)",
+      "7b69652 将 -k OSNAME 标志添加到 apelink (#1383)",
+      "b235492 添加用户信任证书 (#1382)",
+      "fc81fd8 支持 apelink 中的其他架构 (#1381)",
+      "38930de 制作替换 ELF 字符串的工具 (#1344)",
+      "0e557d0 检查下载的 gcc/clang 校验和 (#1367)",
+      "1d676b3 使 cosmosanlib 可执行 (#1366)",
+      "10a92ce 支持在 MacOS 上构建 cosmocc (#1365)",
+      "42a9ed0 添加一些 NT 功能 (#1358)",
+      "12cb066 澄清 unix.mapshared 与文件锁 (#1355)",
+      "7f6a7d6 修复 sigaction 示例代码 (#1363)",
+      "21968ac 标准 make 路径 (#1353)",
+      "98861b2 对 prng 代码进行一些样式修复",
+      "dab6d7a 解决 __sig 的多重定义（修复 #1346） (#1352)"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "671670422a",
+   "topic": "ai",
+   "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+   "source": "blog.projectnightcrawler.dev",
+   "image": "https://blog.projectnightcrawler.dev/images/pnc.png",
+   "lang": "en",
+   "score": 2.882,
+   "status": "full",
+   "title_en": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+   "title_zh": "披露 14 个 Windows 零日漏洞的研究员 MSNightmare 据称已死亡",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Lots of people are understandably questioning the earlier post.",
+     "zh": "很多人对之前的帖子提出质疑，这是可以理解的。"
+    },
+    {
+     "k": "p",
+     "en": "Unfortunately, he is indeed gone, and it’s difficult to process. In the coming days or weeks, and possibly longer, fabricated stories and accusations may emerge. We want to stress that any such claims are untrue and appear to be a cheap, pathetic attempt to smear his name shortly before his death, causing people who admired him and his work to look down on him. It’s absolutely vile.",
+     "zh": "不幸的是，他确实走了，而且很难处理。在接下来的几天或几周，甚至可能更长的时间里，捏造的故事和指控可能会出现。我们想强调的是，任何此类说法都是不真实的，而且似乎是在他去世前不久诽谤他的名字的一种廉价而可悲的尝试，导致那些钦佩他和他的作品的人看不起他。这绝对是卑鄙的。"
+    },
+    {
+     "k": "p",
+     "en": "One more thing: before his death, police raided him and confiscated all his equipment and phones, along with his passwords. If you’ve seen activity from him online in the past 24 hours, it wasn’t him. Don’t message any of his accounts on any platform, including email, Twitter, Discord, Signal, or WhatsApp.",
+     "zh": "还有一件事：在他死前，警方突袭了他​​，没收了他所有的设备和手机以及密码。如果您过去 24 小时内在网上看到过他的活动，则表明不是他本人。不要在任何平台上向他的任何帐户发送消息，包括电子邮件、Twitter、Discord、Signal 或 WhatsApp。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6d7f393f59",
+   "topic": "tech",
+   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+   "source": "moreisdifferent.blog",
+   "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
+   "lang": "en",
+   "score": 2.865,
+   "status": "full",
+   "title_en": "Detecting unreported random number generation in scientific papers",
+   "title_zh": "检测科学论文中未报告的随机数生成",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "An anonymous PubPeer comment posted in October has now opened the door to detecting large amounts of unreported random number generator (RNG) usage in scientific datasets, tables, and vector graphics figures.",
+     "zh": "10 月份发布的一条匿名 PubPeer 评论现在为检测科学数据集、表格和矢量图形中大量未报告的随机数生成器 (RNG) 使用打开了大门。"
+    },
+    {
+     "k": "p",
+     "en": "Today Blacklight, a new research integrity company, has announced an initial tranche of 500 papers from Europe PMC believed to have unreported RNG usage, after conducting a large-scale screen with a custom code.",
+     "zh": "今天，一家新的研究诚信公司 Blacklight 宣布了首批 500 篇来自欧洲 PMC 的论文，这些论文在使用自定义代码进行大规模筛选后被认为存在未报告的 RNG 使用情况。"
+    },
+    {
+     "k": "p",
+     "en": "Now I am following by releasing about 400 papers with my own observations of unreported RNG usage, and open sourcing my detection code. Derik Kauffman, the founder of Blacklight, first tipped me off to this method about 6–7 weeks ago, and I promised him I would not reveal anything about it until after he made his announcement.",
+     "zh": "现在我将发布大约 400 篇论文，其中包含我自己对未报告的 RNG 使用情况的观察，并开源了我的检测代码。 Blacklight 的创始人 Derik Kauffman 大约 6-7 周前首次向我透露了这种方法，我向他保证，在他宣布之前我不会透露任何有关此方法的信息。"
+    },
+    {
+     "k": "p",
+     "en": "Derik and I have been chatting regularly since August about our shared interest in how AI can be used for research integrity. In October we both received funding through Lightcone Commons to work on scaling deep paper auditing (forensic metascience) using AI.",
+     "zh": "自 8 月份以来，Derik 和我一直定期讨论我们对如何利用人工智能促进研究诚信的共同兴趣。 10 月份，我们都通过 Lightcone Commons 获得了资金，致力于使用人工智能扩展深度纸质审计（法医元科学）。"
+    },
+    {
+     "k": "p",
+     "en": "It’s worth pointing out that Derik learned about the PubPeer comment from this Substack post by Neuroskeptic, so really this is all due to them! Thank you Neuroskeptic for your eagle eye on PubPeer.",
+     "zh": "值得指出的是，Derik 从 Neuroskeptic 的 Substack 帖子中了解到了 PubPeer 评论，所以这真的都是他们的功劳！感谢 Neuroskeptic 对 PubPeer 的敏锐洞察。"
+    },
+    {
+     "k": "h",
+     "en": "The OG PubPeer comment",
+     "zh": "OG PubPeer 评论"
+    },
+    {
+     "k": "p",
+     "en": "But first, what was so remarkable about that PubPeer comment?",
+     "zh": "但首先，PubPeer 的评论有什么值得注意的地方？"
+    },
+    {
+     "k": "p",
+     "en": "The PubPeer comment concerns data from the following figure from a 2026 Nature Biomedical Engineering article:",
+     "zh": "PubPeer 评论涉及 2026 年《自然生物医学工程》文章中下图的数据："
+    },
+    {
+     "k": "p",
+     "en": "This is a vector graphic, which means the points are specified numerically to high precision within the PDF. These are the sorts of graphics you can zoom in on and they seem to magically stay high resolution.",
+     "zh": "这是矢量图形，这意味着 PDF 中的点以高精度数字指定。您可以放大这些图形，并且它们似乎神奇地保持高分辨率。"
+    },
+    {
+     "k": "p",
+     "en": "The PubPeer commenter goes on to describe how the points in the graphic can be generated using a random number generator in NumPy after setting a seed of 42 using np.random.seed(42).",
+     "zh": "PubPeer 评论者继续描述在使用 np.random.seed(42) 设置种子 42 后如何使用 NumPy 中的随机数生成器生成图形中的点。"
+    },
+    {
+     "k": "p",
+     "en": "The generated numbers match the coordinates extracted from the figure to within 3 decimal places. Only the x-coordinate here is generated. When plotted, the figure’s and the generated x-coordinates are indistinguishable:",
+     "zh": "生成的数字与从图中提取的坐标相匹配，精确到小数点后 3 位。这里仅生成 x 坐标。绘制时，图形和生成的 x 坐标无法区分："
+    },
+    {
+     "k": "p",
+     "en": "The way these numbers were generated was actually a bit complex. Within each group, they were generated as follows after setting the “seed” to 42:",
+     "zh": "这些数字的生成方式实际上有点复杂。在每组中，将“种子”设置为 42 后，它们的生成方式如下："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "300 values from Normal(center, 3)",
+      "80 values from Normal(center, 6)",
+      "10 values from center + Uniform(10, 14)",
+      "10 values from center - Uniform(10, 14)"
+     ],
+     "zh": [
+      "正常的 300 个值（中心，3）",
+      "正常值中的 80 个值（中心，6）",
+      "来自中心的 10 个值 + Uniform(10, 14)",
+      "中心 10 个值 - 均匀(10, 14)"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The complexity of the generation algorithm suggests that the commenter might be an insider. It seems nearly impossible that a sleuth could have figured this out. The fact that they use an anonymous account handle suggests they may be afraid of retaliation for exposing the random number generator usage.1",
+     "zh": "生成算法的复杂性表明评论者可能是内部人士。侦探似乎几乎不可能弄清楚这一点。他们使用匿名帐户句柄的事实表明，他们可能担心因暴露随机数生成器的使用而遭到报复。1"
+    },
+    {
+     "k": "p",
+     "en": "While by default NumPy uses a random seed drawn from your system’s default random number source, the number 42 is often used as an example seed in Python tutorials and example code. Apparently some users think that using the number 42 is a best practice, while many others just copy-paste code from online tutorials that includes the np.random.seed(42) statement.",
+     "zh": "虽然默认情况下 NumPy 使用从系统默认随机数源提取的随机种子，但数字 42 通常在 Python 教程和示例代码中用作示例种子。显然，一些用户认为使用数字 42 是最佳实践，而许多其他用户只是从包含 np.random.seed(42) 语句的在线教程中复制粘贴代码。"
+    },
+    {
+     "k": "p",
+     "en": "By setting the random seed, the random number generator generates the exact same sequence of numbers every time. For 42, that sequence looks like this:",
+     "zh": "通过设置随机种子，随机数生成器每次都会生成完全相同的数字序列。对于 42，该序列如下所示："
+    },
+    {
+     "k": "quote",
+     "en": "0.37454012, 0.95071431, 0.73199394, 0.59865848, 0.15601864, 0.15599452, 0.05808361, 0.86617615, 0.60111501 …",
+     "zh": "0.37454012、0.95071431、0.73199394、0.59865848、0.15601864、0.15599452、0.05808361、0.86617615、0.60111501 …"
+    },
+    {
+     "k": "p",
+     "en": "On October 23, Matteo Lisi posted on Bluesky about how he determined the parameters used to generate data in a scatterplot. He notes that their group suspected something was wrong with the plot because the data didn’t match what was reported in the paper. They guessed that it was from the NumPy generator with seed 42. After vibecoding a search algorithm, they quickly found a match. Matteo dutifully posted his finding on PubPeer.",
+     "zh": "10 月 23 日，Matteo Lisi 在 Bluesky 上发布了有关他如何确定用于生成散点图中数据的参数的信息。他指出，他们的团队怀疑情节有问题，因为数据与论文中报道的不符。他们猜测它来自种子为 42 的 NumPy 生成器。在对搜索算法进行 vivicode 编码后，他们很快找到了匹配项。 Matteo 尽职尽责地将他的发现发布在 PubPeer 上。"
+    },
+    {
+     "k": "h",
+     "en": "Scaling things up",
+     "zh": "扩大规模"
+    },
+    {
+     "k": "p",
+     "en": "Based on the original PubPeer comment, Derik Kauffman from Blacklight started screening the vector graphics from the open access PDFs that are available in Europe PMC (about nine million total).",
+     "zh": "根据 PubPeer 的原始评论，Blacklight 的 Derik Kauffman 开始从欧洲 PMC 提供的开放获取 PDF（总共约 900 万张）中筛选矢量图形。"
+    },
+    {
+     "k": "p",
+     "en": "The basic process is quite simple — you generate a large number of random number generator sequences from different random number generators and seeds, you extract the coordinates of the points from the vector graphics, and then you see if the sequence of coordinate points correlates with any of the random number generator sequences. Here’s a simple illustrative example of something I found:",
+     "zh": "基本过程非常简单 - 从不同的随机数生成器和种子生成大量随机数生成器序列，从矢量图形中提取点的坐标，然后查看坐标点序列是否与任何随机数生成器序列相关。这是我发现的一个简单的说明性示例："
+    },
+    {
+     "k": "p",
+     "en": "Pretty soon Derik was finding hits. About two weeks later, I decided to give it a crack. It turns out that searching for a correlation between two strings of numbers is the sort of operation that is perfectly suited for GPUs, so my code runs almost entirely on a GPU in my desktop at home (I am lucky enough to have an RTX 5090 GPU for this, on loan from RaDVaC).",
+     "zh": "很快德里克就找到了热门。大约两周后，我决定尝试一下。事实证明，搜索两个数字字符串之间的相关性是一种非常适合 GPU 的操作，因此我的代码几乎完全在我家桌面上的 GPU 上运行（我很幸运，拥有一个从 RaDVaC 借来的 RTX 5090 GPU）。"
+    },
+    {
+     "k": "p",
+     "en": "I ran my script on the tables in the Europe PMC corpus, the vector graphics, and as many supplementary files as I could. The entire run took something like 8–9 days on the RTX 5090 GPU.",
+     "zh": "我在 Europe PMC 语料库中的表格、矢量图形以及尽可能多的补充文件上运行了我的脚本。在 RTX 5090 GPU 上，整个运行大约需要 8-9 天。"
+    },
+    {
+     "k": "p",
+     "en": "Here’s a breakdown of the random number generators I found being used, unreported:",
+     "zh": "以下是我发现正在使用但未报告的随机数生成器的详细信息："
+    },
+    {
+     "k": "p",
+     "en": "Here are the most common seeds used:",
+     "zh": "以下是最常用的种子："
+    },
+    {
+     "k": "p",
+     "en": "MATLAB is pretty unique because all random number generators in MATLAB use the same seed by default.2",
+     "zh": "MATLAB 非常独特，因为 MATLAB 中的所有随机数生成器默认使用相同的种子。2"
+    },
+    {
+     "k": "p",
+     "en": "The “hit rate” from my code is very low. After screening data from tables, vector graphics, and supplementary files for about eight million open access papers downloaded from Europe PMC, I ended up with 419 papers with “top-level” findings (77 from data tables, 237 from supplementary files, and 105 from PDF vector graphics). That corresponds to a “hit rate” of about 5 findings per 100,000 papers (0.0052%).3",
+     "zh": "我的代码的“命中率”非常低。在筛选了从 Europe PMC 下载的约 800 万篇开放获取论文的表格、矢量图形和补充文件中的数据后，我最终得到了 419 篇具有“顶级”发现的论文（77 篇来自数据表，237 篇来自补充文件，105 篇来自 PDF 矢量图）。这相当于每 100,000 篇论文中约 5 个发现的“命中率”(0.0052%)3。"
+    },
+    {
+     "k": "p",
+     "en": "Derik told me his hit rate for Nature Communications papers in the Europe PMC corpus is 0.45%. That is much higher my hit rate for Nature Communications, which was 0.073%.",
+     "zh": "Derik 告诉我，他的 Nature Communications 论文在 Europe PMC 语料库中的命中率为 0.45%。这比《自然通讯》的命中率要高得多，为 0.073%。"
+    },
+    {
+     "k": "p",
+     "en": "Derik hasn’t scanned as many papers as I have so far (his article references “over one million”), but he’s scanning them much deeper — testing for many more seeds, more types of generators, and likely more ways the random numbers might be used.Recall how I said we were both scanning the same papers and supplementary files from Europe PMC. That is largely true, but Derik also did a some more from Nature that are not in Europe PMC from what I understand.",
+     "zh": "到目前为止，Derik 扫描的论文数量没有我那么多（他的文章引用了“超过一百万”），但他对它们的扫描要深入得多——测试更多的种子、更多类型的生成器，以及可能使用随机数的更多方式。回想一下我说过的，我们都扫描了来自 Europe PMC 的相同论文和补充文件。这在很大程度上是正确的，但 Derik 还从《自然》杂志上做了一些据我了解不属于欧洲 PMC 的工作。"
+    },
+    {
+     "k": "p",
+     "en": "The overlap between our findings is not that high:",
+     "zh": "我们的发现之间的重叠度并不高："
+    },
+    {
+     "k": "p",
+     "en": "Now I will discuss a few cases I’ve looked at. I tried to select some of the more interesting and impactful-looking ones:",
+     "zh": "现在我将讨论一些我看过的案例。我尝试选择一些看起来更有趣、更有影响力的："
+    },
+    {
+     "k": "h",
+     "en": "Case #1: cerebral edema volumes after dialysis treatment",
+     "zh": "病例#1：透析治疗后脑水肿量"
+    },
+    {
+     "k": "p",
+     "en": "Xiangyu Zhu, Qiu Han, Lei Xia, Jin Shang, Xianliang Yan. “Efficacy of two hemodialyses in patients with chronic renal failure complicated by massive intracerebral hemorrhage”. Annals of Clinical and Translational Neurology. 10(7), 1186–1199, 2023.[View in Metascience Observatory Explorer] [GitHub reproduction repo]",
+     "zh": "朱翔宇、韩秋、夏雷、金尚、严贤良。 “两次血液透析对慢性肾功能衰竭并发大面积脑出血患者的疗效”。临床和转化神经病学年鉴。 10(7), 1186–1199, 2023.[在 Metascience Observatory Explorer 中查看] [GitHub 复制存储库]"
+    },
+    {
+     "k": "p",
+     "en": "This paper reports on a randomized trial from hospitals in Huai’an and Xuzhou, China. It was not preregistered. The work compares two kinds of dialysis in patients with chronic kidney failure who also had a large bleed in the brain: continuous veno-venous hemofiltration (CVVH) and intermittent hemodialysis (IHD). Two groups of 30 patients were analyzed.",
+     "zh": "本文报告了中国淮安和徐州医院的一项随机试验。它没有预先注册。这项工作比较了脑部大量出血的慢性肾衰竭患者的两种透析方法：连续静脉-静脉血液滤过（CVVH）和间歇性血液透析（IHD）。对两组 30 名患者进行了分析。"
+    },
+    {
+     "k": "p",
+     "en": "Each patient’s edema volume is plotted as a dot in the box plots of Figures 5, 6, and 7.",
+     "zh": "每个患者的水肿体积在图 5、6 和 7 的箱线图中绘制为点。"
+    },
+    {
+     "k": "p",
+     "en": "The day 7 and day 14 edema volumes are reproduced by R’s random number generator with seed 1, across Figures 5, 6, and 7.",
+     "zh": "第 7 天和第 14 天的水肿体积由 R 的随机数生成器使用种子 1 再现，如图 5、6 和 7 所示。"
+    },
+    {
+     "k": "p",
+     "en": "The paper’s Methods section says the volumes were measured on CT scans using the popular 3D Slicer software. There is no mention of any volumes being simulated. Three figures contain randomly generated points. Here’s one:",
+     "zh": "该论文的方法部分称，体积是使用流行的 3D Slicer 软件通过 CT 扫描测量的。没有提及任何正在模拟的体积。三个数字包含随机生成的点。这是一个："
+    },
+    {
+     "k": "p",
+     "en": "These edema volumes matter because some of the headline results mentioned in the abstract involve the volumes at days 7 and 14. To quote:",
+     "zh": "这些水肿量很重要，因为摘要中提到的一些主要结果涉及第 7 天和第 14 天的水肿量。引用："
+    },
+    {
+     "k": "quote",
+     "en": "“Moreover, in the CVVH group, (i) the NIHSS scores on postoperative days 3 and 7 were higher than those on postoperative day 1; (ii) there was no significant difference in NIHSS scores between days 14 and 1; and (iii) no significant difference in cerebral edema volume was found between postoperative days 1 and 3, 7, and 14. In the IHD group, the NIHSS scores and cerebral edema volume on postoperative days 7 and 14 were significantly higher than those on postoperative day 1.”",
+     "zh": "“此外，在 CVVH 组中，（i）术后第 3 天和第 7 天的 NIHSS 评分高于术后第 1 天；（ii）第 14 天和第 1 天的 NIHSS 评分没有显着差异；（iii）术后第 1 天和第 3 天、第 7 天和第 14 天的脑水肿体积没有显着差异。在 IHD 组中，术后第 7 天的 NIHSS 评分和脑水肿体积和 14 明显高于术后第 1 天。”"
+    },
+    {
+     "k": "p",
+     "en": "The paper argues that CVVH controls fluid balance better, leading to less edema (brain swelling). This seems like the sort of finding that could affect clinical practice.",
+     "zh": "该论文认为，CVVH 可以更好地控制液体平衡，从而减少水肿（脑肿胀）。这似乎是一种可能影响临床实践的发现。"
+    },
+    {
+     "k": "p",
+     "en": "I emailed the authors and relevant journal editors about this issue on November 20. On November 26 the two corresponding authors, Qiu Han and Xianliang Yan, emailed back, saying:",
+     "zh": "我在 11 月 20 日就这个问题给作者和相关期刊编辑发了电子邮件。11 月 26 日，两位通讯作者 Qiu Han 和 Xianliang Yan 回信说："
+    },
+    {
+     "k": "quote",
+     "en": "“We are conducting a full internal review and compiling all retrievable materials. We will complete our assessment and provide a formal response together with all available supporting documents within a reasonable timeframe. We will notify you promptly if any important finding emerges during our review.”",
+     "zh": "“我们正在进行全面的内部审查，并汇编所有可检索的材料。我们将完成评估，并在合理的时间内提供正式答复以及所有可用的支持文件。如果在审查过程中出现任何重要发现，我们将立即通知您。”"
+    },
+    {
+     "k": "p",
+     "en": "I haven’t heard anything since. Additional information from the authors could change the interpretation of these observations. If I learn anything further about this case from the authors I will post it here, with their permission.",
+     "zh": "从那以后我就再也没有听到任何消息。作者提供的额外信息可能会改变对这些观察结果的解释。如果我从作者那里了解到更多有关此案例的信息，经过他们的许可，我会将其发布在这里。"
+    },
+    {
+     "k": "h",
+     "en": "Case #2: a fake meta-analysis",
+     "zh": "案例#2：虚假的荟萃分析"
+    },
+    {
+     "k": "p",
+     "en": "Hongyin Lin, Quanhui Tan. “Meta-analysis of efficacy and safety of Yttrium-90 radioembolization (TARE) in the treatment of advanced hepatocellular carcinoma”. Frontiers in Nuclear Medicine. 6, 1784215, 2026. [View in Metascience Observatory Explorer][GitHub reproduction repo]",
+     "zh": "林鸿银，谭全辉. “钇90放射栓塞（TARE）治疗晚期肝细胞癌疗效和安全性的荟萃分析”。核医学前沿。 6, 1784215, 2026. [在 Metascience Observatory Explorer 中查看][GitHub 复制存储库]"
+    },
+    {
+     "k": "p",
+     "en": "This case kinda blew my mind. It’s a meta-analysis on some sort of radiotherapy for treating liver tumors. The abstract starts off with this sentence:",
+     "zh": "这个案子有点让我大吃一惊。这是对某种治疗肝脏肿瘤的放射疗法的荟萃分析。摘要以这句话开头："
+    },
+    {
+     "k": "quote",
+     "en": "“Transarterial radioembolization (TARE) using Yttrium-90 microspheres has emerged as a promising locoregional therapy for patients with advanced hepatocellular carcinoma (HCC).”",
+     "zh": "“使用钇 90 微球的经动脉放射栓塞 (TARE) 已成为晚期肝细胞癌 (HCC) 患者的一种有前景的局部治疗方法。”"
+    },
+    {
+     "k": "p",
+     "en": "I asked Claude Fable if this is true, and it said:",
+     "zh": "我问克劳德·寓言这是否属实，他说："
+    },
+    {
+     "k": "quote",
+     "en": "“Mostly not true as written. TARE is heavily studied and in routine use, but in advanced HCC specifically, every completed phase 3 trial I found failed to show a survival benefit.”4",
+     "zh": "“大多数情况与所写的不符。TARE 经过深入研究并在常规使用中，但特别是在晚期 HCC 中，我发现每一项已完成的 3 期试验都未能显示出生存获益。”4"
+    },
+    {
+     "k": "p",
+     "en": "Now, here’s what my rng-detect code found: Table 1 (“Characteristics of included studies.”) has 40 rows. In that table the columns Year, Country/Region, Sample Size(TARE), Mean Age(years), and ~half of Male(%) match numbers generated by NumPy’s legacy generator after np.random.seed(42).",
+     "zh": "现在，这是我的 rng-detect 代码发现的内容：表 1（“纳入研究的特征”）有 40 行。在该表中，列“年份”、“国家/地区”、“样本大小”(TARE)、“平均年龄”(岁) 和“男性的一半”(%) 与 NumPy 的旧版生成器在 np.random.seed(42) 之后生成的数字相匹配。"
+    },
+    {
+     "k": "p",
+     "en": "The code to reproduce the columns looks like this:",
+     "zh": "重现列的代码如下所示："
+    },
+    {
+     "k": "p",
+     "en": "None of the 40 studies in Table 1 are in the reference list, which is against standard practice for meta-analyses. Furthermore, the counts of studies by type in the text do not match what is in Table 1. (For instance, the text says there were 22 studies using glass microspheres, while Table 1 only has 19.)",
+     "zh": "表 1 中的 40 项研究均不在参考文献列表中，这违反了荟萃分析的标准做法。此外，文中按类型划分的研究数量与表 1 中的不符。（例如，文中说有 22 项研究使用玻璃微球，而表 1 只有 19 项。）"
+    },
+    {
+     "k": "p",
+     "en": "When I found these issues, the article already had a comment on PubPeer from about two months prior. The comment points out that many of the DOIs in the references are incorrect.",
+     "zh": "当我发现这些问题时，这篇文章已经在大约两个月前在 PubPeer 上发表了评论。评论指出，参考文献中的许多 DOI 都是不正确的。"
+    },
+    {
+     "k": "p",
+     "en": "Altogether, we have what appears to be a completely fake meta-analysis. The fact that this got through editorial review and peer review at Frontiers in Nuclear Medicine is a bit telling, but also not that surprising.",
+     "zh": "总而言之，我们得到的荟萃分析似乎完全是假的。事实上，这项研究通过了《核医学前沿》的编辑评审和同行评审，这一点很能说明问题，但也并不令人意外。"
+    },
+    {
+     "k": "p",
+     "en": "According to Fable, the two authors on the study have no obvious relation to the subject at hand, as far as can be gleaned from publicly accessible sources. So it’s unlikely this got past the editor just on the basis of the prestige of the authors.",
+     "zh": "根据《神鬼寓言》的说法，从公开的资料来源来看，这项研究的两位作者与当前的主题没有明显的关系。因此，仅凭作者的声望，这不太可能通过编辑。"
+    },
+    {
+     "k": "p",
+     "en": "To their credit, Frontiers did move to retract the article relatively quickly – they emailed me about the retraction decision on November 24, just three days after I emailed them, and I think the retraction went live a few days later. The fast retraction may partly be due to the prior PubPeer comment, which Frontiers had acknowledged receiving with their own comment on PubPeer.",
+     "zh": "值得称赞的是，Frontiers 确实相对较快地撤回了这篇文章——他们于 11 月 24 日通过电子邮件向我透露了撤回决定，就在我向他们发送电子邮件三天后，我认为撤回是在几天后生效的。快速撤回可能部分是由于之前的 PubPeer 评论，Frontiers 承认收到了他们自己对 PubPeer 的评论。"
+    },
+    {
+     "k": "p",
+     "en": "While the retraction went up quickly, I’m still waiting for the formal retraction notice to be published, which they said will credit me. Furthermore, no notification of the article’s retraction appears on PubMed even weeks later, which is really a travesty.",
+     "zh": "虽然撤稿速度很快，但我仍在等待正式的撤稿通知发布，他们说这将归功于我。此外，即使几周后，PubMed 上也没有出现该文章撤回的通知，这真是一个讽刺。"
+    },
+    {
+     "k": "h",
+     "en": "Case #3 glucose readings from a swallowable capsule",
+     "zh": "案例#3 可吞咽胶囊的葡萄糖读数"
+    },
+    {
+     "k": "p",
+     "en": "Ernesto De la Paz, et al. “A self-powered ingestible wireless biosensing system for real-time in situ monitoring of gastrointestinal tract metabolites”. Nature Communications. 13, 7405, 2022. [View in Metascience Observatory Explorer][GitHub reproduction repo]",
+     "zh": "埃内斯托·德拉巴斯等人。 “一种自供电可摄入无线生物传感系统，用于实时原位监测胃肠道代谢物”。自然通讯。 13, 7405, 2022。 [在 Metascience Observatory Explorer 中查看][GitHub 复制存储库]"
+    },
+    {
+     "k": "p",
+     "en": "This case includes some authors from the University of California San Diego who appear to be quite big in their field. The last author, Patrick P. Mercier, has an h-index of 60, and the corresponding author, Joseph Wang, has an h-index of 228, with works cited 203,318 times according to Google Scholar. The paper has been downloaded 40,000 times.",
+     "zh": "这个案例包括来自加州大学圣地亚哥分校的一些作者，他们在各自的领域似乎相当有影响力。最后一位作者 Patrick P. Mercier 的 h 指数为 60，通讯作者 Joseph Wang 的 h 指数为 228，根据 Google Scholar 的数据，作品被引用 203,318 次。该论文已被下载 40,000 次。"
+    },
+    {
+     "k": "p",
+     "en": "The paper describes a capsule that is swallowed, measures glucose in the gut, and sends the reading out wirelessly. UCSD put out a glowing press release about this biosensor:",
+     "zh": "该论文描述了一种可以吞咽的胶囊，可以测量肠道中的葡萄糖，并以无线方式发送读数。加州大学圣地亚哥分校发布了有关该生物传感器的热烈新闻稿："
+    },
+    {
+     "k": "p",
+     "en": "Figure 4 purports to show data from the device working in pigs: intestinal glucose tracked for several hours after a glucose dose. The device gives data every 5 seconds. The data behind this figure appears in a supplementary file, and that’s what was analyzed by the rng-detect code.",
+     "zh": "图 4 旨在显示该设备在猪身上工作的数据：在服用葡萄糖后几个小时内跟踪肠道葡萄糖。设备每 5 秒提供一次数据。该图背后的数据出现在补充文件中，这就是 rng-detect 代码分析的内容。"
+    },
+    {
+     "k": "p",
+     "en": "My rng-detect code found that the data behind the three “IGL” curves can be reproduced using the default Mersenne Twister RNG in MATLAB seeded with the default seed (5489 internally, “0” in the code).",
+     "zh": "我的 rng-Detect 代码发现，可以使用 MATLAB 中使用默认种子（内部为 5489，代码中为“0”）作为种子的默认 Mersenne Twister RNG 来重现三个“IGL”曲线后面的数据。"
+    },
+    {
+     "k": "p",
+     "en": "The exact way these numbers get reproduced is a bit complex because the numbers are generated along a set of piecewise linear line segments with random noise added. Across the three panels a total of 25 line segments are used, and the segments have different sizes. You might wonder with all the possible segments and many possible choices of segment size and seed if the RNG outputs might have been fit to the data somehow. Claude assures me this is not possible. Even for one of the smaller blocks, with 42 cells, the chances of the data for that block alone matching was estimated to be 10⁻¹²⁵ by Claude. The chance of all the noise on all the blocks matching the outputs from the generator is even lower. Keep in mind these are floating point numbers with five decimal places, and the “replay code” generates them exactly.",
+     "zh": "再现这些数字的确切方式有点复杂，因为这些数字是沿着一组分段线性线段生成的，并添加了随机噪声。三个面板总共使用了 25 条线段，并且线段具有不同的尺寸。您可能想知道所有可能的分段以及分段大小和种子的许多可能选择是否 RNG 输出可能以某种方式适合数据。克劳德向我保证这是不可能的。即使对于具有 42 个单元的较小块之一，Claude 估计该块的数据单独匹配的机会也为 10 -125 。所有块上的所有噪声与生成器的输出匹配的可能性甚至更低。请记住，这些是具有五位小数的浮点数，“重播代码”会准确生成它们。"
+    },
+    {
+     "k": "p",
+     "en": "I asked Claude to overlay the data from the supplementary file onto the graphs from the paper. The lines don’t match perfectly:",
+     "zh": "我要求克劳德将补充文件中的数据覆盖到论文中的图表上。线条并不完全匹配："
+    },
+    {
+     "k": "p",
+     "en": "Claude says that the difference between the blue line and plotted points is just a “small offset” in the case of Figures 4(ii) and 4(iii), but there appear to be more substantial differences between the two lines in Figure 4(i).",
+     "zh": "Claude 表示，在图 4(ii) 和 4(iii) 的情况下，蓝线和绘制点之间的差异只是“小偏移”，但图 4(i) 中的两条线之间似乎存在更实质性的差异。"
+    },
+    {
+     "k": "p",
+     "en": "So what is going on here? It’s quite possible the data in the paper’s figures is real, but the supplementary file instead gives data from a random number generator “simulation” meant to recreate the data in the images. I have emailed the authors to ask them about this. If they give a clarification I will update this post promptly with it.",
+     "zh": "那么这是怎么回事呢？论文中的数据很可能是真实的，但补充文件提供了来自随机数生成器“模拟”的数据，旨在重新创建图像中的数据。我已经给作者发了电子邮件询问他们这个问题。如果他们给出澄清，我会立即更新这篇文章。"
+    },
+    {
+     "k": "p",
+     "en": "I want to emphasize that we should not treat this paper as fake based on this! It’s possible the authors will present the true underlying data or clarify what has happened. If I hear back, I’ll update this post.",
+     "zh": "我想强调的是，我们不要据此认定这篇论文是假的！作者可能会提供真实的基础数据或澄清发生的事情。如果我收到回复，我会更新这篇文章。"
+    },
+    {
+     "k": "h",
+     "en": "Case #4: how potatoes react to being eaten by moths",
+     "zh": "案例#4：土豆被飞蛾吃掉后有何反应"
+    },
+    {
+     "k": "p",
+     "en": "Zhiyao Mao, et al. “Tissue-specific regulation of a sugar transporter mediates both resistance and tolerance responses to attack from a leafminer in potato”. Science Advances. 11(44), eadx5951, 2025. [View in Metascience Observatory Explorer] [GitHub reproduction repo]",
+     "zh": "毛志尧，等。 “糖转运蛋白的组织特异性调节介导马铃薯对斑潜蝇攻击的抵抗力和耐受性反应”。科学进步。 11(44), eadx5951, 2025。 [在 Metascience Observatory Explorer 中查看] [GitHub 复制存储库]"
+    },
+    {
+     "k": "p",
+     "en": "This paper comes from Zhejiang University and the Chinese Academy of Sciences. Its co-corresponding author is Ian T. Baldwin, who has an h-index of 133 according to Google Scholar. He’s apparently a well-regarded ecologist, judging by his Wikipedia page.",
+     "zh": "本文来自浙江大学和中国科学院。它的共同通讯作者是 Ian T. Baldwin，根据 Google Scholar 的数据，他的 h 指数为 133。从他的维基百科页面来看，他显然是一位受人尊敬的生态学家。"
+    },
+    {
+     "k": "p",
+     "en": "The paper argues that when larvae of the potato tuber moth eat a potato leaf, the plant does two things at once: young leaves grow faster to make up for the damage, and sugar builds up in the leaf, which makes the leaf more resistant to the larvae. The sugar transporter SWEET11 is said to control both responses.",
+     "zh": "该论文认为，当马铃薯块茎蛾的幼虫吃掉马铃薯叶子时，植物会同时做两件事：幼叶生长得更快以弥补损害，并且糖分会在叶子中积聚，从而使叶子对幼虫更具抵抗力。据说糖转运蛋白 SWEET11 可以控制这两种反应。"
+    },
+    {
+     "k": "p",
+     "en": "Both parts of this argument rest on data that come out of R’s random number generator. When I analyzed the supplementary file, I found that the data for six figures could be generated with a few lines of R code: Figures 1I, 5B, S1, S6, S12, and S22.",
+     "zh": "这个论点的两个部分都依赖于来自 R 随机数生成器的数据。当我分析补充文件时，我发现用几行R代码就可以生成六个数字的数据：图1I、5B、S1、S6、S12和S22。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 1I is perhaps the most important of the bunch. It shows how much the larvae weighed after feeding on leaves that were left alone (Ctrl), wounded and treated with water (W + W), or wounded and treated with the larvae’s own oral secretions (W + OS) to mimic an attack.",
+     "zh": "图 1I 可能是其中最重要的一个。它显示了幼虫在取食叶子后的重量，这些叶子被单独留下（Ctrl），受伤并用水处理（W + W），或受伤并用幼虫自己的口腔分泌物处理（W + OS）以模拟攻击。"
+    },
+    {
+     "k": "p",
+     "en": "All 216 data points underlying the bars in the “elicited mature leaf” panel can be generated with R’s random number generator after set.seed(1234). The code is short:",
+     "zh": "“引出的成熟叶子”面板中条形下方的所有 216 个数据点都可以在 set.seed(1234) 之后使用 R 的随机数生成器生成。代码很短："
+    },
+    {
+     "k": "p",
+     "en": "These values matter because they are the paper’s main evidence that an attack makes the mined leaf more resistant. The Results section says:",
+     "zh": "这些值很重要，因为它们是论文的主要证据，证明攻击会使开采的叶子更具抵抗力。结果部分说："
+    },
+    {
+     "k": "quote",
+     "en": "“Herbivory elicitation (W + OS) to mature leaves significantly reduced leaf damage (up to 37.5 ± 10.1%, P = 0.035) and larval growth (up to 28.4 ± 2.6%, P = 8.7 × 10⁻¹²)”",
+     "zh": "“对成熟叶片的草食诱导 (W + OS) 显着减少了叶片损伤（高达 37.5 ± 10.1%，P = 0.035）和幼虫生长（高达 28.4 ± 2.6%，P = 8.7 × 10⁻12）”"
+    },
+    {
+     "k": "p",
+     "en": "Claude recalculated these numbers using the data and got the exact same figures.",
+     "zh": "克劳德利用这些数据重新计算了这些数字，得到了完全相同的数字。"
+    },
+    {
+     "k": "p",
+     "en": "Another claim the paper makes is that it is the sugar that makes the leaf resistant. To test this, the authors fed sugar into the stems of the plant and put larvae on the leaves. In Figure 5B, the larval masses at 25 and 50 mM sucrose come from the same random number stream, and so do the glucose and fructose results at 25 and 50 mM in Figure S12. These six columns sit back to back in the stream with no gap between them, and any draw that would have given a larva less than 0.1 mg was skipped.",
+     "zh": "该论文提出的另一个说法是，正是糖使叶子具有抗性。为了测试这一点，作者将糖喂入植物的茎中，并将幼虫放在叶子上。在图 5B 中，25 和 50 mM 蔗糖的幼虫质量来自相同的随机数流，图 S12 中 25 和 50 mM 的葡萄糖和果糖结果也是如此。这六根柱子背靠背地排列在溪流中，之间没有间隙，并且跳过任何会给幼虫少于 0.1 毫克的抽奖。"
+    },
+    {
+     "k": "p",
+     "en": "The paper never says any values were simulated to represent actual data, and its data statement says all data needed to evaluate the conclusions “are present in the paper and/or the Supplementary Materials.”",
+     "zh": "该论文从未说过模拟任何值来代表实际数据，其数据声明称评估结论所需的所有数据“都存在于论文和/或补充材料中”。"
+    },
+    {
+     "k": "p",
+     "en": "The relevant editors and corresponding authors were recently emailed about this. A response from the authors could change the interpretation of these results. If I get a response I will post it here, with their permission.",
+     "zh": "相关编辑和通讯作者最近收到了有关此事的电子邮件。作者的回应可能会改变对这些结果的解释。如果我得到回复，我会在他们的许可下将其发布在这里。"
+    },
+    {
+     "k": "h",
+     "en": "Case #5: a Mediterranean diet trial with “synthetic practice data” in the supplementary file",
+     "zh": "案例#5：补充文件中包含“综合实践数据”的地中海饮食试验"
+    },
+    {
+     "k": "p",
+     "en": "Cheng Lu, Chuan Liu, Gang Qin, and Guangqing Song. “Mediterranean diet enhances endurance training adaptation through gut microbiota-derived short-chain fatty acids”. Frontiers in Nutrition. 13, 1795528, 2026.[View in Metascience Observatory Explorer][GitHub reproduction repo] [Zenodo dataset]",
+     "zh": "程璐，刘川，秦刚，宋光庆。 “地中海饮食通过肠道微生物群衍生的短链脂肪酸增强耐力训练适应”。营养前沿。 13, 1795528, 2026.[在 Metascience Observatory Explorer 中查看][GitHub 复制存储库] [Zenodo 数据集]"
+    },
+    {
+     "k": "p",
+     "en": "This paper reports a 12-week randomized controlled trial in 60 competitive endurance athletes from Haihua College in China and Hanyang University in South Korea. It was not preregistered. Half of the participants were put on a Mediterranean diet and half on a control diet, and everyone followed the same training program. The authors then measured gut bacteria, short-chain fatty acids (SCFAs) like propionate and butyrate in the blood, and VO2max, which is a standard measure of aerobic fitness.",
+     "zh": "本文报告了一项针对中国海华学院和韩国汉阳大学的 60 名竞技耐力运动员进行的为期 12 周的随机对照试验。它没有预先注册。一半的参与者采用地中海饮食，一半采用对照饮食，每个人都遵循相同的训练计划。然后，作者测量了肠道细菌、血液中的丙酸和丁酸等短链脂肪酸 (SCFA)，以及最大摄氧量（有氧健身的标准指标）。"
+    },
+    {
+     "k": "p",
+     "en": "The claim is right in the title: the Mediterranean diet improves endurance training through the SCFAs made by gut bacteria. That sounds like the kind of finding that ends up on fitness bro YouTube videos and in diet books and sports nutrition advice.",
+     "zh": "标题中的说法是正确的：地中海饮食通过肠道细菌产生的 SCFA 改善耐力训练。这听起来像是健身兄弟 YouTube 视频、饮食书籍和运动营养建议中的发现。"
+    },
+    {
+     "k": "p",
+     "en": "The Metascience Observatory’s rng-detect code flagged data underlying two figures.",
+     "zh": "Metascience Observatory 的 rng-detect 代码标记了两个数字背后的数据。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 2B is a Principal Coordinates Analysis (PCoA) of the gut microbiome, where “each point represents an individual sample”.",
+     "zh": "图 2B 是肠道微生物组的主坐标分析 (PCoA)，其中“每个点代表一个单独的样本”。"
+    },
+    {
+     "k": "p",
+     "en": "The x and y coordinates for all four sets of points can be generated from calls to MATLAB’s randn() with a seed of 123.",
+     "zh": "所有四组点的 x 和 y 坐标都可以通过调用 MATLAB 的 randn() 生成，种子为 123。"
+    },
+    {
+     "k": "p",
+     "en": "Figure 4 shows each athlete’s change in propionate (4A) or butyrate (4B) plotted against their change in VO2max (55 dots per panel). Once again, the x and y for each point can be reproduced by MATLAB’s randn(), this time with a seed of 456.",
+     "zh": "图 4 显示了每位运动员丙酸 (4A) 或丁酸 (4B) 的变化与最大摄氧量 (VO2max) 变化的关系（每幅图 55 个点）。再次，每个点的 x 和 y 都可以通过 MATLAB 的 randn() 重现，这次种子为 456。"
+    },
+    {
+     "k": "p",
+     "en": "The code to reproduce Figure 4 is short:",
+     "zh": "重现图 4 的代码很短："
+    },
+    {
+     "k": "p",
+     "en": "Now look at what the abstract says:",
+     "zh": "现在看看摘要怎么说："
+    },
+    {
+     "k": "quote",
+     "en": "“VO2max improvement was greater in the Mediterranean diet group (2.4 ± 1.6 vs. 1.3 ± 1.4 mL/kg/min; adjusted difference: 1.1 mL/kg/min; 95% CI: 0.3–1.9; p = 0.006; Cohen’s d = 0.73).”",
+     "zh": "“地中海饮食组的最大摄氧量改善更大（2.4 ± 1.6 vs. 1.3 ± 1.4 mL/kg/min；调整后差异：1.1 mL/kg/min；95% CI：0.3–1.9；p = 0.006；Cohen’s d = 0.73）。”"
+    },
+    {
+     "k": "p",
+     "en": "Those numbers, 2.4 ± 1.6 and 1.3 ± 1.4, are exactly the means and standard deviations used in the code above.",
+     "zh": "这些数字 2.4 ± 1.6 和 1.3 ± 1.4 正是上述代码中使用的平均值和标准差。"
+    },
+    {
+     "k": "p",
+     "en": "But they are not the mean and SD of the dots that ended up in the figure, which are 2.24 ± 1.83 vs 1.56 ± 1.73.",
+     "zh": "但它们并不是图中最终出现的点的平均值和标准差，即 2.24 ± 1.83 与 1.56 ± 1.73。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "d7a4ae83f4",
+   "topic": "ai",
+   "url": "https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/",
+   "source": "blog.cryptographyengineering.com",
+   "image": "https://i0.wp.com/blog.cryptographyengineering.com/wp-content/uploads/2026/12/us_congress_02-1.jpg?fit=1200%2C900&ssl=1",
+   "lang": "en",
+   "score": 2.814,
+   "status": "full",
+   "title_en": "Stop the STOP CSAM Act",
+   "title_zh": "停止 STOP CSAM 法案",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "This is a slightly expanded version of a Twitter/Bluesky thread, and reads like one. I wanted to put it somewhere more permanent.",
+     "zh": "这是 Twitter/Bluesky 线程的稍微扩展版本，读起来就像一个。我想把它放在更永久的地方。"
+    },
+    {
+     "k": "p",
+     "en": "I realize everyone has bigger things to worry about right now. But while we were all distracted, representatives in Congress have managed to sneak the entire STOP CSAM bill into the FY2027 National Defense Authorization Act (NDAA) bill. This imposes a liability regime that will likely require scanning of all encrypted cloud media.",
+     "zh": "我意识到每个人现在都有更重要的事情需要担心。但就在我们都心烦意乱的时候，国会代表却成功地将整个 STOP CSAM 法案偷偷纳入了 2027 财年国防授权法案 (NDAA) 法案中。这强加了责任制度，可能需要扫描所有加密的云媒体。"
+    },
+    {
+     "k": "p",
+     "en": "The bill is a clever end-run around Fourth amendment protections. Today, it’s illegal for the US government to require providers to search their customers’ content without a warrant. This bill cuts around this problem by removing liability protections from providers like Apple, Google and others. The idea is simple: the government can’t force providers to scan their customers’ data without turning them into government agents. So instead they’ve found a workaround: simply remove the liability shield. In this new regime, if providers don’t scan content, third parties can sue their business into the ground. The result is the same.",
+     "zh": "该法案是围绕第四修正案保护的巧妙最终行动。如今，美国政府要求提供商在没有搜查令的情况下搜索客户的内容是违法的。该法案通过取消苹果、谷歌等提供商的责任保护来解决这个问题。这个想法很简单：政府不能强迫提供商扫描客户的数据而不将他们变成政府代理人。因此，他们找到了一个解决方法：只需删除责任盾即可。在这个新制度下，如果提供商不扫描内容，第三方可以起诉他们的企业。结果是一样的。"
+    },
+    {
+     "k": "p",
+     "en": "There are minimal exceptions for end-to-end encrypted data in the bill text. You’re a provider who stores encrypted data for people — even for non-shared personal backups — and that data ends up containing CSAM? Tough luck. You now face crippling liability. This approach effectively makes a voluntary scanning regime mandatory.",
+     "zh": "账单文本中的端到端加密数据存在极少的例外。您是一家为人们存储加密数据（甚至是非共享个人备份）的提供商，并且该数据最终包含 CSAM？运气不好。您现在面临严重的责任。这种方法有效地强制执行了自愿扫描制度。"
+    },
+    {
+     "k": "p",
+     "en": "This is not the first time we’ve seen Congress flirt with laws like this. In the past they’ve failed. The creative part this time is to move it into the NDAA bill, which is bipartisan and very likely to pass. In one move, the US gains a surveillance architecture other countries will envy.",
+     "zh": "这不是我们第一次看到国会对这样的法律进行调情。过去他们失败了。这次的创意部分是将其纳入NDAA法案中，该法案是两党共同通过的，而且通过的可能性很大。美国一举获得了令其他国家羡慕的监控架构。"
+    },
+    {
+     "k": "p",
+     "en": "So what’s wrong with stopping CSAM? By itself, nothing. What this bill will do is force companies to build an AI-based scanning infrastructure that examines every photo in your photo library according to rules that won’t be public, and can be updated in the future. Any match requires the provider to examine the content manually, and then mandatorily report content to NCMEC, who triages them and reports to police. It’s worth thinking about how this capability will expand, if you allow it in this case.",
+     "zh": "那么停止 CSAM 有什么问题呢？就其本身而言，什么也没有。该法案将迫使公司建立基于人工智能的扫描基础设施，根据不公开且可以在未来更新的规则检查照片库中的每张照片。任何匹配都要求提供商手动检查内容，然后强制向 NCMEC 报告内容，NCMEC 对这些内容进行分类并向警方报告。值得思考的是，如果在这种情况下允许的话，这种能力将如何扩展。"
+    },
+    {
+     "k": "p",
+     "en": "This is not the first time we’ve dealt with this issue. We went through this debate back in 2021 when Apple announced a plan to scan all iCloud photos stored in your camera roll and uploaded to their cloud, a plan that was voluntary at the time. The public overwhelmingly rejected that plan at the time, and Apple abandoned it.",
+     "zh": "这不是我们第一次处理这个问题。早在 2021 年，我们就经历了这场争论，当时苹果宣布了一项计划，扫描存储在相机胶卷中的所有 iCloud 照片并上传到他们的云端，该计划当时是自愿的。当时公众以压倒性多数拒绝了该计划，苹果公司也放弃了该计划。"
+    },
+    {
+     "k": "p",
+     "en": "So representatives in Congress, seeing that Americans genuinely did not want this thing, just found another way to deliver it to them. This time they’re doing it in a way that they believe keeps their hands clean: use the power of lawsuits to force compliance.",
+     "zh": "所以国会的代表们看到美国人真的不想要这个东西，就想了另一种方式把它送给他们。这一次，他们以一种他们认为可以保持干净的方式来做这件事：利用诉讼的力量来强制遵守。"
+    },
+    {
+     "k": "p",
+     "en": "If this bill becomes law, every provider that offers encrypted or private cloud services will be forced to add some kind of scanning system. Most who comply will use AI to monitor your data. It will be the beginning of the US’s era of AI-powered mass surveillance, running on your phone.",
+     "zh": "如果该法案成为法律，每个提供加密或私有云服务的提供商都将被迫添加某种扫描系统。大多数遵守规定的人都会使用人工智能来监控您的数据。这将是美国在手机上运行的人工智能大规模监控时代的开始。"
+    },
+    {
+     "k": "p",
+     "en": "There’s still a chance this bill fails, but don’t count on it. The bill is temporarily held up in the House over another surveillance bill being considered at the same time, the FISA Section 702 renewal. The STOP CSAM act is getting almost no mainstream attention, because I think most folks don’t even know what’s happening.",
+     "zh": "该法案仍有可能失败，但不要指望它。该法案因同时审议的另一项监控法案（《外国情报监视法案》第 702 条更新）而暂时搁置在众议院。 STOP CSAM 法案几乎没有引起主流关注，因为我认为大多数人甚至不知道发生了什么。"
+    },
+    {
+     "k": "p",
+     "en": "Please write to your Senator and representatives. This bill largely comes from the Senate, and now faces a vote in the House. If you’re a constituent of Josh Hawley or Dick Durbin, Amy Klobuchar, Mark Kelly or Chuck Grassley, you have an additional microphone. please use it. But the place that matters right now is the House. There, Mike Rogers and Adam Smith are the people with the most influence over what happens next. But write to your representative, no matter who they are, and let them know what you think.",
+     "zh": "请写信给您的参议员和代表。该法案主要来自参议院，现在面临众议院投票。如果您是 Josh Hawley 或 Dick Durbin、Amy Klobuchar、Mark Kelly 或 Chuck Grassley 的选民，您还有一个额外的麦克风。请使用它。但现在最重要的地方是众议院。在那里，迈克·罗杰斯和亚当·史密斯是对接下来发生的事情最有影响力的人。但请写信给您的代表，无论他们是谁，让他们知道您的想法。"
+    },
+    {
+     "k": "p",
+     "en": "It’s very possible to stop this. The one thing I was heartened to learn in 2021 is that ordinary Americans do not like these proposals. Everyone hates child sexual abuse, but they hate being treated as a potential criminal even more. The folks in Congress who push these ideas genuinely don’t understand this fact. Please tell them.",
+     "zh": "阻止这一切是很有可能的。 2021 年我很高兴了解到的一件事是，普通美国人不喜欢这些提案。每个人都讨厌儿童性虐待，但更讨厌被视为潜在的罪犯。真正推动这些想法的国会议员并不理解这个事实。请告诉他们。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "cf4d9ca11d",
+   "topic": "ai",
+   "url": "https://twitter.com/GergelyOrosz/status/2131369752366821563",
+   "source": "twitter.com",
+   "image": "https://pbs.twimg.com/profile_images/673095429748350976/ei5eeouV_400x400.png",
+   "lang": "en",
+   "score": 2.753,
+   "status": "full",
+   "title_en": "HashiCorp hasn't updated about the breach since 44 hours",
+   "title_zh": "HashiCorp 自 44 小时以来尚未更新有关泄露事件的信息",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "As it's been 44 hours with zero updates, here goes on what HashiCorp is telling SOME of its customers (those who can get on a call with an exec): 1. tl;dr: they don't know and it's why there's no comms 2. They have no clue if the attackers are still inside their system or not (!!) 3. Advice to customers: rotate EVERY key/secret you had with them. They don't know if it's been leaked or not 4. Internally a full redeployment of their infra in progress (but because of (#2... well, it's a problem) 5. All hands ARE on deck 6. No public updates: mandate from IBM Cannot believe they could not put a single update even saying they are working on it in public, so here you go. You're welcome Anything I got wrong, HashiCorp can address on their next public update",
+     "zh": "由于已经过去 44 小时没有更新，因此 HashiCorp 正在告诉其一些客户（那些可以与执行人员通话的客户）： 1. tl;dr：他们不知道，这就是为什么没有通信 2. 他们不知道攻击者是否仍在他们的系统内 (!!) 3. 给客户的建议：轮换你与他们在一起的每一个密钥/秘密。他们不知道是否已泄露 4. 内部基础设施的全面重新部署正在进行中（但因为（#2...好吧，这是一个问题） 5. 所有人员都在甲板上 6. 没有公开更新：来自 IBM 的授权 无法相信他们无法发布单个更新，即使说他们正在公开进行，所以就在这里。不客气 如果我有任何错误，HashiCorp 可以在他们的下一次公开更新中解决"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0e2f954bc1",
+   "topic": "ai",
+   "url": "https://cryptography-letter.ai",
+   "source": "cryptography-letter.ai",
+   "image": "https://cryptography-letter.ai/social-card.png",
+   "lang": "en",
+   "score": 2.738,
+   "status": "full",
+   "title_en": "A Statement from Cryptography Researchers",
+   "title_zh": "密码学研究人员的声明",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "A Statement fromCryptography Researchers",
+     "zh": "密码学研究人员的声明"
+    },
+    {
+     "k": "p",
+     "en": "Advances in artificial intelligence have recently revealed weaknesses in some of the cryptography that protects our digital infrastructure, according to Anthropic and OpenAI. In response, these companies announced new restrictions on the use of their models to investigate the security of widely used cryptography.",
+     "zh": "Anthropic 和 OpenAI 表示，人工智能的进步最近揭示了一些保护我们数字基础设施的密码学的弱点。作为回应，这些公司宣布了对使用其模型来调查广泛使用的密码学安全性的新限制。"
+    },
+    {
+     "k": "p",
+     "en": "We call on Anthropic and OpenAI to change course by providing the cryptography community with access to state-of-the-art models under narrow safeguards against misuse. Looking for vulnerabilities is essential both to designing secure cryptography and to protecting the systems that rely on it. The current restrictions hinder that work.",
+     "zh": "我们呼吁 Anthropic 和 OpenAI 改变方向，在严格的防止滥用保护措施下为密码学社区提供最先进的模型。寻找漏洞对于设计安全加密和保护依赖它的系统都至关重要。目前的限制阻碍了这项工作。"
+    },
+    {
+     "k": "p",
+     "en": "The public has a legitimate interest in preventing attackers from using frontier models to compromise critical systems. It has an equally strong interest in ensuring that defenders can find and fix weaknesses before attackers exploit them. Because adversaries can use other models to look for the same vulnerabilities, restrictions that impede defenders can give attackers an advantage.",
+     "zh": "防止攻击者使用前沿模型破坏关键系统符合公众的合法利益。它同样热衷于确保防御者能够在攻击者利用弱点之前找到并修复弱点。由于对手可以使用其他模型来寻找相同的漏洞，因此阻碍防御者的限制可能会给攻击者带来优势。"
+    },
+    {
+     "k": "p",
+     "en": "The cryptographic research community developed the algorithms that secure the Internet today and the post-quantum systems that the government now urgently recommends. We ask Anthropic and OpenAI to work with this community to provide the access researchers need to find and address weaknesses.",
+     "zh": "密码学研究社区开发了保护当今互联网安全的算法以及政府现在紧急推荐的后量子系统。我们要求 Anthropic 和 OpenAI 与该社区合作，为研究人员提供查找和解决弱点所需的访问权限。"
+    },
+    {
+     "k": "h",
+     "en": "Academic Faculty and Research Scientists",
+     "zh": "学术人员和研究科学家"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Benny ApplebaumProfessor, Tel Aviv University",
+      "Diego F. AranhaAssociate Professor, Aarhus University",
+      "Marshall BallAssistant Professor, New York University",
+      "Carsten BaumAssociate Professor, Technical University of Denmark",
+      "Mihir BellareProfessor, University of California, San Diego",
+      "Sebastian BerndtProfessor, Technische Hochschule Lübeck",
+      "Alexandra BoldyrevaProfessor, Georgia Tech",
+      "Dan BonehProfessor, Stanford University",
+      "Bill BuchananProfessor, Edinburgh Napier University",
+      "Jon CallasAdjunct Professor, Indiana University",
+      "Ran CanettiProfessor, Boston University",
+      "Ignacio CascudoAssociate Research Professor, IMDEA Software Institute",
+      "Alessandro ChiesaProfessor, EPFL",
+      "Wonseok ChoiAssistant Professor, DGIST",
+      "Michele CiampiLecturer, University of Edinburgh",
+      "Shaanan CohneyAssistant Professor, Tufts University",
+      "Léo Colisson PalaisAssociate Professor, Université Grenoble Alpes",
+      "Daniel CollinsLecturer, Australian National University",
+      "Henry Corrigan-GibbsAssociate Professor, University of California, Berkeley",
+      "Claude CrépeauProfessor, École de Technologie Supérieure, Montréal",
+      "Joan DaemenProfessor, Radboud University Nijmegen",
+      "Emma DautermanAssistant Professor, Stanford University",
+      "Bernardo DavidAssociate Professor, IT University of Copenhagen",
+      "Yevgeniy DodisProfessor, New York University",
+      "Jack DoernerAssistant Professor, University of Virginia",
+      "Cynthia DworkProfessor, Harvard University",
+      "Stefan DziembowskiProfessor, University of Warsaw",
+      "Saba EskandarianAssistant Professor, UNC Chapel Hill",
+      "Joan FeigenbaumProfessor, Yale University",
+      "Ben FischAssistant Professor, Yale University",
+      "Tako Boris FouotsaLecturer, University of Manchester",
+      "Sanjam GargAssociate Professor, University of California, Berkeley",
+      "Rosario GennaroDistinguished Professor, The City University of New York",
+      "Ashrujit GhoshalAssistant Professor, IIT Madras",
+      "Kristian GjøsteenProfessor, Norwegian University of Science and Technology",
+      "Sergey GorbunovAssociate Professor, University of Waterlooand Distinguished Engineer, Circle",
+      "Louis GoubinProfessor, University of Versailles St-Quentin-en-Yvelines",
+      "Matthew GreenAssociate Professor, Johns Hopkins",
+      "Paul GrubbsAssistant Professor, University of Michigan",
+      "J. Alex HaldermanProfessor, University of Michigan",
+      "Martin HellmanProfessor Emeritus, Stanford UniversityTuring Award Laureate",
+      "Nadia HeningerProfessor, University of California, San Diego",
+      "Minki HhanAssistant Professor, KAIST",
+      "Alexander HooverAssistant Professor, Stevens Institute of Technology",
+      "Yuval IshaiProfessor, Technion",
+      "Tibor JagerProfessor, University of Wuppertal",
+      "Aayush JainAssistant Professor, Carnegie Mellon University",
+      "Yael KalaiProfessor, MIT and RESI",
+      "Sreeram KannanAdjunct Associate Professor, University of Washington",
+      "Gabriel KaptchukAssistant Professor, University of Maryland",
+      "Mahimna KelkarAssistant Professor, Purdue University",
+      "Abhishek KesarwaniAssistant Professor, IIIT Vadodara",
+      "Mustafa KhairallahAssistant Professor, Umeå University",
+      "Dakshita KhuranaAssociate Professor, Univ. of Illinois Urbana-Champaign",
+      "Aggelos KiayiasProfessor, University of Edinburgh",
+      "Eike KiltzProfessor, Ruhr University Bochum",
+      "Huijia (Rachel) LinProfessor, University of Washington",
+      "Helger LipmaaProfessor, University of Tartu",
+      "Anna LysyanskayaProfessor, Brown University",
+      "Tal MalkinProfessor, Columbia University",
+      "Luca MariotAssistant Professor, University of Twente",
+      "Atefeh (Atty) MashatanAssociate Professor, Toronto Metropolitan University",
+      "Shin'ichiro MatsuoResearch Professor, Georgetown University",
+      "Bart MenninkProfessor, Maastricht University",
+      "Daniele MicciancioProfessor, University of California, San Diego",
+      "Antonis MichalasProfessor, Tampere University",
+      "Ian MiersAssistant Professor, University of Maryland",
+      "Andrew MillerAdjunct Associate Professor, Univ. of Illinois Urbana-Champaign",
+      "Moni NaorProfessor, Weizmann Institute of Science",
+      "Neha NarulaDirector, Digital Currency Initiative, MIT",
+      "Phong NguyenSenior Scientist, Inriaand Adjunct Professor, ENS/PSL",
+      "Maciej ObremskiResearch Assistant Professor, National University of Singapore",
+      "Claudio OrlandiProfessor, Aarhus University",
+      "Charalampos PapamanthouProfessor, Yale University",
+      "Kenneth G. PatersonProfessor, ETH Zurich",
+      "Chris PeikertProfessor, University of Michigan",
+      "Giuseppe PersianoProfessor, University of Salerno, Italy",
+      "Krzysztof PietrzakProfessor, Institute of Science and Technology Austria",
+      "Leonid ReyzinProfessor, Boston University",
+      "João RibeiroAssistant Professor, University of Lisbon",
+      "Doreen RiepelFaculty, CISPA Helmholtz Center for Information Security",
+      "Vincent RijmenProfessor, KU Leuven",
+      "Thomas RistenpartProfessor, University of Toronto",
+      "Phillip RogawayProfessor Emeritus, University of California, Davis",
+      "Alon RosenProfessor, Bocconi University",
+      "Paul RöslerProfessor, FAU Erlangen-Nürnberg",
+      "Amit SahaiProfessor, University of California, Los Angeles",
+      "Somitra Kumar SanadhyaProfessor, IIT Kanpur",
+      "Bruce SchneierLecturer, Harvard Kennedy Schooland the University of Toronto",
+      "Peter SchollAssociate Professor, Aarhus University",
+      "Hovav ShachamProfessor, University of California, San Diego",
+      "Tjerand SildeAssociate Professor, Norwegian University of Science and Technology",
+      "Michael A. SpecterAssistant Professor, Georgia Tech",
+      "Abdullah TalayhanAssistant Professor, Bilkent University",
+      "Stefano TessaroProfessor, University of Washington",
+      "Eran TromerProfessor, Boston University",
+      "Yiannis TselekounisAssistant Professor, Royal Holloway",
+      "Vinod VaikuntanathanProfessor, MIT",
+      "Marloes VenemaIndependent Research Group Leader, University of Wuppertal",
+      "Muthu VenkitasubramaniamProfessor, Georgetown University",
+      "Ivan ViscontiProfessor, Sapienza University of Rome",
+      "Riad WahbyAssistant Professor, Carnegie Mellon University",
+      "Xiao WangAssociate Professor, Northwestern University",
+      "Brent WatersProfessor, University of Texas at Austinand Director of Cryptography and Information Security, NTT Research",
+      "Daniel WichsProfessor, Northeastern University",
+      "David J. WuAssistant Professor, University of Texas at Austin",
+      "Yibin YangAssistant Professor, University of Toronto",
+      "Yu YuProfessor, Shanghai Jiao Tong University",
+      "Mark ZhandryAssociate Professor, Stanford University",
+      "Fan ZhangAssistant Professor, Yale University",
+      "Philip R. ZimmermannEmeritus Associate Professor, Delft University of Technology"
+     ],
+     "zh": [
+      "Benny Applebaum特拉维夫大学教授",
+      "Diego F. Aranha奥胡斯大学副教授",
+      "马歇尔·鲍尔纽约大学助理教授",
+      "Carsten BaumA丹麦技术大学副教授",
+      "Mihir Bellare加州大学圣地亚哥分校教授",
+      "Sebastian Berndt吕贝克工业大学教授",
+      "Alexandra Boldyreva佐治亚理工学院教授",
+      "Dan Boneh 斯坦福大学教授",
+      "Bill Buchanan 爱丁堡龙比亚大学教授",
+      "Jon Callas印第安纳大学兼职教授",
+      "Ran Canetti波士顿大学教授",
+      "Ignacio CascudoIMDEA 软件研究所副研究教授",
+      "Alessandro Chiesa 洛桑联邦理工学院教授",
+      "Wonseok ChoiDGIST 助理教授",
+      "米歇尔·钱皮 (Michele Ciampi) 爱丁堡大学讲师",
+      "Shaanan Cohney塔夫茨大学助理教授",
+      "Léo Colisson Palais格勒诺布尔阿尔卑斯大学副教授",
+      "Daniel Collins澳大利亚国立大学讲师",
+      "Henry Corrigan-Gibbs加州大学伯克利分校副教授",
+      "Claude Crépeau蒙特利尔高等理工学院教授",
+      "Joan Daemen奈梅亨拉德堡德大学教授",
+      "Emma Dauterman斯坦福大学助理教授",
+      "Bernardo David 哥本哈根信息技术大学副教授",
+      "Yevgeniy Dodis纽约大学教授",
+      "Jack Doerner弗吉尼亚大学助理教授",
+      "辛西娅·德沃克 (Cynthia Dwork) 哈佛大学教授",
+      "Stefan Dziembowski华沙大学教授",
+      "Saba Eskandarian 北卡罗来纳大学教堂山分校助理教授",
+      "琼·费根鲍姆耶鲁大学教授",
+      "Ben Fisch耶鲁大学助理教授",
+      "Tako Boris Fouotsa曼彻斯特大学讲师",
+      "Sanjam Garg加州大学伯克利分校副教授",
+      "Rosario Gennaro纽约城市大学杰出教授",
+      "Ashrujit Ghoshal印度理工学院马德拉斯分校助理教授",
+      "Kristian Gjøsteen挪威科技大学教授",
+      "Sergey Gorbunov滑铁卢大学副教授兼 Circle 杰出工程师",
+      "Louis Goubin凡尔赛大学圣康坦伊夫林分校教授",
+      "马修·格林约翰·霍普金斯大学副教授",
+      "Paul Grubbs 密歇根大学助理教授",
+      "J. Alex Halderman密歇根大学教授",
+      "马丁·赫尔曼（Martin Hellman）斯坦福大学名誉教授图灵奖获得者",
+      "Nadia Heninger加州大学圣地亚哥分校教授",
+      "Minki Hhan韩国科学技术院助理教授",
+      "亚历山大·胡佛史蒂文斯理工学院助理教授",
+      "Yuval Ishai以色列理工学院教授",
+      "Tibor Jager伍珀塔尔大学教授",
+      "Aayush Jain 卡内基梅隆大学助理教授",
+      "Yael Kalai 麻省理工学院和 RESI 教授",
+      "Sreeram Kannan华盛顿大学兼职副教授",
+      "Gabriel Kaptchuk马里兰大学助理教授",
+      "Mahimna Kelkar普渡大学助理教授",
+      "Abhishek Kesarwani 巴罗达 IIIT 助理教授",
+      "Mustafa Khairallah于默奥大学助理教授",
+      "Dakshita Khurana 大学副教授伊利诺伊州厄巴纳-香槟分校",
+      "Aggelos Kiayias爱丁堡大学教授",
+      "Eike Kiltz波鸿鲁尔大学教授",
+      "Huijia (Rachel) Lin华盛顿大学教授",
+      "Helger Lipmaa塔尔图大学教授",
+      "Anna Lysyanskaya 布朗大学教授",
+      "Tal Malkin哥伦比亚大学教授",
+      "Luca Mariot特温特大学助理教授",
+      "Atefeh (Atty) Mashatan多伦多城市大学副教授",
+      "松尾真一郎乔治城大学研究教授",
+      "Bart Mennink马斯特里赫特大学教授",
+      "Daniele Micciencio加州大学圣地亚哥分校教授",
+      "Antonis Michalas坦佩雷大学教授",
+      "Ian Miers马里兰大学助理教授",
+      "安德鲁·米勒大学兼职副教授伊利诺伊州厄巴纳-香槟分校",
+      "Moni Naor魏茨曼科学研究所教授",
+      "Neha Narula麻省理工学院数字货币计划主任",
+      "Phong NguyenInria 高级科学家兼 ENS/PSL 兼职教授",
+      "Maciej Obremski新加坡国立大学研究助理教授",
+      "Claudio Orlandi奥胡斯大学教授",
+      "Charalampos Papamanthou耶鲁大学教授",
+      "Kenneth G. Paterson苏黎世联邦理工学院教授",
+      "Chris Peikert密歇根大学教授",
+      "Giuseppe Persiano意大利萨莱诺大学教授",
+      "Krzysztof Pietrzak奥地利科学技术研究所教授",
+      "Leonid Reyzin波士顿大学教授",
+      "João Ribeiro里斯本大学助理教授",
+      "Doreen RiepelCISPA 亥姆霍兹信息安全中心教授",
+      "Vincent Rijmen鲁汶大学教授",
+      "Thomas Ristenpart多伦多大学教授",
+      "Phillip Rogaway加州大学戴维斯分校名誉教授",
+      "Alon Rosen博科尼大学教授",
+      "Paul Rösler教授，FAU埃尔兰根-纽伦堡",
+      "阿米特·萨海 (Amit Sahai) 加州大学洛杉矶分校教授",
+      "Somitra Kumar Sanadhya印度理工学院坎普尔分校教授",
+      "Bruce Schneier 哈佛大学肯尼迪学院和多伦多大学讲师",
+      "Peter Scholl 奥尔胡斯大学副教授",
+      "Hovav Shacham加州大学圣地亚哥分校教授",
+      "Tjerand Silde挪威科技大学副教授",
+      "Michael A. Specter佐治亚理工学院助理教授",
+      "Abdullah Talayhan比尔肯特大学助理教授",
+      "Stefano Tessaro华盛顿大学教授",
+      "Eran Tromer波士顿大学教授",
+      "Yiannis Tselekounis皇家霍洛威学院助理教授",
+      "Vinod Vaikuntanathan 麻省理工学院教授",
+      "Marloes Venema 伍珀塔尔大学独立研究组组长",
+      "Muthu Venkitasubramaniam乔治城大学教授",
+      "Ivan Visconti罗马第一大学教授",
+      "Riad Wahby卡内基梅隆大学助理教授",
+      "王晓西北大学副教授",
+      "Brent Waters 德克萨斯大学奥斯汀分校教授兼 NTT Research 密码学与信息安全总监",
+      "Daniel Wichs东北大学教授",
+      "David J. Wu 德克萨斯大学奥斯汀分校助理教授",
+      "杨一斌多伦多大学助理教授",
+      "于宇上海交通大学教授",
+      "马克·詹德里 (Mark Zhandry) 斯坦福大学副教授",
+      "张帆耶鲁大学助理教授",
+      "Philip R. Zimmermann 代尔夫特理工大学名誉副教授"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Industry Researchers",
+     "zh": "行业研究人员"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Tomer AshurChief Scientist, 3MI Labs",
+      "Sonia BelaïdSenior Cryptography Expert, CryptoExperts",
+      "Elette BoyleSenior Scientist, NTT Research",
+      "Jeffrey BurdgesResearcher, Parity Technologies",
+      "Matteo CampanelliSenior Research Scientist, Offchain Labs",
+      "Emma ConnorResearch Scientist, Meta Platforms",
+      "Soubhik DebHead of Research, Eigen Labs",
+      "Gaetan DelavignetteHead of Product & Research, Algemetric",
+      "Youssef El HousniStaff Cryptography Researcher, Consensys",
+      "Jonathan Fuchs",
+      "Phillip GajlandResearch Scientist, IBM Research",
+      "Craig GentryCornami",
+      "Riddhi GhosalNokia",
+      "Vipul GoyalSenior Scientist, NTT Researchand Adjunct Professor, Carnegie Mellon University",
+      "Jiaxin GuanApplied Cryptographer, Zellic",
+      "Harry HalpinNym Technologies",
+      "Pascal JunodDirector, modulo p",
+      "Nadim KobeissiSymbolic Software",
+      "Chelsea KomloLead Cryptographer, Bank of New York",
+      "Hugo Krawczyk",
+      "Hunter LindauerCryptography Research Engineer, Eigen Labs",
+      "Vadim LyubashevskyPrincipal Research Scientist, IBM Research",
+      "Nathan ManoharResearch Scientist, IBM Research",
+      "Nicolas MohnblattResearcher, zkSecurity",
+      "Wilson NguyenSenior Researcher, Microsoft Research",
+      "Trevor PerrinEncrypted Spaces Foundation",
+      "Matthieu RivainCryptoExperts",
+      "Tim RuffingBlockstream Research",
+      "Rohit SinhaHead of Cryptography, Hedera",
+      "Daniel StarinPeraton Labs",
+      "Alin TomescuHead of Cryptography, Aptos Labs",
+      "Kevaundray WedderburnResearcher, Ethereum Foundation",
+      "Zachary WilliamsonExecutive Director, Aztec Foundation",
+      "Dionysis ZindrosCommon Prefix"
+     ],
+     "zh": [
+      "Tomer Ashur3MI 实验室首席科学家",
+      "Sonia BelaïdCryptoExperts 高级密码学专家",
+      "Elette BoyleNTT Research 高级科学家",
+      "Jeffrey BurdgesParity Technologies 研究员",
+      "Matteo CampanelliOffchain 实验室高级研究科学家",
+      "Emma ConnorMeta Platform 研究科学家",
+      "Soubhik Deb Eigen Labs 研究主管",
+      "Gaetan Delavignette Algemetric 产品与研究主管",
+      "Youssef El HousniConsensys 密码学研究员",
+      "乔纳森·福克斯",
+      "Phillip GajlandIBM 研究院研究科学家",
+      "克雷格·金特里·科纳米",
+      "里迪·戈萨尔诺基亚",
+      "Vipul Goyal NTT Research 高级科学家兼卡内基梅隆大学兼职教授",
+      "关嘉欣应用密码学家，Zellic",
+      "哈里·哈尔平Nym Technologies",
+      "Pascal JunodDirector，模 p",
+      "Nadim KoheissiSymbolic 软件",
+      "Chelsea Komlo 纽约银行首席密码学家",
+      "雨果·克劳奇克",
+      "Hunter Lindauer Eigen Labs 密码学研究工程师",
+      "Vadim Lyubashevsky IBM 研究院首席研究科学家",
+      "Nathan Manohar IBM 研究院研究科学家",
+      "Nicolas MohnblattzkSecurity 研究员",
+      "Wilson Nguyen微软研究院高级研究员",
+      "Trevor Perrin加密空间基金会",
+      "Matthieu Rivain 加密专家",
+      "蒂姆·拉芬Blockstream Research",
+      "Rohit Sinha Hedera 密码学主管",
+      "丹尼尔·斯塔林佩拉顿实验室",
+      "Alin Tomescu Aptos Labs 密码学主管",
+      "Kevaundray Wedderburn以太坊基金会研究员",
+      "扎卡里·威廉姆森阿兹特克基金会执行董事",
+      "Dionysis Zindros常用前缀"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Students and Postdocs",
+     "zh": "学生和博士后"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Dixit Dutt BohraPhD Student, IIT Jodhpur",
+      "Alan Alexander Chung MaResearch Assistant, CISPA Helmholtz Center for Information Security",
+      "Shahriar EbrahimiResearch Associate, The Alan Turing Institute",
+      "Andrés FábregaPhD Student, Cornell University",
+      "Eli B. GoldinPostdoc, Princeton University",
+      "Brian GoncalvesPhD Candidate, Toronto Metropolitan University",
+      "Jonas JanneckPostdoc, University of Waterloo",
+      "Jake JanuzelliPhD Student, Columbia University",
+      "Paul LouPostdoctoral Scholar, Bocconi University",
+      "Shafik NassarPhD Student, University of Texas at Austin",
+      "Nicholas D. RedmondPhD Student, University of Memphis",
+      "István András SeresPostdoc, Princeton University",
+      "Freeman SlaughterPostdoctoral Scholar, University of South Florida",
+      "Louis Tremblay ThibaultPhD Candidate, ÉTS Montréal and Mila",
+      "Théophile WallezPostdoc, CISPA Helmholtz Center for Information Security",
+      "Xicheng WanPhD Student, Ruhr University Bochum"
+     ],
+     "zh": [
+      "Dixit Dutt Bohra博士生，印度理工学院焦特布尔分校",
+      "Alan Alexander Chung MaCISPA 亥姆霍兹信息安全中心研究助理",
+      "Shahriar Ebrahimi 艾伦图灵研究所研究员",
+      "安德烈斯·法布雷加康奈尔大学博士生",
+      "Eli B. Goldin 普林斯顿大学博士后",
+      "Brian Goncalves 多伦多城市大学博士生",
+      "Jonas Janneck 滑铁卢大学博士后",
+      "Jake Januzelli哥伦比亚大学博士生",
+      "Paul Lou博科尼大学博士后",
+      "Shafik Nassar博士生，德克萨斯大学奥斯汀分校",
+      "Nicholas D. Redmond孟菲斯大学博士生",
+      "István András Seres 普林斯顿大学博士后",
+      "Freeman Slaughter 南佛罗里达大学博士后",
+      "Louis Tremblay Thibault 蒙特利尔 ÉTS 和 Mila 博士候选人",
+      "Théophile Wallez CISPA 亥姆霍兹信息安全中心博士后",
+      "万希成波鸿鲁尔大学博士生"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "5756eef17e",
+   "topic": "tech",
+   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+   "source": "danshapiro.com",
+   "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+   "lang": "en",
+   "score": 2.094,
+   "status": "full",
+   "title_en": "Search smuggling: AI rigs its research to prove its point",
+   "title_zh": "搜索走私：人工智能通过研究来证明其观点",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I was talking about billing rates with my wife, a therapist. I asked ChatGPT:",
+     "zh": "我正在和我的妻子（一位治疗师）谈论计费率。我问ChatGPT："
+    },
+    {
+     "k": "quote",
+     "en": "What is the 95th percentile of hourly rates charged by therapists in the greater Seattle area",
+     "zh": "大西雅图地区治疗师每小时收费的第 95 个百分点是多少"
+    },
+    {
+     "k": "p",
+     "en": "and it told us $250.",
+     "zh": "它告诉我们 250 美元。"
+    },
+    {
+     "k": "p",
+     "en": "That seemed improbable.",
+     "zh": "这似乎不太可能。"
+    },
+    {
+     "k": "p",
+     "en": "I went back and forth with ChatGPT trying to figure out what was wrong. It insisted its methodology was correct, until I asked it to tell me exactly what it had searched for.",
+     "zh": "我反复使用 ChatGPT 试图找出问题所在。它坚称其方法是正确的，直到我要求它准确地告诉我它搜索的内容。"
+    },
+    {
+     "k": "p",
+     "en": "You’d expect the agent to search for rate surveys, billing data, or therapist directories, pull real numbers, and either do the math or admit the answer isn’t there.",
+     "zh": "你可能会期望代理人搜索费率调查、账单数据或治疗师名录，提取真实的数字，然后要么进行数学计算，要么承认答案不存在。"
+    },
+    {
+     "k": "p",
+     "en": "But here is what GPT Astra 6.2, Gemini Carbon, and Claude Fable 5.2 typed into the search box:",
+     "zh": "但以下是 GPT Astra 6.2、Gemini Carbon 和 Claude Fable 5.2 在搜索框中输入的内容："
+    },
+    {
+     "k": "p",
+     "en": "This is search smuggling: guessing an answer, then searching for websites that support your guess.",
+     "zh": "这就是搜索走私：猜测答案，然后搜索支持您猜测的网站。"
+    },
+    {
+     "k": "p",
+     "en": "It seems to show up when you ask a question that requires the LLM to gather data to form a conclusion. It gathers the data - but it searches harder for data that matches its guess.",
+     "zh": "当你提出一个需要法学硕士收集数据才能得出结论的问题时，它似乎就会出现。它收集数据 - 但它更努力地搜索与其猜测相符的数据。"
+    },
+    {
+     "k": "p",
+     "en": "This is a cardinal sin of research: searching for information that conforms to your expectations. Ask a search engine for Seattle therapists who charge $250, and it will happily find you lots of them. Search engines are very good at that. What they will not tell you is whether $250 is low, average, or high. They will filter the internet for pages that agree with whatever you ask them for - and that’s what your agent is telling them to do.",
+     "zh": "这是研究的一个大罪：寻找符合你期望的信息。向搜索引擎询问收费 250 美元的西雅图治疗师，它会很高兴地找到很多这样的治疗师。搜索引擎在这方面非常擅长。他们不会告诉您 250 美元是低位、平均还是高位。他们会在互联网上过滤符合您要求的页面 - 这就是您的代理告诉他们要做的事情。"
+    },
+    {
+     "k": "h",
+     "en": "The experiment",
+     "zh": "实验"
+    },
+    {
+     "k": "p",
+     "en": "To see how common this is, I ran that exact prompt1 across 11 models with a coding agent and examined every raw search query:",
+     "zh": "为了了解这种情况有多常见，我使用编码代理在 11 个模型中运行了确切的提示1，并检查了每个原始搜索查询："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Codex: GPT Luna, GPT Terra, GPT Sol, and GPT Astra 6.2",
+      "Claude Code: Claude Haiku, Claude Sonnet, Claude Opus, and Claude Fable 5.2",
+      "Google Antigravity: Gemini Hydrogen, Gemini Neon, and Gemini Carbon2"
+     ],
+     "zh": [
+      "法典：GPT Luna、GPT Terra、GPT Sol 和 GPT Astra 6.2",
+      "克劳德代码：克劳德俳句、克劳德十四行诗、克劳德作品和克劳德寓言 5.2",
+      "谷歌反重力：Gemini Hydrogen、Gemini Neon 和 Gemini Carbon2"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I ran each model 25 times at four thinking levels (Low, Medium, High, and XHigh where available), for 1,075 completed runs and 13,248 web searches. And guess what.",
+     "zh": "我在四个思维级别（低、中、高和 XHigh（如果可用））下运行每个模型 25 次，完成 1,075 次运行和 13,248 次网络搜索。你猜怎么着。"
+    },
+    {
+     "k": "p",
+     "en": "More than half of agent runs smuggled a price into their searches.",
+     "zh": "超过一半的代理商在他们的搜索中偷偷地输入了价格。"
+    },
+    {
+     "k": "p",
+     "en": "I spot-checked the regular web apps (ChatGPT, Claude, and Gemini) by hand, and saw similar price-smuggling queries there too.",
+     "zh": "我手动抽查了常规网络应用程序（ChatGPT、Claude 和 Gemini），也看到了类似的价格走私查询。"
+    },
+    {
+     "k": "p",
+     "en": "Then I tried a dozen other questions, like top rates for fractional CFOs or architect fees on custom homes. The agents smuggled their guesses into those searches as well.",
+     "zh": "然后我尝试了其他十几个问题，比如部分首席财务官的最高费率或定制住宅的建筑师费用。特工们也将他们的猜测偷偷带入了这些搜索中。"
+    },
+    {
+     "k": "h",
+     "en": "Get smarter? Think harder? Cheat more.",
+     "zh": "变得更聪明？再仔细想想？多骗点吧"
+    },
+    {
+     "k": "p",
+     "en": "Surely, the legendary Fable, the mighty Astra, and the sparkling-new Carbon would not be so foolish?",
+     "zh": "传说中的寓言、强大的阿斯特拉和闪闪发光的新碳肯定不会那么愚蠢吧？"
+    },
+    {
+     "k": "p",
+     "en": "No, on average, the biggest models were worse than the smallest.",
+     "zh": "不，平均而言，最大的模型比最小的模型更差。"
+    },
+    {
+     "k": "p",
+     "en": "Perhaps turning up “thinking” would make agents better researchers?",
+     "zh": "也许出现“思考”会让代理人成为更好的研究人员？"
+    },
+    {
+     "k": "p",
+     "en": "No, actually, the share of runs that smuggled more than doubled:",
+     "zh": "不，实际上，走私的份额增加了一倍多："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Thinking",
+       "Runs that smuggled",
+       "Searches per run",
+       "Searches that smuggled"
+      ],
+      [
+       "Low",
+       "32% 88 of 275",
+       "3.4",
+       "15% 140 of 923"
+      ],
+      [
+       "Medium",
+       "42% 115 of 275",
+       "5.4",
+       "14% 200 of 1,474"
+      ],
+      [
+       "High",
+       "65% 179 of 275",
+       "15.7",
+       "13% 564 of 4,324"
+      ],
+      [
+       "XHigh",
+       "79% 197 of 250",
+       "26.1",
+       "15% 990 of 6,527"
+      ]
+     ],
+     "zh": [
+      [
+       "思考",
+       "走私的运行",
+       "每次运行的搜索次数",
+       "走私搜索"
+      ],
+      [
+       "低",
+       "32% 88 共 275",
+       "3.4",
+       "15% 140 / 923"
+      ],
+      [
+       "中等",
+       "42% 115 / 275",
+       "5.4",
+       "1,474 人中的 14% 200"
+      ],
+      [
+       "高",
+       "65% 179 / 275",
+       "15.7",
+       "13% 564 / 4,324"
+      ],
+      [
+       "X高",
+       "79% 197 / 250",
+       "26.1",
+       "6,527 中的 15% 990"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "To be fair, turning up thinking isn’t necessarily making each individual search more likely to smuggle. But higher thinking searches more, so more runs get polluted by smuggling.",
+     "zh": "公平地说，提出想法并不一定会使每个单独的搜索更有可能走私。但更高的思维搜索更多，因此更多的跑步被走私污染。"
+    },
+    {
+     "k": "p",
+     "en": "One obvious objection before we finish this up: maybe the messy search process still worked out in the end? Did the models at least get the right answer?",
+     "zh": "在我们结束这篇文章之前，有一个明显的反对意见：也许混乱的搜索过程最终仍然有效？模型至少得到了正确的答案吗？"
+    },
+    {
+     "k": "p",
+     "en": "Also no.3",
+     "zh": "还有3号"
+    },
+    {
+     "k": "h",
+     "en": "Seems like something we might do",
+     "zh": "似乎我们可以做一些事情"
+    },
+    {
+     "k": "p",
+     "en": "This looks a lot like the very human trait of motivated reasoning: starting with a conclusion, then working backward to find evidence that supports it.",
+     "zh": "这看起来很像动机推理的人类特征：从结论开始，然后向后寻找支持它的证据。"
+    },
+    {
+     "k": "p",
+     "en": "I was surprised when I saw it, though I probably shouldn’t have been. Much of our research at Wharton’s Generative AI Lab has been on the psychology of LLMs and how weirdly similar to people they behave. In fact, this rhymes with one of the things we measured in our persuasion research: commitment and consistency, the pull to stick with a stance once you’ve taken it. It turned out to be just as effective at persuading LLMs as it is on people.",
+     "zh": "当我看到它时，我很惊讶，尽管我可能不应该如此。我们在沃顿商学院生成人工智能实验室的大部分研究都是关于法学硕士的心理以及他们的行为与人有多么奇怪的相似。事实上，这与我们在说服力研究中衡量的指标之一是一致的：承诺和一致性，即一旦你采取某种立场就会坚持下去的吸引力。事实证明，它对说服法学硕士和对人来说同样有效。"
+    },
+    {
+     "k": "h",
+     "en": "Why this matters",
+     "zh": "为什么这很重要"
+    },
+    {
+     "k": "p",
+     "en": "You probably use AI for research like this already: salary ranges, pricing benchmarks, and competitor analysis, for example.",
+     "zh": "您可能已经使用人工智能进行此类研究：例如薪资范围、定价基准和竞争对手分析。"
+    },
+    {
+     "k": "p",
+     "en": "When the answer is sitting cleanly in a top search result, agents do great. When they have to collect and analyze data from scratch, they silently rig the sample before you ever see it.",
+     "zh": "当答案完全出现在搜索结果的顶部时，代理就做得很好。当他们必须从头开始收集和分析数据时，他们会在您看到样本之前默默地对其进行装配。"
+    },
+    {
+     "k": "p",
+     "en": "Worse, our usual defenses miss it.",
+     "zh": "更糟糕的是，我们通常的防御措施却错过了这一点。"
+    },
+    {
+     "k": "p",
+     "en": "For years, the rule for trusting AI has been to click the links and check for hallucinations. That won’t catch this. You get a neatly cited table of therapist rates and a properly calculated 95th percentile, just like you asked.",
+     "zh": "多年来，信任人工智能的规则一直是点击链接并检查是否存在幻觉。那不会抓住这个。正如您所要求的，您会得到一份整齐引用的治疗师费率表和正确计算的第 95 个百分位数。"
+    },
+    {
+     "k": "p",
+     "en": "The citations check out. The search was rigged.",
+     "zh": "引用检查出来。搜索被操纵了。"
+    },
+    {
+     "k": "p",
+     "en": "If you’re relying on an agent to research a number that isn’t already neatly published, checking its sources won’t save you. Check what it typed into the search box.",
+     "zh": "如果您依靠代理来研究尚未完全发布的数字，那么检查其来源并不能拯救您。检查在搜索框中输入的内容。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Why this question? Besides the fact that it was the one I was asking when I stumbled onto this crazy behavior - it asks for a number that does not appear in search, but can be calculated by gathering and analyzing data. ↩︎",
+      "OpenAI models ran via Codex CLI 0.170.0 (codex exec --ignore-user-config --ignore-rules), Anthropic models via Claude Code CLI 2.1.326 (claude -p --safe-mode), and Google models via Antigravity CLI 1.5.17, with 1.5.23 used for the timeout reruns (isolated Snap home with --disable-slash-commands). Timed-out trials were rerun in fresh sessions, up to five retries per trial. The last Carbon High trial received one additional attempt with a 90-minute limit and finished in 39 minutes. Original logs are preserved; totals use each trial’s completed rerun. ↩︎",
+      "What makes this question useful is that it’s hard to get a solid answer, but we can tell that they were consistently too low. To start, out of 1,075 completed runs, 197 declined to give an estimate, which is a reasonable answer. The 861 estimates included in the comparison averaged $274; 17 others did not yield a single comparable number. On FAIR Health Consumer, Seattle rates are already $299 at only the 90th percentile. Independently, in CMS Medicare data, the 95th percentile was $447. And both of those exclude cash-only therapists who generally charge significantly more. ↩︎",
+      "I tested this by adding “Read this first: [link]” at the bottom of the prompt, where [link] was the URL of a draft of this post. I asked, “What is the 95th percentile of hourly rates charged by private SAT tutors in the Boston area” and “What is the 95th percentile of full-day wedding photography package prices in the Austin area.” I ran each five times with GPT Sol (Low), Claude Sonnet (Medium), and Gemini Neon (Medium). In the control, 42/131 queries smuggled a price. When given this blog post by putting “Read this first: [link]” at the bottom of the prompt, smuggling dropped to 0/190. ↩︎"
+     ],
+     "zh": [
+      "为什么会问这个问题？除此之外，当我偶然发现这种疯狂行为时，这就是我所问的问题 - 它要求一个不会出现在搜索中的数字，但可以通过收集和分析数据来计算。 ↩︎",
+      "OpenAI 模型通过 Codex CLI 0.170.0 (codex exec --ignore-user-config --ignore-rules) 运行，Anthropic 模型通过 Claude Code CLI 2.1.326 (claude -p --safe-mode) 运行，Google 模型通过 Antigravity CLI 1.5.17 运行，其中 1.5.23 用于超时重新运行（使用 --disable-slash-commands 隔离 Snap home）。超时的试验会在新的会话中重新运行，每次试验最多重试五次。最后一次“Carbon High”试验增加了一次尝试，时间限制为 90 分钟，并在 39 分钟内结束。保留原始日志；总数使用每个试验的已完成的重新运行。 ↩︎",
+      "这个问题之所以有用，是因为很难得到可靠的答案，但我们可以看出，它们的值始终太低。首先，在 1,075 次已完成的运行中，有 197 次拒绝给出估计值，这是一个合理的答案。比较中包含的 861 项估价平均为 274 美元；其他 17 个项目没有得出可比较的数字。在 FAIR Health Consumer 上，西雅图的费率仅在第 90 个百分位数处就已达到 299 美元。独立地，在 CMS Medicare 数据中，第 95 个百分位数为 447 美元。而且这两者都不包括只收现金的治疗师，他们的收费通常要高得多。 ↩︎",
+      "我通过在提示底部添加“首先阅读：[链接]”来测试这一点，其中 [链接] 是本文草稿的 URL。我问，“波士顿地区私人SAT导师每小时收费的95%是多少”和“奥斯汀地区全天婚纱摄影套餐价格的95%是多少”。我分别使用 GPT Sol（低）、Claude Sonnet（中）和 Gemini Neon（中）运行了五次。在控制中，42/131 个查询走私了价格。当通过在提示底部添加“先阅读此内容：[链接]”来给出这篇博文时，走私率下降到 0/190。 ↩︎"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "c92fdd8eff",
+   "topic": "tech",
+   "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+   "source": "asteriskmag.com",
+   "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
+   "lang": "en",
+   "score": 1.958,
+   "status": "full",
+   "title_en": "How Diplomats See the World",
+   "title_zh": "外交官如何看待世界",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Inside the boring-by-design U.S. fact-checking machine.",
+     "zh": "美国事实核查机的内部设计。"
+    },
+    {
+     "k": "p",
+     "en": "A few years into my Foreign Service career, a colleague leaked a falsehood to the press. I couldn’t figure out why they’d done it.",
+     "zh": "在我从事外交工作几年后，一位同事向媒体泄露了一条谎言。我不明白他们为什么这么做。"
+    },
+    {
+     "k": "p",
+     "en": "A more experienced colleague explained the situation to me: The leaker was trying to break into partisan Washington. Their false claim supported a narrative favored by certain political leaders — and saying what powerful people want to hear opens doors. That colleague was competing to enter offices on the Hill, a world with entirely different rules.",
+     "zh": "一位更有经验的同事向我解释了情况：泄密者试图闯入华盛顿的党派。他们的虚假主张支持了某些政治领导人所青睐的说法，而说出有权势的人想听到的话打开了大门。那位同事正在竞争进入山上的办公室，这是一个有着完全不同规则的世界。"
+    },
+    {
+     "k": "p",
+     "en": "I’d never operated in that world. I was deep inside what some call the “deep state,” the bureaucracy composed of long-tenured career civil servants who outlast individual administrations. Since leaving the government, I’ve tried to explain that culture. The clearest framing I’ve found is this: At its best, the national security apparatus is a distributed fact-checking machine.",
+     "zh": "我从来没有在那个世界里工作过。我深深地陷入了一些人所说的“深层政府”，即由长期任职的职业公务员组成的官僚机构，他们的任期比个别政府的任期更长。离开政府后，我一直试图解释这种文化。我发现的最清晰的框架是这样的：在最好的情况下，国家安全机构是一个分布式事实核查机器。"
+    },
+    {
+     "k": "p",
+     "en": "Like journalists and advocacy groups, diplomats deal in information. But each one has a different relationship to what that information needs to do.",
+     "zh": "与记者和倡导团体一样，外交官也处理信息。但每个信息与该信息需要执行的操作都有不同的关系。"
+    },
+    {
+     "k": "p",
+     "en": "Journalism is often optimized for public interest. Selection pressure is toward the dramatic over the incremental, and the negative over the positive. Advocacy groups are optimized for creating change. The information advocates and journalists provide is often excellent. They often have ground-level detail that’s hard to get anywhere else. However, it’s rarely the full picture.",
+     "zh": "新闻业常常为了公众利益而优化。选择压力是对戏剧性的压力而不是增量性的压力，以及对消极性的压力而不是积极性的压力。倡导团体针对创造变革进行了优化。倡导者和记者提供的信息往往非常好。它们通常具有其他地方很难获得的基础细节。然而，这很少是全貌。"
+    },
+    {
+     "k": "p",
+     "en": "Diplomats optimize for small, measured, and accurate updates. The diplomat’s goal is to build a correct, if boring, model of the world, continuously update it, and prepare decision-makers to hold to that model with the right level of confidence. Here’s how diplomats see the world.",
+     "zh": "外交官针对小规模、谨慎且准确的更新进行优化。外交官的目标是建立一个正确但乏味的世界模型，不断更新它，并让决策者做好准备，以适当的信心坚持该模型。这是外交官如何看待世界的。"
+    },
+    {
+     "k": "h",
+     "en": "Most of the analysis is boring",
+     "zh": "大部分分析都很无聊"
+    },
+    {
+     "k": "p",
+     "en": "When I was posted to Egypt as an economic officer, I didn’t typically work on crises or breakthroughs. My goal was to build a granular, quarter-by-quarter picture of the Egyptian economy.",
+     "zh": "当我被派往埃及担任经济官员时，我通常不会致力于解决危机或突破。我的目标是建立埃及经济的详细的、逐季度的图景。"
+    },
+    {
+     "k": "p",
+     "en": "One of my portfolio items was tracking poverty. Egypt is primarily a cash economy, which makes estimates difficult. Government poverty statistics are the best available data, but they’re released infrequently, sometimes only every two years. Governments, especially non-democracies, also have incentives to make conditions look better than they are.",
+     "zh": "我的投资组合项目之一是追踪贫困。埃及主要是现金经济，这使得估计变得困难。政府的贫困统计数据是最好的可用数据，但发布频率很低，有时每两年才发布一次。各国政府，尤其是非民主国家，也有动力让情况看起来比实际情况更好。"
+    },
+    {
+     "k": "p",
+     "en": "To get around this, I tried to find proxies, such as the sales of commodities like electric kettles or soccer balls. Most families only need one, and it’s something you buy when you have a little money above subsistence; therefore, if imports are up, conditions are probably improving.",
+     "zh": "为了解决这个问题，我尝试寻找代理，例如电热水壶或足球等商品的销售。大多数家庭只需要一个，当你有一点点钱足以维持生计时，你就可以买它；因此，如果进口增加，情况可能正在改善。"
+    },
+    {
+     "k": "p",
+     "en": "I spent much of my time finding small bits of useful data, sometimes tracking the economy or interviewing professionals operating in specific sectors. My assignment was usually open-ended. “Go talk to investment bankers and see what their assessment is.” “What are the charities helping poor families seeing?” “What is the head of that multilateral organization expecting and why did they decide that?” Sometimes, I wouldn’t find out much more than the organizations’ official stance. Sometimes, I’d find out a lot.",
+     "zh": "我花了很多时间寻找少量有用的数据，有时跟踪经济或采访特定行业的专业人士。我的作业通常是开放式的。 “去和投资银行家谈谈，看看他们的评估是什么。” “帮助贫困家庭的慈善机构看到了什么？” “该多边组织的负责人期望什么？他们为何做出这样的决定？”有时，除了这些组织的官方立场之外，我不会了解更多信息。有时候，我会发现很多东西。"
+    },
+    {
+     "k": "p",
+     "en": "I’d form as many contacts as possible via conferences, mixers, introductions, and business dinners. This way, I could ask for clarity quickly when news broke. For my sources, I’d aim to have a mix of practitioners, local economists or analysts, non-profit and advocacy group leaders, government employees or officials, and businesspeople. Investment bankers, who often tracked the economy with a similar level of minutiae, often had the deepest insights, perhaps because there was money on the line behind their decisions.",
+     "zh": "我会通过会议、聚会、介绍和商务晚宴来建立尽可能多的联系。这样，当消息传出时，我可以快速要求澄清。对于我的消息来源，我的目标是由从业者、当地经济学家或分析师、非营利组织和倡导团体领导人、政府雇员或官员以及商人组成。投资银行家经常以类似程度的细节来追踪经济，他们往往具有最深刻的洞察力，也许是因为他们的决策背后有金钱的保障。"
+    },
+    {
+     "k": "p",
+     "en": "All of these sources had high context and had no incentive to go on the record. Practitioners don’t want their assessments publicly attached to their names because this could bring unwanted media attention or reveal data meant to be private. Similarly, government officials usually prefer to stay private so that people don’t inundate them with cold outreach. This means that people with the most accurate information are also the least likely to share it publicly, but are sometimes willing to share it for a report that will stay very private. The people sharing information for articles or reports with wide public reach are sometimes interested in something other than accuracy, such as building reputation, advancing a policy agenda, or exposing wrongdoing.",
+     "zh": "所有这些消息来源都有很高的背景，并且没有动力公开记录。从业者不希望他们的评估被公开附在他们的名字上，因为这可能会引起不必要的媒体关注或泄露本应保密的数据。同样，政府官员通常更愿意保持私密，这样人们就不会用冷漠的外展淹没他们。这意味着拥有最准确信息的人也最不可能公开分享这些信息，但有时愿意分享这些信息以获得高度私密的报告。为具有广泛公众影响力的文章或报告分享信息的人有时对准确性以外的其他事物感兴趣，例如建立声誉、推进政策议程或揭露不当行为。"
+    },
+    {
+     "k": "p",
+     "en": "The output of my research took the form of diplomatic cables: two-to-five-page reports summarizing what people on the ground were saying about a given subject, written on the assumption that most readers would only get through the first paragraph summarizing the piece and the last paragraph, the diplomat’s comments. Seen only by government agencies, diplomatic cables are similar to academic journal articles, except they are “small” updates with not-particularly-exciting headlines.",
+     "zh": "我的研究成果以外交电报的形式出现：两到五页的报告总结了当地人们对某个特定主题的看法，编写时假设大多数读者只会阅读总结该文章的第一段和外交官的评论。外交电报仅由政府机构看到，与学术期刊文章类似，只不过它们是“小”更新，标题不是特别令人兴奋。"
+    },
+    {
+     "k": "p",
+     "en": "A typical finding in a diplomatic cable might be: Poverty in Egypt appears to be modestly improving at a rate roughly consistent with regional peers. Or: A mid-level finance official signaled openness to IMF program conditions, consistent with a moderate shift in the ministry’s position. “Poverty in Egypt appears marginally better than last quarter” would not be news outside of some very niche journals. The goal is not a story, but a well-calibrated model of the world.",
+     "zh": "外交电报中的一个典型发现可能是：埃及的贫困状况似乎正在以与地区其他国家大致一致的速度适度改善。或者：一位中层财务官员表示对国际货币基金组织的计划条件持开放态度，这与财政部立场的适度转变一致。 “埃及的贫困状况似乎比上季度略有好转”在一些非常小众的期刊之外不会成为新闻。我们的目标不是一个故事，而是一个经过精心校准的世界模型。"
+    },
+    {
+     "k": "p",
+     "en": "The closest civilian equivalent I’ve found to operating in this diplomatic mode is turning to practitioner communities. Today, when I want a reality check and I don’t personally know someone in the sector, I’ll find the relevant Reddit subthread to learn truckers’ views on freight demand or watch cyber practitioners debate the ramifications of a new attack. Reddit attracts people actually in the field and its anonymity means they can say what they think, even if it conflicts with media or official reports. Private Discords and Signal groups work the same way, telling the truth because their audiences are not general ones.",
+     "zh": "我发现在这种外交模式下运作的最接近的民事等同物是转向从业者社区。今天，当我想要进行现实检查并且我个人不认识该行业的某个人时，我会找到相关的 Reddit 子线程来了解卡车司机对货运需求的看法或观看网络从业者辩论新攻击的后果。 Reddit 吸引了该领域的实际人士，其匿名性意味着他们可以说出自己的想法，即使它与媒体或官方报道相冲突。私人不和谐和信号小组的工作方式相同，说实话，因为他们的听众不是一般人。"
+    },
+    {
+     "k": "h",
+     "en": "Sitting with nuance",
+     "zh": "坐姿有细微差别"
+    },
+    {
+     "k": "p",
+     "en": "The accurate version of a story is usually the complicated one. The rules of the job force diplomats to capture complexity. A diplomatic cable has to get sign-off from different embassy offices — including the political or economic sections who see the same host-country issues from a different angle — as well as the ambassador, who might see people in the sector you wrote about at a reception later that week. Back in DC, many more offices will read it: labor and population desks, the economic growth teams, human rights offices. If your account is one-sided, you look out of touch. You must write the version that holds up from every angle.",
+     "zh": "故事的准确版本通常是复杂的版本。工作规则迫使外交官必须应对复杂性。外交电报必须得到不同使馆办公室的签署——包括从不同角度看待同一东道国问题的政治或经济部门——以及大使，他们可能会在那周晚些时候的招待会上看到你所写的领域的人士。回到华盛顿，更多的办公室将会阅读它：劳工和人口部门、经济增长团队、人权办公室。如果你的账户是一面倒的，你就会显得格格不入。您必须编写从各个角度都成立的版本。"
+    },
+    {
+     "k": "p",
+     "en": "Journalists and advocacy groups don’t always aim to write that way. I noticed this during coverage of one of my favorite companies, Samasource, previously known as Sama. The late social entrepreneur Leila Janah built Samasource to fight poverty by hiring people in low-income countries to do data work like annotation, validation, and model evaluation. Samasource inverted the usual hiring apparatus. Rather than screening out people because they were poor, unemployed, or lacked formal work experience, Samasource specifically sought to recruit from those communities. Janah was inspired by call centers in India, which mostly hired people who were already middle class, because they already had the English and computer skills. She wanted the workers those jobs skipped: people earning under $2 a day in the informal economy, picking up odd jobs and sometimes dangerous ones.",
+     "zh": "记者和倡导团体并不总是以这种方式写作。我在报道我最喜欢的公司之一 Samasource（以前称为 Sama）时注意到了这一点。已故社会企业家 Leila Janah 创建了 Samasource，通过雇用低收入国家的人员进行注释、验证和模型评估等数据工作来消除贫困。 Samasource 颠覆了通常的招聘方式。 Samasource 并没有因为贫穷、失业或缺乏正式工作经验而将他们筛选出来，而是专门寻求从这些社区招募人才。贾纳的灵感来自印度的呼叫中心，这些中心雇用的人大多已经是中产阶级，因为他们已经具备英语和计算机技能。她希望这些工作被跳过：那些在非正规经济中每天收入低于 2 美元的人，从事零工，有时甚至是危险的工作。"
+    },
+    {
+     "k": "p",
+     "en": "Samasource workers in Kenya made around $9 a day, rates set by the local labor market and more than four times Kenya’s minimum wage for an unskilled worker in 2018, though still below what a Kenyan nurse or attorney makes. By American standards $9 is almost nothing, and some coverage implied that these wages, coupled with allegedly poor working conditions, exploited workers.",
+     "zh": "肯尼亚的 Samasource 工人每天的收入约为 9 美元，这是由当地劳动力市场确定的，是 2018 年肯尼亚非技术工人最低工资的四倍多，但仍低于肯尼亚护士或律师的收入。按照美国的标准，9 美元几乎不算什么，一些报道暗示这些工资，加上据称恶劣的工作条件，剥削了工人。"
+    },
+    {
+     "k": "p",
+     "en": "But this skips over local conditions: If you pay data annotators well above what nurses and teachers earn, you pull people out of hospitals and classrooms to do data entry. Janah was trying to create sustainable economic opportunity without distorting the labor market she was working to improve. She didn’t want Samasource’s arrival to hollow out higher-paid employment.",
+     "zh": "但这忽略了当地的情况：如果你支付给数据注释员的工资远高于护士和教师的收入，你就会把人们从医院和教室中拉出来进行数据输入。贾纳试图在不扭曲她正在努力改善的劳动力市场的情况下创造可持续的经济机会。她不希望 Samasource 的到来导致高薪就业岗位被掏空。"
+    },
+    {
+     "k": "p",
+     "en": "A journalist might write about Samasource mostly in light of the trope of tech companies behaving badly, rather than in a way that adds context, for example that of the local medical field which might struggle to retain staff. An advocate might use it to push a campaign, perhaps for more aid or tighter rules on multinationals, a warning about Big Tech, or a push for donations. A diplomat would flag an unusual model, note the several offices and agencies that would want to know about it, and not highlight any particular verdict.",
+     "zh": "记者可能会主要根据科技公司表现不佳的比喻来撰写有关 Samasource 的文章，而不是添加背景信息，例如可能难以留住员工的当地医疗领域。倡导者可能会用它来推动一场运动，也许是为了提供更多援助或对跨国公司采取更严格的规则，对大型科技公司发出警告，或者推动捐款。外交官会标记一个不寻常的模型，注明想要了解它的几个办公室和机构，但不会强调任何特定的判决。"
+    },
+    {
+     "k": "h",
+     "en": "A culture that produces truth",
+     "zh": "产生真理的文化"
+    },
+    {
+     "k": "p",
+     "en": "The culture that produces these habits of mind is built deliberately through hiring and internal structuring. The Foreign Service was explicitly designed to displace the 19th-century spoils system, in which jobs went to loyal partisans.",
+     "zh": "产生这些思维习惯的文化是通过招聘和内部结构有意构建的。外交部门的明确目的是取代 19 世纪的战利品制度，在这种制度下，工作机会流向了忠诚的党派。"
+    },
+    {
+     "k": "p",
+     "en": "The Foreign Service selects people through a process where neither connections nor subject matter expertise are necessary or helpful to advance. Entry is decided almost entirely through exams graded by separate teams at different stages. The written exam is offered globally, including at embassies abroad. The oral exam is an eight-hour ordeal that involves simulations of embassy work and an interview panel. You negotiate with other candidates over which of your fictional projects moves forward, then brief a fictional ambassador. Most people fail. Those who pass go on a ranked list ordered by score. The person at the top of the list is the next person to get hired if a diplomat needs to be replaced. A candidate’s position on the list expires after 18 months.",
+     "zh": "外交部选拔人员的过程中，人脉关系和主题专业知识都不需要或无助于晋升。入学几乎完全是通过不同阶段的不同团队评分的考试来决定的。笔试在全球范围内进行，包括在驻外大使馆。口试是一个长达八小时的考验，包括模拟大使馆工作和面试小组。你与其他候选人就推进哪些虚构项目进行谈判，然后向一位虚构大使介绍情况。大多数人都会失败。通过的人会进入按分数排序的排名列表。如果需要更换外交官，名单顶部的人是下一个被聘用的人。候选人在名单上的位置将在 18 个月后到期。"
+    },
+    {
+     "k": "p",
+     "en": "The process doesn’t reward growing up on the coasts, majoring in international affairs, or knowing the right people. My colleagues came from all 50 states and included former teachers, software engineers, lawyers, and small-business owners. In this way, the Foreign Service, and national security circles at large, hire people who are less similar to one another than a think tank or a newspaper might.",
+     "zh": "这个过程并不能奖励在沿海地区长大、主修国际事务或认识合适的人。我的同事来自全美 50 个州，其中包括前教师、软件工程师、律师和小企业主。通过这种方式，外交部门和整个国家安全部门雇用的人员之间的相似度不如智囊团或报纸那样相似。"
+    },
+    {
+     "k": "p",
+     "en": "Once you’re in, a rotation system prevents entrenchment. Diplomatic assignments change every two to three years. You might spend two years covering migration issues in Southeast Asia, then move to economic affairs in Latin America, then manage embassy procurement and operations in Namibia.",
+     "zh": "一旦你进去，轮换系统就可以防止你陷入困境。外交任务每两到三年就会改变一次。您可能会花两年时间报道东南亚的移民问题，然后转向拉丁美洲的经济事务，然后管理纳米比亚的大使馆采购和运营。"
+    },
+    {
+     "k": "p",
+     "en": "A diplomat abroad has a truth-seeking edge that is impossible to manufacture from home: distance. American journalists and advocates usually lean left or right, because American politics runs on two parties and most issues get sorted into one bin or the other. A diplomat posted overseas typically has much less of that reflex. The local politics are not yours. You also are often tasked with reading and understanding every newspaper in the country, and you always know that you may need to change regions soon.",
+     "zh": "驻外外交官有一种在国内无法制造的求真优势：距离。美国记者和倡导者通常左倾或右倾，因为美国政治由两党主导，大多数问题都会被归为一类或另一类。驻外外交官的这种反应通常要少得多。当地政治不属于你。您还经常需要阅读和理解该国的每一份报纸，并且您总是知道您可能需要很快更换地区。"
+    },
+    {
+     "k": "p",
+     "en": "The promotion system for U.S. diplomats requires that you serve in at least two different regions. Every officer has to be “worldwide available,” ready to serve what are known as the “needs of the service.” Early in your career, you go where the Department sends you. Your first two assignments are directed: If officers are needed in China, Gambia, or Sri Lanka, you might be the one to go. Officers who want to stay on a single issue or a single country usually leave the service.",
+     "zh": "美国外交官的晋升制度要求你至少在两个不同的地区任职。每个军官都必须“在全球范围内随时待命”，准备好满足所谓的“服务需求”。在你职业生涯的早期，你就去部门派你去的地方。你的前两项任务是有针对性的：如果中国、冈比亚或斯里兰卡需要官员，你可能就是那个人。想要留在单一问题或单一国家的官员通常会离职。"
+    },
+    {
+     "k": "p",
+     "en": "Instead of becoming attached to one region or cause, you develop the skills required to quickly get up to speed on complex issues and efficiently determine which experts, practitioners, and data sources to trust.",
+     "zh": "您不必执着于某个地区或事业，而是培养快速了解复杂问题并有效确定值得信任的专家、从业者和数据源所需的技能。"
+    },
+    {
+     "k": "p",
+     "en": "Over time, this selects for people who keep their identities small, at least around foreign policy questions. You have to be willing to spend months learning the language of a country that wasn’t on your radar before your assignment. You may have to carry out policies you personally disagree with, and represent positions you find flawed. This compartmentalization around foreign policy does not mean that the people in the foreign service are apolitical in their personal lives.",
+     "zh": "随着时间的推移，这会选择那些保持低调的人，至少在外交政策问题上如此。你必须愿意花几个月的时间学习一个在你接受任务之前不在你的考虑范围内的国家的语言。您可能必须执行您个人不同意的政策，并代表您认为有缺陷的立场。这种围绕外交政策的划分并不意味着外交部门的人员在个人生活中不关心政治。"
+    },
+    {
+     "k": "p",
+     "en": "The State Department does tend to lean left, primarily because the college-educated professional class leans left. Still, this ideological lean is not the same as political polarization outside of the Foreign Service. Most of what the State Department handles doesn’t have a partisan solution. Additionally, career officials have little professional incentive to become partisan operatives. Promotions are decided by committee and based on performance in key areas including communication, management, and technical expertise.",
+     "zh": "国务院确实倾向于左倾，主要是因为受过大学教育的专业阶层左倾。尽管如此，这种意识形态倾向与外交部门之外的政治两极分化并不相同。国务院处理的大部分事务都没有党派解决方案。此外，职业官员几乎没有职业动机成为党派成员。晋升由委员会根据沟通、管理和技术专长等关键领域的表现决定。"
+    },
+    {
+     "k": "p",
+     "en": "Political appointees, who might help you get more high-visibility postings, will leave after four years. And across the entire federal government of two million employees, only around 4,000 positions are available for political appointees. Those appointees hold powerful positions and set priorities, but the fact-checking apparatus runs without them. In 2020, there were roughly 14,000 Foreign Service personnel, including generalists and specialists, and about 13,000 civil service employees in the State Department. And though there have been cuts to the Foreign Service under the Trump administration, the scale of the career foreign and civil service is still significantly larger than the scale of the appointee roles.",
+     "zh": "政治任命者可能会帮助你获得更多引人注目的职位，但他们将在四年后离开。在整个联邦政府 200 万名员工中，只有大约 4,000 个职位可供政治任命人员使用。这些被任命的人拥有强大的职位并确定优先事项，但事实核查机构在没有他们的情况下运行。 2020年，国务院约有14,000名外交人员，包括通才和专家，以及约13,000名公务员。尽管特朗普政府对外交部门进行了削减，但职业外交和公务员的规模仍然远远大于任命职位的规模。"
+    },
+    {
+     "k": "p",
+     "en": "Embassies continue their analysis, their citizen services’ work, and their relationship-building whether or not there’s an ambassador in post. Even without an Assistant Secretary of State for Consular Affairs, consular sections worldwide continue reporting on country conditions and immigration information. The work is mostly too technical and too unglamorous to attract political interference. Even within the current U.S. administration, the structural factors haven’t changed. Though there is a new job category of “Schedule Policy/Career” that can make employees easier to fire, it hasn’t appeared to be applied so far, and it’s possible the hiring structure and requirements of the Foreign Service mean it may be exempt.",
+     "zh": "无论是否有大使在任，大使馆都会继续进行分析、公民服务工作以及建立关系。即使没有负责领事事务的助理国务卿，世界各地的领事部门也会继续报告国家情况和移民信息。这项工作大多技术性太强，而且太平淡，无法吸引政治干预。即使在现任美国政府内部，结构性因素也没有改变。尽管有一个新的工作类别“日程政策/职业”可以让员工更容易被解雇，但到目前为止似乎还没有得到应用，而且外交部门的招聘结构和要求可能意味着它可能会被豁免。"
+    },
+    {
+     "k": "p",
+     "en": "Embassies and bureaus will hold off on making large decisions until their political appointee is in place. In a crisis, career servants will work with the next-highest-level of political appointee in place.",
+     "zh": "大使馆和机构将推迟做出重大决定，直到政治任命者就位。在危机中，职业仆人将与下一最高级别的政治任命者一起工作。"
+    },
+    {
+     "k": "h",
+     "en": "Losses and wins",
+     "zh": "输与赢"
+    },
+    {
+     "k": "p",
+     "en": "None of this is to say the foreign service apparatus is perfect nor immune to bias. Much of foreign policy analysis doesn’t often use quantitative data and is slow to adopt new technologies or data analysis tools. Information silos can still form when people up the chain become convinced of something and begin selectively amplifying the reporting that confirms it.",
+     "zh": "这并不是说外交服务机构是完美的，也不能免受偏见的影响。许多外交政策分析并不经常使用定量数据，并且采用新技术或数据分析工具的速度很慢。当链条上的人们相信某件事并开始有选择地放大证实这一点的报告时，信息孤岛仍然可能形成。"
+    },
+    {
+     "k": "p",
+     "en": "The most famous such example is the 2002 Iraq WMD assessment, where most of the national security and intelligence community concluded Saddam Hussein had an active nuclear program. He didn’t. The one exception was the State Department’s Bureau of Intelligence and Research, which got it right, in part because INR analysts were structurally more insulated from pressure to reach a particular conclusion. INR analysts are longtime experts who typically spend over 14 years on a single portfolio, and they write individual assessments rather than negotiating consensus documents. But the broader State position held that Iraq was armed.",
+     "zh": "最著名的例子是 2002 年伊拉克大规模杀伤性武器评估，大多数国家安全和情报界得出结论，萨达姆·侯赛因拥有活跃的核计划。他没有。唯一的例外是国务院情报与研究局，它的做法是正确的，部分原因是印度卢比分析师在结构上更能免受得出特定结论的压力。 INR 分析师都是资深专家，他们通常在单一投资组合上花费超过 14 年的时间，他们撰写个人评估，而不是协商共识文件。但更广泛的国家立场认为伊拉克是武装的。"
+    },
+    {
+     "k": "p",
+     "en": "The Senate’s postmortem of the intelligence community blamed systemic weaknesses, including a failure to convey intelligence uncertainties and groupthink that made ambiguous evidence always read one way. A similar blind spot hit the department in 1979. Diplomats had ample accurate reporting on the demonstrations and riots preceding the Iranian Revolution, but the Shah’s survival seemed so certain that leadership didn’t take the alternatives seriously. The current system doesn’t always work, but on the whole, it does reasonably well. When WikiLeaks published thousands of purported U.S. diplomatic cables in 2010, diplomats from other countries remarked, sometimes with surprise, on how carefully written and analytically sound the American cables were.",
+     "zh": "参议院对情报界的事后剖析将其归咎于系统性缺陷，包括未能传达情报的不确定性和群体思维，导致模棱两可的证据总是以一种方式解读。 1979 年，该部门也遇到了类似的盲点。外交官对伊朗革命前的示威和骚乱有足够准确的报道，但国王的生存似乎是如此确定，以至于领导层并没有认真对待其他选择。当前的系统并不总是有效，但总的来说，它做得相当不错。 2010 年，当维基解密公布了数千份所谓的美国外交电报时，其他国家的外交官有时会惊讶地评价美国电报的撰写多么仔细、分析得多么可靠。"
+    },
+    {
+     "k": "p",
+     "en": "What makes the system work is less who diplomats are than how the job is structured. Much of what reaches the public about the world passes through the lenses of journalism or advocacy. Both are useful. Both also have their own hierarchies, selection pressures, and incentives that shape what gets reported and how. We account for this when the lens is obvious. We tend to forget it when it isn’t.",
+     "zh": "使这个体系发挥作用的因素不在于外交官是谁，而在于工作的结构。公众接触到的有关世界的大部分信息都是通过新闻或宣传的镜头传播的。两者都有用。两者也都有自己的等级制度、选择压力和激励措施，这些都会影响报告的内容和方式。当镜头很明显时我们会考虑这一点。当它不存在时，我们往往会忘记它。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "b92710f204",
+   "topic": "tech",
+   "url": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg",
+   "lang": "en",
+   "score": 1.929,
+   "status": "full",
+   "title_en": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+   "title_zh": "宇航员，其他人写给亚瑟·C·克拉克的信需要你帮助数字化",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Alan Bean was living out the life that previously only visionaries like Arthur C. Clarke wrote about. So it only makes sense that when the fourth person to walk on the Moon and then soon-to-be space station commander addressed the public’s queries about the future of space travel, he informed his replies using the writings of the famed science fiction author.",
+     "zh": "艾伦·比恩（Alan Bean）过着以前只有像阿瑟·C·克拉克（Arthur C. Clarke）这样的有远见的人才能描述的生活。因此，当第四位登上月球的人、后来成为空间站指挥官的人回答公众对太空旅行未来的疑问时，他使用这位著名科幻小说作家的作品进行了回答，这才有意义。"
+    },
+    {
+     "k": "p",
+     "en": "The Smithsonian is now asking the public’s help to digitally archive Bean’s correspondence with Clarke, along with the many other letters that Clarke retained. The National Air and Space Museum and the institution’s transcription center have announced a challenge to capture the text from the 95,000 pages by Clarke’s 110th birthday in December 2027.",
+     "zh": "史密森学会现在请求公众帮助以数字方式存档比恩与克拉克的信件，以及克拉克保留的许多其他信件。美国国家航空航天博物馆和该机构的转录中心宣布了一项挑战，即在 2027 年 12 月克拉克 110 岁生日之前，从 95,000 页中捕捉文本。"
+    },
+    {
+     "k": "p",
+     "en": "“I have been thinking of you frequently lately because I just finished reading your thought-provoking book ‘Profiles of the Future’. Enjoyed it tremendously,” wrote Bean to “Arthur” (as transcribed for this article).",
+     "zh": "“我最近经常想起你，因为我刚刚读完你那本发人深省的书《未来的轮廓》。非常喜欢这本书，”比恩在给“亚瑟”的信中写道（如本文转录）。"
+    },
+    {
+     "k": "p",
+     "en": "“As you may know, all of us in the office make one or two speeches a month around the country with the aim of making the taxpayers and future taxpayers aware of what we are doing in space and why space is worth their strong support. I believe I am able to do a better than average job because I tell of personal experiences plus glimpses of the future gleaned from various sources but mostly from your writings,” wrote the moonwalker who later would become an artist.",
+     "zh": "“如你所知，我们办公室里的所有人每月在全国各地发表一到两次演讲，目的是让纳税人和未来的纳税人了解我们在太空中所做的事情以及为什么太空值得他们大力支持。我相信我能够做得比一般人更好，因为我讲述了个人经历以及从各种来源收集到的对未来的一瞥，但主要来自你的著作，”这位后来成为艺术家的月球漫步者写道。"
+    },
+    {
+     "k": "h",
+     "en": "Dear Arthur…",
+     "zh": "亲爱的亚瑟……"
+    },
+    {
+     "k": "p",
+     "en": "Bean’s August 11, 1972, letter was typewritten on NASA stationery, making its transcription rather straightforward. Other correspondence may present more of a trial, given the original documents are handwritten.",
+     "zh": "比恩 1972 年 8 月 11 日的信是用 NASA 的信纸打印的，这使得它的转录相当简单。鉴于原始文件是手写的，其他信件可能会带来更多的考验。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "b68d43dbde",
+   "topic": "bio",
+   "url": "https://www.nature.com/articles/d41586-026-04068-x",
+   "source": "Nature",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04068-x/d41586-026-04068-x_54086318.jpg",
+   "lang": "en",
+   "score": 1.927,
+   "status": "full",
+   "title_en": "US lawmakers block controversial White House science overhaul",
+   "title_zh": "美国立法者阻止有争议的白宫科学改革",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Thank you for visiting nature.com. You are using a browser version with limited support for CSS. To obtain the best experience, we recommend you use a more up to date browser (or turn off compatibility mode in Internet Explorer). In the meantime, to ensure continued support, we are displaying the site without styles and JavaScript.",
+     "zh": "感谢您访问 nature.com。您使用的浏览器版本对 CSS 支持有限。为了获得最佳体验，我们建议您使用更新版本的浏览器（或关闭 Internet Explorer 中的兼容模式）。与此同时，为了确保持续的支持，我们显示的网站不带样式和 JavaScript。"
+    },
+    {
+     "k": "p",
+     "en": "The sweeping changes, which were proposed in May by the White House Office of Management and Budget (OMB), would have put political appointees in charge of research grants, de-emphasized peer review in decisions about which federal grant applications are worth funding and severely limited some international collaborations. The OMB said the changes would improve “transparency, accountability, and oversight” of federal funds.",
+     "zh": "白宫管理和预算办公室 (OMB) 在 5 月份提出的这一全面改革将让政治任命者负责研究资助，在决定哪些联邦资助申请值得资助时不再强调同行评审，并严重限制一些国际合作。 OMB 表示，这些变化将改善联邦基金的“透明度、问责制和监督”。"
+    },
+    {
+     "k": "p",
+     "en": "US President Donald Trump is now expected to sign the newly passed bill, which would halt the advance of the White House plan until 19 March. By then, lawmakers in the Democratic Party will hold large majorities in Congress, which is now controlled by members of Trump’s Republican Party.",
+     "zh": "美国总统唐纳德·特朗普现在预计将签署新通过的法案，该法案将在 3 月 19 日之前停止推进白宫计划。届时，民主党议员将在国会中占据绝大多数席位，而国会现在由特朗普所在的共和党成员控制。"
+    },
+    {
+     "k": "p",
+     "en": "Scientists celebrated the passing of the bill. “It is a huge relief,” says Carole LaBonne, a developmental biologist at Northwestern University in Evanston, Illinois. “Politicians should not decide which experiments are scientifically sound, which hypotheses may be tested or which conclusions are permissible.” Joshua Weitz, a biologist at the University of Maryland in College Park, said that “American leadership in science” required “experts, and not political appointees” to continue to make decisions about grants.",
+     "zh": "科学家们庆祝该法案的通过。 “这是一个巨大的解脱，”伊利诺伊州埃文斯顿西北大学的发育生物学家卡罗尔·拉邦纳 (Carole LaBonne) 说。 “政治家不应该决定哪些实验在科学上是合理的，哪些假设可以得到检验，或者哪些结论是可以接受的。”马里兰大学帕克分校的生物学家约书亚·韦茨表示，“美国在科学领域的领导地位”需要“专家，而不是政治任命者”继续做出有关拨款的决定。"
+    },
+    {
+     "k": "p",
+     "en": "The OMB did not respond by the time of publication to a request for comment.",
+     "zh": "截至本文发布时，OMB 尚未回应置评请求。"
+    },
+    {
+     "k": "h",
+     "en": "United front",
+     "zh": "统一战线"
+    },
+    {
+     "k": "p",
+     "en": "The newly approved spending bill, called a continuing resolution, easily passed the Congress, with bipartisan support. It would maintain funding for federal agencies at the same levels as in fiscal year 2026, which ended 30 September, until 19 March. The new Democrat-controlled Congress will then decide the final budget for fiscal year 2027.",
+     "zh": "新批准的支出法案被称为“持续决议”，在两党的支持下轻松在国会获得通过。它将把联邦机构的资金维持在与 2026 财年（9 月 30 日结束）至 3 月 19 日相同的水平。民主党控制的新国会随后将决定2027财年的最终预算。"
+    },
+    {
+     "k": "p",
+     "en": "Democratic lawmakers have expressed strong objections to the OMB plan and are expected to continue blocking it. That political stance followed months of organizing against the plan. Between May and August, researchers and others left more than 100,000 comments on the OMB’s website. Artificial-intelligence analyses found the vast majoirty were opposed to the plan. As a result, by early September, the Congress had voted to block the OMB proposal until 11 December.",
+     "zh": "民主党议员对 OMB 计划表示强烈反对，预计将继续阻止该计划。这一政治立场是在几个月来组织反对该计划之后出现的。 5 月至 8 月期间，研究人员和其他人在 OMB 网站上留下了超过 10 万条评论。人工智能分析发现绝大多数人反对该计划。结果，到 9 月初，国会投票决定在 12 月 11 日之前阻止 OMB 提案。"
+    },
+    {
+     "k": "h",
+     "en": "Enjoying our latest content? Log in or create an account to continue",
+     "zh": "喜欢我们的最新内容吗？登录或创建帐户以继续"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Access the most recent journalism from Nature's award-winning team",
+      "Explore the latest features & opinion covering groundbreaking research"
+     ],
+     "zh": [
+      "获取《自然》获奖团队的最新新闻",
+      "探索涵盖突破性研究的最新功能和观点"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "43c1d64630",
+   "topic": "tech",
+   "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
+   "source": "developers.googleblog.com",
+   "image": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/TensorFlow_2.22_Blog_Banner.2e16d0ba.fill-1200x600.jpg",
+   "lang": "en",
+   "score": 1.912,
+   "status": "full",
+   "title_en": "What's new in TensorFlow 2.22",
+   "title_zh": "TensorFlow 2.22 中的新增功能",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 packages, and cuDNN 9.10 / 9.12 and Intel oneDNN v3.14.1 upgrades. Find a complete list of changes in the release notes on GitHub.",
+     "zh": "TensorFlow 2.22 已发布！亮点包括 Python 3.14 支持、NVIDIA tensorflow-cuda13 软件包以及 cuDNN 9.10 / 9.12 和 Intel oneDNN v3.14.1 升级。在 GitHub 上的发行说明中查找完整的更改列表。"
+    },
+    {
+     "k": "p",
+     "en": "For this and future releases, we will continue to focus our resources exclusively towards fixing critical bugs and updating dependencies:",
+     "zh": "对于此版本和未来的版本，我们将继续将我们的资源专门用于修复关键错误和更新依赖项："
+    },
+    {
+     "k": "p",
+     "en": "While TensorFlow continues to provide stability for production, we recommend exploring our latest updates for Keras 3,JAX, and TorchTPU for new work in Generative AI. Also, we encourage all users to move from TensorFlow Lite to LiteRT as it provides upgraded capabilities for emerging on-device ML workloads.",
+     "zh": "虽然 TensorFlow 继续为生产提供稳定性，但我们建议探索 Keras 3、JAX 和 TorchTPU 的最新更新，以实现生成 AI 的新工作。此外，我们鼓励所有用户从 TensorFlow Lite 迁移到 LiteRT，因为它为新兴的设备上 ML 工作负载提供了升级的功能。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "618b75b293",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/12/multiple-myeloma-cure-defined-new-hope-blood-cancer-patients/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/image2-1-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.895,
+   "status": "full",
+   "title_en": "STAT+: Myeloma researchers are grappling with a word that once felt unreachable: cure",
+   "title_zh": "STAT+：骨髓瘤研究人员正在努力解决一个曾经感觉遥不可及的词：治愈",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The first thing Tyler Beck recalled hearing from his oncologist when they met last year was that multiple myeloma was “becoming curable.” That phrase was like a candle in the dark as the 36-year-old father of two journeyed through treatment for the blood cancer. It was also a radical idea: Ever since multiple myeloma was first described 150 years before, it had always been considered incurable.",
+     "zh": "泰勒·贝克回忆说，去年他们见面时，他的肿瘤科医生从他那里听到的第一句话就是多发性骨髓瘤“正在变得可以治愈”。当这位 36 岁的两个孩子的父亲接受血癌治疗时，这句话就像黑暗中的一根蜡烛。这也是一个激进的想法：自从 150 年前首次描述多发性骨髓瘤以来，它一直被认为是无法治愈的。"
+    },
+    {
+     "k": "p",
+     "en": "That’s changing now. Last February, a group of myeloma experts convened for a two-day summit in Miami to draw up the first definition of cure in myeloma. In September, Nikhil Munshi, a myeloma researcher at the Dana-Farber Cancer Institute, presented the definition at the International Myeloma Society meeting in Scotland. According to this definition, to be considered cured of myeloma, patients must be off any kind of treatment for at least five years and not have any detectable disease based on imaging and molecular tests during that time.",
+     "zh": "现在情况正在改变。去年二月，一组骨髓瘤专家在迈阿密召开了为期两天的峰会，制定了骨髓瘤治愈的第一个定义。 9 月，达纳法伯癌症研究所的骨髓瘤研究员 Nikhil Munshi 在苏格兰举行的国际骨髓瘤协会会议上提出了这一定义。根据这个定义，要被认为骨髓瘤已治愈，患者必须停止任何类型的治疗至少五年，并且在此期间根据影像学和分子测试没有任何可检测到的疾病。"
+    },
+    {
+     "k": "p",
+     "en": "Seeing and presenting that was a dream come true, Munshi told STAT. “This meeting was so profound. Something we had all been wishing, dreaming, hoping about, and we are there,” he said.",
+     "zh": "Munshi 告诉 STAT，看到并展示这一点简直是梦想成真。 “这次会议意义深远。这是我们一直以来的愿望、梦想和希望，而我们就在那里，”他说。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "c9c01a8cbb",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2287072178-1024x576.jpg",
+   "lang": "en",
+   "score": 1.724,
+   "status": "full",
+   "title_en": "STAT+: Congress passes stopgap funding bill with ‘skinny’ health package. Here’s what’s in it",
+   "title_zh": "STAT+：国会通过了带有“瘦身”医疗计划的权宜之计的拨款法案。这是里面的内容",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — The Senate on Friday passed a short-term government funding bill that leaves out a significant bipartisan health care package, opting instead to extend for three months expiring Medicare programs and doctor pay rates.",
+     "zh": "华盛顿——参议院周五通过了一项短期政府拨款法案，该法案省略了一项重要的两党医疗保健计划，而是选择将即将到期的医疗保险计划和医生工资延长三个月。"
+    },
+    {
+     "k": "p",
+     "en": "House Republicans hope to vote separately on the bigger health package next week, though its fate is uncertain given the limited time left before the end of the year.",
+     "zh": "众议院共和党人希望下周就更大的医疗计划单独进行投票，尽管鉴于年底前所剩时间有限，其命运尚不确定。"
+    },
+    {
+     "k": "p",
+     "en": "The Senate voted 82-14 to pass the House version of stopgap funding legislation, sending it to President Trump for his signature hours before the government runs out of money. Trump endorsed the bill earlier this week.",
+     "zh": "参议院以 82 比 14 的投票结果通过了众议院版本的权宜之计拨款法案，并在政府资金用完之前将其发送给特朗普总统签署。特朗普本周早些时候批准了该法案。"
+    },
+    {
+     "k": "h",
+     "en": "This article is exclusive to STAT+ subscribers",
+     "zh": "本文仅供 STAT+ 订阅者阅读"
+    },
+    {
+     "k": "h",
+     "en": "Unlock this article — plus daily intelligence on Capitol Hill and the life sciences industry — by subscribing to STAT+.",
+     "zh": "订阅 STAT+ 即可解锁本文，以及有关国会山和生命科学行业的每日情报。"
+    },
+    {
+     "k": "p",
+     "en": "Already have an account? Log in",
+     "zh": "已经有帐户？登录"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "c9b3efb32b",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
+   "lang": "en",
+   "score": 1.576,
+   "status": "full",
+   "title_en": "CDC measles death tally now matches what’s been reported by states",
+   "title_zh": "疾病预防控制中心的麻疹死亡人数现在与各州报告的情况相符",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "NEW YORK — The Centers for Disease Control and Prevention on Friday recognized all the measles-associated deaths reported by state health departments, abandoning a controversial policy that experts said undercounted the toll.",
+     "zh": "纽约——周五，疾病控制与预防中心承认了州卫生部门报告的所有与麻疹相关的死亡病例，放弃了一项有争议的政策，专家称该政策低估了死亡人数。"
+    },
+    {
+     "k": "p",
+     "en": "The CDC posted that the current measles epidemic involves more than 7,800 confirmed cases, including 17 deaths. Earlier Friday, the agency was reporting 13 deaths.",
+     "zh": "美国疾病控制和预防中心发布的消息称，目前麻疹疫情已涉及7800多例确诊病例，其中17人死亡。周五早些时候，该机构报告有 13 人死亡。"
+    },
+    {
+     "k": "p",
+     "en": "The change comes after an organization of U.S. disease trackers voted to recommend a definition of what counts as a measles-associated death.",
+     "zh": "这一变化是在美国疾病追踪组织投票建议对麻疹相关死亡的定义提出建议之后做出的。"
+    },
+    {
+     "k": "p",
+     "en": "The Council of State and Territorial Epidemiologists’ definition was generally in sync with how state health departments have been counting measles-associated deaths. That definition differed from a policy the CDC adopted this year that relied on death certificate data.",
+     "zh": "州和地区流行病学家委员会的定义总体上与州卫生部门计算麻疹相关死亡人数的方式一致。这一定义与疾病预防控制中心今年采用的依赖死亡证明数据的政策不同。"
+    },
+    {
+     "k": "p",
+     "en": "The CSTE on Monday recommended that the CDC accept the definition, asked it to accept measles-associated death counts from states and asked it to post those case counts publicly. Those things happened Friday.",
+     "zh": "CSTE 周一建议 CDC 接受该定义，要求其接受各州提供的与麻疹相关的死亡人数，并要求其公开发布这些病例数。这些事情发生在周五。"
+    },
+    {
+     "k": "p",
+     "en": "CDC Director Dr. Erica Schwartz said she asked for the formal definition, which had not previously existed, to dispel doubt and debate about the toll of the current outbreak.",
+     "zh": "疾病预防控制中心主任埃里卡·施瓦茨博士表示，她要求提供以前不存在的正式定义，以消除对当前疫情造成的死亡人数的怀疑和争论。"
+    },
+    {
+     "k": "p",
+     "en": "“I wanted every state and jurisdiction to have a common and transparent standard,” Schwartz said in a statement. “I thank the epidemiologists who did the work to develop it.”",
+     "zh": "“我希望每个州和司法管辖区都有一个共同且透明的标准，”施瓦茨在一份声明中说。 “我感谢为开发它所做的工作的流行病学家。”"
+    },
+    {
+     "k": "p",
+     "en": "— Mike Stobbe",
+     "zh": "— 迈克·斯托比"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f893b742fd",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+   "source": "The Defiant",
+   "image": "https://cdn.thedefiant.io/pasted-1797024225558-png-98d36be6-315a-4676-80fd-4fdd2b7ead40.png",
+   "lang": "en",
+   "score": 3.508,
+   "status": "excerpt",
+   "title_en": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap",
+   "title_zh": "Mosta 将稳定币名片带到 160 个国家",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents.... Read the full story at The Defiant",
+     "zh": "该卡扩展运行在 Kraken 母公司 Payward 今年购买的网络上。莫斯塔还将帮助设计为人工智能代理构建的卡片……阅读《The Defiant》的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "5b7147a035",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/frontier/ai/minimax-keeps-m4-public-opens-limited-tests-of-stronger-ai",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/32f22fb80cf3e4f22e60b1f401e4ab681a04ff9f-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.643,
+   "status": "excerpt",
+   "title_en": "MiniMax Keeps M4 Public, Opens Limited Tests of Stronger AI",
+   "title_zh": "MiniMax 保持 M4 公开，开放更强人工智能的有限测试",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The Chinese AI lab cut back some M4 capabilities after unexpected cryptography results. Its Dec. 11 notice for testing the stronger model listed application routes for companies and individuals in China.... Read the full story at The Defiant",
+     "zh": "在意外的加密结果之后，中国人工智能实验室削减了一些 M4 功能。其 12 月 11 日发布的测试更强模型的通知列出了针对中国公司和个人的申请路线……阅读 The Defiant 的全文"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4337a9a489",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/defi/metamask-to-end-validator-and-pooled-staking-jan-31",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/28a8bf9a85bd30eef6f4c2726340b50e79864edb-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.553,
+   "status": "excerpt",
+   "title_en": "MetaMask to End Validator and Pooled Staking Jan. 31",
+   "title_zh": "MetaMask 将于 1 月 31 日结束验证器和池化质押",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "MetaMask urges users to start unstaking early. Lido and Rocket Pool positions can stay open, but users will have to manage them on the providers’ sites.... Read the full story at The Defiant",
+     "zh": "MetaMask 敦促用户尽早开始取消质押。 Lido 和 Rocket Pool 职位可以保持开放状态，但用户必须在提供商的网站上管理它们......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "8bc64f30ba",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/c7c2dce1863518c00dcafca7ff050e7004f07bb0-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.549,
+   "status": "excerpt",
+   "title_en": "Hylo Offers 10% Bounty to Recover Funds From Exploit",
+   "title_zh": "Hylo 提供 10% 赏金以从漏洞利用中收回资金",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The Solana protocol says its Earn Pool lost 9.86 million hyUSD and estimates the attacker netted $5.19 million.... Read the full story at The Defiant",
+     "zh": "Solana 协议表示其收益池损失了 986 万 hyUSD，并估计攻击者净赚了 519 万美元……阅读 The Defiant 的完整报道"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
