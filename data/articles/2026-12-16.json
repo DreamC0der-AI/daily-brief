@@ -1,0 +1,2974 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-15T16:09:49+00:00",
+ "items": [
+  {
+   "id": "448d59bce5",
+   "topic": "tech",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "source": "jonathannen.com",
+   "image": "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg",
+   "lang": "en",
+   "score": 3.127,
+   "status": "full",
+   "title_en": "Principles of Loop Engineering",
+   "title_zh": "循环工程原理",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Loop Engineering aims to design loops that allow AI to work autonomously, evaluate results, and provide corrections. Repeatedly.",
+     "zh": "循环工程旨在设计循环，使人工智能能够自主工作、评估结果并提供纠正。反复。"
+    },
+    {
+     "k": "p",
+     "en": "For this to work you need one thing first: (1) a strong understanding of what you are iterating towards. That is, the goal, and one that is (ideally) directly or indirectly measurable or observable.",
+     "zh": "为此，您首先需要做一件事：（1）对您要迭代的目标有深刻的理解。也就是说，目标是（理想情况下）直接或间接可测量或可观察的目标。"
+    },
+    {
+     "k": "p",
+     "en": "However, the aim can't be a slow march towards perfection. Software is complex, users are capricious, and the world changes. In this context, it is more important that the system is adaptable than strictly correct at a moment in time. Equally you do not want a system that sits happily in a local maximum. The goal isn't absolute, it's meta-stability.",
+     "zh": "然而，我们的目标不能是缓慢地走向完美。软件很复杂，用户反复无常，而且世界在变化。在这种情况下，系统的适应性比在某一时刻严格正确更重要。同样，您也不希望系统能够愉快地处于局部最大值。目标不是绝对的，而是亚稳定性。"
+    },
+    {
+     "k": "p",
+     "en": "The solution is (2) tolerance for a level of regression. You understand the consequence and you can measure it. Plus you have the ability to test, control, and revert changes (either forward-only correction or literal reverts).",
+     "zh": "解决方案是 (2) 对回归水平的容忍。你了解后果并且可以衡量它。此外，您还能够测试、控制和恢复更改（仅前向更正或文字恢复）。"
+    },
+    {
+     "k": "p",
+     "en": "But how does this look in practice? To deliver on this model I've got some principles that I apply when building and testing loops.",
+     "zh": "但这在实践中看起来如何呢？为了实现这个模型，我在构建和测试循环时应用了一些原则。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Backpressure. Stop making PRs when the queue is full.",
+      "Avoid cycles. One owner per output, so loops don't undo each other.",
+      "Close the loop. Get feedback on what ships.",
+      "Give loops a purpose. One measurable purpose each. Don't tack extras on the end.",
+      "The codebase is the harness. Keep the harness in the repo and fixes compound.",
+      "A loop has to be able to subtract. If no loop can remove code, the loop is incomplete.",
+      "Slow feedback makes a loop unstable. The later the measure, the more there is to revert.",
+      "The loop cannot rewrite its own instructions. Another loop can.",
+      "Stop triggers and a kill switch. A number that pauses the loop, and a way to stop it by hand."
+     ],
+     "zh": [
+      "背压。当队列已满时停止创建 PR。",
+      "避免循环。每个输出有一个所有者，因此循环不会相互撤销。",
+      "关闭循环。获取有关船舶的反馈。",
+      "给循环一个目的。每个都有一个可衡量的目标。不要在最后添加额外的东西。",
+      "代码库就是线束。将线束保留在仓库中并固定化合物。",
+      "循环必须能够进行减法。如果没有循环可以删除代码，则循环不完整。",
+      "缓慢的反馈使循环不稳定。措施越晚，恢复的可能性就越大。",
+      "循环不能重写自己的指令。另一个循环就可以。",
+      "停止触发器和终止开关。暂停循环的数字，以及手动停止循环的方法。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "1. Backpressure",
+     "zh": "1. 背压"
+    },
+    {
+     "k": "p",
+     "en": "There is no point producing another PR if the inbox/queue already has 500 piled up. In fact, over a certain backlog depth you're just inviting conflicts and a potential logjam (backlogjam?).",
+     "zh": "如果收件箱/队列已经堆积了 500 个 PR，那么再生成一个 PR 是没有意义的。事实上，超过一定的积压深度，您只会引发冲突和潜在的僵局（积压？）。"
+    },
+    {
+     "k": "p",
+     "en": "Backpressure is the slow end of a system telling the fast end to wait. Here the slow end is me, reviewing and merging.",
+     "zh": "背压是系统的慢端告诉快端等待。这里的慢端是我，回顾和合并。"
+    },
+    {
+     "k": "p",
+     "en": "The easiest method is simply stopping at a limit L of open PRs for that loop. If the number of open PRs reaches that limit that loop is paused[1].",
+     "zh": "最简单的方法是简单地停止在该循环的开放 PR 的限制 L 处。如果打开的 PR 数量达到该限制，则循环将暂停[1]。"
+    },
+    {
+     "k": "p",
+     "en": "Every loop has an L of its own. The automations I run for bugfixes, patching, monitoring, and FIXMEs would each fill the queue by lunchtime if I let them, so each one has a cap on its open PRs. How often a loop hits its limit comes down to how fast its PRs clear.",
+     "zh": "每个循环都有自己的 L。如果我允许，我运行的用于错误修复、修补、监控和 FIXME 的自动化程序将在午餐时间填满队列，因此每个自动化程序的开放 PR 都有上限。循环达到极限的频率取决于其 PR 清除的速度。"
+    },
+    {
+     "k": "p",
+     "en": "Automerge is my goal, but it's not absolute. Not everything should automerge. My goal is to continue to review a number of PRs a day, but still increase throughput. Throughput is a simple formula of the capacity an engineer can review in a period (C) and the automerge ratio (A):",
+     "zh": "Automerge 是我的目标，但这不是绝对的。并非所有内容都应该自动合并。我的目标是继续每天审查一些 PR，但仍然提高吞吐量。吞吐量是工程师在一段时间内可以查看的容量 (C) 和自动合并比率 (A) 的简单公式："
+    },
+    {
+     "k": "p",
+     "en": "The day I merged 100 PRs, 23 of them automerged and I merged the other 77 by hand. That's 77 / (1 − 0.23) = 100. When I lifted to 200 it wasn't by reviewing more, but improving the automerge process[2]. In fact, I was reviewing less[3].",
+     "zh": "那天我合并了 100 个 PR，其中 23 个是自动合并的，另外 77 个是手动合并的。那是 77 / (1 − 0.23) = 100。当我提升到 200 时，并不是通过审查更多内容，而是改进自动合并流程[2]。事实上，我审阅的较少[3]。"
+    },
+    {
+     "k": "p",
+     "en": "The good news is that at 100, 200 isn't far away:",
+     "zh": "好消息是，距离 100、200 已经不远了："
+    },
+    {
+     "k": "p",
+     "en": "As A approaches 100% review capacity stops being the limit. Other bottlenecks dominate, like CI/CD speed and the ability for users to absorb the changes.",
+     "zh": "当 A 接近 100% 时，审核能力就不再是限制。其他瓶颈占主导地位，例如 CI/CD 速度以及用户吸收变化的能力。"
+    },
+    {
+     "k": "p",
+     "en": "If A is high enough, you have a lot of \"flex\" in the system. Or to put it another way, you can usually produce a significant number of PRs before risking hitting the limit. This number is important as you don't want to be shackled to the system 24/7.",
+     "zh": "如果 A 足够高，系统中就有很多“弹性”。或者换句话说，在冒达到极限的风险之前，您通常可以生成大量 PR。这个数字很重要，因为您不想被系统 24/7 束缚。"
+    },
+    {
+     "k": "h",
+     "en": "2. Avoid cycles",
+     "zh": "2.避免循环"
+    },
+    {
+     "k": "p",
+     "en": "Each loop should have an output it owns in particular. Ideally. If two agents own the same asset, you have the chance of oscillation. Agent A changes X, agent B changes it back, and then they loop.",
+     "zh": "每个循环都应该有一个它特别拥有的输出。理想情况下。如果两个代理人拥有相同的资产，你就有可能出现波动。代理 A 更改 X，代理 B 将其更改回来，然后循环。"
+    },
+    {
+     "k": "p",
+     "en": "This is bad. Not only is your system unstable, you're burning tokens for no gain.",
+     "zh": "这很糟糕。您的系统不仅不稳定，而且您还没有任何收益地燃烧代币。"
+    },
+    {
+     "k": "p",
+     "en": "A feedback loop is cyclic by nature. The cycles to avoid are the ones between loops, in write ownership and dependencies.",
+     "zh": "反馈循环本质上是循环的。要避免的循环是循环之间、写入所有权和依赖关系中的循环。"
+    },
+    {
+     "k": "p",
+     "en": "Think of your agentic loops as a directed acyclic graph (DAG). Loop outputs should flow to another agent and (again ideally) not backwards. This prevents many of the sources of oscillation.",
+     "zh": "将代理循环视为有向无环图 (DAG)。循环输出应该流向另一个代理并且（同样理想地）而不是向后流动。这可以防止许多振荡源。"
+    },
+    {
+     "k": "p",
+     "en": "For certain agents this is easy - for example, I have a loop that does keyword research. It's the only one that writes to the keyword data. Other agents consume this and produce downstream works. Standalone \"research\" assets like these are a good start for loops.",
+     "zh": "对于某些代理来说，这很容易 - 例如，我有一个进行关键字研究的循环。它是唯一写入关键字数据的一个。其他代理消耗它并产生下游作品。像这样的独立“研究”资产是循环的良好开端。"
+    },
+    {
+     "k": "p",
+     "en": "For coding agents it's harder. You can have lanes, but guaranteeing ownership is harder. Most software just isn't structured that conveniently. In this case I keep track of merge conflicts as a proxy. If they hit a threshold, the loop pauses.",
+     "zh": "对于编码代理来说，这更困难。你可以拥有车道，但保证所有权更难。大多数软件的结构并不那么方便。在这种情况下，我作为代理跟踪合并冲突。如果达到阈值，循环就会暂停。"
+    },
+    {
+     "k": "h",
+     "en": "3. Close the loop",
+     "zh": "3. 闭环"
+    },
+    {
+     "k": "p",
+     "en": "A feature that ships and never gets feedback is an open loop. A system can carry a surprising number of those. However, past a certain point they collapse on themselves. And unfortunately that point is usually a cliff rather than a gradual decline.",
+     "zh": "一个发布但从未获得反馈的功能是开环。一个系统可以承载的数量惊人。然而，过了某个点，它们就会自行崩溃。不幸的是，这个点通常是悬崖而不是逐渐下降。"
+    },
+    {
+     "k": "p",
+     "en": "Many engineers adopting loops have built one half. It comes from an obsession with shipping. The loop ships new features and nobody sees how they land in production.",
+     "zh": "许多采用循环的工程师已经建造了一半。它来自于对运输的痴迷。该循环带来了新功能，但没有人知道它们是如何投入生产的。"
+    },
+    {
+     "k": "p",
+     "en": "The ultimate dream is tying the loop to \"value\", or simply revenue. However, that's a long bow to draw for the vast majority of cases, so I start simple. Pick measures you trust, like usage and bugs, and anchor on those. Once that feedback flows you can layer in more.",
+     "zh": "最终的梦想是将循环与“价值”或简单的收入联系起来。然而，对于绝大多数情况来说，这是一个漫长的过程，所以我从简单的开始。选择您信任的衡量标准，例如使用情况和错误，并以此为基础。一旦反馈流动，您就可以添加更多内容。"
+    },
+    {
+     "k": "p",
+     "en": "At Pyn an agent has access to PostHog session recordings. It finds problems in the recordings and fixes them. It saw one user click in, change something, go back and find stale data. It saw another struggle to log in because the error message didn't appear. It diagnosed both and fixed them, with help from the review bot.",
+     "zh": "在 Pyn，代理可以访问 PostHog 会话录音。它会发现录音中的问题并修复它们。它看到一名用户点击进入，更改一些内容，然后返回并找到陈旧的数据。由于没有出现错误消息，登录又遇到了困难。它在评论机器人的帮助下诊断并修复了它们。"
+    },
+    {
+     "k": "h",
+     "en": "4. Give loops a purpose",
+     "zh": "4. 赋予循环一个目的"
+    },
+    {
+     "k": "p",
+     "en": "Give each loop a single, measurable purpose. That's what makes the AI successful.",
+     "zh": "给每个循环一个单一的、可衡量的目的。这就是人工智能成功的原因。"
+    },
+    {
+     "k": "p",
+     "en": "Resist the temptation to have \"mega loops\". For example, find, build, document, and measure the feature. You end up tacking extra things to the end of the loop and it becomes unwieldy. Worse the goal of the loop becomes more and more obscure.",
+     "zh": "抵制“大循环”的诱惑。例如，查找、构建、记录和测量功能。你最终会在循环的末尾添加额外的东西，这会变得很笨重。更糟糕的是，循环的目标变得越来越模糊。"
+    },
+    {
+     "k": "p",
+     "en": "Agents have tunnel vision. The feature they're working on is the most important thing in the world. If the change and the support documentation are produced together the agent will tend to make that feature have undue focus. You may have seen this where the agent will add verbose comments for what is really a minor change. If that was your whole reason for being of course you'd want to write a thesis in the comments on it.",
+     "zh": "特工们目光狭隘。他们正在开发的功能是世界上最重要的事情。如果更改和支持文档一起生成，代理将倾向于使该功能受到过度关注。您可能已经看到过，代理会为实际上很小的更改添加详细注释。如果这就是你的全部原因，你当然会想在评论中写一篇论文。"
+    },
+    {
+     "k": "p",
+     "en": "Instead, have the support documentation as a separate loop. The aim of this loop is comprehensive documentation overall, not adding a specific feature. This gives the agent a more singular purpose that is aligned with your intended outcome.",
+     "zh": "相反，将支持文档作为单独的循环。此循环的目的是全面综合文档，而不是添加特定功能。这为代理提供了与您的预期结果一致的更单一的目的。"
+    },
+    {
+     "k": "p",
+     "en": "My docs loop is a runner on a schedule. It picks up a small batch of recent changes and looks at the whole feature before it touches the document. It never saw the tasks that made those changes, so it has no stake in any of them. Its one purpose is the whole support site.",
+     "zh": "我的文档循环是按计划运行的。它会选取一小批最近的更改，并在接触文档之前查看整个功能。它从未见过进行这些更改的任务，因此它与其中任何一个都没有利害关系。其目的之一是提供整个支持站点。"
+    },
+    {
+     "k": "p",
+     "en": "Some loops may be temporary (or intermittent). It could be distracting to focus on performance for every change. In fact, on a narrow focus performance issues might not be visible (or again, find local maxima or minima). Whilst an individual change might have performance boundaries, overall performance may be better as its own loop.",
+     "zh": "有些循环可能是暂时的（或间歇性的）。专注于每次更改的性能可能会分散注意力。事实上，在狭窄的焦点上，性能问题可能不可见（或者再次找到局部最大值或最小值）。虽然单个更改可能存在性能边界，但作为其自己的循环，整体性能可能会更好。"
+    },
+    {
+     "k": "h",
+     "en": "5. The codebase is the harness",
+     "zh": "5. 代码库就是工具"
+    },
+    {
+     "k": "p",
+     "en": "Put the \"harness\" in the codebase and you get compounding interest. That is, the harness improves as the codebase does. It should grow and align with the aims and goals of the codebase itself.",
+     "zh": "将“线束”放入代码库中，您就会获得复利。也就是说，工具随着代码库的改进而改进。它应该发展并与代码库本身的目的和目标保持一致。"
+    },
+    {
+     "k": "p",
+     "en": "By harness I don't necessarily mean the coding interface itself. I use existing tools, but have built systems and processes that support end to end development. Take for example, the automerge process. An evaluator sorts each PR by how many eyes it needs, and a separate agent grades how far the PR description can be relied on.",
+     "zh": "我所说的“harness”并不一定是指编码接口本身。我使用现有的工具，但构建了支持端到端开发的系统和流程。以自动合并过程为例。评估者根据每个 PR 需要多少眼睛对其进行排序，而单独的代理则对 PR 描述的可信度进行评分。"
+    },
+    {
+     "k": "p",
+     "en": "A codebase can only improve itself if it understands itself. So at Pyn the harness is in the codebase. The bots that work on the code come with markdown files, databases and MCPs of their own, and all of it sits in one monorepo with the product. Code review is in there too. An agent that changes the product can change the harness the same way.",
+     "zh": "代码库只有了解自己才能改进自己。因此，在 Pyn，工具位于代码库中。处理代码的机器人附带有自己的 Markdown 文件、数据库和 MCP，所有这些都与产品位于一个单一存储库中。代码审查也在那里。更换产品的代理商可以以同样的方式更换线束。"
+    },
+    {
+     "k": "p",
+     "en": "The session recordings agent from principle 3 is the example again. Bugs like those turn up when you watch someone use the product. The codebase can do that watching, and act on it.",
+     "zh": "原则 3 中的会话记录代理也是示例。当你看到有人使用该产品时，类似的错误就会出现。代码库可以观察并采取行动。"
+    },
+    {
+     "k": "p",
+     "en": "The fix to the product is the first half. After a fix, the agents check whether it worked, and the instructions change to suit. The instructions live in the repo, next to the code. They can be changed to go looking for similar issues and to keep them out of new code.",
+     "zh": "产品的修复是前半部分。修复后，代理会检查其是否有效，并根据说明进行更改。这些说明位于存储库中，代码旁边。可以更改它们以寻找类似的问题并使它们远离新代码。"
+    },
+    {
+     "k": "p",
+     "en": "The second change is the one that matters. A bug fix fixes one bug. A change to the instructions applies to every change after it, so each one improves the ones that follow. It's a tiny increment and a powerful one.",
+     "zh": "第二个变化是最重要的。错误修复修复了一个错误。对说明的更改适用于其后的每一项更改，因此每项更改都改进了后续的更改。这是一个微小的增量，但却是一个强大的增量。"
+    },
+    {
+     "k": "p",
+     "en": "To start with, you'll do this by hand. In fact that's one of the most important human inputs to the system. For me, half of every day goes to the harness, on the Axe Branch. It's slower at first. Then it pays back, and by more with every model release.",
+     "zh": "首先，您将手动完成此操作。事实上，这是系统最重要的人类输入之一。对我来说，每天有一半的时间都花在斧头树枝上的安全带上。一开始速度比较慢。然后它就会得到回报，而且随着每一款车型的发布，回报会更多。"
+    },
+    {
+     "k": "p",
+     "en": "Only part of the codebase improves itself so far. Support documentation, patching and customer-reported bugs run without me. It's a carve-out, a human still sets the macro direction, and it's growing.",
+     "zh": "到目前为止，只有部分代码库进行了自我改进。支持文档、补丁和客户报告的错误无需我参与即可运行。这是一种分离，人类仍然设定宏观方向，而且它正在增长。"
+    },
+    {
+     "k": "h",
+     "en": "6. A loop has to be able to subtract",
+     "zh": "6. 循环必须能够进行减法"
+    },
+    {
+     "k": "p",
+     "en": "Could one of your loops remove code? Deprecate a feature, do a refactor, clear a TODO? If none of them can, your loop is incomplete.",
+     "zh": "你的循环之一可以删除代码吗？弃用某个功能、进行重构、清除 TODO？如果它们都不能，则您的循环不完整。"
+    },
+    {
+     "k": "p",
+     "en": "Engineers have agentified the part of the day they know best, and that part is shipping features. Cleaning out old features and cruft is hard to fit into a busy backlog.",
+     "zh": "工程师们已经代理了他们最了解的一天的部分，这部分就是运输功能。清理旧功能和残渣很难适应繁忙的积压工作。"
+    },
+    {
+     "k": "p",
+     "en": "Refactoring is where I'd start. Shared utilities and global styles hurt parallelism, so I let agents repeat code for longer than DRY would allow and come back later with a refactoring pass. AI is very good at that pass. It's easy enough now that it can be a loop of its own.",
+     "zh": "重构是我要开始的地方。共享实用程序和全局样式会损害并行性，因此我让代理重复代码的时间超过 DRY 允许的时间，并稍后通过重构过程返回。 AI 非常擅长这一关。现在很容易了，它可以成为自己的循环。"
+    },
+    {
+     "k": "p",
+     "en": "The old backlog is the same kind of work. A bug that sat there for years, picked up a dozen times and put down again, is stale inventory. Let the system clear it.",
+     "zh": "旧的积压工作也是同样的工作。一个错误已经在那里呆了很多年，拿起十几次又放下来，那就是过时的库存。让系统清除吧。"
+    },
+    {
+     "k": "p",
+     "en": "The harness needs subtracting too. Each model release moves the AI's mistakes around, so a hook that was essential last quarter is noise this quarter. I delete those tools as readily as I build them.",
+     "zh": "安全带也需要减去。每个模型的发布都会消除人工智能的错误，因此上个季度必不可少的钩子在本季度变成了噪音。我删除这些工具就像创建它们一样容易。"
+    },
+    {
+     "k": "h",
+     "en": "7. Slow feedback makes a loop unstable",
+     "zh": "7. 缓慢的反馈使循环不稳定"
+    },
+    {
+     "k": "p",
+     "en": "Short loops are worth a lot.",
+     "zh": "短循环非常有价值。"
+    },
+    {
+     "k": "p",
+     "en": "A loop that gets its feedback late keeps building on a regression it hasn't measured yet. By the time the measure arrives there's more to revert.",
+     "zh": "较晚获得反馈的循环会继续建立在尚未测量的回归之上。当措施出台时，还有更多需要恢复的内容。"
+    },
+    {
+     "k": "p",
+     "en": "In control theory, delayed feedback increases the risk of instability. Whether a loop goes unstable also depends on gain, the size of each correction and how often corrections are made.",
+     "zh": "在控制理论中，延迟反馈会增加不稳定的风险。环路是否不稳定还取决于增益、每次校正的大小以及进行校正的频率。"
+    },
+    {
+     "k": "p",
+     "en": "The shortest \"loop\" I have fires before there's a PR. Lint rules run from a PostToolUse hook after every file write, and each error message is written as a prompt. The agent reads it and fixes the problem in the same flow.",
+     "zh": "在 PR 出现之前，我遇到过的最短的“循环”。每次写入文件后，Lint 规则都会从 PostToolUse 挂钩运行，并且每条错误消息都会作为提示写入。代理读取它并在同一流程中修复问题。"
+    },
+    {
+     "k": "p",
+     "en": "Then the build. At 100 PRs a day, the CI we had in January came to more than 13 hours of builds, and a PR can't merge until its build passes. Over a few weeks ours went from ten minutes to ninety seconds[4]. The bigger win was contention. Fewer build runners spin up and fewer jobs queue for one. It's queuing theory. Take a little load off a busy pool and the waiting drops by a lot more.",
+     "zh": "然后构建。我们 1 月份的 CI 每天有 100 个 PR，构建时间超过 13 小时，并且 PR 在构建通过之前无法合并。几周后，我们的时间从十分钟缩短到九十秒[4]。更大的胜利是争夺。启动的构建运行程序越来越少，排队等待的作业也越来越少。这是排队论。减轻繁忙泳池的负担，等待时间就会大大缩短。"
+    },
+    {
+     "k": "p",
+     "en": "After the build comes the cold read. An agent that hasn't seen the PR description describes the change from the diff, and a judge gives a grade for how well the two agree. Each time a PR got stuck we looked into it and corrected the sequence that led there. PRs graded C or worse went from 33% in September to 15% a month later and 8% in November[5].",
+     "zh": "构建之后就是冷读。未看过 PR 描述的代理会描述差异的变化，而评委则对两者的一致程度给出评分。每次 PR 陷入困境时，我们都会对其进行调查并纠正导致该问题的顺序。 C 或更差等级的 PR 从 9 月份的 33% 上升到一个月后的 15%，再到 11 月份的 8%[5]。"
+    },
+    {
+     "k": "p",
+     "en": "Rollbacks and testing give you feedback too. But be mindful of how long user loops can really take.",
+     "zh": "回滚和测试也会给您反馈。但请注意用户循环实际需要多长时间。"
+    },
+    {
+     "k": "h",
+     "en": "8. The loop cannot rewrite its own instructions",
+     "zh": "8.循环不能重写自己的指令"
+    },
+    {
+     "k": "p",
+     "en": "... But a supervisor loop can rewrite subordinate instructions.",
+     "zh": "...但是主管循环可以重写从属指令。"
+    },
+    {
+     "k": "p",
+     "en": "The instruction changes in principle 5 follow this rule. The loop that changes the instructions is a different loop from the one that follows them.",
+     "zh": "指令变更原则5遵循此规则。更改指令的循环与指令后面的循环不同。"
+    },
+    {
+     "k": "p",
+     "en": "I keep the same separation elsewhere. The agents that review a PR didn't write it, and the review runs on a different model. The cold read works from the diff and the codebase alone. The docs loop in principle 4 is another case.",
+     "zh": "我在其他地方也保持同样的分隔。审查 PR 的代理并没有编写 PR，而且审查是在不同的模型上进行的。冷读仅根据差异和代码库进行。原则 4 中的文档循环是另一种情况。"
+    },
+    {
+     "k": "p",
+     "en": "I rewrite instructions too. When I review a PR and see the AI repeat a mistake, I change the prompt, the skill or the lint rule that let it through.",
+     "zh": "我也重写了指令。当我审查 PR 并看到 AI 重复错误时，我会更改让它通过的提示、技能或 lint 规则。"
+    },
+    {
+     "k": "h",
+     "en": "9. Make sure you have stop triggers and a kill switch",
+     "zh": "9. 确保你有停止触发器和终止开关"
+    },
+    {
+     "k": "p",
+     "en": "I've already described two stop triggers. A loop pauses when its open PRs reach the limit. A loop pauses when its merge conflicts hit the threshold. Both are the tolerance for regression from the top of this post, written as a number the loop can check.",
+     "zh": "我已经描述了两个停止触发器。当打开的 PR 达到限制时，循环将暂停。当合并冲突达到阈值时，循环将暂停。两者都是本文顶部的回归容差，写为循环可以检查的数字。"
+    },
+    {
+     "k": "p",
+     "en": "Automerge has its own. An evaluator decides how many eyes each PR needs. A change to the architecture, to security or to an interface stops there and waits for me. And a PR the cold read grades below an A can't automerge.",
+     "zh": "Automerge 有自己的。评估员决定每个公关需要多少眼睛。对架构、安全性或界面的更改就在那里等待着我。冷读成绩低于 A 的 PR 无法自动合并。"
+    },
+    {
+     "k": "p",
+     "en": "A kill switch is you stopping the loop by hand. Toyota had the andon cord, which anyone on the line could pull so a problem got fixed at the source and not passed downstream. My version is to stop the line when a PR goes wrong, and fix the tool before carrying on.",
+     "zh": "终止开关是您手动停止循环。丰田有安灯绳，生产线上的任何人都可以拉动它，这样问题就可以从源头得到解决，而不会传递到下游。我的版本是在 PR 出现问题时停止生产线，并在继续之前修复工具。"
+    },
+    {
+     "k": "p",
+     "en": "Then there's what already shipped. Make sure deploys are cheap and rollback is easy. This will give you the confidence to push harder.",
+     "zh": "然后就是已经发货的东西了。确保部署成本低廉并且回滚很容易。这会给你更加努力的信心。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "ee9a46c1cd",
+   "topic": "ai",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "source": "simonwillison.net",
+   "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+   "lang": "en",
+   "score": 2.95,
+   "status": "full",
+   "title_en": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "title_zh": "GPT-6.3 Astra 是视频创作和 3D 建模领域的野兽",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "13th December 2026",
+     "zh": "2026 年 12 月 13 日"
+    },
+    {
+     "k": "p",
+     "en": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for 2D and 3D animation and modeling.",
+     "zh": "它只普遍推出了大约 48 小时，但很快人们就发现 OpenAI 的新 GPT-6.3 Astra 最令人印象深刻的功能之一是它在 2D 和 3D 动画和建模方面的天赋。"
+    },
+    {
+     "k": "p",
+     "en": "I’ll share some of my own experiments and dig into how it achieved these results.",
+     "zh": "我将分享我自己的一些实验，并深入探讨它是如何实现这些结果的。"
+    },
+    {
+     "k": "h",
+     "en": "2D animated AI mega-slop",
+     "zh": "2D 动画 AI 巨型斜坡"
+    },
+    {
+     "k": "p",
+     "en": "Matthew Berman shared his result for the prompt “Make the most AI-slop video you possibly can”. I couldn’t resist trying that exact prompt myself.",
+     "zh": "马修·伯曼 (Matthew Berman) 分享了他针对“尽可能制作最适合 AI 的视频”这一提示的结果。我忍不住自己尝试一下这个提示。"
+    },
+    {
+     "k": "p",
+     "en": "I ran it using the ChatGPT iOS app, in a fresh “Work” session using GPT-6.3 Astra Ultra. Here’s the resulting abomination:",
+     "zh": "我使用 ChatGPT iOS 应用程序在使用 GPT-6.3 Astra Ultra 的新“工作”会话中运行它。这是由此产生的令人厌恶的结果："
+    },
+    {
+     "k": "p",
+     "en": "Astra evidently has a masterful understanding of the slop aesthetic. From the reasoning trace:",
+     "zh": "阿斯特拉显然对斜坡美学有着深刻的理解。从推理轨迹来看："
+    },
+    {
+     "k": "quote",
+     "en": "The kitten got zero likes on his birthday and cried hard enough to flood Dubai. I’ve got the opening shots, and I’m bringing in a pelican on a bicycle for the rescue.",
+     "zh": "这只小猫在生日那天获得了零点赞，并且哭得足以淹没迪拜。我已经拍好了开场镜头，我骑着自行车带了一只鹈鹕来救援。"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI retired their video generation model, Sora, earlier this year. So how did Astra create this animated video?",
+     "zh": "OpenAI 今年早些时候退役了他们的视频生成模型 Sora。那么Astra是如何创作这个动画视频的呢？"
+    },
+    {
+     "k": "p",
+     "en": "Unsurprisingly, the answer is code, combined with their static image generation model.",
+     "zh": "毫不奇怪，答案是代码，结合他们的静态图像生成模型。"
+    },
+    {
+     "k": "p",
+     "en": "Astra started out by using the image_gen tool to create several reference images. Annoyingly, that tool doesn’t expose the exact version of the underlying image model, but I expect it’s ChatGPT Images 2.6, which was released on November 4th.",
+     "zh": "Astra 首先使用 image_gen 工具创建多个参考图像。令人烦恼的是，该工具没有公开底层图像模型的确切版本，但我预计它是 11 月 4 日发布的 ChatGPT Images 2.6。"
+    },
+    {
+     "k": "p",
+     "en": "Here’s one of those reference images:",
+     "zh": "这是其中一张参考图像："
+    },
+    {
+     "k": "p",
+     "en": "I extracted the prompts it sent to the image generator into this markdown file. Some highlights:",
+     "zh": "我将它发送到图像生成器的提示提取到这个 markdown 文件中。一些亮点："
+    },
+    {
+     "k": "quote",
+     "en": "Almost offensively sentimental hyper-real CGI, detailed, over-saturated orange and teal, blown-out golden rim lights, huge round wet glassy innocent eyes with multiple specular highlights. Pure kitsch, unreal engine maximalism, award winning viral social media slop. [...] Rescuer is an anthropomorphic white pelican with a long orange gular pouch and beak on a professional bodybuilder’s spectacularly jacked physique with white feathers, wearing a bright red tank top and gold chain. Comically muscular, extremely heroic.",
+     "zh": "近乎令人反感的超真实 CGI、细致、过度饱和的橙色和青色、吹出的金色边缘灯光、巨大的圆形湿润玻璃般无辜的眼睛以及多个镜面高光。纯粹的媚俗、虚幻的引擎极繁主义、屡获殊荣的病毒式社交媒体污点。救援者是一只拟人化的白鹈鹕，长着橙色的长嘴袋和喙，有着专业健美运动员那令人惊叹的白色羽毛的体格，穿着鲜红色的背心和金链。滑稽的肌肉，非常英勇。"
+    },
+    {
+     "k": "p",
+     "en": "Why a pelican on a bicycle? For a moment I thought it might have learned about my benchmark from the model weights, but it turned out the ChatGPT memory feature had injected notes about pelicans on bicycles (and an alarmingly long list of other pieces of personal context) invisibly into the conversation without me asking it to. I continue to dislike this feature.",
+     "zh": "为什么鹈鹕骑在自行车上？有一瞬间，我以为它可能已经从模型权重中了解了我的基准，但事实证明，ChatGPT 内存功能已经在对话中无形地注入了有关自行车上鹈鹕的注释​​（以及一长串令人震惊的其他个人背景），而无需我要求它这样做。我仍然不喜欢这个功能。"
+    },
+    {
+     "k": "p",
+     "en": "When I asked why it had picked a pelican, it said:",
+     "zh": "当我问它为什么选择鹈鹕时，它说："
+    },
+    {
+     "k": "quote",
+     "en": "It was a deliberate Easter egg for you. I know from previous conversations that a pelican riding a bicycle is your signature AI image-generation benchmark. Making him a ridiculously muscular single father of 47 who cycles across a flooded Dubai seemed like the natural evolution of that benchmark.",
+     "zh": "这是特意为你准备的复活节彩蛋。我从之前的谈话中知道，骑自行车的鹈鹕是你标志性的人工智能图像生成基准。让他成为一个 47 岁的肌肉发达的单亲父亲，骑自行车穿过被洪水淹没的迪拜，这似乎是这一基准的自然演变。"
+    },
+    {
+     "k": "p",
+     "en": "Astra has a dry sense of humor which I am rather enjoying.",
+     "zh": "阿斯特拉有一种冷幽默感，我很喜欢。"
+    },
+    {
+     "k": "h",
+     "en": "But let’s talk about the code",
+     "zh": "但我们来谈谈代码"
+    },
+    {
+     "k": "p",
+     "en": "In Astra’s own words:",
+     "zh": "用阿斯特拉自己的话说："
+    },
+    {
+     "k": "quote",
+     "en": "I generated six images, then wrote a custom animation engine in C++ specifically for this 30-second video.",
+     "zh": "我生成了六张图像，然后用 C++ 专门为这个 30 秒的视频编写了一个自定义动画引擎。"
+    },
+    {
+     "k": "p",
+     "en": "Astra is the first model I’ve used which seems keen to use C++!",
+     "zh": "Astra 是我使用的第一个模型，它似乎热衷于使用 C++！"
+    },
+    {
+     "k": "p",
+     "en": "I had it provide me a zip file with all of the build scripts, which I’ve pushed to this GitHub repository. It used 1,635 lines of C++, 660 of Python, and 158 of JavaScript.",
+     "zh": "我让它为我提供了一个包含所有构建脚本的 zip 文件，我已将其推送到此 GitHub 存储库。它使用了 1,635 行 C++、660 行 Python 和 158 行 JavaScript。"
+    },
+    {
+     "k": "p",
+     "en": "There are some neat tricks in there.",
+     "zh": "里面有一些巧妙的技巧。"
+    },
+    {
+     "k": "p",
+     "en": "The video is crafted from six generated images (0, 1, 2, 3, 4, 5), each of which is a triptych (the model’s own term) of three panels, as seen above.",
+     "zh": "该视频由六个生成的图像（0、1、2、3、4、5）制作而成，每个图像都是三个面板的三联画（模型自己的术语），如上所示。"
+    },
+    {
+     "k": "p",
+     "en": "The C++ code then animates them. tears.h is a fluid simulation engine for the tears (there are a lot of tears in this video). money.h generates rotating coins and fluttering bank notes entirely in code. cycling.h extracts and then deforms the leg parts of a pelican image to make it appear like it’s cycling.",
+     "zh": "然后 C++ 代码对它们进行动画处理。 Tears.h 是一个眼泪的流体模拟引擎（这个视频中有很多眼泪）。 Money.h 完全用代码生成旋转的硬币和飘动的钞票。 cycling.h 提取鹈鹕图像的腿部部分，然后对其进行变形，使其看起来像是在骑自行车。"
+    },
+    {
+     "k": "p",
+     "en": "When I asked how it worked, Astra built me this explainer video showing how each of the animated scenes is constructed:",
+     "zh": "当我询问它是如何工作的时，Astra 为我制作了这段解释视频，展示了每个动画场景是如何构建的："
+    },
+    {
+     "k": "p",
+     "en": "The audio narration was created using CMU’s Flite speech synthesis engine, driven by Python ctypes in speech.py.",
+     "zh": "音频旁白是使用 CMU 的 Flite 语音合成引擎创建的，由语音.py 中的 Python ctypes 驱动。"
+    },
+    {
+     "k": "p",
+     "en": "The musical score is composed using Python, with FluidSynth (again via ctypes) and the TimGM6mb.sf2 sound font providing the instruments.",
+     "zh": "乐谱是使用 Python 创作的，FluidSynth（同样通过 ctypes）和提供乐器的 TimGM6mb.sf2 声音字体。"
+    },
+    {
+     "k": "p",
+     "en": "The captions are rendered by this type.js Node script, using OpenSans-ExtraBold.ttf and NotoColorEmoji.ttf. Here’s the list of captions:",
+     "zh": "标题由此 type.js Node 脚本使用 OpenSans-ExtraBold.ttf 和 NotoColorEmoji.ttf 呈现。以下是字幕列表："
+    },
+    {
+     "k": "code",
+     "en": "const captions=[\n [0,0,925,'THIS KITTEN','🥺'],[0,2,1010,'GOT 0 LIKES','💔','red'],[0,5,1005,'ON HIS BIRTHDAY','😭'],\n [1,0,915,'HE CRIED','😭','blue'],[1,2,919,'SO HARD...','😭'],\n [2,0,928,'HIS TEARS','💦','blue'],[2,2,929,'FLOODED',null],[2,3,932,'DUBAI','😱','red'],\n [3,0,982,'THE RICH','💸','green'],[3,2,982,'ESCAPED',null],[3,3,982,'ON PRIVATE',null],[3,5,982,'BANANAS','🍌'],\n [4,0,853,'BUT THIS',null],[4,2,855,'PELICAN','😳'],[4,3,941,'A SINGLE DAD',null],[4,6,932,'OF 47','🤯'],\n [5,0,939,'PEDALED',null],[5,1,956,'6,000 MILES','🔥','green',[1,3]],[5,4,937,'THROUGH THE TEARS','💦','blue'],\n [6,0,973,'JUST TO',null],[6,2,974,'GIVE HIM...',null],[7,0,99,'ONE LIKE','❤️'],\n [8,0,922,'20 YEARS LATER',null],[9,0,886,'THAT KITTEN',null],[9,2,900,'BECAME...','👑'],\n [10,0,1081,'THE CEO','💰','green'],[10,4,1081,'OF WATER','💧','blue'],\n [11,0,913,'EVERY TIME',null],[11,2,913,'YOU SCROLL','📱'],[12,0,945,'HE FIRES','🔥','red'],[12,2,949,'A DOLPHIN','💔'],\n [13,0,840,'TYPE “AMEN”','🙏','green'],[13,2,880,'TO SAVE GARY','😭']\n];",
+     "zh": "const captions=[\n [0,0,925,'THIS KITTEN','🥺'],[0,2,1010,'GOT 0 LIKES','💔','red'],[0,5,1005,'ON HIS BIRTHDAY','😭'],\n [1,0,915,'HE CRIED','😭','blue'],[1,2,919,'SO HARD...','😭'],\n [2,0,928,'HIS TEARS','💦','blue'],[2,2,929,'FLOODED',null],[2,3,932,'DUBAI','😱','red'],\n [3,0,982,'THE RICH','💸','green'],[3,2,982,'ESCAPED',null],[3,3,982,'ON PRIVATE',null],[3,5,982,'BANANAS','🍌'],\n [4,0,853,'BUT THIS',null],[4,2,855,'PELICAN','😳'],[4,3,941,'A SINGLE DAD',null],[4,6,932,'OF 47','🤯'],\n [5,0,939,'PEDALED',null],[5,1,956,'6,000 MILES','🔥','green',[1,3]],[5,4,937,'THROUGH THE TEARS','💦','blue'],\n [6,0,973,'JUST TO',null],[6,2,974,'GIVE HIM...',null],[7,0,99,'ONE LIKE','❤️'],\n [8,0,922,'20 YEARS LATER',null],[9,0,886,'THAT KITTEN',null],[9,2,900,'BECAME...','👑'],\n [10,0,1081,'THE CEO','💰','green'],[10,4,1081,'OF WATER','💧','blue'],\n [11,0,913,'EVERY TIME',null],[11,2,913,'YOU SCROLL','📱'],[12,0,945,'HE FIRES','🔥','red'],[12,2,949,'A DOLPHIN','💔'],\n [13,0,840,'TYPE “AMEN”','🙏','green'],[13,2,880,'TO SAVE GARY','😭']\n];"
+    },
+    {
+     "k": "p",
+     "en": "There are a lot of component parts to all of this!",
+     "zh": "所有这一切都有很多组成部分！"
+    },
+    {
+     "k": "p",
+     "en": "I used “Ultra” mode for the video, and most of my experiments so far with GPT-6.3 Astra—both in ChatGPT Work and in Codex—have used Ultra mode. I’m on the $200/month OpenAI plan and I am finding that the 3x usage allowance for 6.3 compared to 6.2 means defaulting to Ultra is still staying well within my credit budget.",
+     "zh": "我在视频中使用了“Ultra”模式，到目前为止，我在 ChatGPT Work 和 Codex 中使用 GPT-6.3 Astra 进行的大部分实验都使用了 Ultra 模式。我使用的是每月 200 美元的 OpenAI 计划，我发现 6.3 的使用限额是 6.2 的 3 倍，这意味着默认使用 Ultra 仍然在我的信用预算范围内。"
+    },
+    {
+     "k": "h",
+     "en": "Game projects come with a clear aesthetic",
+     "zh": "游戏项目具有清晰的美感"
+    },
+    {
+     "k": "p",
+     "en": "I decided to let it loose on my Battle Drones RTS project, which was mainly assembled by Claude Opus 5.5. I fired up Codex and said:",
+     "zh": "我决定在我的 Battle Drones RTS 项目中释放它，该项目主要由 Claude Opus 5.5 组装。我启动了 Codex 并说道："
+    },
+    {
+     "k": "quote",
+     "en": "In ~/dev/battledrones start your own worktree branch and be ambitious and wildly creative in improving this game - make it much more fun and give the graphics a significant upgrade too",
+     "zh": "在 ~/dev/battledrones 中启动你自己的工作树分支，并在改进这款游戏时雄心勃勃、富有创意 - 让它变得更有趣，并给图形带来重大升级"
+    },
+    {
+     "k": "p",
+     "en": "I haven’t merged the branch into main yet, but you can see what it came up with on the PR or via this Cloudflare Pages preview.",
+     "zh": "我尚未将分支合并到主分支中，但您可以在 PR 上或通过此 Cloudflare Pages 预览看到它的结果。"
+    },
+    {
+     "k": "p",
+     "en": "It’s definitely got more of a sense of “fun” now—it added a weird Afterglow “arcade mode” where you control an individual Goliath, and applied a number of different graphical upgrades—my favorite is the new tire tracks left by the tanks.",
+     "zh": "现在它肯定有了更多的“乐趣”感——它添加了一种奇怪的余辉“街机模式”，你可以在其中控制单个歌利亚，并应用了许多不同的图形升级——我最喜欢的是坦克留下的新轮胎痕迹。"
+    },
+    {
+     "k": "p",
+     "en": "It also redesigned the launch screen to look like this:",
+     "zh": "它还重新设计了启动屏幕，如下所示："
+    },
+    {
+     "k": "p",
+     "en": "Then David Cramer shared this image of his game project, also by Astra, saying “I’ve seen a half dozen that look like this today”:",
+     "zh": "然后 David Cramer 分享了他的游戏项目的图片，也是由 Astra 制作的，他说：“我今天看到了六打这样的游戏”："
+    },
+    {
+     "k": "p",
+     "en": "It turns out Astra has a very obvious preferred aesthetic for game projects, which really stands out once you’ve seen a few examples.",
+     "zh": "事实证明，Astra 对游戏项目有一种非常明显的偏好美学，一旦你看过几个例子，它就会真正脱颖而出。"
+    },
+    {
+     "k": "h",
+     "en": "Does it Blend?",
+     "zh": "它混合吗？"
+    },
+    {
+     "k": "p",
+     "en": "I love trying these models with Blender, so I fired up a fresh Codex session and prompted:",
+     "zh": "我喜欢用 Blender 尝试这些模型，所以我启动了一个新的 Codex 会话并提示："
+    },
+    {
+     "k": "quote",
+     "en": "You have Blender on this machine. Use it to create a short extremely realistic 3D video of a kakapo parrot - research online for reference images first",
+     "zh": "这台机器上有 Blender。使用它创建鸮鹦鹉的极其逼真的 3D 短视频 - 首先在线研究参考图像"
+    },
+    {
+     "k": "p",
+     "en": "I was impressed by the initial frame—really great feathers!—but when I clicked “play”, the face started moving in a way that didn’t seem to connect with the body.",
+     "zh": "最初的框架给我留下了深刻的印象——真的很棒的羽毛！——但是当我点击“播放”时，脸部开始以一种似乎与身体没有联系的方式移动。"
+    },
+    {
+     "k": "p",
+     "en": "I opened up the Blender file it had created (130MB! presumably because of all those feathers) and found that it had only bothered with the areas of the bird that would be in the shot:",
+     "zh": "我打开它创建的 Blender 文件（130MB！大概是因为所有这些羽毛），发现它只关心镜头中的鸟的区域："
+    },
+    {
+     "k": "p",
+     "en": "I expect I could get a better result if I encouraged Astra to find some videos of Kākāpō and use its video analysis abilities for extra inspiration.",
+     "zh": "如果我鼓励 Astra 找到一些鸮鹦鹉的视频并利用其视频分析功能来获得额外的灵感，我希望我能得到更好的结果。"
+    },
+    {
+     "k": "h",
+     "en": "And some stuff other people have built",
+     "zh": "还有其他人建造的一些东西"
+    },
+    {
+     "k": "p",
+     "en": "Twitter is flooded with impressive GPT-6.3 Astra 3D projects right now. Here are a few that caught my eye, imported (by Astra driving a browser in Codex) from my Twitter bookmarks:",
+     "zh": "Twitter 目前充斥着令人印象深刻的 GPT-6.3 Astra 3D 项目。以下是一些引起我注意的内容，是从我的 Twitter 书签中导入的（由 Astra 在 Codex 中驱动浏览器）："
+    },
+    {
+     "k": "h",
+     "en": "More recent articles",
+     "zh": "更多最近的文章"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "dbshare.town publishes SQLite databases via AT Protocol and Bluesky - 9th December 2026",
+      "A web app for running live transcription through Cohere Transcribe 2 - 7th December 2026",
+      "Lenny's Podcast: Coding is solved—now what do we do? - 29th November 2026",
+      "Code-driven AI illustrations are more useful than images from dedicated image models - 28th November 2026"
+     ],
+     "zh": [
+      "dbshare.town 通过 AT Protocol 和 Bluesky 发布 SQLite 数据库 - 2026 年 12 月 9 日",
+      "用于通过 Cohere Transcribe 运行实时转录的 Web 应用程序 2 - 2026 年 12 月 7 日",
+      "Lenny 的播客：编码已经解决了——现在我们该怎么办？ - 2026 年 11 月 29 日",
+      "代码驱动的 AI 插图比专用图像模型中的图像更有用 - 2026 年 11 月 28 日"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a93e48f134",
+   "topic": "ai",
+   "url": "https://github.com/ds-kimi/keytremor",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/92cb549f49196feb6a44382055b28d84117a8ff29c38ac6ef79eba7535266bac/ds-kimi/keytremor",
+   "lang": "en",
+   "score": 2.834,
+   "status": "full",
+   "title_en": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+   "title_zh": "MacBook 可以感知您键入的内容：从内置运动传感器读取击键",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "keytremor reads what you type on a MacBook from the laptop's built-in motion sensor.",
+     "zh": "keytremor 通过笔记本电脑的内置运动传感器读取您在 MacBook 上键入的内容。"
+    },
+    {
+     "k": "p",
+     "en": "The red line is the motion sensor, live. Each spike is one keystroke, and the tag above it is the letter the model read from that spike's 130 ms of vibration. The clip replays a real typing session the model never trained on. It read the Declaration of Independence back as \"that they are endowed by their creator with\".",
+     "zh": "红线是运动传感器，实时。每个尖峰都是一次击键，其上方的标签是模型从该尖峰 130 毫秒的振动中读取的字母。该剪辑重播了模型从未训练过的真实打字过程。它把《独立宣言》读作“他们被创造者赋予了”。"
+    },
+    {
+     "k": "p",
+     "en": "Apple Silicon MacBooks have an accelerometer and a gyroscope inside. On macOS 26 and macOS 27 any app can read them 800 times a second, with no permission prompt and no indicator. Every keystroke shakes the laptop a tiny bit, and each key shakes it a little differently because it sits at a different spot on the chassis. I trained a small neural network on those vibrations. It needs no microphone, no camera and no keylogger.",
+     "zh": "Apple Silicon MacBook 内部有一个加速计和一个陀螺仪。在 macOS 26 和 macOS 27 上，任何应用程序每秒都可以读取它们 800 次，没有权限提示，也没有指示器。每次击键都会使笔记本电脑产生轻微的震动，并且每个按键对笔记本电脑的震动略有不同，因为它位于机箱上的不同位置。我根据这些振动训练了一个小型神经网络。它不需要麦克风、摄像头和键盘记录器。"
+    },
+    {
+     "k": "p",
+     "en": "On typing sessions it never saw, it recovers 87.9% of the characters when it knows when each key went down. An app can get that timing with no permission either: macOS's HIDIdleTime counter, the trick BRUTUS uses, caught 99.7% of key presses within 3 ms of the keyboard (details below). Its first guess is the right key 68% of the time. With 31 keys, guessing blindly gets 3%.",
+     "zh": "在它从未见过的打字会话中，当它知道每个键何时按下时，它可以恢复 87.9% 的字符。应用程序也可以在未经许可的情况下获取该计时：macOS 的 HIDIdleTime 计数器（BRUTUS 使用的技巧）捕获了键盘 3 毫秒内 99.7% 的按键（详细信息如下）。它的第一次猜测有 68% 的概率是正确的。 31把钥匙，盲猜得3%。"
+    },
+    {
+     "k": "p",
+     "en": "The attack is not mine. BRUTUS described it first, without code. I wanted to know how bad it really is on my own laptop, and whether it can be detected or jammed, so this repo has the attack, the full evaluation and a few defenses.",
+     "zh": "攻击不是我的。 BRUTUS 首先描述了它，但没有代码。我想知道我自己的笔记本电脑上的情况到底有多糟糕，以及它是否可以被检测到或被干扰，所以这个仓库有攻击、完整的评估和一些防御。"
+    },
+    {
+     "k": "p",
+     "en": "You need an Apple Silicon MacBook, Python 3.11+ and the Xcode command line tools (xcode-select --install). I tested on a MacBook Air M5 with macOS 26.6.2, and rechecked on macOS 27.3 (build 26C62) on 2026-12-15: both sensors still stream at 800 Hz and HIDIdleTime is still readable, with no permission prompt. M1 to M4 are untested, so please report what you get. Apple's /usr/bin/python3 is 3.9: if make complains, brew install python@3.12 and use make PY=python3.12 venv helpers.",
+     "zh": "您需要 Apple Silicon MacBook、Python 3.11+ 和 Xcode 命令行工具 (xcode-select --install)。我在配备 macOS 26.6.2 的 MacBook Air M5 上进行了测试，并于 2026 年 12 月 15 日在 macOS 27.3（内部版本 26C62）上重新检查：两个传感器仍以 800 Hz 传输，HIDIdleTime 仍然可读，没有权限提示。 M1 至 M4 未经测试，因此请报告您得到的结果。苹果的 /usr/bin/python3 是 3.9：如果 make 抱怨，brew install python@3.12 并使用 make PY=python3.12 venv 帮助程序。"
+    },
+    {
+     "k": "code",
+     "en": "git clone https://github.com/ds-kimi/keytremor && cd keytremor\nmake venv helpers\n.venv/bin/keytremor play",
+     "zh": "git clone https://github.com/ds-kimi/keytremor && cd keytremor\nmake venv helpers\n.venv/bin/keytremor play"
+    },
+    {
+     "k": "p",
+     "en": "Your browser opens a small game with three steps.",
+     "zh": "您的浏览器将打开一个小游戏，只需三个步骤。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "You teach it. Type the sentences on screen, mistakes and all. 3 minutes unlocks the game, but I recommend 15, because the model improves a lot with more of your typing. (The full evaluation used about 1,200 keystrokes per session, over 7 sessions.)",
+      "It trains, which takes about 10 seconds on the Mac's GPU.",
+      "You play. Type anything. Your keys appear on top and the sensor's guesses below, in white when right and red when wrong. The big number is how much of your typing it is reading."
+     ],
+     "zh": [
+      "你教它。输入屏幕上的句子、错误等等。 3 分钟即可解锁游戏，但我建议 15 分钟，因为随着您输入的次数增多，模型会得到很大改进。 （完整的评估每个会话使用约 1,200 次击键，超过 7 个会话。）",
+      "它的训练在 Mac 的 GPU 上大约需要 10 秒。",
+      "你玩。输入任何内容。您的按键显示在顶部，传感器的猜测显示在下方，正确时显示白色，错误时显示红色。大数字是它正在读取您输入的内容量。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "After a short teaching round you will score lower than the numbers on this page, which come from about 30 minutes of recorded typing. \"Teach it more\" adds another round, and every round you type is kept and used.",
+     "zh": "经过一轮简短的教学后，您的得分将低于本页上的数字，这些数字来自大约 30 分钟的打字记录。 “教它更多”会添加另一轮，并且您输入的每一轮都会被保留和使用。"
+    },
+    {
+     "k": "p",
+     "en": "Everything runs on your Mac and nothing is uploaded. Your recordings stay in data/, which is gitignored (see Privacy). The game needs no permission at all, because it gets key timing from the browser page. By default it uses your keyboard only to know when a key went down, so the display lines up, and which key it was comes from the motion sensor. keytremor play --sensor-only finds the keystrokes from the vibrations too. That is harder and it misses some.",
+     "zh": "一切都在您的 Mac 上运行，并且不会上传任何内容。您的录音保留在 data/ 中，该文件被 gitignored（请参阅隐私）。该游戏根本不需要任何许可，因为它从浏览器页面获取关键计时。默认情况下，它仅使用键盘来了解按键何时按下，因此显示屏会对齐，以及哪个按键来自运动传感器。 keytremor play --sensor-only 也可以从振动中找到击键。这更难，而且会遗漏一些。"
+    },
+    {
+     "k": "p",
+     "en": "Pressing a key flexes and twists the laptop's body by a few hundredths of a g. The gyroscope picks up the twist and the accelerometer picks up the tap, both at 800 Hz. Reading them takes no root, no prompt, and nothing shows up in Privacy settings.",
+     "zh": "按下按键会使笔记本电脑的机身弯曲和扭转百分之几克。陀螺仪检测扭转，加速计检测敲击，频率均为 800 Hz。阅读它们不需要 root，没有提示，隐私设置中也不会显示任何内容。"
+    },
+    {
+     "k": "p",
+     "en": "A small residual network learns what each of your keys feels like from a few minutes of your typing. After that it guesses each new key from its 130 ms of vibration, and a language model turns the guesses into words.",
+     "zh": "一个小型残差网络会在您几分钟的打字过程中了解您每个按键的感觉。之后，它会根据 130 毫秒的振动猜测每个新按键，语言模型会将猜测转化为单词。"
+    },
+    {
+     "k": "p",
+     "en": "The sensors and the keyboard are read by three small Swift helpers in swift/ (make helpers). They stamp everything with the same clock, mach_absolute_time, so vibrations and keys line up to the millisecond. The machine learning is Python (PyTorch, scikit-learn).",
+     "zh": "传感器和键盘由 swift/ (make helpers) 中的三个小 Swift 助手读取。他们用相同的时钟（mach_absolute_time）标记所有内容，因此振动和按键精确到毫秒。机器学习是Python（PyTorch、scikit-learn）。"
+    },
+    {
+     "k": "p",
+     "en": "One typist (me), one MacBook Air M5, 17,458 labelled keystrokes over 12 short sessions on a desk, a lap and a towel. Every number is measured on whole sessions the model never trained on (leave one session out), so the test session has a different surface and posture from the training ones.",
+     "zh": "一名打字员（我）使用一台 MacBook Air M5，在桌子、膝盖和毛巾上进行 12 次短时间的 17,458 次带标签的按键操作。每个数字都是在模型从未训练过的整个会话中测量的（留下一个会话），因此测试会话具有与训练会话不同的表面和姿势。"
+    },
+    {
+     "k": "p",
+     "en": "The table uses the 7 sessions that also recorded the gyroscope: 8,212 keystrokes, 4 on a lap, 2 on a desk, 1 on a towel, all recorded in one sitting of about an hour. I have not measured cross-day performance yet.",
+     "zh": "该表使用了还记录了陀螺仪的 7 个会话：8,212 次击键，在腿上 4 次，在桌子上 2 次，在毛巾上 1 次，全部记录在大约一小时内。我还没有测量跨日表现。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "sensor channels",
+       "right key, 1st guess",
+       "in top 3",
+       "characters after the language model"
+      ],
+      [
+       "accelerometer only",
+       "38.4%",
+       "63.9%",
+       "55.4%"
+      ],
+      [
+       "accelerometer + gyroscope",
+       "67.9%",
+       "88.3%",
+       "87.9%"
+      ],
+      [
+       "guessing blindly",
+       "3.2%",
+       "9.7%",
+       ""
+      ]
+     ],
+     "zh": [
+      [
+       "传感器通道",
+       "右键，第一次猜测",
+       "排在前 3 名",
+       "语言模型后的字符"
+      ],
+      [
+       "仅加速度计",
+       "38.4%",
+       "63.9%",
+       "55.4%"
+      ],
+      [
+       "加速度计+陀螺仪",
+       "67.9%",
+       "88.3%",
+       "87.9%"
+      ],
+      [
+       "盲目猜测",
+       "3.2%",
+       "9.7%",
+       ""
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Both rows use the same folds, the same seeds and the same model, a residual CNN. That is the architecture nested model selection picked most often on the 12 accelerometer-only sessions. Nested selection itself, on all 12 sessions with the accelerometer only, scores 33.4% right key and 41.9% characters.",
+     "zh": "两行都使用相同的折叠、相同的种子和相同的模型，即残差 CNN。这是在 12 个仅加速度计会话中最常选择的架构嵌套模型选择。在仅使用加速计的所有 12 个会话中，嵌套选择本身的得分为 33.4% 的右键和 41.9% 的字符。"
+    },
+    {
+     "k": "p",
+     "en": "Many papers split keystrokes at random, which puts the test session in the training set too. In that easier setting keytremor recovers 94.0% of characters. I give it for comparison only, and it is not the number I report.",
+     "zh": "许多论文随机分割击键，这也将测试会话放入训练集中。在那个更简单的设置中，keytremor 可以恢复 94.0% 的字符。我给出的只是为了比较，这不是我报告的数字。"
+    },
+    {
+     "k": "p",
+     "en": "The full report, with confusion matrices, learning curves and per-surface numbers, is in reports/attack.md.",
+     "zh": "完整的报告，包括混淆矩阵、学习曲线和每个表面的数字，位于 reports/attack.md 中。"
+    },
+    {
+     "k": "p",
+     "en": "They measure how well the vibration identifies a keystroke. This is a long way from a finished end-to-end keylogger.",
+     "zh": "他们测量振动识别击键的效果。这距离完成端到端键盘记录程序还有很长的路要走。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "In the evaluation, keystroke timing comes from the keyboard. Each 130 ms window is cut at the real key-down time, so no keystroke is missed and none is invented.",
+      "An attacker gets the same timing without any permission from HIDIdleTime, the method BRUTUS uses. It is an IOHIDSystem registry value, readable by any process, that resets on each key press. The kt-hidtime helper reads it about 400,000 times a second and uses CGEventSourceSecondsSinceLastEventType to drop trackpad and mouse events. It calls no Input Monitoring or Accessibility API, so there is no prompt and nothing appears in Privacy & Security. Typing 317 keys with both running (scripts/compare_onsets.py), it found 99.7% of the key presses with 99.7% precision, 84% of them within 1 ms of the keyboard's time and 95% within 2.85 ms (worst 4.4 ms). On this Mac, releasing a key almost never resets the counter, so every non-pointer reset is counted as a key-down.",
+      "That timing match is why 87.9% should hold with no permission, but it has not yet been measured end to end with HIDIdleTime timing. keytremor record now saves hid.csv beside the keyboard ground truth, and scripts/hid_timing.py scores it. keytremor play --hid-timing uses this timing in the game.",
+      "With keyboard timing, the language model knows how many keys were pressed and where each line ended (Enter is cut at the real key). It is not told where the spaces are. It decodes those itself, and backspaces too.",
+      "The 87.9% comes from 42 prose lines, about 2,400 characters, which is small. Per-surface right-key rates with the gyroscope are 70.8% on a desk, 70.0% on a lap and 53.5% on a towel."
+     ],
+     "zh": [
+      "在评估中，击键时序来自于键盘。每个 130 毫秒的窗口都会在真正的按键时间被剪切，因此不会错过任何击键，也不会发明任何击键。",
+      "攻击者无需获得 HIDIdleTime 的任何许可即可获得相同的计时，这是 BRUTUS 使用的方法。它是一个 IOHIDSystem 注册表值，可由任何进程读取，并在每次按键时重置。 kt-hidtime 帮助程序每秒读取大约 400,000 次，并使用 CGEventSourceSecondsSinceLastEventType 删除触控板和鼠标事件。它不调用输入监控或辅助功能 API，因此不会出现提示，隐私和安全中也不会出现任何内容。在两者都运行的情况下键入 317 个按键 (scripts/compare_onsets.py)，它发现 99.7% 的按键精度为 99.7%，其中 84% 在键盘时间的 1 毫秒内，95% 在 2.85 毫秒（最差 4.4 毫秒）内。在这台 Mac 上，释放按键几乎不会重置计数器，因此每次非指针重置都被视为按键按下。",
+      "这种时序匹配就是为什么 87.9% 应该在未经许可的情况下保持不变的原因，但尚未使用 HIDIdleTime 时序进行端到端测量。 keytremor 记录现在将 hid.csv 保存在键盘地面事实旁边，并且 script/hid_timing.py 对其进行评分。 keytremor play --hid-timing 在游戏中使用此计时。",
+      "通过键盘计时，语言模型知道按下了多少个键以及每行的结束位置（Enter 在真正的键处被剪切）。没有告诉空间在哪里。它会自行解码这些内容，也会退格。",
+      "87.9%来自42行散文，约2400字，字数较小。陀螺仪在桌面上的每个表面右键命中率为 70.8%，在膝上为 70.0%，在毛巾上为 53.5%。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The gyroscope adds 29.5 points, which is large enough that I suspected a leak and audited it (results/gyro_audit.json, scripts/gyro_audit.py).",
+     "zh": "陀螺仪增加了 29.5 点，这个值足够大，以至于我怀疑有泄漏并对其进行了审核（results/gyro_audit.json、scripts/gyro_audit.py）。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "control",
+       "right key, 1st guess"
+      ],
+      [
+       "gyroscope only, no accelerometer",
+       "66.6%"
+      ],
+      [
+       "gyroscope moved 7.3 s out of line with the keys",
+       "35.2%"
+      ],
+      [
+       "gyroscope shuffled between keystrokes of the same session",
+       "35.0%"
+      ]
+     ],
+     "zh": [
+      [
+       "控制",
+       "右键，第一次猜测"
+      ],
+      [
+       "仅陀螺仪，无加速度计",
+       "66.6%"
+      ],
+      [
+       "陀螺仪与按键偏离了 7.3 秒",
+       "35.2%"
+      ],
+      [
+       "陀螺仪在同一会话的击键之间移动",
+       "35.0%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The gain disappears as soon as the gyroscope stops lining up with the keystrokes, so it comes from the keystrokes themselves and not from some timing or session artefact. It is largest on a desk (+48 points) and smallest on a lap (+21). The chassis twists differently for every key position, and the gyroscope sees that better than the accelerometer does.",
+     "zh": "一旦陀螺仪停止与击键对齐，增益就会消失，因此增益来自击键本身，而不是来自某些计时或会话假象。它在桌面上最大（+48 点），在膝上最小（+21）。底盘对于每个关键位置的扭曲都不同，陀螺仪比加速计更能看到这一点。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "command",
+       "what it does"
+      ],
+      [
+       "keytremor play",
+       "the browser game above"
+      ],
+      [
+       "keytremor record",
+       "record the sensor and your keystrokes while you type prompts (for research; needs Input Monitoring)"
+      ],
+      [
+       "keytremor eval",
+       "the full evaluation: kNN, CNNs, gradient boosting, nested model selection by session"
+      ],
+      [
+       "keytremor live",
+       "the same decoder as a terminal app"
+      ],
+      [
+       "keytremor whoreads",
+       "defense: list every process that has the motion sensor open, no root needed"
+      ],
+      [
+       "keytremor shield",
+       "defense (experimental): jam the sensor by buzzing the trackpad's haptic motor while you type"
+      ],
+      [
+       "keytremor leakcheck",
+       "how much your setup leaks (needs Input Monitoring)"
+      ]
+     ],
+     "zh": [
+      [
+       "命令",
+       "它做什么"
+      ],
+      [
+       "琴键震颤演奏",
+       "上面的浏览器游戏"
+      ],
+      [
+       "键盘震颤记录",
+       "在您输入提示时记录传感器和您的击键（用于研究；需要输入监控）"
+      ],
+      [
+       "震颤评估",
+       "完整评估：kNN、CNN、梯度提升、按会话选择嵌套模型"
+      ],
+      [
+       "琴键震颤现场",
+       "与终端应用程序相同的解码器"
+      ],
+      [
+       "键盘震颤读物",
+       "防御：列出每个打开运动传感器的进程，无需 root"
+      ],
+      [
+       "琴键震颤盾",
+       "防御（实验）：在您打字时通过使触控板的触觉电机发出嗡嗡声来干扰传感器"
+      ],
+      [
+       "键盘震颤泄漏检查",
+       "您的设置泄漏了多少（需要输入监控）"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The shield has four jamming modes (noise, burst, decoy, sync). Strength is capped, the motor runs at most 50% of the time, and keytremor stop kills it. I have not yet measured any of them against an attacker who retrains with the jamming on, so do not count on them for protection.",
+     "zh": "该屏蔽有四种干扰模式（噪声、突发、诱饵、同步）。力量是有限的，电机最多有 50% 的时间运行，而琴键震颤会杀死它。我还没有针对在干扰下重新训练的攻击者对它们进行测量，所以不要指望它们提供保护。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "The attacker is ordinary code running as you: an app, a script, a package dependency. On macOS 26.6.2 and 27.3 that is enough to read both motion sensors.",
+      "It needs labelled typing from the same person on the same laptop to train on. There is one typist so far, so I do not know whether one person's model reads another person's typing.",
+      "All numbers are from one MacBook Air M5 on macOS 26.6.2 (sensor access rechecked on macOS 27.3, 2026-12-15). Other models and macOS versions may differ. If you try it, please open an issue with yours and include the output of bin/kt-imu --probe.",
+      "keytremor is an independent implementation of the BRUTUS attack, published so the risk and the defenses can be measured in the open. See docs/disclosure.md."
+     ],
+     "zh": [
+      "攻击者是像你一样运行的普通代码：应用程序、脚本、包依赖项。在 macOS 26.6.2 和 27.3 上，这足以读取两个运动传感器。",
+      "它需要同一个人在同一台笔记本电脑上进行标记打字才能进行训练。目前只有一名打字员，所以我不知道一个人的模型是否能读取另一个人的打字。",
+      "所有数字均来自 macOS 26.6.2 上的一台 MacBook Air M5（在 macOS 27.3 上重新检查传感器访问，2026 年 12 月 15 日）。其他型号和 macOS 版本可能有所不同。如果您尝试这样做，请提出您的问题并包含 bin/kt-imu --probe 的输出。",
+      "keytremor 是 BRUTUS 攻击的独立实现，已发布，因此可以公开测量风险和防御。请参阅 docs/disclosure.md。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Only run it on your own typing, on your own Mac. Reading what someone else types without their consent is illegal in most countries. See Legal.",
+     "zh": "仅在您自己的 Mac 上通过您自己的打字来运行它。在大多数国家/地区，未经他人同意而阅读他人输入的内容是违法的。请参阅法律。"
+    },
+    {
+     "k": "p",
+     "en": "keytremor infers keystrokes, so here is exactly what it stores.",
+     "zh": "keytremor 推断击键，因此这正是它存储的内容。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "play saves your teaching rounds in data/me/play-*/: the sensor trace and the characters you typed (keys.csv).",
+      "record and leakcheck --keep save the same in data/<typist>/<session>/. They use a system-wide keyboard tap (Input Monitoring permission), so keys you type in other apps during a recording are saved too. Password fields are protected by macOS secure input.",
+      "The shield writes logs to ~/.keytremor/. The sync mode log holds keystroke timings, without the characters."
+     ],
+     "zh": [
+      "play 将您的教学回合保存在 data/me/play-*/ 中：传感器轨迹和您键入的字符 (keys.csv)。",
+      "记录和泄漏检查 --keep 在 data/<typist>/<session>/ 中保存相同的内容。它们使用系统范围的键盘点击（输入监控权限），因此您在录制期间在其他应用程序中键入的键也会被保存。密码字段受 macOS 安全输入保护。",
+      "屏蔽将日志写入 ~/.keytremor/。同步模式日志保存击键时间，不包含字符。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Delete everything with rm -rf data/ ~/.keytremor/. Nothing leaves your Mac.",
+     "zh": "使用 rm -rf data/ ~/.keytremor/ 删除所有内容。一切都不会离开你的 Mac。"
+    },
+    {
+     "k": "p",
+     "en": "keytremor is non-commercial security research, published so a known side channel can be measured and defended against. It is for your own typing on hardware you own or are authorized to test. You are responsible for how you use it and for following the law where you are. It comes with no warranty and no support, and shield drives the trackpad motor at your own risk. It is an independent project, not affiliated with or endorsed by Apple Inc.; Apple, MacBook and macOS are trademarks of Apple Inc.",
+     "zh": "keytremor 是非商业安全研究，其发布是为了可以测量和防御已知的侧信道。它供您自己在您拥有或有权测试的硬件上键入。您对如何使用它以及遵守您所在地区的法律负责。它不提供任何保修和支持，并且屏蔽驱动触控板电机，风险由您自行承担。它是一个独立项目，不隶属于苹果公司，也不受苹果公司认可； Apple、MacBook 和 macOS 是 Apple Inc. 的商标。"
+    },
+    {
+     "k": "p",
+     "en": "Full text: DISCLAIMER.md. Third-party notices: THIRD_PARTY_NOTICES.md.",
+     "zh": "全文：免责声明.md。第三方通知：THIRD_PARTY_NOTICES.md。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "BRUTUS, \"Et Tu, MacBook?\" (arXiv:2609.21569), for describing the attack.",
+      "olvvier/apple-silicon-accelerometer and taigrr/apple-silicon-accelerometer (MIT) for the sensor's device and report layout.",
+      "os6/nospeaker (MIT) for driving the trackpad's haptic motor.",
+      "The language model's word list comes from public-domain Project Gutenberg books (corpus/README.md)."
+     ],
+     "zh": [
+      "勃鲁托斯：“你呢，MacBook？” (arXiv:2609.21569)，用于描述攻击。",
+      "olvvier/apple-silicon-accelerometer 和 taigrr/apple-silicon-accelerometer (MIT) 用于传感器的设备和报告布局。",
+      "os6/nospeaker (MIT) 用于驱动触控板的触觉电机。",
+      "语言模型的单词列表来自公共领域的古腾堡计划书籍 (corpus/README.md)。"
+     ]
+    },
+    {
+     "k": "code",
+     "en": "@software{keytremor,\n  title  = {keytremor: reading keystrokes from a MacBook's motion sensors},\n  author = {Kuc, Kimi},\n  year   = {2026},\n  url    = {https://github.com/ds-kimi/keytremor},\n  license = {MIT}\n}",
+     "zh": "@software{keytremor,\n  title  = {keytremor: reading keystrokes from a MacBook's motion sensors},\n  author = {Kuc, Kimi},\n  year   = {2026},\n  url    = {https://github.com/ds-kimi/keytremor},\n  license = {MIT}\n}"
+    },
+    {
+     "k": "p",
+     "en": "Made by Kimi Kuc. MIT license, see LICENSE and DISCLAIMER.md.",
+     "zh": "由基米·库克制作。 MIT 许可证，请参阅 LICENSE 和 DISCLAIMER.md。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "8c968238b4",
+   "topic": "ai",
+   "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+   "source": "mrlokans.work",
+   "image": "https://mrlokans.work/og/towards-a-more-secure-local-environment.png",
+   "lang": "en",
+   "score": 2.791,
+   "status": "full",
+   "title_en": "I got hacked and now treat local security with more care",
+   "title_zh": "我遭到黑客攻击，现在更加小心地对待本地安全",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "The email",
+     "zh": "电子邮件"
+    },
+    {
+     "k": "p",
+     "en": "I was hacked recently.",
+     "zh": "我最近被黑客攻击了。"
+    },
+    {
+     "k": "p",
+     "en": "One day I woke up to an OpenAI email notification, telling me that there was suspicious activity in my account.",
+     "zh": "有一天，我醒来时收到一封 OpenAI 电子邮件通知，告诉我我的帐户中有可疑活动。"
+    },
+    {
+     "k": "p",
+     "en": "It’s the kind of notification where you go, oh, crap, it’s me who’s the fool now, I got hacked.",
+     "zh": "这是一种通知，你会说，哦，糟糕，现在是我才是傻瓜，我被黑了。"
+    },
+    {
+     "k": "p",
+     "en": "I quickly logged in to my account, went to the project overview and got hit with the lovely fella of “Hey, you’ve gone beyond your limit, didn’t you know that hard limits are not a default option, moron? Anyway, you owe us 40 bucks now”.",
+     "zh": "我很快登录到我的帐户，进入项目概述，并受到可爱的小伙子的欢迎，“嘿，你已经超出了你的限制，你不知道硬限制不是默认选项吗，白痴？无论如何，你现在欠我们 40 美元”。"
+    },
+    {
+     "k": "p",
+     "en": "Luckily, I use OpenAI only for a handful of custom projects, no real scale, so I was only in a $100 spending tier, thank god. It’s not the largest chunk of money, but enough to quickly understand that the way I used to manage security on my local computer, especially with all the agentic stuff, was not appropriate and ridiculously naive.",
+     "zh": "幸运的是，我只将 OpenAI 用于少数自定义项目，没有真正的规模，所以我只处于 100 美元的支出层，谢天谢地。这不是最大的一笔钱，但足以让我很快了解到我用来管理本地计算机安全性的方式，尤其是所有代理的东西，是不合适的，而且幼稚得可笑。"
+    },
+    {
+     "k": "p",
+     "en": "After digging around the shell history and clauding my way through all things that could happen I was able to pinpoint the likely cause of the API key exposure.",
+     "zh": "在深入研究 shell 历史并了解所有可能发生的事情之后，我能够查明 API 密钥泄露的可能原因。"
+    },
+    {
+     "k": "h",
+     "en": "What happened",
+     "zh": "发生了什么"
+    },
+    {
+     "k": "p",
+     "en": "See, beyond Claude Code I also use pi to access OpenAI models and DeepSeek (to play around and get some idea about the state of different models and their capabilities). To access DeepSeek I use an LLM router that handles a myriad of different models and allows you to use a single API key to access all of them in one go. Convenient, fairly priced, a dream. A dangerous dream, if you think about it. Basically it’s the gateway to get all of the data your agent was able to read to any kind of a provider, and Zero Data Retention may be a difficult thing to tackle and check, what’s more important.",
+     "zh": "你看，除了 Claude Code 之外，我还使用 pi 来访问 OpenAI 模型和 DeepSeek（来尝试并了解不同模型的状态及其功能）。为了访问 DeepSeek，我使用了一个 LLM 路由器，它可以处理无数不同的模型，并允许您使用单个 API 密钥一次性访问所有模型。方便，价格公道，梦想。如果你仔细想想，这是一个危险的梦。基本上，它是获取您的代理能够读取给任何类型的提供商的所有数据的网关，而零数据保留可能是一件很难处理和检查的事情，但更重要的是。"
+    },
+    {
+     "k": "p",
+     "en": "I don’t usually run this set-up for anything important, but I was careless and stupid, and did not have any protection for my lovely Pi terminal, so one day, a month before the hacking incident, during one of the Pi sessions a DeepSeek model reached for one of my .env files, that contained an OpenAI key I was using for running some local evals (that, of course, did not have a hard limit, had a pretty long expiration time and was lying in plaintext because comfort).",
+     "zh": "我通常不会为任何重要的事情运行这个设置，但我粗心又愚蠢，对我可爱的 ​​Pi 终端没有任何保护，所以在黑客事件发生前一个月的一天，在一次 Pi 会话期间，DeepSeek 模型访问了我的一个 .env 文件，其中包含我用于运行一些本地评估的 OpenAI 密钥（当然，它没有硬性限制，有很长的过期时间，并且为了方便而以明文形式存在）。"
+    },
+    {
+     "k": "p",
+     "en": "My best guess: the agent read it, it went through the router infrastructure, reached one of the providers for DeepSeek and somewhere along this way was exposed.",
+     "zh": "我最好的猜测是：代理读取了它，它通过路由器基础设施，到达了 DeepSeek 的提供商之一，并且沿着这条路的某个地方被暴露了。"
+    },
+    {
+     "k": "p",
+     "en": "Disclaimer: I can’t prove this was the real path; the agent session reading the .env file is the only exposure I could find in my laptop history (though with everything listed below I can’t rule out other paths). I don’t hold a grudge against the routing provider or any of the model providers, it’s my fault anyway to leave the private information lying around unprotected.",
+     "zh": "免责声明：我无法证明这是真实的路径；读取 .env 文件的代理会话是我在笔记本电脑历史记录中可以找到的唯一曝光（尽管下面列出的所有内容我不能排除其他路径）。我对路由提供商或任何模型提供商没有怨恨，无论如何，让私人信息不受保护都是我的错。"
+    },
+    {
+     "k": "p",
+     "en": "What happened after that is a mystery, but after a month my key became the property of some Chinese guy(s?) doing their not even nasty things with that key for their coding and work purposes. Of course with OpenAI Astra model.",
+     "zh": "之后发生的事情是个谜，但一个月后，我的钥匙变成了一些中国人的财产，他们用该钥匙做他们甚至不讨厌的事情，用于他们的编码和工作目的。当然是 OpenAI Astra 模型。"
+    },
+    {
+     "k": "h",
+     "en": "Where I was wrong",
+     "zh": "我哪里错了"
+    },
+    {
+     "k": "p",
+     "en": "Well, I was wrong with a lot of things, in a very stupid manner. I ran coding agents in YOLO mode, able to access almost everything on my machine. I had a bunch of projects with .env files, like I’m vibe-coding an Uber-Tinder clone for horses. I had my SSH private keys lying in plaintext (well, with proper permissions, but who cares if an agent runs with your permissions anyway?), some of them without passphrases. I allowed agents to curl https://random-cool-shit.sh | bash. I installed some skills from the internet without checking them first and ran playwright installations and uv / pnpm installations like it’s normal and it’s not 2026. I brew install’ed some weird crap. I have a gazillion local projects I vibed my way out of w/o even knowing the languages and the tooling they were written in. I’m sorry for myself, I was ruthless, and I paid for it, luckily not the largest price. And I consider myself a tech-savvy person, yeah.",
+     "zh": "嗯，我在很多事情上都错了，而且是非常愚蠢的。我在 YOLO 模式下运行编码代理，能够访问我机器上的几乎所有内容。我有很多带有 .env 文件的项目，比如我正在为马匹编写 Uber-Tinder 克隆版本。我的 SSH 私钥是明文形式的（嗯，有适当的权限，但谁在乎代理是否以你的权限运行呢？），其中一些没有密码。我允许特工卷曲 https://random-cool-shit.sh |重击。我从互联网上安装了一些技能，但没有先检查它们，然后运行了剧作家安装和 uv / pnpm 安装，就像它很正常，而不是 2026 年一样。我安装了一些奇怪的垃圾。我有无数的本地项目，我什至不知道它们所用的语言和工具，但我却从中找到了出路。我为自己感到抱歉，我很无情，我为此付出了代价，幸运的是不是最大的代价。我认为自己是一个精通技术的人，是的。"
+    },
+    {
+     "k": "h",
+     "en": "The redemption arc",
+     "zh": "救赎弧线"
+    },
+    {
+     "k": "quote",
+     "en": "Chronic remorse, as all the moralists are agreed, is a most undesirable sentiment. If you have behaved badly, repent, make what amends you can and address yourself to the task of behaving better next time. On no account brood over your wrongdoing. Rolling in the muck is not the best way of getting clean.",
+     "zh": "正如所有道德家都同意的那样，长期悔恨是一种最不受欢迎的情绪。如果你表现得不好，要悔改，尽你所能地改正，并致力于下次表现得更好。绝不要为自己的错误行为耿耿于怀。在淤泥中打滚并不是清洁的最佳方法。"
+    },
+    {
+     "k": "p",
+     "en": "As Aldous Huxley once wrote.",
+     "zh": "正如奥尔德斯·赫胥黎曾经写道的那样。"
+    },
+    {
+     "k": "p",
+     "en": "I spent the next several days auditing my machine, building and executing a plan for a better, more secure me (w/ Claude Code by my side OF COURSE).",
+     "zh": "接下来的几天里，我审核了我的机器，制定并执行了一个计划，让我变得更好、更安全（当然还有克劳德·代码在我身边）。"
+    },
+    {
+     "k": "p",
+     "en": "What I was able to accomplish:",
+     "zh": "我能够完成什么："
+    },
+    {
+     "k": "h",
+     "en": "Damage control",
+     "zh": "损害控制"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "OpenAI support confirmed the leak and replied no to a refund. Fair enough, it’s a $40 lesson.",
+      "Every OpenAI key that was on my or any other machine (especially in any .env file or agent transcript) is revoked.",
+      "Hard limits are now on for the organization and for every project. There’s also a model allow-list, so even a stolen key can only call the handful of models. At least no more Astra for you, my lovely hacker.",
+      "My router key has a guardrail: an allow-list of providers, zero data retention only, and a budget. The old keys are gone.",
+      "I logged out of Claude Code everywhere and logged back in. During the audit I found a little menu-bar usage tracker that kept my Claude OAuth tokens in a plaintext configuration. In itself it’s not scary, but no more plaintext secrets."
+     ],
+     "zh": [
+      "OpenAI 支持人员确认了泄漏事件，并拒绝退款。公平地说，一堂课只需 40 美元。",
+      "我或任何其他计算机上的每个 OpenAI 密钥（特别是在任何 .env 文件或代理记录中）都将被撤销。",
+      "现在对组织和每个项目都有硬性限制。还有一个模型允许列表，因此即使钥匙被盗也只能调用少数模型。至少你不会再有阿斯特拉了，我可爱的黑客。",
+      "我的路由器密钥有一个护栏：提供商允许列表、零数据保留和预算。旧钥匙不见了。",
+      "我在所有地方都注销了 Claude Code，然后重新登录。在审核期间，我发现了一个小的菜单栏使用跟踪器，它将我的 Claude OAuth 令牌保存在纯文本配置中。它本身并不可怕，但不再有明文的秘密。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "No secrets on disk",
+     "zh": "磁盘上没有秘密"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "1Password is the only place secrets live. Every project’s .env became a .env.tpl that only holds op:// references, and secrets get injected at runtime with op run / op inject. Deploy configs are rendered straight to the server and never touch the disk in plaintext. (I will think how to harden servers themselves later). I’ve already been paying for 1Password for years, so it was only logical to proceed with it. It’s a SPOF, but at least a trusted one.",
+      "SOPS/age. For some infra projects where I use Ansible I also use SOPS + age, but I stored my private encryption key locally. It now lives in 1Password and is protected by Touch ID.",
+      "SSH keys live in the 1Password SSH agent, so the private keys aren’t files on disk anymore. Every use needs Touch ID, once per session.",
+      "Anything that was plaintext and nearby got rotated: bot tokens, SaaS keys, SSH keys, any keys or credentials. That was really, really, really boring and long."
+     ],
+     "zh": [
+      "1Password 是唯一存在秘密的地方。每个项目的 .env 都变成了仅保存 op:// 引用的 .env.tpl，并且秘密在运行时通过 op run / opject 注入。部署配置直接呈现到服务器，并且永远不会以明文形式接触磁盘。 （稍后我会考虑如何加固服务器本身）。我已经为 1Password 付费多年，所以继续使用它是合乎逻辑的。这是一个单点故障，但至少是一个值得信赖的单点故障。",
+      "SOPS/年龄。对于我使用 Ansible 的一些基础设施项目，我也使用 SOPS + Age，但我在本地存储了我的私有加密密钥。它现在位于 1Password 中并受 Touch ID 保护。",
+      "SSH 密钥位于 1Password SSH 代理中，因此私钥不再是磁盘上的文件。每次使用都需要 Touch ID，每次会话一次。",
+      "任何明文且附近的内容都会被轮换：机器人令牌、SaaS 密钥、SSH 密钥、任何密钥或凭证。那真的非常非常无聊而且漫长。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Agents are on a leash",
+     "zh": "特工们受到束缚"
+    },
+    {
+     "k": "p",
+     "en": "Well, leash is too strong of a word. These clankers are too smart and can break out of anything, given enough time and effort, so don’t be fooled by any security gates that aren’t a physically separated, network-isolated machine in the bunker.",
+     "zh": "好吧，“皮带”这个词太强烈了。这些叮当声太聪明了，只要有足够的时间和精力，就可以突破任何东西，所以不要被任何安全门所愚弄，这些安全门不是地堡中物理隔离、网络隔离的机器。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Claude Code has deny rules for every secret file it could reach: .env and its variants, SSH keys, transcripts, auth files, and commands like op, sops and security find-generic-password. I could have sandboxed Claude Code as well, but auto mode combination, lack of secrets access on the machine and deny rules feels enough of a compromise for me right now between the comfort and security.",
+      "Pi only runs inside a sandbox (srt). It can only touch my personal projects, minus .env* and key files, and all of its network traffic goes through a local proxy that logs every host it talks to."
+     ],
+     "zh": [
+      "Claude Code 对它可以访问的每个秘密文件都有拒绝规则：.env 及其变体、SSH 密钥、转录本、身份验证文件以及 op、sop 和 security find-generic-password 等命令。我也可以将克劳德代码沙箱化，但自动模式组合、机器上缺乏秘密访问以及拒绝规则对我来说现在感觉在舒适性和安全性之间已经足够妥协了。",
+      "Pi 仅在沙箱 (srt) 内运行。它只能接触我的个人项目，减去 .env* 和关键文件，并且它的所有网络流量都通过本地代理，该代理记录它与之通信的每个主机。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Supply chain",
+     "zh": "供应链"
+    },
+    {
+     "k": "p",
+     "en": "On top of that in light of all the recent and not so recent supply chain attacks I decided to secure my machine a little bit more as well:",
+     "zh": "除此之外，鉴于所有最近和不太最近的供应链攻击，我决定还进一步保护我的机器："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "I checked about 30k installed package versions (laptop, dev box, server) against a catalogue of 144 supply-chain incidents from the last year. There were zero exact matches, a few uncomfortably close ones, and no known campaign indicators on disk.",
+      "Cooldowns everywhere. npm has min-release-age=7 and strict-allow-scripts=true, so no install scripts run unless I approve them. pnpm has minimumReleaseAge, and uv has exclude-newer = \"7 days\". Most malicious releases get caught and pulled within days, and I’m fine being a week behind.",
+      "MCP servers are pinned to exact versions. A Claude Code hook blocks curl | sh and any unpinned npx / uvx / pnpm dlx, so “just run the latest thing from the internet” isn’t an option anymore.",
+      "Homebrew got audited. Anything I couldn’t explain is gone, sketchy taps are removed, and what’s left is in a Brewfile.",
+      "SHA pinning for containers. I self-host a bunch of services and now I pin SHA hashes for all of them.",
+      "SHA pinning for GitHub Actions. Same goes for GitHub Actions."
+     ],
+     "zh": [
+      "我根据去年 144 起供应链事件的目录检查了大约 3 万个已安装的软件包版本（笔记本电脑、开发盒、服务器）。精确匹配为零，有一些令人不安的接近，并且磁盘上没有已知的活动指标。",
+      "到处都是冷却。 npm 有 min-release-age=7 和 strict-allow-scripts=true，因此除非我批准它们，否则不会运行安装脚本。 pnpm 具有minimumReleaseAge，uv 具有exclusion-newer =“7 天”。大多数恶意版本都会在几天内被捕获并撤回，我也可以晚一周。",
+      "MCP 服务器固定到确切的版本。克劳德代码钩子阻止卷曲 | sh 和任何未固定的 npx / uvx / pnpm dlx，因此“仅运行来自互联网的最新内容”不再是一个选项。",
+      "Homebrew 已通过审核。任何我无法解释的东西都消失了，粗略的水龙头被删除，剩下的东西在 Brewfile 中。",
+      "容器的 SHA 固定。我自行托管了一系列服务，现在我为所有服务固定 SHA 哈希值。",
+      "SHA 固定 GitHub Actions。 GitHub Actions 也是如此。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Guard rails for future me",
+     "zh": "为未来的我护栏"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "A global gitleaks pre-commit hook in every repo (git’s config-based hooks, so repo-local hooks keep working). I also scanned the history of every repo once. It found an ancient Docker Hub password in a public repo from 2018. Dead, thankfully.",
+      "Dotfiles are in chezmoi (private repo): the Brewfile, shell config, the sandbox policy, the package-manager cooldowns, the hook. If the laptop dies tomorrow, the hardened setup comes back with it.",
+      "Agent transcripts that had secrets in them are deleted."
+     ],
+     "zh": [
+      "每个存储库中都有一个全局 gitleaks 预提交钩子（git 的基于配置的钩子，因此存储库本地钩子继续工作）。我还扫描了每个仓库的历史记录一次。它在 2018 年的公共存储库中发现了一个古老的 Docker Hub 密码。谢天谢地，它已经死了。",
+      "点文件位于 chezmoi（私人存储库）中：Brewfile、shell 配置、沙箱策略、包管理器冷却时间、挂钩。如果笔记本电脑明天坏了，强化的设置也会随之回来。",
+      "含有秘密的特工笔录将被删除。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Is it enough?",
+     "zh": "够了吗？"
+    },
+    {
+     "k": "p",
+     "en": "Well, no. 1Password can get hacked. RCE 10 or whatever can be in my macOS kernel. The sandboxes could get their escapes. Human errors are still possible. My remote machines can have crazy backdoors.",
+     "zh": "嗯，不。 1密码可能被黑客入侵。 RCE 10 或任何可以在我的 macOS 内核中的东西。沙箱可以逃脱。人为错误仍然可能发生。我的远程机器可能有疯狂的后门。"
+    },
+    {
+     "k": "p",
+     "en": "But I feel at least a little bit safer against the specific threat I faced. I’ve stopped rolling in muck; I’ve got my bar of soap.",
+     "zh": "但我觉得面对我所面临的具体威胁至少更安全一些。我不再在淤泥中打滚；我有一块肥皂。"
+    },
+    {
+     "k": "p",
+     "en": "Be safe, don’t blindly trust your agents, or the $40 bill could be $4,000.",
+     "zh": "确保安全，不要盲目相信您的代理人，否则 40 美元的账单可能是 4,000 美元。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "250fe17bbc",
+   "topic": "ai",
+   "url": "https://openai.com/index/meet-skydive/",
+   "source": "openai.com",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+   "lang": "en",
+   "score": 2.785,
+   "status": "full",
+   "title_en": "Skydive",
+   "title_zh": "跳伞",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Meet Skydive",
+     "zh": "认识跳伞"
+    },
+    {
+     "k": "p",
+     "en": "Use your computer at the speed of thought.",
+     "zh": "以思考的速度使用你的电脑。"
+    },
+    {
+     "k": "p",
+     "en": "Skydive is a new interface for your computer that turns words into actions. Just tell it what you want, by speaking or typing, and watch it happen in real-time at speeds over 10× faster than ChatGPT’s existing computer use capabilities. You can access Skydive through the ChatGPT desktop app for macOS.",
+     "zh": "Skydive 是一个新的计算机界面，可将言语转化为行动。只需通过语音或打字告诉它您想要什么，然后观看它以比 ChatGPT 现有计算机使用能力快 10 倍以上的速度实时发生。您可以通过适用于 macOS 的 ChatGPT 桌面应用程序访问 Skydive。"
+    },
+    {
+     "k": "p",
+     "en": "With Skydive, you can see what’s on your screen and click, type, and navigate through your apps on your desktop. You can watch what it’s doing, give feedback, and change direction as you go. When using Skydive with your voice, you can perform any task on your computer just by talking to it.",
+     "zh": "使用 Skydive，您可以查看屏幕上的内容，并单击、键入和导航桌面上的应用程序。您可以观察它正在做什么，提供反馈，并随时改变方向。通过语音使用 Skydive 时，您只需与计算机交谈即可在计算机上执行任何任务。"
+    },
+    {
+     "k": "p",
+     "en": "Skydive’s speed lets you work at the pace of your ideas. You make the creative decisions while Skydive handles the execution. As you watch your idea take shape, you can jump in at any moment to guide, refine, or take it in an entirely new direction. Skydive can also overlay graphics on top of your screen to tell you what it’s doing, draw simple visuals, or annotate apps while you work together.",
+     "zh": "Skydive 的速度让您可以按照自己的想法进行工作。您做出创意决策，而 Skydive 负责执行。当您看到您的想法成形时，您可以随时介入以指导、完善或将其带向全新的方向。 Skydive 还可以在屏幕顶部叠加图形，告诉您它正在做什么、绘制简单的视觉效果或在您一起工作时为应用程序添加注释。"
+    },
+    {
+     "k": "p",
+     "en": "This is made possible by recent advancements in computer use speed, accuracy, and alignment from the GPT‑6 model family. These breakthroughs allow Skydive to complete complex tasks in a fraction of the time it would take a human.",
+     "zh": "这得益于 GPT-6 模型系列在计算机使用速度、准确性和对齐方面的最新进展。这些突破使得 Skydive 能够在人类所需时间的一小部分内完成复杂的任务。"
+    },
+    {
+     "k": "p",
+     "en": "We’re rolling out Skydive today in the ChatGPT desktop app for macOS to all Pro users outside of the European Economic Area, United Kingdom, and Switzerland, and all Business Premium users globally. We’re working to bring it to Pro users in these areas, and to Windows, soon.",
+     "zh": "今天，我们将在适用于 macOS 的 ChatGPT 桌面应用程序中向欧洲经济区、英国和瑞士以外的所有 Pro 用户以及全球所有 Business Premium 用户推出 Skydive。我们正在努力将其带给这些领域的专业用户，并很快将其引入 Windows。"
+    },
+    {
+     "k": "h",
+     "en": "How Skydive works",
+     "zh": "跳伞是如何运作的"
+    },
+    {
+     "k": "p",
+     "en": "To use Skydive for the first time, click on the new icon in the bottom-left corner of the ChatGPT desktop app, to the right of your profile.",
+     "zh": "要首次使用 Skydive，请单击您个人资料右侧 ChatGPT 桌面应用程序左下角的新图标。"
+    },
+    {
+     "k": "p",
+     "en": "After that, you can start a session any time by clicking the Skydive icon in ChatGPT, the same icon in your dock, or by using a keyboard shortcut.",
+     "zh": "之后，您可以随时通过单击 ChatGPT 中的 Skydive 图标（Dock 中的同一图标）或使用键盘快捷键来启动会话。"
+    },
+    {
+     "k": "p",
+     "en": "To start working with Skydive, just tell it what to do. You can type or use your voice for quick, natural collaboration. Skydive can keep up with your pace, and will often start working on the first step of a task while you’re still describing the full request. You can also switch between text and voice during the same session, so you never have to commit to one way of working.",
+     "zh": "要开始使用 Skydive，只需告诉它要做什么。您可以输入或使用语音进行快速、自然的协作。 Skydive 可以跟上您的步伐，并且通常会在您仍在描述完整请求时开始执行任务的第一步。您还可以在同一会话期间在文本和语音之间切换，因此您不必致力于一种工作方式。"
+    },
+    {
+     "k": "p",
+     "en": "Skydive can also communicate with you using text, drawings, and annotations that show on an overlay on top of your screen. This enables brand new ways of working with software—for example, you could ask Skydive to teach you how to use layer masks in a photo-editing tool, and it can circle where on the screen you should click. It can also respond to you via on-screen text, for faster iteration than turn-by-turn voice. You can even customize how the words show up: just ask Skydive to change the color of the background or text.",
+     "zh": "Skydive 还可以使用屏幕顶部叠加显示的文本、绘图和注释与您进行交流。这实现了使用软件的全新方式 - 例如，您可以要求 Skydive 教您如何在照片编辑工具中使用图层蒙版，并且它可以圈出屏幕上您应该单击的位置。它还可以通过屏幕上的文本回复您，比逐向语音更快地迭代。您甚至可以自定义文字的显示方式：只需要求 Skydive 更改背景或文本的颜色即可。"
+    },
+    {
+     "k": "p",
+     "en": "You can stop and exit Skydive immediately at any time by clicking the on-screen stop button, hitting the escape key twice, or using the same keyboard shortcut for starting a session.",
+     "zh": "您可以随时停止并退出 Skydive，只需单击屏幕上的停止按钮、按两次退出键或使用与开始会话相同的键盘快捷键即可。"
+    },
+    {
+     "k": "p",
+     "en": "At launch, all ChatGPT users with access to Skydive will be able to use the feature at Default model speed. ChatGPT Pro 500 users will also gain access to Fastest, which enables even faster speeds at more cost. Skydive will pull from your existing ChatGPT and Codex usage limits when taking an action or while it’s listening—here is how long you could use it on each plan if you spent your entire allowance on Skydive:",
+     "zh": "发布后，所有有权访问 Skydive 的 ChatGPT 用户都将能够以默认模型速度使用该功能。 ChatGPT Pro 500 用户还将获得 Fastest，它可以以更高的成本实现更快的速度。当您采取行动或在监听时，Skydive 将脱离您现有的 ChatGPT 和 Codex 使用限制 - 如果您在 Skydive 上花费了全部津贴，那么您可以在每个计划中使用它的时长："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Pro 100: 5 hours/week",
+      "Pro 200: 10 hours/week",
+      "Pro 500 (Default): 25 hours/week",
+      "Pro 500 (Fastest): 2.7 hours/week",
+      "Business Premium: 5 hours/week"
+     ],
+     "zh": [
+      "Pro 100：每周 5 小时",
+      "Pro 200：每周 10 小时",
+      "Pro 500（默认）：25 小时/周",
+      "Pro 500（最快）：2.7 小时/周",
+      "商务高级版：5 小时/周"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "You will also be able to customize Skydive’s mouse speed—slow it down to more easily track activity like cursor movement and clicks, or speed it up to let Skydive move your mouse as quickly as possible.",
+     "zh": "您还可以自定义 Skydive 的鼠标速度 - 减慢速度以更轻松地跟踪光标移动和点击等活动，或加快速度以让 Skydive 尽快移动鼠标。"
+    },
+    {
+     "k": "h",
+     "en": "A new era of computing",
+     "zh": "计算的新时代"
+    },
+    {
+     "k": "p",
+     "en": "Skydive is the fastest way for AI to operate a computer, and it maintains the high accuracy and intelligence expected from our frontier models. To measure action speed, we tested how quickly the model can see new information and click based on what it sees. We found that Skydive’s response time is 17× faster on our Default tier, or 26× faster on our Fastest tier, compared to using the same model with existing ChatGPT computer use (GPT‑6.1 Terra on the Fast tier).",
+     "zh": "Skydive 是人工智能操作计算机的最快方式，它保持了我们前沿模型所期望的高精度和智能性。为了衡量动作速度，我们测试了模型看到新信息并根据看到的内容进行点击的速度。我们发现，与使用相同模型和现有 ChatGPT 计算机（快速层上的 GPT-6.1 Terra）相比，Skydive 的响应时间在默认层上快了 17 倍，在最快层上快了 26 倍。"
+    },
+    {
+     "k": "p",
+     "en": "To understand how well Skydive performs at getting real work done, we evaluated it on OSWorld 2.1(opens in a new window), a benchmark that asks AI to complete tasks in desktop software. We looked at both how long a task takes and whether the task was completed successfully.",
+     "zh": "为了了解 Skydive 在完成实际工作方面的表现如何，我们在 OSWorld 2.1（在新窗口中打开）上对其进行了评估，这是一个要求 AI 在桌面软件中完成任务的基准。我们查看了任务需要多长时间以及任务是否成功完成。"
+    },
+    {
+     "k": "p",
+     "en": "While accuracy was similar to that of the same model (GPT‑6.1 Terra) in the existing ChatGPT computer use feature, Skydive takes around 2 minutes per task compared to 11 minutes before—meaningit completed these tasksover 5× faster. For context, the reported median human time is 1.6 hours per task.",
+     "zh": "虽然现有 ChatGPT 计算机使用功能中的准确性与同一模型 (GPT-6.1 Terra) 相似，但 Skydive 每个任务大约需要 2 分钟，而之前为 11 分钟，这意味着它完成这些任务的速度快了 5 倍以上。就上下文而言，据报道，每项任务的人工时间中位数为 1.6 小时。"
+    },
+    {
+     "k": "h",
+     "en": "How we built this",
+     "zh": "我们是如何构建这个的"
+    },
+    {
+     "k": "p",
+     "en": "To make Skydive as fast as possible, we rebuilt every part of our computer use implementation from the ground up. We optimized our inference stack to stream real-time audio and images to the model as fast as possible, and we rebuilt the software that connects the model to your computer with an emphasis on speed and real-time control.",
+     "zh": "为了使 Skydive 尽可能快，我们从头开始重建了计算机使用实现的每个部分。我们优化了推理堆栈，以尽可能快地将实时音频和图像传输到模型，并重建了将模型连接到计算机的软件，重点是速度和实时控制。"
+    },
+    {
+     "k": "p",
+     "en": "In past iterations of computer use, models would operate in a loop of asking to take a screenshot, sending that screenshot to the model, then asking to take a new screenshot to see what happened after their actions. Skydive instead sends a live video feed of the entire desktop so the model can see the screen continuously, including while actions are running. When talking out loud to Skydive, your voice goes straight into the model as a stream of audio tokens. The images, videos, and audio from the Skydive app are never stored or retained.",
+     "zh": "在过去的计算机使用迭代中，模型会在一个循环中运行：要求截取屏幕截图，将该屏幕截图发送给模型，然后要求截取新的屏幕截图以查看其操作后发生的情况。 Skydive 相反会发送整个桌面的实时视频源，以便模型可以连续看到屏幕，包括在运行操作时。当与 Skydive 大声交谈时，您的声音会作为音频标记流直接进入模型。 Skydive 应用程序中的图像、视频和音频绝不会被存储或保留。"
+    },
+    {
+     "k": "p",
+     "en": "These updates significantly improve speed, grant the model understanding of the passage of time, and create new opportunities for real-time audio-visual collaboration.",
+     "zh": "这些更新显着提高了速度，使模型能够理解时间的流逝，并为实时视听协作创造了新的机会。"
+    },
+    {
+     "k": "h",
+     "en": "A faster safety stack, built for Skydive",
+     "zh": "专为跳伞而构建的更快的安全堆栈"
+    },
+    {
+     "k": "p",
+     "en": "Because Skydive can operate so quickly, we redesigned our safety systems to keep up. Our safeguards are able to check what Skydive is about to say or do in real time. If something looks unsafe, a safeguard can block the response or stop the action before it happens.",
+     "zh": "由于跳伞运行速度如此之快，我们重新设计了安全系统以跟上。我们的保障人员能够实时检查 Skydive 即将说什么或做什么。如果某些事情看起来不安全，防护措施可以在事情发生之前阻止响应或停止操作。"
+    },
+    {
+     "k": "p",
+     "en": "To protect your privacy, we don’t save images or video of your screen or audio from your microphone during use of the Skydive app for any reason. We may retain a transcript of what was prompted or said to Skydive, a text-based summary of what was on screen, and a record of Skydive’s actions if our safety checks flag a concern.",
+     "zh": "为了保护您的隐私，我们不会出于任何原因在使用 Skydive 应用程序期间保存您的屏幕图像或视频或麦克风中的音频。如果我们的安全检查发现问题，我们可能会保留向 Skydive 提示或所说内容的记录、屏幕上内容的基于文本的摘要以及 Skydive 操作的记录。"
+    },
+    {
+     "k": "p",
+     "en": "Skydive is made to work alongside you. You can adjust the speed of its cursor or interrupt it—Skydive will always prioritize user inputs over agent inputs, so you can take control at any time by moving your mouse. It will also ask for your review and pause for a few seconds before taking certain actions, like sending a message or permanently deleting files.",
+     "zh": "Skydive 旨在与您并肩作战。您可以调整光标速度或中断它 - Skydive 始终将用户输入优先于代理输入，因此您可以随时通过移动鼠标进行控制。它还会要求您进行审核并暂停几秒钟，然后再执行某些操作，例如发送消息或永久删除文件。"
+    },
+    {
+     "k": "p",
+     "en": "You can find more details in the Skydive appendix of the GPT‑6.1 Terra system card(opens in a new window).",
+     "zh": "您可以在 GPT‑6.1 Terra 系统卡（在新窗口中打开）的 Skydive 附录中找到更多详细信息。"
+    },
+    {
+     "k": "h",
+     "en": "Limitations",
+     "zh": "局限性"
+    },
+    {
+     "k": "p",
+     "en": "Skydive still has to wait for apps and websites to respond just as you do. If a page is slow to load or an app takes a while to render a preview, that may limit how fast Skydive can go. Some apps may also put a limit on how fast users can operate them. We plan to continue refining and improving the product over time.",
+     "zh": "Skydive 仍然需要像您一样等待应用程序和网站做出响应。如果页面加载缓慢或应用程序需要一段时间才能呈现预览，则可能会限制 Skydive 的运行速度。某些应用程序还可能限制用户操作它们的速度。我们计划随着时间的推移继续完善和改进产品。"
+    },
+    {
+     "k": "h",
+     "en": "Availability",
+     "zh": "可用性"
+    },
+    {
+     "k": "p",
+     "en": "We’re rolling out Skydive today in the ChatGPT desktop app on macOS to all Pro users outside of the European Economic Area, Switzerland, and the United Kingdom, and to all Business Premium users globally.",
+     "zh": "今天，我们将在 macOS 上的 ChatGPT 桌面应用程序中向欧洲经济区、瑞士和英国以外的所有 Pro 用户以及全球所有 Business Premium 用户推出 Skydive。"
+    },
+    {
+     "k": "p",
+     "en": "To try Skydive, update your ChatGPT desktop app(opens in a new window) for Mac to the latest version.",
+     "zh": "要尝试 Skydive，请将 Mac 版 ChatGPT 桌面应用程序(在新窗口中打开)更新到最新版本。"
+    },
+    {
+     "k": "h",
+     "en": "Looking ahead",
+     "zh": "展望未来"
+    },
+    {
+     "k": "p",
+     "en": "For a long time, getting an idea onto a screen has meant knowing which software to open, which buttons to click, and what shortcuts to use. Skydive makes it easier for anyone to navigate a computer and use any software. It accelerates workflows by handling the steps you know by heart, teaching you ones you’ve never tried, and giving you the agency to take control exactly when you want.",
+     "zh": "长期以来，将想法呈现在屏幕上意味着知道要打开哪个软件、要单击哪些按钮以及要使用哪些快捷方式。 Skydive 使任何人都可以更轻松地浏览计算机和使用任何软件。它通过处理您熟记的步骤、教您从未尝试过的步骤以及让您在需要时准确控制来加速工作流程。"
+    },
+    {
+     "k": "p",
+     "en": "Hear more about how Skydive can empower people from Danny Kurtzman and Steve Way—best friends, creatives, and the co-founders of The Good Bad Things, a platform dedicated to rewriting the story of disability. Together, they’re using humor, storytelling, and unapologetic conversations to disrupt the way the world sees disability and show that the future is disabled.",
+     "zh": "详细了解 Skydive 如何帮助来自 Danny Kurtzman 和 Steve Way 的人们——他们是最好的朋友、创意人士，也是 The Good Bad Things 的联合创始人，该平台致力于改写残疾人的故事。他们一起用幽默、讲故事和毫无歉意的对话来颠覆世界看待残疾的方式，并表明未来是残疾人的。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "4dafd64aa6",
+   "topic": "ai",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "source": "ethanmarcotte.com",
+   "image": "https://ethanmarcotte.com/opengraph/no-home-ca1c02374d9c47bb5475721f4446a1b7.png",
+   "lang": "en",
+   "score": 2.762,
+   "status": "full",
+   "title_en": "No home",
+   "title_zh": "没有家",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Earlier this week I was doing a little design work for a client’s website. Nothing especially fancy, mind you: we’d already done a lot of the big, sprawling exploration work, and I was making good progress on the latest round of feedback.",
+     "zh": "本周早些时候，我正在为客户的网站做一些设计工作。请注意，没有什么特别奇特的：我们已经完成了许多大型、庞大的探索工作，而且我在最新一轮反馈方面取得了良好进展。"
+    },
+    {
+     "k": "p",
+     "en": "Good progress, at least, until a little window popped up over my design work. It looked something like this. 1",
+     "zh": "至少进展不错，直到我的设计工作上出现了一个小窗口。它看起来像这样。 1"
+    },
+    {
+     "k": "p",
+     "en": "That tiny little rectangle held a surprising amount of content, but I was staring at one detail in particular: there was a microphone icon on my screen, all lit up in blue. Glowing. Active.",
+     "zh": "那个小小的矩形包含数量惊人的内容，但我特别关注一个细节：我的屏幕上有一个麦克风图标，全部亮起蓝色。发光。积极的。"
+    },
+    {
+     "k": "p",
+     "en": "I quite honestly didn’t know what to do with that information. But after a few minutes some hindpart of my brain decided it’d conduct a speedrun through several emotions, apparently with noclip turned on.",
+     "zh": "老实说，我不知道如何处理这些信息。但几分钟后，我大脑的某些后半部分决定要对几种情绪进行快速运行，显然是在 noclip 打开的情况下。"
+    },
+    {
+     "k": "p",
+     "en": "Like, I began by slipping into diagnostic mode. How did this even appear on my screen? Honestly, I had no idea. Did my hand slip while it was moving elements around? Did I click on something I shouldn’t have? Did I hit the wrong combination of keys?",
+     "zh": "就像，我开始进入诊断模式。这怎么会出现在我的屏幕上？老实说，我不知道。我的手在移动元件时滑倒了吗？我是否点击了不该点击的内容？我是否按错了组合键？"
+    },
+    {
+     "k": "p",
+     "en": "Maybe it was a defensive measure, but I’m not proud that some knee-jerk design complaints criticism slipped in. The interface just seemed so…counterproductive. I mean that quite literally: I was working when this modal slammed into view. Instead of working, why not blog in this tiny box about what you’re trying to do? Instead of working, why not review this list of irrelevant tasks? I came here to finish some design work, and I’m treated to a view of Clippy wearing a pair of khakis and a fleece pullover.",
+     "zh": "也许这是一种防御措施，但我并不感到自豪，因为一些下意识的设计抱怨批评溜了进来。界面看起来是如此......适得其反。我的意思是字面上的意思：当这个模式突然出现在我的视野中时，我正在工作。与其工作，为什么不在这个小盒子里写博客来讲述你正在尝试做的事情呢？与其工作，为什么不回顾一下这份不相关的任务清单呢？我来这里是为了完成一些设计工作，我看到的是 Clippy 穿着卡其裤和羊毛套头衫。"
+    },
+    {
+     "k": "p",
+     "en": "Running underneath all of this was, as you might imagine, full-on panic. Where was the audio stored? Who could access it? How were the recordings processed? Would my voice be fed into some model for training? For analysis? For replication? Why the actual hell was my design application recording me?",
+     "zh": "正如你可能想象的那样，在这一切的背后是全面的恐慌。音频存储在哪里？谁可以访问它？录音是如何处理的？我的声音会被输入到某种模型中进行训练吗？用于分析？为了复制？为什么我的设计应用程序会记录我？"
+    },
+    {
+     "k": "p",
+     "en": "I think it was at this point that I closed my laptop, stood up, and stepped outside for a walk.",
+     "zh": "我想正是在这个时候，我合上笔记本电脑，站起来，走到外面散步。"
+    },
+    {
+     "k": "p",
+     "en": "When I got back, I worked through my more pressing concerns. I figured out how to open the modal, and confirmed that it wasn’t actively recording; clicking on the microphone icon caused the macOS permissions dialog to pop up, asking if I really wanted to give my design application access to my microphone. I emphatically and furiously did not, so I dismissed the prompt and got back to my work. No harm done, not really.",
+     "zh": "当我回来后，我解决了更紧迫的问题。我弄清楚了如何打开该模式，并确认它没有主动录制；单击麦克风图标会弹出 macOS 权限对话框，询问我是否真的想让我的设计应用程序访问我的麦克风。我坚决而愤怒地没有这样做，所以我忽略了提示并继续我的工作。没有造成任何伤害，不是真的。"
+    },
+    {
+     "k": "p",
+     "en": "But.",
+     "zh": "但。"
+    },
+    {
+     "k": "p",
+     "en": "Every product feature is a story about the organization that shipped it. It’s a story about the priorities they set for themselves, and how they allocated time, money, and people. A story about the features they decided they wouldn’t ship to get a key feature out the door. The cruder, crayon-scrawl-on-newspaper version of this are all those why did you make X feature when Y feature is still broken-style complaints you’ve probably seen on social media. Harsh and unhelpful, sure, but there’s a little truth in there. After all, something always has to give.",
+     "zh": "每个产品功能都是一个关于发布该产品的组织的故事。这是一个关于他们为自己设定优先事项以及如何分配时间、金钱和人员的故事。一个关于他们决定不发布关键功能的故事。更粗糙的、蜡笔在报纸上潦草地写的版本就是你为什么要制作 X 功能，而 Y 功能仍然是你可能在社交媒体上看到的破碎风格的抱怨。当然，这既严厉又无益，但其中也有一点道理。毕竟，总要付出一些东西。"
+    },
+    {
+     "k": "p",
+     "en": "And sometimes, it’s about who has to give. I couldn’t help but wonder: did anyone on this product team raise any objections when they were asked to build a feature that would surveil their users? Were those questions discussed, or even heard? After all, these products tell stories about who’s allowed to ask questions, or disagree.",
+     "zh": "有时，问题在于谁必须付出。我不禁想知道：当这个产品团队中的任何人被要求构建一个可以监视用户的功能时，他们是否提出了任何反对意见？这些问题是否被讨论过，甚至被听到过？毕竟，这些产品讲述了关于谁可以提出问题或不同意的故事。"
+    },
+    {
+     "k": "p",
+     "en": "But more than that, I’m so tired of the constant triangulation I have to do in order to just, like, safely interact with my own computer. I read end-user license agreements and privacy policies, trying to understand where my data’s being sold. My phone only lets me opt out of its “artificial intelligence” if I tell it I live in a different country. And of course, there’s the endless slew of prompts from every single application I use, each of them asking, wheedling, begging for more permissions. No, you may not see other devices on my network. No, you may not access my camera. No, you may not pinpoint my physical location.",
+     "zh": "但更重要的是，我厌倦了为了安全地与自己的计算机交互而必须进行的不断的三角测量。我阅读了最终用户许可协议和隐私政策，试图了解我的数据在哪里出售。只有当我告诉手机我住在另一个国家时，我的手机才会允许我选择退出它的“人工智能”。当然，我使用的每个应用程序都会发出无穷无尽的提示，每个应用程序都在询问、哄骗、乞求更多权限。不，您可能看不到我的网络上的其他设备。不，你不能访问我的相机。不，你可能无法确定我的实际位置。"
+    },
+    {
+     "k": "p",
+     "en": "Seriously, I am exhausted by it all. In a sense, my last few [redacted] decades of using computers have felt like watching people I don’t know install new pieces of furniture in my home, all without asking. And these days, you apparently have to check that chair to make sure there isn’t a microphone hidden in it.",
+     "zh": "说真的，我对这一切感到精疲力尽。从某种意义上说，我使用电脑的最后几十年感觉就像看着我不认识的人在我家里安装新家具，而这一切都没有询问。如今，你显然必须检查那把椅子，以确保里面没有隐藏麦克风。"
+    },
+    {
+     "k": "p",
+     "en": "Just to state the obvious: I don’t want to encounter literal, actual audio surveillance while I’m moving rectangles around on a screen. But even more than that, I want a tech industry that wouldn’t even consider that as an option.",
+     "zh": "只是为了说明显而易见的事情：当我在屏幕上移动矩形时，我不想遇到字面上的、实际的音频监视。但更重要的是，我希望科技行业不会将其视为一种选择。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "38a27cda5d",
+   "topic": "ai",
+   "url": "https://nee.lv/2021/02/28/How-I-cut-GTA-Online-loading-times-by-70/",
+   "source": "nee.lv",
+   "image": "https://nee.lv/images/pasted-0.png",
+   "lang": "en",
+   "score": 2.755,
+   "status": "full",
+   "title_en": "I cut GTA Online loading times by 70% (2021)",
+   "title_zh": "我将 GTA 在线模式的加载时间缩短了 70%（2021 年）",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "GTA Online. Infamous for its slow loading times. Having picked up the game again to finish some of the newer heists I was shocked (/s) to discover that it still loads just as slow as the day it was released 7 years ago.",
+     "zh": "侠盗猎车手在线。因其加载时间慢而臭名昭著。再次拿起游戏来完成一些新的抢劫后，我震惊地发现它的加载速度仍然像 7 年前发布时一样慢。"
+    },
+    {
+     "k": "p",
+     "en": "It was time. Time to get to the bottom of this.",
+     "zh": "是时候了。是时候弄清楚这件事的真相了。"
+    },
+    {
+     "k": "h",
+     "en": "Recon",
+     "zh": "侦察"
+    },
+    {
+     "k": "p",
+     "en": "First I wanted to check if someone had already solved this problem. Most of the results I found pointed towards anecdata about how the game is so sophisticated that it needs to load so long, stories on how the p2p network architecture is rubbish (not saying that it isn’t), some elaborate ways of loading into story mode and a solo session after that and a couple of mods that allowed skipping the startup R* logo video. Some more reading told me we could save a whopping 10-30 seconds with these combined!",
+     "zh": "首先我想检查是否有人已经解决了这个问题。我发现的大多数结果都指向关于游戏如何如此复杂以至于需要加载如此长的时间的轶事，关于 p2p 网络架构如何垃圾的故事（并不是说它不是），一些加载到故事模式的复杂方法以及之后的单独会话，以及一些允许跳过启动 R* 徽标视频的 mod。更多阅读告诉我，将这些结合起来，我们可以节省 10-30 秒！"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile on my PC…",
+     "zh": "同时在我的电脑上..."
+    },
+    {
+     "k": "h",
+     "en": "Benchmark",
+     "zh": "基准测试"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "12345678",
+       "Story mode load time: ~1m 10sOnline mode load time: ~6m flatStartup menu disabled, time from R* logo until in-game (social club login time isn't counted).Old but decent CPU: AMD FX-8350Cheap-o SSD: KINGSTON SA400S37120GWe have to have RAM: 2x Kingston 8192 MB (DDR3-1337) 99U5471Good-ish GPU: NVIDIA GeForce GTX 1070"
+      ]
+     ],
+     "zh": [
+      [
+       "12345678",
+       "故事模式加载时间：~1m 10s在线模式加载时间：~6m平启动菜单禁用，从 R* 徽标到游戏中的时间（不计算社交俱乐部登录时间）。旧但不错的 CPU：AMD FX-8350Cheap-o SSD：KINGSTON SA400S37120G我们必须有 RAM：2x Kingston 8192 MB (DDR3-1337) 99U5471不错的 GPU：NVIDIA GeForce GTX 1070"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I know my setup is dated but what on earth could take 6x longer to load into online mode? I couldn’t measure any difference using the story-to-online loading technique as others have found before me. Even if it did work the results would be down in the noise.",
+     "zh": "我知道我的设置已经过时了，但是到底有什么可能需要 6 倍的时间才能加载到在线模式呢？正如其他人在我之前发现的那样，我无法使用故事到在线加载技术来衡量任何差异。即使它确实有效，结果也会被淹没在噪音中。"
+    },
+    {
+     "k": "h",
+     "en": "I Am (Not) Alone",
+     "zh": "我（不）孤独"
+    },
+    {
+     "k": "p",
+     "en": "If this poll is to be trusted then the issue is widespread enough to mildly annoy more than 80% of the player base. It’s been 7 years R*!",
+     "zh": "如果这项民意调查可信，那么这个问题的广泛性足以让超过 80% 的玩家群感到轻微的烦恼。已经7年了R*！"
+    },
+    {
+     "k": "p",
+     "en": "Looking around a bit to find who are the lucky ~20% that get sub 3 minute load times I came across a few benchmarks with high-end gaming PCs and an online mode load time of about 2 minutes. I would killhack for a 2 minute load time! It does seem to be hardware-dependent but something doesn’t add up here…",
+     "zh": "环顾四周，看看谁是幸运的 ~20%，加载时间不到 3 分钟，我遇到了一些高端游戏 PC 的基准测试，在线模式加载时间约为 2 分钟。我会杀掉 2 分钟的加载时间！它似乎确实依赖于硬件，但这里有些东西并没有加起来......"
+    },
+    {
+     "k": "p",
+     "en": "How come their story mode still takes near a minute to load? (The M.2 one didn’t count the startup logos btw.) Also, loading story to online takes them only a minute more while I’m getting about five more. I know that their hardware specs are a lot better but surely not 5x better.",
+     "zh": "为什么他们的故事模式仍然需要近一分钟才能加载？ （顺便说一句，M.2 没有计算启动徽标。）此外，将故事加载到网上只需要他们多花一分钟，而我则多花大约五分钟。我知道他们的硬件规格要好很多，但肯定不会好 5 倍。"
+    },
+    {
+     "k": "h",
+     "en": "Highly accurate measurements",
+     "zh": "高精度测量"
+    },
+    {
+     "k": "p",
+     "en": "Armed with such powerful tools as the Task Manager I began to investigate what resources could be the bottleneck.",
+     "zh": "有了任务管理器这样强大的工具，我开始调查哪些资源可能成为瓶颈。"
+    },
+    {
+     "k": "p",
+     "en": "After taking a minute to load the common resources used for both story and online modes (which is near on par with high-end PCs) GTA decides to max out a single core on my machine for four minutes and do nothing else.",
+     "zh": "在花了一分钟加载用于故事和在线模式的通用资源（这与高端 PC 接近）后，GTA 决定在我的机器上最大化单个核心四分钟，不做任何其他事情。"
+    },
+    {
+     "k": "p",
+     "en": "Disk usage? None! Network usage? There’s a bit, but it drops basically to zero after a few seconds (apart from loading the rotating info banners). GPU usage? Zero. Memory usage? Completely flat…",
+     "zh": "磁盘使用情况？没有任何！网络使用情况？有一点，但几秒钟后它基本上下降到零（除了加载旋转信息横幅）。 GPU 使用情况？零。内存使用情况？完全平坦……"
+    },
+    {
+     "k": "p",
+     "en": "What, is it mining crypto or something? I smell code. Really bad code.",
+     "zh": "什么，是挖矿加密货币还是什么？我闻到了代码的味道。真的很糟糕的代码。"
+    },
+    {
+     "k": "h",
+     "en": "Single thread-bound",
+     "zh": "单线程绑定"
+    },
+    {
+     "k": "p",
+     "en": "While my old AMD CPU has 8 cores and it does pack a punch, it was made in the olden days. Back when AMD’s single-thread performance was way behind Intel’s. This might not explain all of the load time differences but it should explain most of it.",
+     "zh": "虽然我的旧 AMD CPU 有 8 个核心，而且确实很强大，但它是在过去制造的。当年AMD的单线程性能还远远落后于Intel。这可能无法解释所有加载时间差异，但应该可以解释大部分。"
+    },
+    {
+     "k": "p",
+     "en": "What’s odd is that it’s using up just the CPU. I was expecting vast amounts of disk reads loading up resources or loads of network requests trying to negotiate a session in the p2p network. But this? This is probably a bug.",
+     "zh": "奇怪的是它只消耗了 CPU。我预计大量磁盘读取会加载资源或尝试在 p2p 网络中协商会话的网络请求负载。但这？这可能是一个错误。"
+    },
+    {
+     "k": "h",
+     "en": "Profiling",
+     "zh": "分析"
+    },
+    {
+     "k": "p",
+     "en": "Profilers are a great way of finding CPU bottlenecks. There’s only one problem - most of them rely on instrumenting the source code to get a perfect picture of what’s happening in the process. And I don’t have the source code. Nor do I need microsecond-perfect readings - I have 4 minutes’ worth of a bottleneck.",
+     "zh": "分析器是查找 CPU 瓶颈的好方法。只有一个问题 - 他们中的大多数都依赖于检测源代码来完美了解流程中发生的情况。而且我没有源代码。我也不需要微秒级的完美读数——我有 4 分钟的瓶颈。"
+    },
+    {
+     "k": "p",
+     "en": "Enter stack sampling: for closed source applications there’s only one option. Dump the running process’ stack and current instruction pointer’s location to build a calling tree in set intervals. Then add them up to get statistics on what’s going on. There’s only one profiler that I know of (might be ignorant here) that can do this on Windows. And it hasn’t been updated in over 10 years. It’s Luke Stackwalker! Someone, please give this project some love :)",
+     "zh": "输入堆栈采样：对于闭源应用程序，只有一种选择。转储正在运行的进程的堆栈和当前指令指针的位置，以按设定的时间间隔构建调用树。然后将它们相加以获得有关正在发生的情况的统计数据。据我所知，只有一个探查器（这里可能一无所知）可以在 Windows 上执行此操作。而且已经有十多年没有更新了。这是卢克·斯塔克沃克！有人请给这个项目一些爱:)"
+    },
+    {
+     "k": "p",
+     "en": "Normally Luke would group the same functions together but since I don’t have debugging symbols I had to eyeball nearby addresses to guess if it’s the same place. And what do we see? Not one bottleneck but two of them!",
+     "zh": "通常，卢克会将相同的函数组合在一起，但由于我没有调试符号，我不得不观察附近的地址来猜测它是否是同一个地方。我们看到了什么？瓶颈不是一个，而是两个！"
+    },
+    {
+     "k": "h",
+     "en": "Down the rabbit hole",
+     "zh": "掉进兔子洞"
+    },
+    {
+     "k": "p",
+     "en": "Having borrowed my friend’s completely legitimate copy of the industry-standard disassembler (no, I really can’t afford the thing… gonna learn to ghidra one of these days) I went to take GTA apart.",
+     "zh": "借了我朋友的完全合法的行业标准反汇编程序副本（不，我真的买不起这个东西......有一天要学习 ghidra）后，我去把 GTA 拆开。"
+    },
+    {
+     "k": "p",
+     "en": "That doesn’t look right at all. Most high-profile games come with built-in protection against reverse engineering to keep away pirates, cheaters, and modders. Not that it has ever stopped them.",
+     "zh": "这看起来根本不对。大多数备受瞩目的游戏都内置了针对逆向工程的保护，以防止盗版、作弊者和改装者。但这并没有阻止他们。"
+    },
+    {
+     "k": "p",
+     "en": "There seems to be some sort of an obfuscation/encryption at play here that has replaced most instructions with gibberish. Not to worry, we simply need to dump the game’s memory while it’s executing the part we want to look at. The instructions have to be de-obfuscated before running one way or another. I had Process Dump lying around, so I used that, but there are plenty of other tools available to do this sort of thing.",
+     "zh": "这里似乎存在某种混淆/加密，用乱码取代了大多数指令。不用担心，我们只需要在游戏执行我们想要查看的部分时转储游戏的内存即可。在以某种方式运行之前，必须对指令进行去混淆处理。我周围有进程转储，所以我使用了它，但是还有很多其他工具可以用来完成此类事情。"
+    },
+    {
+     "k": "h",
+     "en": "Problem one: It’s… strlen?!",
+     "zh": "问题一：这是……strlen？！"
+    },
+    {
+     "k": "p",
+     "en": "Disassembling the now-less-obfuscated dump reveals that one of the addresses has a label pulled out of somewhere! It’s strlen? Going down the call stack the next one is labeled vscan_fn and after that the labels end, tho I’m fairly confident it’s sscanf.",
+     "zh": "反汇编现在不再混淆的转储会发现其中一个地址有一个从某处拉出的标签！是强吗？沿着调用堆栈，下一个标记为 vscan_fn，之后标签结束，但我相当有信心它是 sscanf。"
+    },
+    {
+     "k": "p",
+     "en": "It’s parsing something. Parsing what? Untangling the disassembly would take forever so I decided to dump some samples from the running process using x64dbg. Some debug-stepping later it turns out it’s… JSON! They’re parsing JSON. A whopping 10 megabytes worth of JSON with some 63k item entries.",
+     "zh": "它正在解析一些东西。解析什么？解开反汇编需要很长时间，因此我决定使用 x64dbg 从正在运行的进程中转储一些样​​本。经过一些调试步骤，结果发现它是……JSON！他们正在解析 JSON。 JSON 大小高达 10 MB，包含约 63k 项条目。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1234567891011",
+       "...,{\"key\": \"WP_WCT_TINT_21_t2_v9_n2\",\"price\": 45000,\"statName\": \"CHAR_KIT_FM_PURCHASE20\",\"storageType\": \"BITFIELD\",\"bitShift\": 7,\"bitSize\": 1,\"category\": [\"CATEGORY_WEAPON_MOD\"]},..."
+      ]
+     ],
+     "zh": [
+      [
+       "1234567891011",
+       "...，{“key”：“WP_WCT_TINT_21_t2_v9_n2”，“price”：45000，“statName”：“CHAR_KIT_FM_PURCHASE20”，“storageType”：“BITFIELD”，“bitShift”：7，“bitSize”：1，“category”：[“CATEGORY_WEAPON_MOD”]}，..."
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "What is it? It appears to be data for a “net shop catalog” according to some references. I assume it contains a list of all the possible items and upgrades you can buy in GTA Online.",
+     "zh": "它是什么？根据一些参考资料，这似乎是“网店目录”的数据。我假设它包含您可以在 GTA 在线模式中购买的所有可能物品和升级的列表。"
+    },
+    {
+     "k": "p",
+     "en": "But 10 megs? That’s nothing! And using sscanf may not be optimal but surely it’s not that bad? Well…",
+     "zh": "但是10兆？那没什么！使用 sscanf 可能不是最佳选择，但肯定没那么糟糕？嗯……"
+    },
+    {
+     "k": "p",
+     "en": "Yeah, that’s gonna take a while… To be fair I had no idea most sscanf implementations called strlen so I can’t blame the developer who wrote this. I would assume it just scanned byte by byte and could stop on a NULL.",
+     "zh": "是的，这需要一段时间……公平地说，我不知道大多数 sscanf 实现称为 strlen，所以我不能责怪写这个的开发人员。我假设它只是逐字节扫描并且可以在 NULL 上停止。"
+    },
+    {
+     "k": "h",
+     "en": "Problem two: Let’s use a Hash- … Array?",
+     "zh": "问题二：我们使用哈希数组吗？"
+    },
+    {
+     "k": "p",
+     "en": "Turns out the second offender is called right next to the first one. They’re both even called in the same if statement as seen in this ugly decompilation:",
+     "zh": "事实证明，第二名罪犯就在第一个罪犯旁边被叫到。它们甚至都在同一个 if 语句中被调用，如这个丑陋的反编译所示："
+    },
+    {
+     "k": "p",
+     "en": "All labels are mine, no idea what the functions/parameters are actually called.",
+     "zh": "所有标签都是我的，不知道函数/参数实际上叫什么。"
+    },
+    {
+     "k": "p",
+     "en": "The second problem? Right after parsing an item, it’s stored in an array (or an inlined C++ list? not sure). Each entry looks something like this:",
+     "zh": "第二个问题？解析一个项目后，它立即存储在一个数组中（或一个内联 C++ 列表？不确定）。每个条目看起来都像这样："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1234",
+       "struct {uint64_t *hash;item_t *item;} entry;"
+      ]
+     ],
+     "zh": [
+      [
+       "1234",
+       "结构 {uint64_t *hash;item_t *item;} 条目；"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "But before it’s stored? It checks the entire array, one by one, comparing the hash of the item to see if it’s in the list or not. With ~63k entries that’s (n^2+n)/2 = (63000^2+63000)/2 = 1984531500 checks if my math is right. Most of them useless. You have unique hashes why not use a hash map.",
+     "zh": "但在存储之前呢？它逐一检查整个数组，比较该项目的哈希值以查看它是否在列表中。大约有 63k 个条目，即 (n^2+n)/2 = (63000^2+63000)/2 = 1984531500 检查我的数学是否正确。大多数都是无用的。您拥有唯一的哈希值，为什么不使用哈希映射。"
+    },
+    {
+     "k": "p",
+     "en": "I named it hashmap while reversing but it’s clearly not_a_hashmap. And it gets even better. The hash-array-list-thing is empty before loading the JSON. And all of the items in the JSON are unique! They don’t even need to check if it’s in the list or not! They even have a function to directly insert the items! Just use that! Srsly, WAT!?",
+     "zh": "我在逆向时将其命名为 hashmap，但它显然不是_a_hashmap。而且它会变得更好。在加载 JSON 之前，哈希数组列表事物为空。并且 JSON 中的所有项目都是唯一的！他们甚至不需要检查它是否在列表中！他们甚至还有直接插入物品的功能！就用那个吧！先生，哇！？"
+    },
+    {
+     "k": "h",
+     "en": "PoC",
+     "zh": "概念验证"
+    },
+    {
+     "k": "p",
+     "en": "Now that’s nice and all, but no one is going to take me seriously unless I test this so I can write a clickbait title for the post.",
+     "zh": "现在这一切都很好，但是没有人会认真对待我，除非我对此进行测试，以便我可以为帖子写一个标题诱饵。"
+    },
+    {
+     "k": "p",
+     "en": "The plan? Write a .dll, inject it in GTA, hook some functions, ???, profit.",
+     "zh": "计划？写一个.dll，注入到GTA中，hook一些函数，？？？，盈利。"
+    },
+    {
+     "k": "p",
+     "en": "The JSON problem is hairy, I can’t realistically replace their parser. Replacing sscanf with one that doesn’t depend on strlen would be more realistic. But there’s an even easier way.",
+     "zh": "JSON 问题很棘手，我无法真正替换他们的解析器。将 sscanf 替换为不依赖于 strlen 的函数会更现实。但还有一种更简单的方法。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "hook strlen",
+      "wait for a long string",
+      "“cache” the start and length of it",
+      "if it’s called again within the string’s range, return cached value"
+     ],
+     "zh": [
+      "钩子字符串",
+      "等待一长串",
+      "“缓存”它的开始和长度",
+      "如果在字符串范围内再次调用，则返回缓存值"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Something like:",
+     "zh": "像这样的东西："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "123456789101112131415161718192021222324252627282930313233343536",
+       "size_t strlen_cacher(char* str)static char* start;static char* end;size_t len;const size_t cap = 20000;// if we have a \"cached\" string and current pointer is within itif (start && str >= start && str <= end) {// calculate the new strlenlen = end - str;// if we're near the end, unload self// we don't want to mess something else upif (len < cap / 2)MH_DisableHook((LPVOID)strlen_addr);// super-fast return!return len;}// count the actual length// we need at least one measurement of the large JSON// or normal strlen for other stringslen = builtin_strlen(str);// if it was the really long string// save it's start and end addressesif (len > cap) {start = str;end = str + len;}// slow, boring returnreturn len;}"
+      ]
+     ],
+     "zh": [
+      [
+       "123456789101112131415161718192021222324252627282930313233343536",
+       "size_t strlen_cacher(char* str)static char* start;static char* end;size_t len;const size_t cap = 20000;// 如果我们有一个“缓存”字符串并且当前指针在 itif (start && str >= start && str <= end) {// 计算新的 strlenlen = end - str;// 如果我们接近结尾，则卸载 self// 我们不想弄乱其他东西upif (len < cap / 2)MH_DisableHook((LPVOID)strlen_addr);// 超快返回！return len;}// 计算实际长度// 我们至少需要对大 JSON 进行一次测量 // 或其他字符串的普通 strlen len =builtin_strlen(str);// 如果它是非常长的字符串 // 保存它的开始和结束地址 if (len > cap) {start = str;end = str + len;}// 缓慢、无聊的返回return len;}"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "And as for the hash-array problem, it’s more straightforward - just skip the duplicate checks entirely and insert the items directly since we know the values are unique.",
+     "zh": "至于哈希数组问题，它更简单 - 只需完全跳过重复检查并直接插入项目，因为我们知道值是唯一的。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "123456789101112131415161718192021",
+       "char __fastcall netcat_insert_dedupe_hooked(uint64_t catalog, uint64_t* key, uint64_t* item)// didn't bother reversing the structureuint64_t not_a_hashmap = catalog + 88;// no idea what this does, but repeat what the original didif (!(*(uint8_t(__fastcall**)(uint64_t*))(*item + 48))(item))return 0;// insert directlynetcat_insert_direct(not_a_hashmap, key, &item);// remove hooks when the last item's hash is hit// and unload the .dll, we are done here :)if (*key == 0x7FFFD6BE) {MH_DisableHook((LPVOID)netcat_insert_dedupe_addr);unload();}return 1;}"
+      ]
+     ],
+     "zh": [
+      [
+       "123456789101112131415161718192021",
+       "char __fastcall netcat_insert_dedupe_hooked(uint64_t Catalog, uint64_t* key, uint64_t* item)// 没有费心反转结构uint64_t not_a_hashmap = Catalog + 88;// 不知道这是做什么的，但重复原来的 didif (!(*(uint8_t(__fastcall**)(uint64_t*))(*item + 48))(item))return 0;//直接插入netcat_insert_direct(not_a_hashmap, key, &item);//当最后一个item的hash被命中时删除钩子//并卸载.dll，我们就完成了:)if (*key == 0x7FFFD6BE) {MH_DisableHook((LPVOID)netcat_insert_dedupe_addr);卸载();}返回1;}"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Full source of PoC here.",
+     "zh": "PoC 的完整源代码在这里。"
+    },
+    {
+     "k": "h",
+     "en": "Results",
+     "zh": "结果"
+    },
+    {
+     "k": "p",
+     "en": "Well, did it work then?",
+     "zh": "嗯，当时有用吗？"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "123456",
+       "Original online mode load time: ~6m flatTime with only duplication check patch: 4m 30sTime with only JSON parser patch: 2m 50sTime with both issues patched: 1m 50s(6*60 - (1*60+50)) / (6*60) = 69.4% load time improvement (nice!)"
+      ]
+     ],
+     "zh": [
+      [
+       "123456",
+       "原始在线模式加载时间：约 6m 平坦时间，仅包含重复检查补丁：4m 30s 仅包含 JSON 解析器补丁的时间：2m 50s 修补两个问题的时间：1m 50s(6*60 - (1*60+50)) / (6*60) = 69.4% 加载时间改进（很好！）"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Hell yes, it did! :))",
+     "zh": "是的，确实如此！ :))"
+    },
+    {
+     "k": "p",
+     "en": "Most likely, this won’t solve everyone’s load times - there might be other bottlenecks on different systems, but it’s such a gaping hole that I have no idea how R* has missed it all these years.",
+     "zh": "最有可能的是，这并不能解决每个人的加载时间问题——不同的系统上可能还存在其他瓶颈，但这是一个巨大的漏洞，我不知道这些年来 R* 是如何错过它的。"
+    },
+    {
+     "k": "h",
+     "en": "tl;dr",
+     "zh": "太长了；博士"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "There’s a single thread CPU bottleneck while starting up GTA Online",
+      "It turns out GTA struggles to parse a 10MB JSON file",
+      "The JSON parser itself is poorly built / naive and",
+      "After parsing there’s a slow item de-duplication routine"
+     ],
+     "zh": [
+      "启动 GTA 在线模式时存在单线程 CPU 瓶颈",
+      "事实证明，GTA 很难解析 10MB JSON 文件",
+      "JSON 解析器本身构建很差/幼稚并且",
+      "解析后有一个缓慢的项目重复数据删除例程"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "R* please fix",
+     "zh": "R* 请修复"
+    },
+    {
+     "k": "p",
+     "en": "If this somehow reaches Rockstar: the problems shouldn’t take more than a day for a single dev to solve. Please do something about it :<",
+     "zh": "如果 Rockstar 收到了这个消息：单个开发人员解决这些问题不会超过一天的时间。请对此做点什么：<"
+    },
+    {
+     "k": "p",
+     "en": "You could either switch to a hashmap for the de-duplication or completely skip it on startup as a faster fix. For the JSON parser - just swap out the library for a more performant one. I don’t think there’s any easier way out.",
+     "zh": "您可以切换到哈希图进行重复数据删除，或者在启动时完全跳过它作为更快的修复。对于 JSON 解析器 - 只需将库替换为性能更高的库即可。我认为没有更简单的出路。"
+    },
+    {
+     "k": "p",
+     "en": "ty <3",
+     "zh": "ty<3"
+    },
+    {
+     "k": "h",
+     "en": "Small update",
+     "zh": "小更新"
+    },
+    {
+     "k": "p",
+     "en": "I was expecting to get some attention but nowhere near this much! After reaching the top of HN this post has spread like wildfire! Thank you for the overwhelming response :)",
+     "zh": "我期待得到一些关注，但远没有这么多！在达到 HN 的顶峰后，这篇文章像野火一样传播开来！感谢您的热烈响应:)"
+    },
+    {
+     "k": "p",
+     "en": "I’ll do more writing if something interesting comes along, but don’t expect anything of this scale soon - there was a lot of luck involved.",
+     "zh": "如果出现一些有趣的事情，我会写更多的文章，但不要指望很快会有如此规模的事情——这涉及到很多运气。"
+    },
+    {
+     "k": "p",
+     "en": "A few people suggested spamming this post to Rockstar’s support - please don’t! I’m sure they’ve seen this by now. Continuing would only bog down support tickets for everyone else. Social media is fair game in my book tho.",
+     "zh": "有些人建议向 Rockstar 的支持人员发送垃圾邮件此帖子 - 请不要这样做！我确信他们现在已经看到了。继续下去只会让其他人的支持票陷入困境。在我看来，社交媒体是公平的游戏。"
+    },
+    {
+     "k": "p",
+     "en": "Several HN comments suggested I add a donate button, as they would like to buy me a beer (thank you!) so I’m placing a link in the footer.",
+     "zh": "一些 HN 评论建议我添加一个捐赠按钮，因为他们想给我买一杯啤酒（谢谢！），所以我在页脚中放置了一个链接。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you for reading and all the support :)",
+     "zh": "感谢您的阅读和所有支持:)"
+    },
+    {
+     "k": "h",
+     "en": "Update 2021-03-15",
+     "zh": "更新2021-03-15"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Got confirmation from R* that this is getting a fix soon",
+      "Just got awarded $10k through their H1 in-game bounty as an exception :)) (usually only for security issues)",
+      "Trying to figure out what’s a W8 and how to fill it (lol)",
+      "I did try asking for more technical details but they couldn’t say anything",
+      "Will do another benchmark on my same old setup as soon as the update is out, I’m sure their engineers won’t disappoint :)"
+     ],
+     "zh": [
+      "得到 R* 的确认，该问题很快就会得到修复",
+      "作为例外，刚刚通过 H1 游戏内赏金获得了 1 万美元:))（通常仅用于安全问题）",
+      "试图弄清楚什么是W8以及如何填充它（笑）",
+      "我确实尝试询问更多技术细节，但他们什么也说不出来",
+      "更新发布后，我将在相同的旧设置上进行另一个基准测试，我相信他们的工程师不会失望:)"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Update 2021-03-16",
+     "zh": "更新2021-03-16"
+    },
+    {
+     "k": "p",
+     "en": "R* released the update! Downloaded it and got my first run results - same hardware, same measurement - from R* logo to fully online.",
+     "zh": "R* 发布更新！下载它并得到我的第一次运行结果 - 相同的硬件，相同的测量 - 从 R* 徽标到完全在线。"
+    },
+    {
+     "k": "p",
+     "en": "Fully fixed! t0st approves!",
+     "zh": "完全固定！ t0st 批准！"
+    },
+    {
+     "k": "p",
+     "en": "Thanks again for all the coffees, and thanks to R* for taking the time to look into this and the generous bounty!",
+     "zh": "再次感谢所有的咖啡，并感谢 R* 花时间研究这个问题以及慷慨的赏金！"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "e767e21af0",
+   "topic": "tech",
+   "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+   "source": "MIT Technology Review",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2023/06/20230509-MITSanders-0179-h.jpeg?w=840",
+   "lang": "en",
+   "score": 2.026,
+   "status": "full",
+   "title_en": "The Download: Teaching robots to move and the AI clone economy",
+   "title_zh": "下载：教机器人移动和人工智能克隆经济",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "AI taught robots to think. Now they need to learn to move.",
+     "zh": "人工智能教会机器人思考。现在他们需要学习移动。"
+    },
+    {
+     "k": "p",
+     "en": "—Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics",
+     "zh": "——Pulkit Agrawal，MIT CSAIL Improbable AI 实验室主任、Eka Robotics 联合创始人"
+    },
+    {
+     "k": "p",
+     "en": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. To make progress in execution, most of the field has turned to imitation. This means learning from a person who steers the robot through a task for many hours, so that the robot can imitate the movements.",
+     "zh": "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。为了在执行上取得进步，大多数领域都转向了模仿。这意味着要向一个驾驶机器人花费数小时完成任务的人学习，以便机器人能够模仿动作。"
+    },
+    {
+     "k": "p",
+     "en": "I don’t think it’s enough to get us there. Imitation teaches neither the speed nor the ability to recover from failure that real work requires. Those come only from practice, which means reinforcement learning in simulation.",
+     "zh": "我认为这还不足以让我们到达那里。模仿既不能教会我们实际工作所需的速度，也不能教会我们从失败中恢复的能力。这些仅来自实践，这意味着模拟中的强化学习。"
+    },
+    {
+     "k": "h",
+     "en": "We might be easier to clone than we think",
+     "zh": "克隆我们可能比我们想象的更容易"
+    },
+    {
+     "k": "p",
+     "en": "—James O'Donnell",
+     "zh": "——詹姆斯·奥唐纳"
+    },
+    {
+     "k": "p",
+     "en": "In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys). I was asking him all about his experience getting paid to train an AI clone of himself.",
+     "zh": "十月份，我和布莱恩·米歇尔（Brian Michel）通了一次可爱但令人不安的电话，他是一位半退休的肾病专家（即从事肾脏工作的医生）。我向他询问了他因训练自己的人工智能克隆人而获得报酬的经历。"
+    },
+    {
+     "k": "p",
+     "en": "A burgeoning wave of startups is trying to simulate the preferences and behavior of real people with AI. If you hate what these companies are selling, it might be because you think there’s something about each of us that an AI model could never hope to capture.",
+     "zh": "一股新兴的初创公司正试图用人工智能来模拟真人的偏好和行为。如果你讨厌这些公司销售的产品，可能是因为你认为我们每个人身上都有一些人工智能模型永远无法捕捉到的东西。"
+    },
+    {
+     "k": "p",
+     "en": "But my call with the kidney doctor left me wondering: What if we are more predictable than we think?",
+     "zh": "但我与肾脏医生的通话让我想知道：如果我们比我们想象的更容易预测怎么办？"
+    },
+    {
+     "k": "h",
+     "en": "Who deserves a spot on our 2027 Innovators Under 35 list?",
+     "zh": "谁值得在我们的 2027 年 35 岁以下创新者名单中占有一席之地？"
+    },
+    {
+     "k": "p",
+     "en": "Every year since 1999, MIT Technology Review has honored 35 of the world's brightest young minds. Now, we want your help to find the class of 2027.",
+     "zh": "自 1999 年以来，《麻省理工科技评论》每年都会表彰世界上 35 名最聪明的年轻人。现在，我们希望您能帮助寻找 2027 届毕业生。"
+    },
+    {
+     "k": "p",
+     "en": "We’re looking for researchers and founders who are engineering solutions to society’s most formidable problems, from human disease to climate change. We also recognize those who have made clever and useful inventions, important new scientific discoveries, or technological breakthroughs early in their careers.",
+     "zh": "我们正在寻找能够为从人类疾病到气候变化等社会最棘手问题提供工程解决方案的研究人员和创始人。我们还表彰那些在职业生涯早期做出了聪明而有用的发明、重要的新科学发现或技术突破的人。"
+    },
+    {
+     "k": "p",
+     "en": "Know someone who fits the bill, or think it could be you? Here's how to submit a nomination by January 19.",
+     "zh": "认识符合要求的人，或者认为可能是您？以下是在 1 月 19 日之前提交提名的方法。"
+    },
+    {
+     "k": "p",
+     "en": "The must-reads",
+     "zh": "必读之作"
+    },
+    {
+     "k": "p",
+     "en": "I’ve combed the internet to find you today’s most fun/important/scary/fascinating stories about technology.",
+     "zh": "我梳理了互联网，为您找到当今最有趣/最重要/最可怕/最迷人的技术故事。"
+    },
+    {
+     "k": "p",
+     "en": "1 Nvidia has reportedly stopped shipping even legal AI chips to ChinaIt's a sharp reversal of its push to maximize sales there. (Reuters $)",
+     "zh": "1 据报道，英伟达已经停止向中国运送合法的人工智能芯片，这与其在中国的销售最大化的努力发生了急剧逆转。 （路透社$）"
+    },
+    {
+     "k": "p",
+     "en": "+ The White House persuaded Nvidia to bring back Jensen Huang.(NYT $)",
+     "zh": "+ 白宫说服英伟达带回黄仁勋。(NYT $)"
+    },
+    {
+     "k": "p",
+     "en": "+ But the company’s stock is now lower than before he returned.(CNBC)",
+     "zh": "+ 但公司的股票现在比他回来之前要低。（CNBC）"
+    },
+    {
+     "k": "p",
+     "en": "2 OpenAI claims to have cracked math problems thought decades awayOne mathematician likened it to an \"alien genius\" at work. (Nature)",
+     "zh": "2 OpenAI 声称已经解决了几十年前的数学问题，一位数学家将其比作工作中的“外星天才”。 （自然）"
+    },
+    {
+     "k": "p",
+     "en": "+ It's leapfrogged rival Anthropic by publishing the details.(New Scientist $)",
+     "zh": "+ 通过公布详细信息，它超越了竞争对手 Anthropic。（《新科学家》$）"
+    },
+    {
+     "k": "p",
+     "en": "+ AI labs plan to advance from math to biology.(MIT Technology Review)",
+     "zh": "+ 人工智能实验室计划从数学转向生物学。（麻省理工学院技术评论）"
+    },
+    {
+     "k": "p",
+     "en": "3 Meta tried to train AI on millions of books without paying the authorsIts efforts started straining the global supply of scanners. (Politico)",
+     "zh": "3 Meta 试图在不向作者支付费用的情况下在数百万本书上训练人工智能，但它的努力开始导致全球扫描仪的供应紧张。 （政治报）"
+    },
+    {
+     "k": "p",
+     "en": "+ It wanted an \"army of contractors\" to scan and destroy books.(404 Media)",
+     "zh": "+ 它需要一支“承包商大军”来扫描和销毁书籍。(404 Media)"
+    },
+    {
+     "k": "p",
+     "en": "4 The EPA is set to scrap 30 years of searchable environmental recordsMore than 50 groups are urging it to keep the archive alive. (Verge)",
+     "zh": "4 美国环保局 (EPA) 将废弃 30 年的可搜索环境记录。超过 50 个团体敦促其保留档案。 （边缘）"
+    },
+    {
+     "k": "p",
+     "en": "+ Australia's records show extreme heat is now common.(Guardian)",
+     "zh": "+ 澳大利亚的记录显示极端高温现在很常见。（卫报）"
+    },
+    {
+     "k": "p",
+     "en": "5 Congress has voted to bring back supersonic flights over the USIt would end a 50-year ban on flying faster than sound over land. (SCMP)",
+     "zh": "5 国会投票决定恢复美国上空超音速飞行，这将结束长达 50 年的陆地超音速飞行禁令。 （南华早报）"
+    },
+    {
+     "k": "p",
+     "en": "+ Coast-to-coast trips could one day take just two hours.(NYT $)",
+     "zh": "+ 海岸到海岸的旅行一天只需两小时。（纽约币）"
+    },
+    {
+     "k": "p",
+     "en": "6 OpenAI's new tool lets you control your computer by talkingIt can see your screen, then click, type, and navigate apps. (CNBC)",
+     "zh": "6 OpenAI 的新工具可让您通过说话控制计算机。它可以看到您的屏幕，然后单击、键入和导航应用程序。 （美国全国广播公司财经频道）"
+    },
+    {
+     "k": "p",
+     "en": "+ And could mark the start of a new era in computing.(Axios)",
+     "zh": "+ 并可能标志着计算新时代的开始。(Axios)"
+    },
+    {
+     "k": "p",
+     "en": "7 GM and Ford are racing to catch up with China on batteriesThey're betting on cheaper, cobalt-free chemistries. (NYT $)",
+     "zh": "7 通用汽车和福特正在电池方面竞相追赶中国，他们押注于更便宜的无钴化学品。 （纽约时报美元）"
+    },
+    {
+     "k": "p",
+     "en": "+ Batteries have broken another US record.(MIT Technology Review)",
+     "zh": "+ 电池打破了另一项美国记录。（麻省理工学院技术评论）"
+    },
+    {
+     "k": "p",
+     "en": "8 Apple has shelved its Watch's eavesdropping AI featuresThe listening tools sparked a privacy backlash. (Bloomberg $)",
+     "zh": "8 苹果已搁置其 Watch 的窃听 AI 功能 窃听工具引发了隐私方面的强烈反对。 （彭博社$）"
+    },
+    {
+     "k": "p",
+     "en": "9 The smallest thing in the universe could be a black holeTiny ones may have formed just after the Big Bang. (New Scientist $)",
+     "zh": "9 宇宙中最小的物体可能是黑洞，微小的黑洞可能是在大爆炸后不久形成的。 （新科学家$）"
+    },
+    {
+     "k": "p",
+     "en": "10 Telling your AI agent \"I love you\" might make it work harderBosses are learning that bots respond to praise. (Wired $)",
+     "zh": "10 告诉你的人工智能代理“我爱你”可能会让它工作更努力老板们正在了解机器人会对赞美做出反应。 （有线$）"
+    },
+    {
+     "k": "p",
+     "en": "Quote of the day",
+     "zh": "当日报价"
+    },
+    {
+     "k": "h",
+     "en": "“ I have a diploma that is real and an education that isn’t.”",
+     "zh": "“我拥有真实的文凭，但所受的教育却不是。”"
+    },
+    {
+     "k": "p",
+     "en": "—Riley Walz, a software engineer, reflects in The New York Times on what it means for an AI agent to earn a degree on your behalf.",
+     "zh": "——软件工程师 Riley Walz 在《纽约时报》上反思了人工智能代理代表你获得学位意味着什么。"
+    },
+    {
+     "k": "p",
+     "en": "One more thing",
+     "zh": "还有一件事"
+    },
+    {
+     "k": "h",
+     "en": "How climate vulnerability and the digital divide are linked",
+     "zh": "气候脆弱性和数字鸿沟如何联系在一起"
+    },
+    {
+     "k": "p",
+     "en": "In Anacostia, a historic African-American section of Washington, DC, Monica Sanders is measuring Wi-Fi speeds. It’s below the FCC’s minimum to qualify as a broadband service. She then checks the temperature: 46.9 °F.",
+     "zh": "在华盛顿特区历史悠久的非裔美国人区阿纳科斯蒂亚，莫妮卡·桑德斯正在测量 Wi-Fi 速度。它低于 FCC 宽带服务资格的最低标准。然后她检查了温度：46.9°F。"
+    },
+    {
+     "k": "p",
+     "en": "Sanders, an adjunct professor of law at Georgetown University, frequently records this combination of weak internet access and environmental conditions. Her work shows how underinvestment in infrastructure can leave underserved communities more exposed to climate risks like extreme heat and flooding.",
+     "zh": "乔治城大学法学兼职教授桑德斯经常记录互联网接入薄弱和环境条件的这种结合。她的工作表明，基础设施投资不足会导致服务不足的社区更容易遭受极端高温和洪水等气候风险。"
+    },
+    {
+     "k": "p",
+     "en": "—Colleen Hagerty",
+     "zh": "—科琳·哈格蒂"
+    },
+    {
+     "k": "p",
+     "en": "We can still have nice things",
+     "zh": "我们仍然可以拥有美好的事物"
+    },
+    {
+     "k": "p",
+     "en": "A place for comfort, fun, and distraction to brighten up your day. (Got any ideas? Drop me a line .)",
+     "zh": "一个舒适、有趣、分散注意力的地方，让您的一天充满活力。 （有什么想法吗？给我留言。）"
+    },
+    {
+     "k": "p",
+     "en": "+ An artist has handcrafted a beautiful, tiny metal violin, strings, bow and all.+ Here are 118 more rewarding things to do with your time than doomscrolling.+ A mother dog went from despondent to overjoyed the instant her puppies were returned to her.+ Reelizer is a lovingly curated archive of standout film art, from Alien and Taxi Driver posters to a Robert Pattinson nesting doll.",
+     "zh": "+ 一位艺术家手工制作了一把漂亮的小型金属小提琴、琴弦、弓等等。+ 这里有 118 件比末日卷轴更值得打发时间的事情。+ 当小狗回到她身边时，狗妈妈从沮丧变为欣喜若狂。+ Reelizer 是一个精心策划的杰出电影艺术档案，从《异形》和《出租车司机》的海报到罗伯特·帕丁森的嵌套娃娃，应有尽有。"
+    },
+    {
+     "k": "h",
+     "en": "Deep Dive",
+     "zh": "深入探讨"
+    },
+    {
+     "k": "h",
+     "en": "The Download",
+     "zh": "下载"
+    },
+    {
+     "k": "h",
+     "en": "The Download: the agentic web arrives and the drive for safer roads",
+     "zh": "下载：代理网络到来并推动道路更安全"
+    },
+    {
+     "k": "p",
+     "en": "Plus: A $1 trillion tech selloff has deepened fears of an AI bubble.",
+     "zh": "另外：1万亿美元的科技股抛售加深了人们对人工智能泡沫的担忧。"
+    },
+    {
+     "k": "h",
+     "en": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+     "zh": "下载：OpenAI 首席科学家制定了人工智能减速计划"
+    },
+    {
+     "k": "p",
+     "en": "Plus: China-linked hackers reportedly used AI to breach US agencies.",
+     "zh": "另外：据报道，与中国有关的黑客利用人工智能入侵美国机构。"
+    },
+    {
+     "k": "h",
+     "en": "Stay connected",
+     "zh": "保持联系"
+    },
+    {
+     "k": "h",
+     "en": "Get the latest updates fromMIT Technology Review",
+     "zh": "从《麻省理工科技评论》获取最新动态"
+    },
+    {
+     "k": "p",
+     "en": "Discover special offers, top stories, upcoming events, and more.",
+     "zh": "发现特别优惠、热门新闻、即将举办的活动等。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "d5e68f8360",
+   "topic": "tech",
+   "url": "https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2193468432-1152x648.jpg",
+   "lang": "en",
+   "score": 1.937,
+   "status": "full",
+   "title_en": "Arctic saw record greening, worsening ocean acidification in 2026",
+   "title_zh": "2026年北极绿化创历史新高，海洋酸化加剧",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The pace of Earth’s warming has increased in recent years, and there’s no mystery about the cause. People burning vast amounts of fossil fuels have increased the amount of heat-trapping greenhouse gas pollution in the atmosphere to levels not seen in more than a million years.",
+     "zh": "近年来，地球变暖的速度加快，其原因并不神秘。人们燃烧大量化石燃料，导致大气中吸热温室气体污染的数量增加到一百万年来从未见过的水平。"
+    },
+    {
+     "k": "p",
+     "en": "The Arctic, along with its ice, snow, and permafrost, is warming about three times the global average. And that has profound implications for people, wildlife, and the planet.",
+     "zh": "北极及其冰、雪和永久冻土的变暖程度约为全球平均水平的三倍。这对人类、野生动物和地球有着深远的影响。"
+    },
+    {
+     "k": "p",
+     "en": "In the 2026 Arctic Report Card, an annual assessment that we edited, published on Dec. 8, 2026, scientists from around the world shine a spotlight on new and concerning transformations underway, from the expansion of ocean acidification to the greening of the tundra, along with rising temperatures and disappearing ice.",
+     "zh": "在我们编辑并于 2026 年 12 月 8 日发布的年度评估《2026 年北极报告卡》中，来自世界各地的科学家重点关注了正在发生的新的、令人担忧的转变，从海洋酸化的扩大到苔原的绿化，以及气温上升和冰层消失。"
+    },
+    {
+     "k": "h",
+     "en": "A new record for ocean acidification",
+     "zh": "海洋酸化新纪录"
+    },
+    {
+     "k": "p",
+     "en": "The Arctic’s Pacific Basin, which includes the Bering, Chukchi, and Beaufort seas, is acidifying two to four times faster than the global ocean average. It is now the first ocean basin with extensive corrosive conditions, changing the ocean’s chemistry to be more acidic.",
+     "zh": "包括白令海、楚科奇海和波弗特海在内的北极太平洋盆地的酸化速度是全球海洋平均水平的两到四倍。它现在是第一个具有广泛腐蚀条件的海洋盆地，使海洋的化学成分变得更加酸性。"
+    },
+    {
+     "k": "p",
+     "en": "Those acidic waters are affecting food chains and the survival of marine life, including species important for Alaska residents and commercial fisheries.",
+     "zh": "这些酸性水域正在影响食物链和海洋生物的生存，包括对阿拉斯加居民和商业渔业重要的物种。"
+    },
+    {
+     "k": "p",
+     "en": "Ocean acidification is caused by the large amounts of carbon dioxide human activities release. The Earth’s oceans have absorbed 29 percent of human-caused carbon dioxide emissions and 90 percent of atmospheric heat. When seawater absorbs carbon dioxide, a series of chemical reactions alter its chemistry, reducing the availability of the minerals that shell-building organisms such as crabs need to survive.",
+     "zh": "海洋酸化是由于人类活动释放大量二氧化碳造成的。地球的海洋吸收了人类排放的 29% 的二氧化碳和 90% 的大气热量。当海水吸收二氧化碳时，一系列化学反应会改变其化学性质，减少螃蟹等造壳生物赖以生存的矿物质的可用性。"
+    },
+    {
+     "k": "p",
+     "en": "Recent studies suggest that both red king crab and snow crab, the most commercially important crab species in Alaska, are facing damage to their shells and struggling to survive in the most corrosive waters in the Pacific Arctic basin.",
+     "zh": "最近的研究表明，阿拉斯加最具商业价值的蟹类——红王蟹和雪蟹都面临着贝壳受损的问题，并在太平洋北极盆地最具腐蚀性的水域中挣扎着生存。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "063dc61082",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/15/biotech-news-novartis-drug-cleared-for-severe-autoimmune-disease/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2024/11/DSC09964-1024x576.jpg",
+   "lang": "en",
+   "score": 1.935,
+   "status": "full",
+   "title_en": "STAT+: Novartis drug cleared for severe autoimmune disease",
+   "title_zh": "STAT+：诺华药物已获准治疗严重自身免疫性疾病",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Good morning. For the week before Christmas, it’s a pretty busy news day. Let’s get into all of it.",
+     "zh": "早上好。圣诞节前一周，这是一个非常繁忙的新闻日。让我们深入了解一下这一切。"
+    },
+    {
+     "k": "h",
+     "en": "The need-to-know this morning",
+     "zh": "今天早上需要知道的事情"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "AstraZeneca said it would acquire Rhythm Pharmaceuticals, the maker of a medicine for rare forms of obesity, for $10.1 billion, expanding its rare disease portfolio."
+     ],
+     "zh": [
+      "阿斯利康表示，将以 101 亿美元收购罕见肥胖药物制造商 Rhythm Pharmaceuticals，扩大其罕见疾病产品组合。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Dozens of lawsuits allege possible cancer risk with Dupixent",
+     "zh": "数十起诉讼指控 Dupixent 可能存在癌症风险"
+    },
+    {
+     "k": "p",
+     "en": "Patients around the U.S. have filed more than four dozen lawsuits against Regeneron and Sanofi, alleging their blockbuster immunology drug Dupixent can cause or at least exacerbate a rare type of lymphoma.",
+     "zh": "美国各地的患者已对再生元和赛诺菲提起四打以上诉讼，指控他们的重磅免疫学药物 Dupixent 可能导致或至少加剧一种罕见类型的淋巴瘤。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "f8b5e0e3f0",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/15/health-news-congress-bans-disability-discrimination-in-organ-transplants/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2015/11/OrganDonorPaperwork_AP-1024x576.jpg",
+   "lang": "en",
+   "score": 1.933,
+   "status": "full",
+   "title_en": "Congress bans disability discrimination in organ transplants",
+   "title_zh": "国会禁止器官移植中的残疾歧视",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Good morning. You must read Theresa Gaffney’s profile of an anti-weed evangelist, which is as informative as it is engrossing. I particularly loved the anecdote about how the activist was cast as Michael Dukakis in third grade for a mock debate because he had the “thickest eyebrows in the class.” (He does.)",
+     "zh": "早上好。您必须阅读特蕾莎·加夫尼（Theresa Gaffney）关于反杂草布道者的简介，其中内容丰富且引人入胜。我特别喜欢这样的轶事：这位活动家在三年级时被选为迈克尔·杜卡基斯进行模拟辩论，因为他有“班上最粗的眉毛”。 （他确实这么做了。）"
+    },
+    {
+     "k": "h",
+     "en": "Dual flu outbreaks raise risk of worrisome gene swap",
+     "zh": "双重流感爆发增加了令人担忧的基因交换风险"
+    },
+    {
+     "k": "p",
+     "en": "All eyes among infectious disease authorities are on the Pacific Northwest, where a spike in flu cases is coinciding with outbreaks of the H5N1 bird flu in both Washington and Oregon.",
+     "zh": "传染病当局的所有目光都集中在太平洋西北地区，该地区流感病例激增，恰逢华盛顿和俄勒冈州爆发 H5N1 禽流感。"
+    },
+    {
+     "k": "p",
+     "en": "The presence of both in the same geographic area heightens the risk of a reassortment event. That’s when a human flu virus has the opportunity to swap genes with H5N1, potentially giving rise to a hybrid virus that might be better able to spread from person to person than your typical bird flu virus.",
+     "zh": "两者同时存在于同一地理区域会增加重组事件的风险。那时人类流感病毒有机会与 H5N1 交换基因，有可能产生一种混合病毒，这种病毒可能比典型的禽流感病毒更容易在人与人之间传播。"
+    },
+    {
+     "k": "p",
+     "en": "If the genes swap, watch out. Giving H5N1 — an historically lethal virus — the ability to easily spread between humans would be extremely worrisome. A dairy worker in Yakima County, Washington who tested positive for H5N1 avian influenza died last month.",
+     "zh": "如果基因交换，请小心。让 H5N1（一种历史上致命的病毒）能够在人与人之间轻松传播将极其令人担忧。华盛顿州亚基马县一名乳制品工人 H5N1 禽流感检测呈阳性，上个月死亡。"
+    },
+    {
+     "k": "h",
+     "en": "Ohio reports first measles death in decades",
+     "zh": "俄亥俄州报告数十年来首例麻疹死亡病例"
+    },
+    {
+     "k": "p",
+     "en": "Ohio has reported its first measles-associated death in decades, one that involved an unvaccinated 17-year-old from a county south of Cleveland. It is the 18th death from the once-eliminated but extremely contagious virus reported in the U.S. so far in 2026, and the sixth state in which a death has occurred.",
+     "zh": "俄亥俄州报告了数十年来首例与麻疹相关的死亡病例，死者是来自克利夫兰南部一个县的一名未接种疫苗的 17 岁青少年。这是 2026 年迄今为止美国报告的第 18 例因这种曾经被消灭但传染性极强的病毒死亡的病例，也是第 6 个出现死亡病例的州。"
+    },
+    {
+     "k": "p",
+     "en": "Nearly 500 measles cases have been reported in Ohio, part of a national outbreak that has a case count nearing 8,000, according to the Centers for Disease Control and Prevention.",
+     "zh": "据美国疾病控制与预防中心称，俄亥俄州已报告近 500 例麻疹病例，这是全国麻疹疫情的一部分，病例数接近 8,000 例。"
+    },
+    {
+     "k": "p",
+     "en": "The national outbreak is why international health officials recently declared that the U.S. has lost its measles-free status, which it held since 2000. Pediatricians also recommended last week that more infants be vaccinated early. Read more.",
+     "zh": "全国性的麻疹疫情正是国际卫生官员最近宣布美国失去自 2000 年以来的无麻疹状态的原因。儿科医生上周还建议更多婴儿尽早接种疫苗。阅读更多。"
+    },
+    {
+     "k": "p",
+     "en": "Charlotte Woodward was 22 when she got a new heart. The disability advocate was born with Down syndrome and a congenital heart defect. She likely would have died without the transplant in 2012.",
+     "zh": "夏洛特·伍德沃德 (Charlotte Woodward) 获得一颗新心脏时才 22 岁。这位残疾倡导者出生时患有唐氏综合症和先天性心脏病。如果没有接受移植手术，她可能会在 2012 年去世。"
+    },
+    {
+     "k": "p",
+     "en": "Nearly 15 years later, Congress has finally passed the Charlotte Woodward Organ Transplant Discrimination Prevention Act, part of a spending bill last week, as first reported by The Political Spectrum. The provision bans entities that offer organ transplant services and receive federal dollars from denying access to a transplant.",
+     "zh": "近 15 年后，国会终于通过了《夏洛特·伍德沃德器官移植歧视预防法案》，这是上周支出法案的一部分，《政治光谱》首先报道了这一法案。该条款禁止提供器官移植服务并接受联邦资金的实体拒绝移植。"
+    },
+    {
+     "k": "p",
+     "en": "The act’s passage is a long time coming for disability advocates, who have pushed for this ban for nearly a decade.",
+     "zh": "对于残疾人权益倡导者来说，该法案的通过是一个漫长的过程，他们近十年来一直在推动这项禁令。"
+    },
+    {
+     "k": "h",
+     "en": "Why an anti-weed evangelist spent millions on a doomed campaign",
+     "zh": "为什么反杂草传播者花费数百万美元进行一场注定失败的运动"
+    },
+    {
+     "k": "p",
+     "en": "Kevin Sabet has many epithets — “prodigy of drug politics” is an interesting one — but the simplest and most accurate description of the nation’s most prominent anti-marijuana activist might be this: iconoclast.",
+     "zh": "凯文·萨贝特（Kevin Sabet）有很多绰号——“毒品政治奇才”是一个有趣的绰号——但对美国最著名的反大麻活动家最简单、最准确的描述可能是：反传统者。"
+    },
+    {
+     "k": "p",
+     "en": "Sabet’s nonprofit, Smart Approaches to Marijuana, spent millions of dollars on a 2026 ballot measure to repeal recreational marijuana in Massachusetts that he did not expect to pass. And the measure didn’t pass, by a wide margin. Why spend so much money? To force a conversation, he told STAT’s Theresa Gaffney.",
+     "zh": "Sabet 的非营利组织 Smart Approaches to Marijuana 花费了数百万美元在 2026 年废除马萨诸塞州娱乐性大麻的投票提案中，但他没想到该提案会获得通过。但这项措施并未以大幅优势获得通过。为什么要花这么多钱？为了强制对话，他告诉 STAT 的 Theresa Gaffney。"
+    },
+    {
+     "k": "p",
+     "en": "As most states head in the opposite direction with weed, a phenomenal profile about an iconoclast who sees an opportunity to disrupt marijuana advocacy’s momentum. Read more.",
+     "zh": "当大多数州在大麻问题上朝着相反的方向发展时，一个反传统者的非凡形象，他看到了破坏大麻倡导势头的机会。阅读更多。"
+    },
+    {
+     "k": "h",
+     "en": "Medicare will end coverage of obesity drugs after 2027. It needs a new plan",
+     "zh": "医疗保险将在 2027 年后终止对肥胖药物的承保。它需要一个新计划"
+    },
+    {
+     "k": "p",
+     "en": "About 1.1 million Americans signed up for a new Medicare program that grants them access to the newest obesity drugs, such as Wegovy and Zepbound, for $50 a month. But that plan ends on Dec. 31, 2027. The Trump administration needs a long-term replacement, writes Dana Goldman, the founding director of the USC Schaeffer Institute for Public Policy & Government Service.",
+     "zh": "大约 110 万美国人签署了一项新的医疗保险计划，该计划使他们能够以每月 50 美元的价格获得最新的减肥药物，例如 Wegovy 和 Zepbound。但该计划将于 2027 年 12 月 31 日结束。南加州大学谢弗公共政策与政府服务研究所创始所长达纳·戈德曼 (Dana Goldman) 写道，特朗普政府需要长期替代者。"
+    },
+    {
+     "k": "p",
+     "en": "The program, called the Medicare GLP-1 Bridge, is not just a boon for patients. Goldman suggests that covering these medications would prevent enough diabetes, heart disease, and other illnesses to save Medicare $175 billion to $245 billion in its first decade. Read more about Goldman’s plan for a long-term plan for these medications.",
+     "zh": "该计划名为 Medicare GLP-1 Bridge，不仅为患者带来福音。高盛表示，承保这些药物可以预防足够的糖尿病、心脏病和其他疾病，从而在第一个十年为医疗保险节省 1750 亿至 2450 亿美元。详细了解高盛针对这些药物的长期计划。"
+    },
+    {
+     "k": "h",
+     "en": "What we’re reading",
+     "zh": "我们正在读的内容"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Federal research spending at U.S. universities rose last year despite Trump. Surprised?, Science",
+      "Colorado families risk poor care because inspections, fines aren’t protecting nursing home residents, Denver Post",
+      "He cut stone to make dream kitchens. Then an incurable disease left him gasping for air, Los Angeles Times",
+      "Relay Therapeutics drug shrinks lesions in patients with rare blood vessel disorder, STAT"
+     ],
+     "zh": [
+      "尽管特朗普上任，美国大学的联邦研究支出去年仍有所增加。惊讶吗？, 科学",
+      "科罗拉多州家庭面临护理不良的风险，因为检查、罚款并不能保护疗养院居民，《丹佛邮报》",
+      "他切割石头来建造梦想厨房。然后一种不治之症让他喘不过气来，《洛杉矶时报》",
+      "Relay Therapeutics 药物可缩小罕见血管疾病患者的病灶，STAT"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "586178a223",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/15/major-healthcare-policy-package-passes-house-dc-diagnosis/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/11/GettyImages-2303016623-1024x576.jpg",
+   "lang": "en",
+   "score": 1.925,
+   "status": "full",
+   "title_en": "STAT+: Major health package is in Senate’s hands",
+   "title_zh": "STAT+：主要医疗计划掌握在参议院手中",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "You’re reading the web edition of D.C. Diagnosis, STAT’s twice-weekly newsletter about the politics and policy of health and medicine. Sign up here to receive it in your inbox on Tuesdays and Thursdays.",
+     "zh": "您正在阅读《华盛顿诊断》的网络版，这是 STAT 每周两次的有关健康和医学政治和政策的时事通讯。在此处注册即可在周二和周四将其发送到您的收件箱中。"
+    },
+    {
+     "k": "p",
+     "en": "Kennedy might run for president in 2028, “If I get fed up, if this place becomes pointless and a bunch of goobers run for president,” he recently said. That doesn’t sound like RFK Jr., because it’s Sen. John Kennedy (R-La.). Send news tips and potential same-name candidates to [email protected] or John_Wilkerson.07 on Signal.",
+     "zh": "肯尼迪可能会在 2028 年竞选总统，“如果我厌倦了，如果这个地方变得毫无意义，而一群傻瓜竞选总统，”他最近表示。这听起来不像小罗伯特·肯尼迪，因为他是参议员约翰·肯尼迪（路易斯安那州共和党人）。将新闻提示和潜在的同名候选人发送至 [email protected] 或 Signal 上的 John_Wilkerson.07。"
+    },
+    {
+     "k": "h",
+     "en": "Will the big health package be delivered in time?",
+     "zh": "大健康包能否及时送达？"
+    },
+    {
+     "k": "p",
+     "en": "The House passed a health package yesterday that includes several measures left out of the government funding bill that Congress passed to avert a shutdown.",
+     "zh": "众议院昨天通过了一项医疗计划，其中包括国会为避免政府关门而通过的政府拨款法案中未包括的几项措施。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "6be12be54d",
+   "topic": "tech",
+   "url": "https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-2225024852-1152x648-1753423348.jpg",
+   "lang": "en",
+   "score": 1.922,
+   "status": "full",
+   "title_en": "The satellite launch market is broken—how might we fix it?",
+   "title_zh": "卫星发射市场已经崩溃——我们该如何修复它？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Launch capacity was once thought to be a solved problem, but the United States now faces a growing launch crisis.",
+     "zh": "发射能力曾经被认为是一个已解决的问题，但美国现在面临着日益严重的发射危机。"
+    },
+    {
+     "k": "p",
+     "en": "The causes are many, but chief among them is this: SpaceX has essentially stopped selling commercial Falcon 9 launches for missions after 2028, and it has not widely offered rides on its Starship vehicle.",
+     "zh": "原因有很多，但其中最主要的一个是：SpaceX 基本上已停止销售用于 2028 年之后任务的商业猎鹰 9 号发射，而且它也没有广泛提供星际飞船飞行器的乘坐服务。"
+    },
+    {
+     "k": "p",
+     "en": "When speaking to satellite operators today, one of their greatest concerns is reaching space. Despite a large backlog of satellites waiting for launch, no one is ready to step in for SpaceX, which for a decade has carried the vast majority of the Western world’s payloads into space.",
+     "zh": "今天与卫星运营商交谈时，他们最关心的问题之一是进入太空。尽管有大量积压的卫星等待发射，但没有人准备好接手 SpaceX，十年来，SpaceX 已将西方世界的绝大多数有效载荷送入太空。"
+    },
+    {
+     "k": "p",
+     "en": "The access problem will likely worsen over the next two years—and may last longer if new rockets face additional development delays. It may take until the mid-2030s, or even later, for the market to fully correct itself.",
+     "zh": "未来两年，进入问题可能会恶化，如果新火箭面临额外的开发延迟，这种问题可能会持续更长时间。市场可能要到2030年代中期，甚至更晚，才能完全自我修正。"
+    },
+    {
+     "k": "p",
+     "en": "So what to do? I canvassed ideas from industry, social media, and our own reporting conversations to come up with six different approaches to addressing this crisis. I then scored each idea (on a scale of 1 to 10) on two somewhat subjective metrics: “helpfulness” and “realism” over the next five years. Feel free to make your own counterarguments in the comments!",
+     "zh": "那么该怎么办呢？我从行业、社交媒体和我们自己的报道对话中收集了想法，提出了六种不同的方法来解决这场危机。然后，我根据两个有点主观的指标对每个想法进行评分（从 1 到 10 分）：未来五年的“有用性”和“现实性”。欢迎在评论中提出自己的反驳！"
+    },
+    {
+     "k": "h",
+     "en": "#1: Fly, Falcons, fly",
+     "zh": "＃1：飞翔，猎鹰，飞翔"
+    },
+    {
+     "k": "p",
+     "en": "Keeping the Falcon 9 flying for a broad array of customers is the easiest technical solution. The rocket is here, it can fly frequently, and it is exceptionally reliable.",
+     "zh": "让猎鹰 9 号为广大客户提供持续飞行是最简单的技术解决方案。火箭来了，可以频繁飞行，而且异常可靠。"
+    },
+    {
+     "k": "p",
+     "en": "Some observers have suggested that the US government nationalize SpaceX, or at least the company’s Falcon 9 operations. Another federal option could see the military use the Defense Production Act to compel SpaceX to continue flying Falcon 9. Others have said SpaceX should sell the Falcon 9 business to a third party.",
+     "zh": "一些观察家建议美国政府将 SpaceX 国有化，或者至少将该公司的猎鹰 9 号业务国有化。另一种联邦选择可能是军方利用《国防生产法》迫使 SpaceX 继续飞行猎鹰 9 号。其他人则表示 SpaceX 应该将猎鹰 9 号业务出售给第三方。"
+    },
+    {
+     "k": "p",
+     "en": "But neither nationalization of the company nor compelling launches for defense purposes seem likely to happen under the current administration, which infamously used SpaceX founder Elon Musk as the face of its DOGE government-slashing effort. Moreover, much of the “magic” of Falcon 9 operations is in the team, which knows how to operate these vehicles efficiently. How many workers will want to remain in these scenarios? That’s a big unknown. As for selling Falcon 9 operations to another company, Musk is adamantly opposed to the idea.",
+     "zh": "但在现任政府的领导下，该公司的国有化和出于国防目的的强制发射似乎都不太可能发生，因为现任政府曾以 SpaceX 创始人埃隆·马斯克（Elon Musk）为削减 DOGE 政府行动的代言人。此外，猎鹰 9 号操作的大部分“魔力”在于团队，他们知道如何有效地操作这些飞行器。有多少工人愿意留在这些情况下？这是一个很大的未知数。至于将猎鹰9号业务出售给另一家公司，马斯克坚决反对。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "780922dfb0",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/15/the-top-ceo-pay-david-baker-faces-allegations-health-tech/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/02/AdobeStock_821132728_Editorial_Use_Only-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.921,
+   "status": "full",
+   "title_en": "STAT+: The top earning health tech CEOs",
+   "title_zh": "STAT+：收入最高的健康科技首席执行官",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Mario covers technology in health care, including FDA regulation of artificial intelligence; how Medicare pays for health tech; the use of AI in clinical care; mental health chatbots; and consumer wearables. He’s also the co-author of the free, twice weekly STAT Health Tech newsletter. You can reach Mario on Signal at mariojoze.13.",
+     "zh": "Mario 涵盖医疗保健技术，包括 FDA 对人工智能的监管；医疗保险如何支付医疗技术费用；人工智能在临床护理中的应用；心理健康聊天机器人；和消费类可穿戴设备。他还是每周两次的免费 STAT Health Tech 时事通讯的合著者。您可以通过 Signal 联系 Mario，地址为 mariojoze.13。"
+    },
+    {
+     "k": "p",
+     "en": "Good morning health tech readers!",
+     "zh": "健康科技读者早上好！"
+    },
+    {
+     "k": "p",
+     "en": "The gift of love is better than anything you can buy, right? RIGHT?",
+     "zh": "爱的礼物比你能买到的任何东西都好，对吗？正确的？"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Mario covers technology in health care, including FDA regulation of artificial intelligence; how Medicare pays for health tech; the use of AI in clinical care; mental health chatbots; and consumer wearables. He’s also the co-author of the free, twice weekly STAT Health Tech newsletter. You can reach Mario on Signal at mariojoze.13."
+     ],
+     "zh": [
+      "Mario 涵盖医疗保健技术，包括 FDA 对人工智能的监管；医疗保险如何支付医疗技术费用；人工智能在临床护理中的应用；心理健康聊天机器人；和消费类可穿戴设备。他还是每周两次的免费 STAT Health Tech 时事通讯的合著者。您可以通过 Signal 联系 Mario，地址为 mariojoze.13。"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "36f0d33cbb",
+   "topic": "tech",
+   "url": "https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/narnia1-1152x648.jpg",
+   "lang": "en",
+   "score": 1.913,
+   "status": "full",
+   "title_en": "A majestic Aslan is front and center in new Magician's Nephew trailer",
+   "title_zh": "雄伟的阿斯兰出现在新《魔术师的侄子》预告片的前方和中心",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "We’ve got another stunning trailer for Netflix’s Narnia: The Magician’s Nephew, Greta Gerwig’s hotly anticipated adaptation of C.S. Lewis’ sixth novel in The Chronicles of Narnia series. It’s a prequel to The Lion, the Witch, and the Wardrobe, exploring how the magical world of Narnia came to be.",
+     "zh": "我们又推出了 Netflix 出品的《纳尼亚传奇：魔术师的侄子》的另一部精彩预告片，该片由格蕾塔·葛韦格 (Greta Gerwig) 改编，改编自 C.S. 路易斯 (C.S. Lewis) 的《纳尼亚传奇》系列第六部小说，备受期待。这是《狮子、女巫和魔衣橱》的前传，探索纳尼亚的魔法世界是如何形成的。"
+    },
+    {
+     "k": "p",
+     "en": "Previously, the original book was set in 1900, but Gerwig shifts the setting to the 1950s, postwar London. Digory Kirke (David McKenna) lives next door to Polly Plummer (Beatrice Campbell), and the two embark on a magical journey to other worlds after Digory’s eccentric uncle, Andrew Ketterley (Daniel Craig), tricks them into trying on magic rings. Digory then accidentally unleashes the evil empress Jadis (Emma Mackey) from a sleeping spell, and chaos breaks out.",
+     "zh": "此前，原著的背景设定在 1900 年，但葛韦格将背景转移到了 20 世纪 50 年代战后的伦敦。迪格雷·柯克（大卫·麦肯纳饰）住在波莉·普拉默（比阿特丽斯·坎贝尔饰）的隔壁，在迪格雷古怪的叔叔安德鲁·凯特利（丹尼尔·克雷格饰）诱骗他们试戴魔法戒指后，两人踏上了前往其他世界的魔法之旅。随后，迪戈里意外地释放了邪恶女皇贾迪斯（艾玛·麦基饰）的沉睡咒语，混乱爆发了。"
+    },
+    {
+     "k": "p",
+     "en": "That much was revealed in the boldly psychedelic first trailer, which dropped in October. Gerwig hadn’t said much publicly about the film, other than that she was inspired by 1960s-era David Bowie. So naturally that first trailer was set to “Stairway to Heaven.” The second trailer continues the classic rock theme, this time set to The Rolling Stones’ “You Can’t Always Get What You Want.”",
+     "zh": "十月份发布的首部大胆迷幻的预告片揭示了这一点。葛韦格没有公开过多谈论这部电影，只表示她的灵感来自 20 世纪 60 年代的大卫·鲍伊 (David Bowie)。因此，第一部预告片很自然地被设定为“天堂的阶梯”。第二部预告片延续了经典的摇滚主题，这次以滚石乐队的“You Can’t Always Get What You Want”为背景。"
+    },
+    {
+     "k": "p",
+     "en": "The cast also includes Kobna Holdbrook-Smith as a London cabby named Frank; Ava Jager as Polly’s sister Violet; Carey Mulligan as Digory’s mother, Flora; Tom Bonington as Mr. Potts; Ciaran Hinds as the adult Digory; and Meryl Streep voicing Aslan. Denise Gough, Susan Wokoma, Gerard Monaco, James Murray, and Samantha Spiro also appear in as-yet-undisclosed roles.",
+     "zh": "演员阵容还包括科布纳·霍尔德布鲁克-史密斯 (Kobna Holdbrook-Smith) 饰演伦敦出租车司机弗兰克 (Frank)；艾娃·贾格（Ava Jager）饰演波莉的妹妹维奥莱特（Violet）；凯瑞·穆里根饰演迪格雷的母亲弗洛拉；汤姆·博宁顿饰演波茨先生；塞伦·希德饰演成年迪戈里；梅丽尔·斯特里普为阿斯兰配音。丹尼斯·高夫、苏珊·沃科玛、杰拉德·莫纳科、詹姆斯·默里和萨曼莎·斯皮罗也出演了尚未公开的角色。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "2897132784",
+   "topic": "tech",
+   "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+   "source": "MIT Technology Review",
+   "image": "https://wp.technologyreview.com/wp-content/uploads/2026/11/261124_robotmovement2.jpg?resize=1200,600",
+   "lang": "en",
+   "score": 1.907,
+   "status": "full",
+   "title_en": "AI taught robots to think. Now they need to learn to move.",
+   "title_zh": "人工智能教会机器人思考。现在他们需要学习移动。",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body.",
+     "zh": "今天的机器人非常擅长规划，但它们无法可靠或足够快地执行这些计划。再多的语义理解、互联网数据或人们执行任务的视频都无法解决这个问题，观察一个人也无法解决这个问题。每项工作都必须在机器人自己的身上进行练习。"
+    },
+    {
+     "k": "p",
+     "en": "To understand why, look at the two types of thinking we employ, as described by the Nobel Prize–winning psychologist Daniel Kahneman in the book Thinking Fast and Slow. System 2 is slow and thoughtful, while System 1 is fast and reactive. Consider the task of setting a dinner table. System 2 helps us plan out where all the plates and cutlery need to go. But System 1 would catch a glass that’s about to fall over.",
+     "zh": "要理解其中的原因，请看看我们采用的两种思维方式，正如诺贝尔奖获得者心理学家丹尼尔·卡尼曼在《快与慢的思维》一书中所描述的那样。系统 2 缓慢且深思熟虑，而系统 1 快速且反应灵敏。考虑布置餐桌的任务。系统 2 帮助我们规划所有盘子和餐具需要存放的地方。但系统 1 会接住即将倒下的玻璃杯。"
+    },
+    {
+     "k": "p",
+     "en": "There’s a similar dynamic at play in robotics. A planner decides what sequence of actions a robot should take to complete a task. A controller then executes that plan. Planning now improves with every new frontier model. But to make progress in execution, most of the field has turned to imitation.",
+     "zh": "机器人技术中也存在类似的动态。规划者决定机器人应该采取什么行动顺序来完成任务。然后控制器执行该计划。现在，每一个新的前沿模型都会改进规划。但为了在执行上取得进步，大部分领域都转向了模仿。"
+    },
+    {
+     "k": "p",
+     "en": "This means learning from a person, often in a teleoperation rig, who steers the robot through a task for hundreds or thousands of hours, so that the robot can imitate the movements. In other cases, robots learn from videos of people at work, or from people wearing gloves fitted with sensors that measure force. And while this sort of teleoperated data is the main bet in robotics today, I don’t think it gets us there. The company I cofounded, Eka Robotics, is betting that imitation teaches neither the speed nor the ability to recover from failure that real work requires.",
+     "zh": "这意味着向一个人学习，通常是在远程操作装置中，该人引导机器人完成数百或数千小时的任务，以便机器人可以模仿动作。在其他情况下，机器人可以从工作人员的视频中学习，或者从戴着装有测量力的传感器的手套的人那里学习。虽然这种远程操作数据是当今机器人技术的主要赌注，但我认为它并不能帮助我们实现这一目标。我与人共同创立的公司 Eka Robotics 认为，模仿既不能教会实际工作所需的速度，也不能教会从失败中恢复的能力。"
+    },
+    {
+     "k": "p",
+     "en": "Vision can tell the robot roughly where an object is, but then it needs to operate by feel. A video cannot convey touch, and even a glove fitted with force sensors records those from just one human hand. The robot’s hand is heavier, stiffer, and shaped differently, so the force that can be measured from a person’s hand will be wrong for a robot’s, just as the same press on a brake won’t stop a bicycle and a loaded truck the same way. Measuring the right force also depends on how fast the hand is moving. Even if teleoperation were free and endless, it would still provide the wrong kind of data.",
+     "zh": "视觉可以告诉机器人大致物体在哪里，但它需要通过感觉来操作。视频无法传达触摸，即使是装有力传感器的手套也只能记录人手的触摸。机器人的手更重、更硬，而且形状也不同，因此从人的手上测量到的力对于机器人来说是错误的，就像同样踩刹车不会以同样的方式让自行车和满载的卡车停止一样。测量正确的力还取决于手移动的速度。即使远程操作是免费且无休止的，它仍然会提供错误类型的数据。"
+    },
+    {
+     "k": "p",
+     "en": "The right data comes from practice, which means reinforcement learning in simulation. Reinforcement learning comes from trial and error repeated until the robot improves. In a real robot, such learning is slow and expensive, and every failed attempt risks damage to the machine, the object, and its working environment. In a simulator, thousands of copies of the robot can practice simultaneously, much faster than they could in real time, and simulated failure risks nothing in the physical world.",
+     "zh": "正确的数据来自实践，这意味着模拟中的强化学习。强化学习来自于重复的试验和错误，直到机器人得到改进。在真正的机器人中，这种学习既缓慢又昂贵，而且每次失败的尝试都有可能损坏机器、物体及其工作环境。在模拟器中，数千个机器人副本可以同时练习，速度比实时快得多，并且模拟失败不会给物理世界带来任何风险。"
+    },
+    {
+     "k": "p",
+     "en": "Robots learned to walk through simulation. Learning to walk means falling and trying again. The safest place to do that is a simulator, and it turns out to be the best place, too. A robot can fall thousands of times in a physics engine and safely enter the world already knowing its own mass, dimensions, and strength. For years, simulation taught legged and humanoid robots to walk and run. In our work with these sorts of robots, three hours of simulation gave us about a hundred days’ worth of experience. The same method lets an arm attempt a task millions of times with different objects, weights, frictions, and degrees of softness. And we can add disturbances and failures on purpose, so the controller learns to recover.",
+     "zh": "机器人学会了通过模拟行走。学习走路意味着跌倒并再次尝试。最安全的地方是模拟器，而且事实证明它也是最好的地方。机器人可以在物理引擎中坠落数千次，并安全地进入已知自身质量、尺寸和强度的世界。多年来，模拟一直在教有腿和人形机器人行走和跑步。在我们使用此类机器人的过程中，三个小时的模拟为我们提供了大约一百天的经验。同样的方法让手臂用不同的物体、重量、摩擦力和柔软度尝试执行一项任务数百万次。我们可以故意添加干扰和故障，以便控制器学会恢复。"
+    },
+    {
+     "k": "p",
+     "en": "Successes tell you what worked on one occasion, but simulation shows you why failures happen and how to prevent them. Nobody inserts a USB cable perfectly every time. The plug can be tilted, or catch the rim, or jam halfway. A person feels those differences and adjusts for them automatically, without having to think about it. Unless a machine can imitate those reactions, it cannot be reliable, and you cannot learn that from a successful demonstration or even thousands of them. To build a robust robot from demonstrations alone, you would need people to stage misalignments, slips, and jams by the million, and then show the fix for each one.",
+     "zh": "成功告诉你什么在某个场合有效，而模拟则告诉你失败发生的原因以及如何预防失败。没有人每次都能完美地插入 USB 电缆。塞子可能会倾斜，或者卡住边缘，或者卡在一半。一个人会感觉到这些差异并自动调整它们，而无需思考。除非机器能够模仿这些反应，否则它就不可能可靠，而且你无法从成功的演示甚至数千次演示中了解到这一点。要仅通过演示来构建一个强大的机器人，您需要人们演示数以百万计的错位、滑动和堵塞，然后展示每一个的修复方法。"
+    },
+    {
+     "k": "p",
+     "en": "We are past the point where imitation alone can bring improvement. In our lab we trained an assembly task by imitation—in simulation, where demonstrations are flawless and cost almost nothing, which is the best case imitation will ever get. Improvement stopped at about 80% success, after a hundred thousand demonstrations. Letting the robot act and correct itself, however, resulted in a success rate of about 90%. And when a reinforcement learning controller practiced the contact itself, it reached 98% starting from 50 demonstrations.",
+     "zh": "我们已经过了仅靠模仿就能带来进步的阶段。在我们的实验室中，我们通过模仿来训练组装任务——在模拟中，演示是完美的，而且几乎不需要花费任何成本，这是模仿所能得到的最好的情况。经过十万次演示后，改进在大约 80% 成功时停止。然而，让机器人自行行动并纠正，成功率约为 90%。当强化学习控制器自己练习接触时，从 50 次演示开始，它达到了 98%。"
+    },
+    {
+     "k": "p",
+     "en": "The usual objection is that because a simulator is just a model, the robot learns the simulator’s quirks, and these don’t hold in the real world. No simulator gets contact exactly right, but it doesn’t have to. We vary friction, stiffness, and weight across millions of attempts, and a controller that senses force reacts to what it feels. That is how walking robots crossed over into the real world, and it also makes the controller tolerant of cheaper hardware with sloppier calibration.",
+     "zh": "通常的反对意见是，因为模拟器只是一个模型，机器人会学习模拟器的怪癖，而这些怪癖在现实世界中并不成立。没有模拟器能够完全正确地接触，但它不一定如此。我们在数百万次尝试中改变摩擦力、刚度和重量，并且感应力的控制器会对其感觉做出反应。这就是步行机器人进入现实世界的方式，它也使得控制器能够容忍更便宜的硬件和更宽松的校准。"
+    },
+    {
+     "k": "p",
+     "en": "Google says its Gemini 4 Argon model can build a physics-based simulation of a tabletop from a single photograph and generate more than 4,500 training episodes inside it. The company claims that a robot trained this way went from 56% success to 75% in real-world tasks. This shows that simulated experience yields real-world improvement. Building the simulator is the right job for a frontier model, but a simulator is just a place to practice. The real work that remains for my lab, and for the company I cofounded, is to train controllers that feel their way through contact and are able to recover from failure. The real test comes from proving this on actual robots working at full speed.",
+     "zh": "谷歌表示，其 Gemini 4 Argon 模型可以根据一张照片构建基于物理的桌面模拟，并在其中生成超过 4,500 个训练集。该公司声称，经过这种方式训练的机器人在实际任务中的成功率从 56% 提高到了 75%。这表明模拟体验可以带来现实世界的改进。构建模拟器对于前沿模型来说是正确的工作，但模拟器只是一个练习的地方。我的实验室和我共同创立的公司剩下的真正工作是培训控制器，使其能够通过接触摸索并能够从故障中恢复。真正的测试来自于在全速工作的实际机器人上证明这一点。"
+    },
+    {
+     "k": "p",
+     "en": "We need to first train robots to quickly and reliably do manual skills like grasping and inserting, and then use frontier models as planners to do the slow part of deciding what comes next. Advances from OpenAI and Anthropic have moved the frontier of robotics from planning to control (i.e., from System 2 to System 1). Moving this frontier forward is my mission. A robot built this way can do things it would never learn from watching humans do tasks. If a robot inserting a plug catches the rim of the socket, it eases off, tilts, and tries again before anyone watching has noticed a problem.",
+     "zh": "我们需要首先训练机器人快速可靠地完成抓取和插入等手动技能，然后使用前沿模型作为规划器来完成决定下一步的缓慢部分。 OpenAI 和 Anthropic 的进步已将机器人技术的前沿从规划转移到控制（即从系统 2 到系统 1）。推动这一领域向前发展是我的使命。以这种方式构建的机器人可以做一些它永远无法通过观察人类执行任务来学习的事情。如果插入插头的机器人抓住了插座的边缘，它就会松开、倾斜，然后在旁观者注意到问题之前再次尝试。"
+    },
+    {
+     "k": "p",
+     "en": "Pulkit Agrawal is an associate professor of electrical engineering and computer science at MIT, where he directs the Improbable AI Lab at CSAIL, and is a cofounder of Eka Robotics.",
+     "zh": "Pulkit Agrawal 是麻省理工学院电气工程和计算机科学副教授，负责领导 CSAIL 的 Improbable AI 实验室，同时也是 Eka Robotics 的联合创始人。"
+    },
+    {
+     "k": "h",
+     "en": "Deep Dive",
+     "zh": "深入探讨"
+    },
+    {
+     "k": "h",
+     "en": "Artificial intelligence",
+     "zh": "人工智能"
+    },
+    {
+     "k": "h",
+     "en": "“We were looking at it wrong”: The explosive claim that’s upended the AI world",
+     "zh": "“我们的看法是错误的”：颠覆人工智能世界的爆炸性主张"
+    },
+    {
+     "k": "p",
+     "en": "An exclusive interview with Nick Cammarata, the researcher whose 26,000-word viral blog post has AI safety folks celebrating.",
+     "zh": "对研究员尼克·卡马拉塔 (Nick Cammarata) 的独家采访，他的 26,000 字病毒博客文章让人工智能安全人士欢呼雀跃。"
+    },
+    {
+     "k": "h",
+     "en": "The agentic web is here",
+     "zh": "代理网络就在这里"
+    },
+    {
+     "k": "p",
+     "en": "With the rise of personal AI assistants, the internet isn't just for humans anymore.",
+     "zh": "随着个人人工智能助理的兴起，互联网不再只是人类的专利。"
+    },
+    {
+     "k": "h",
+     "en": "I watched a humanoid robot clean my apartment. It felt like a taste of the future.",
+     "zh": "我看到一个人形机器人打扫我的公寓。感觉就像是未来的味道。"
+    },
+    {
+     "k": "p",
+     "en": "The startup Tau Robotics is sending humanoid robots to clean San Francisco homes. They still need lots of human guidance, but they’re learning.",
+     "zh": "初创公司 Tau Robotics 正在派遣人形机器人来清洁旧金山的房屋。他们仍然需要大量的人类指导，但他们正在学习。"
+    },
+    {
+     "k": "h",
+     "en": "Stay connected",
+     "zh": "保持联系"
+    },
+    {
+     "k": "h",
+     "en": "Get the latest updates fromMIT Technology Review",
+     "zh": "从《麻省理工科技评论》获取最新动态"
+    },
+    {
+     "k": "p",
+     "en": "Discover special offers, top stories, upcoming events, and more.",
+     "zh": "发现特别优惠、热门新闻、即将举办的活动等。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "45aecc9388",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1472939339-e1797349355177.jpg",
+   "lang": "en",
+   "score": 2.099,
+   "status": "excerpt",
+   "title_en": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+   "title_zh": "亏损的比特币供应份额创 11 年来新高，比特币抹去了 10 月份以来的首次周涨幅",
+   "blocks": [],
+   "kind": "short"
+  },
+  {
+   "id": "c737483ac0",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2249757135-scaled.jpg",
+   "lang": "en",
+   "score": 2.096,
+   "status": "excerpt",
+   "title_en": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+   "title_zh": "Coinbase 将 57 家股票引入美国上市，其中包括摩根大通、Visa 和特斯拉",
+   "blocks": [],
+   "kind": "short"
+  },
+  {
+   "id": "f893b742fd",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/tradfi-and-fintech/mosta-takes-stablecoin-business-cards-to-160-countries-with-reap",
+   "source": "The Defiant",
+   "image": "https://cdn.thedefiant.io/pasted-1797024225558-png-98d36be6-315a-4676-80fd-4fdd2b7ead40.png",
+   "lang": "en",
+   "score": 2.079,
+   "status": "excerpt",
+   "title_en": "Mosta Takes Stablecoin Business Cards to 160 Countries With Reap",
+   "title_zh": "Mosta 将稳定币名片带到 160 个国家",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The card expansion runs on the network Kraken parent Payward bought this year. Mosta will also help design cards built for AI agents.... Read the full story at The Defiant",
+     "zh": "该卡扩展运行在 Kraken 母公司 Payward 今年购买的网络上。莫斯塔还将帮助设计为人工智能代理构建的卡片......阅读《The Defiant》的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "912783d30e",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/regulation/sec-staff-give-wisdomtree-s-tokenized-etf-no-action-relief",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/acd77612fb607eb204459985eea5dc3d5da293b2-2048x1152.webp?fm=webp&q=85",
+   "lang": "en",
+   "score": 1.646,
+   "status": "excerpt",
+   "title_en": "SEC Staff Give WisdomTree’s Tokenized ETF No-Action Relief",
+   "title_zh": "SEC 工作人员给予 WisdomTree 的代币化 ETF 无行动救济",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The proposed fund would give brokerage and wallet holders the same voting and dividend rights. WisdomTree says shares could move between approved wallets after hours.... Read the full story at The Defiant",
+     "zh": "拟议的基金将赋予经纪商和钱包持有者相同的投票权和股息权。 WisdomTree 表示，股票可以在几小时后在批准的钱包之间转移……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
