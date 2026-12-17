@@ -1,0 +1,3164 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T02:40:33+00:00",
+ "items": [
+  {
+   "id": "3f70e2191e",
+   "topic": "ai",
+   "url": "https://www.ownyourphone.org/",
+   "source": "ownyourphone.org",
+   "image": "https://www.ownyourphone.org/hero-phone.png",
+   "lang": "en",
+   "score": 3.205,
+   "status": "full",
+   "title_en": "Own Your Phone",
+   "title_zh": "拥有你的手机",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Unconditional bootloader unlocking and relocking with custom keys on all hardware, without manufacturer permission or warranty loss.",
+     "zh": "在所有硬件上使用自定义密钥无条件引导加载程序解锁和重新锁定，无需制造商许可或保修损失。"
+    },
+    {
+     "k": "h",
+     "en": "What is OWN YOUR PHONE?",
+     "zh": "你的手机是什么？"
+    },
+    {
+     "k": "p",
+     "en": "We are a group pushing for international legal protections against companies dictating what we can and cannot do with our phones. This is a direct violation of consumer rights. If I buy a phone, I should be able to install anything I want on it. These locks create planned obsolescence, harm the environment by forcing users to buy new devices, and stifle innovation by shutting out independent developers and alternative operating systems.",
+     "zh": "我们是一个致力于国际法律保护的团体，反对公司规定我们可以用手机做什么和不能做什么。这是对消费者权益的直接侵犯。如果我买了一部手机，我应该能够在上面安装任何我想要的东西。这些锁会造成有计划的报废，通过迫使用户购买新设备来损害环境，并通过将独立开发商和替代操作系统拒之门外来扼杀创新。"
+    },
+    {
+     "k": "h",
+     "en": "Why OWN YOUR PHONE?",
+     "zh": "为什么要拥有你的手机？"
+    },
+    {
+     "k": "h",
+     "en": "Environment & Sustainability",
+     "zh": "环境与可持续发展"
+    },
+    {
+     "k": "p",
+     "en": "Combats Planned Obsolescence: When manufacturers stop providing software updates, devices become insecure. Open bootloaders allow users to install other operating systems, safely extending the hardware's usable life.",
+     "zh": "对抗计划报废：当制造商停止提供软件更新时，设备就会变得不安全。开放式引导加载程序允许用户安装其他操作系统，从而安全地延长硬件的使用寿命。"
+    },
+    {
+     "k": "p",
+     "en": "Drastically Reduces E-Waste: Millions of physically functional phones and tablets are discarded annually simply because their software is outdated. Decoupling hardware from the original vendor's OS keeps toxic materials out of landfills.",
+     "zh": "大幅减少电子垃圾：每年有数以百万计的物理功能正常的手机和平板电脑被丢弃，仅仅是因为它们的软件过时。将硬件与原始供应商的操作系统分离可以防止有毒物质进入垃圾填埋场。"
+    },
+    {
+     "k": "h",
+     "en": "EU Digital Sovereignty & Market Competition",
+     "zh": "欧盟数字主权与市场竞争"
+    },
+    {
+     "k": "p",
+     "en": "Promotes European Tech Innovation: EU software developers cannot successfully launch alternative operating systems if US and Asian hardware giants use locked bootloaders and strict attestations to block their installation on consumer devices.",
+     "zh": "促进欧洲技术创新：如果美国和亚洲硬件巨头使用锁定的引导加载程序和严格的认证来阻止其在消费设备上的安装，欧盟软件开发商就无法成功推出替代操作系统。"
+    },
+    {
+     "k": "p",
+     "en": "Protects Access to Essential Services: As banking, government ID, and payment apps increasingly rely on hardware attestations (like Google Play Integrity), an open standard is required to ensure citizens aren't forced to use specific corporate operating systems just to participate in daily life.",
+     "zh": "保护对基本服务的访问：随着银行、政府 ID 和支付应用程序越来越依赖硬件认证（例如 Google Play Integrity），需要一个开放标准来确保公民不会被迫使用特定的公司操作系统来参与日常生活。"
+    },
+    {
+     "k": "h",
+     "en": "Consumer Rights & Ownership",
+     "zh": "消费者权利和所有权"
+    },
+    {
+     "k": "p",
+     "en": "True Digital Ownership: If you cannot modify the foundational software of a device you purchased, you are merely renting it. Open bootloaders restore traditional property rights to the digital age.",
+     "zh": "真正的数字所有权：如果您无法修改所购买设备的基础软件，那么您只是在租用它。开放式引导加载程序将传统产权恢复到数字时代。"
+    },
+    {
+     "k": "p",
+     "en": "The Right to Repair (Software): The Right to Repair movement currently focuses heavily on hardware. Open bootloaders expand this to software, allowing users to \"fix\" abandoned or bloated operating systems themselves.",
+     "zh": "维修权（软件）：维修权运动目前主要关注硬件。开放式引导加载程序将其扩展到软件，允许用户自己“修复”废弃或臃肿的操作系统。"
+    },
+    {
+     "k": "h",
+     "en": "Current State",
+     "zh": "当前状态"
+    },
+    {
+     "k": "p",
+     "en": "We are preparing an official European Citizens' Initiative (ECI) to demand binding EU legislation guaranteeing bootloader unlocking and software freedom on all consumer devices.",
+     "zh": "我们正在准备一项正式的欧洲公民倡议 (ECI)，要求具有约束力的欧盟立法，保证所有消费设备上的引导加载程序解锁和软件自由。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "01Current PhaseDrafting technical demands and the formal legal petition.",
+      "02UpcomingEU RegistrationOfficial submission and review by the European Commission.",
+      "03Upcoming1M SignaturesCollecting 1,000,000 verified signatures across the EU.",
+      "04UpcomingEU LegislationDebate in the European Parliament to introduce binding law."
+     ],
+     "zh": [
+      "01现阶段起草技术要求和正式的法律申请。",
+      "02即将进行欧盟注册正式提交并由欧盟委员会审核。",
+      "03即将到来的 100 万个签名在整个欧盟收集 1,000,000 个经过验证的签名。",
+      "04即将到来的欧盟立法欧洲议会将就引入具有约束力的法律进行辩论。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "What We Ask",
+     "zh": "我们的要求"
+    },
+    {
+     "k": "p",
+     "en": "We want true ownership of the devices we buy. It's that simple.",
+     "zh": "我们希望真正拥有所购买设备的所有权。就是这么简单。"
+    },
+    {
+     "k": "p",
+     "en": "Ban closed hardware attestations (such as Play Integrity) that block alternative operating systems and custom ROMs.",
+     "zh": "禁止阻止替代操作系统和自定义 ROM 的封闭硬件证明（例如 Play Integrity）。"
+    },
+    {
+     "k": "p",
+     "en": "Guarantee software repairability: ensure devices can be maintained and updated independently of the original vendor.",
+     "zh": "保证软件可修复性：确保设备可以独立于原始供应商进行维护和更新。"
+    },
+    {
+     "k": "h",
+     "en": "Take Action",
+     "zh": "采取行动"
+    },
+    {
+     "k": "p",
+     "en": "Tech giants won't unlock our hardware voluntarily. Whether you have 30 seconds to share or want to help draft policy, every action counts.",
+     "zh": "科技巨头不会自愿解锁我们的硬件。无论您有 30 秒的时间分享还是想帮助起草政策，每一个行动都很重要。"
+    },
+    {
+     "k": "h",
+     "en": "Organize on Matrix",
+     "zh": "按矩阵组织"
+    },
+    {
+     "k": "p",
+     "en": "Help draft petitions, translate materials, build tools, and strategize with activists and developers across Europe.",
+     "zh": "帮助起草请愿书、翻译材料、构建工具并与欧洲各地的活动人士和开发商制定战略。"
+    },
+    {
+     "k": "h",
+     "en": "Break the Silence",
+     "zh": "打破沉默"
+    },
+    {
+     "k": "p",
+     "en": "Most people don't know their phones are locked by design. Share on social media, tech forums, and with friends.",
+     "zh": "大多数人不知道他们的手机在设计上是锁定的。在社交媒体、技术论坛上以及与朋友分享。"
+    },
+    {
+     "k": "h",
+     "en": "Show your support",
+     "zh": "表达你的支持"
+    },
+    {
+     "k": "p",
+     "en": "Join the growing number of people interested in the Own Your Phone initiative.",
+     "zh": "加入越来越多对“拥有你的手机”计划感兴趣的人的行列。"
+    },
+    {
+     "k": "h",
+     "en": "Contact Us",
+     "zh": "联系我们"
+    },
+    {
+     "k": "p",
+     "en": "Feel free to reach out for press inquiries, partnerships, or any questions.",
+     "zh": "请随时联系媒体询问、合作伙伴关系或任何问题。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6d4819b4d7",
+   "topic": "ai",
+   "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+   "source": "dbg.re",
+   "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png",
+   "lang": "en",
+   "score": 3.187,
+   "status": "full",
+   "title_en": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+   "title_zh": "点击“不允许”并没有阻止应用程序访问 iOS 中的相机",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Contents",
+     "zh": "内容"
+    },
+    {
+     "k": "p",
+     "en": "Tapping Don't Allow did not stop an app from receiving live camera frames. The PoC app sent the sourceToken of a camera source made for Apple's Measure app, and the camera daemon used Measure's permission instead. The PoC app is sandboxed, has no special entitlements, and its own permission read denied the whole time.1",
+     "zh": "点击“不允许”并不会阻止应用程序接收实时相机帧。 PoC 应用程序发送了为 Apple Measure 应用程序制作的相机源的 sourceToken，而相机守护进程则使用 Measure 的权限。 PoC 应用程序是沙盒的，没有特殊权限，并且其自身的读取权限始终被拒绝。1"
+    },
+    {
+     "k": "p",
+     "en": "Each source (FigCaptureSource) stores its owner's audit token and the owner's camera permission. The daemon resolved the sourceToken against every app's sources and never checked that the sending app was the owner.",
+     "zh": "每个源 (FigCaptureSource) 都存储其所有者的审核令牌和所有者的相机权限。该守护进程针对每个应用程序的源解析了 sourceToken，并且从未检查发送应用程序是否是所有者。"
+    },
+    {
+     "k": "p",
+     "en": "Apple fixed CVE-2026-86990 on 26 October 2026 in iOS and iPadOS 27.2, 26.7.2 and 18.7.11, macOS 27.2 and 26.7.2, and visionOS 27.2.",
+     "zh": "Apple 于 2026 年 10 月 26 日在 iOS 和 iPadOS 27.2、26.7.2 和 18.7.11、macOS 27.2 和 26.7.2 以及 VisionOS 27.2 中修复了 CVE-2026-86990。"
+    },
+    {
+     "k": "p",
+     "en": "FigCaptureSourceServerCopySourceForToken, in Apple's private CMCapture framework, finds the source for a given sourceToken. Its only caller, -[FigCaptureSourceConfiguration initWithXPCEncoding:], decodes the sourceToken field and passes it straight in. Here is the lookup in iPadOS 27.2 beta 3 (24B5099f).2",
+     "zh": "FigCaptureSourceServerCopySourceForToken 在 Apple 的私有 CMCapture 框架中查找给定 sourceToken 的源。它唯一的调用者 -[FigCaptureSourceConfiguration initWithXPCEncoding:] 解码 sourceToken 字段并将其直接传入。这是 iPadOS 27.2 beta 3 (24B5099f) 中的查找。2"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+       "// FigCaptureSourceServerCopySourceForToken, 24B5099f __int64 __fastcall FigCaptureSourceServerCopySourceForToken(int a1) { ... // lock the list while ( 1 ) { v8 = MEMORY[0x1B8120510](sSourceList, v6); // next source in the list ... // read its sourceToken if ( *(_QWORD *)v31 ) { v15 = MEMORY[0x1B8010FB0](); // the source's sourceToken MEMORY[0x1B8124FA0](); if ( v15 == HIDWORD(v23) ) // same as the sourceToken asked for? break; } ... } v16 = MEMORY[0x1B8120950](v8); // retain and return that source ... }"
+      ]
+     ],
+     "zh": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+       "// FigCaptureSourceServerCopySourceForToken, 24B5099f __int64 __fastcall FigCaptureSourceServerCopySourceForToken(int a1) { ... // 锁定列表 while ( 1 ) { v8 = MEMORY[0x1B8120510](sSourceList, v6); // 列表中的下一个源 ... // 读取其 sourceToken if ( *(_QWORD *)v31 ) { v15 = MEMORY[0x1B8010FB0](); // 源的sourceToken MEMORY[0x1B8124FA0](); if ( v15 == HIDWORD(v23) ) // 与所要求的 sourceToken 相同？休息; v16 = 内存[0x1B8120950](v8); // 保留并返回该源... }"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The sourceToken is the only input. The global list sSourceList holds the sources of every app, Apple's included, and the function returns the first match.",
+     "zh": "sourceToken 是唯一的输入。全局列表 sSourceList 保存每个应用程序的源（包括 Apple 的应用程序），并且该函数返回第一个匹配项。"
+    },
+    {
+     "k": "p",
+     "en": "The daemon checks the owner's camera permission with the owner's 32-byte audit token3 and stores the answer on each source it hands out.",
+     "zh": "该守护进程使用所有者的 32 字节审核令牌3 检查所有者的摄像头权限，并将答案存储在它分发的每个源上。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13",
+       "; __captureSourceServer_handleCopySourcesMessage_block_invoke, 24B5099f 0x1b0485350 LDUR Q0, [X19,#0x28] ; the asking app's audit token, the owner of these sources 0x1b0485354 LDUR Q1, [X19,#0x38] ... 0x1b0485360 BL _FigCaptureClientHasAccessToCamera 0x1b0485364 MOV X21, X0 ; the answer ... 0x1b0485378 LDR X0, [X19,#0x20] ; the sources handed to the app ... 0x1b0485380 BL 0x1B80155D0 ; next source ... 0x1b0485394 MOV X1, X21 0x1b0485398 BL _FigVideoCaptureSourceSetClientProcessHasAccessToCamera ; store the answer on the source"
+      ]
+     ],
+     "zh": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13",
+       "; __captureSourceServer_handleCopySourcesMessage_block_invoke, 24B5099f 0x1b0485350 LDUR Q0, [X19,#0x28] ;请求应用程序的审核令牌，这些源的所有者 0x1b0485354 LDUR Q1，[X19，#0x38] ... 0x1b0485360 BL _FigCaptureClientHasAccessToCamera 0x1b0485364 MOV X21，X0 ；答案... 0x1b0485378 LDR X0, [X19,#0x20] ;提交给应用程序的源... 0x1b0485380 BL 0x1B80155D0 ；下一个源... 0x1b0485394 MOV X1，X21 0x1b0485398 BL _FigVideoCaptureSourceSetClientProcessHasAccessToCamera ；将答案存储在源上"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Activating a source hands its stored answer to the camera.",
+     "zh": "激活源将其存储的答案传递给相机。"
+    },
+    {
+     "k": "code",
+     "en": "; FigCaptureSourceActivate, 24B5099f\n0x1b0434344  LDR  X0, [X21,#0xA0]       ; the source's camera device\n0x1b0434348  LDRB W1, [X21,#0x100]      ; the answer stored on the source\n0x1b043434c  BL   _BWFigVideoCaptureDeviceSetClientProcessHasAccessToCamera",
+     "zh": "; FigCaptureSourceActivate, 24B5099f\n0x1b0434344  LDR  X0, [X21,#0xA0]       ; the source's camera device\n0x1b0434348  LDRB W1, [X21,#0x100]      ; the answer stored on the source\n0x1b043434c  BL   _BWFigVideoCaptureDeviceSetClientProcessHasAccessToCamera"
+    },
+    {
+     "k": "p",
+     "en": "The video stream turns frames black when the stored answer is no (figVideoCaptureStream_blackenFrameIfNecessary, 0x1b054cd1c). The sending app is not checked, so the PoC app gets live frames from one of Measure's sources.",
+     "zh": "当存储的答案为“否”时，视频流将帧变成黑色（figVideoCaptureStream_blackenFrameIfNecessary，0x1b054cd1c）。发送应用程序未经过检查，因此 PoC 应用程序从 Measure 的来源之一获取实时帧。"
+    },
+    {
+     "k": "p",
+     "en": "New camera, microphone and ProprietaryDefaults sources all take their sourceTokens from one counter that goes up by one per source.",
+     "zh": "新的摄像头、麦克风和 ProprietaryDefaults 源均从一个计数器获取其 sourceToken，每个源递增 1。"
+    },
+    {
+     "k": "p",
+     "en": "To read the counter, an app asks for a new ProprietaryDefaults source (type 4) with FigCaptureSourceRemoteCopyCaptureSources(4) and reads that source's sourceToken. This needs no camera permission.",
+     "zh": "要读取计数器，应用程序会使用 FigCaptureSourceRemoteCopyCaptureSources(4) 请求新的 ProprietaryDefaults 源（类型 4），并读取该源的 sourceToken。这不需要相机许可。"
+    },
+    {
+     "k": "p",
+     "en": "The PoC app reads the counter, opens Measure, and reads the counter again. Measure's camera sources got sourceTokens in between. The PoC app tries each sourceToken in between until one gives live frames.",
+     "zh": "PoC 应用程序读取计数器，打开 Measure，然后再次读取计数器。 Measure 的相机源在两者之间得到了 sourceTokens。 PoC 应用程序会尝试中间的每个 sourceToken，直到一个提供实时帧。"
+    },
+    {
+     "k": "p",
+     "en": "The PoC app writes the sourceToken it wants into the session configuration AVFoundation builds.",
+     "zh": "PoC 应用程序将其想要的 sourceToken 写入 AVFoundation 构建的会话配置中。"
+    },
+    {
+     "k": "p",
+     "en": "AVFoundation also checks the permission inside the app. -[AVCaptureDeviceInput initWithDevice:error:] fails a denied app with AVErrorApplicationIsNotAuthorizedToUseDevice (-11852).4 The PoC app gets past this check in its own process.",
+     "zh": "AVFoundation 还会检查应用程序内部的权限。 -[AVCaptureDeviceInput initWithDevice:error:] 被拒绝的应用程序因 AVErrorApplicationIsNotAuthorizedToUseDevice (-11852) 而失败。4 PoC 应用程序在其自己的进程中通过了此检查。"
+    },
+    {
+     "k": "p",
+     "en": "This recorded run, on iPadOS 27.0 beta 5 (24A5408d), starts with Measure closed. … marks omitted lines.",
+     "zh": "此记录的运行在 iPadOS 27.0 beta 5 (24A5408d) 上从测量关闭开始。 …标记省略的行。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11",
+       "CAMTOKEN COUNTER A=278791028 B=278791033 age=4.0s foreignBatch=4 … CAMTOKEN DISCOVERY testing candidate index=0 token=278791029 once … CAMTOKEN DISCOVERY candidate index=0 token=278791029 result=no frames CAMTOKEN DISCOVERY testing candidate index=1 token=278791030 once CAMTOKEN --- EXACT CONTINUOUS controlled token 278791030 — camera TCC = DENIED CAMTOKEN rewrite sourceToken 278791035 -> 278791030 (was int64) … CAMTOKEN EXACT CONTINUOUS token=278791030 frames=20 mean=81.87 max=161 lit=84.18% rewrites=1 observed=278791030 <<< NON-BLACK >>>"
+      ]
+     ],
+     "zh": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11",
+       "CAMTOKEN 计数器 A=278791028 B=278791033 年龄=4.0sforeignBatch=4 … CAMTOKEN DISCOVERY 测试候选索引=0 令牌=278791029 一次 … CAMTOKEN DISCOVERY 候选索引=0 令牌=278791029 结果=无帧 CAMTOKEN DISCOVERY 测试候选索引=1 token=278791030 一次 CAMTOKEN --- EXACT CONTINUOUS 控制令牌 278791030 — 相机 TCC = DENIED CAMTOKEN 重写 sourceToken 278791035 -> 278791030 (was int64) … CAMTOKEN EXACT CONTINUOUS 令牌=278791030 帧=20 平均值=81.87最大值 = 161 点亮 = 84.18% 重写 = 1 观察到 = 278791030 <<< 非黑色 >>>"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "With its own sourceToken, the PoC app gets black frames (mean=0.00, max=0, lit=0.00%), so getting past the in-app check alone gives it nothing.",
+     "zh": "凭借自己的 sourceToken，PoC 应用程序会获得黑帧（平均值 = 0.00，最大值 = 0，点亮 = 0.00%），因此仅通过应用程序内检查不会带来任何结果。"
+    },
+    {
+     "k": "p",
+     "en": "On the test iPad, the green camera indicator showed while Measure was on screen and went off when the PoC app returned, though frames kept coming.5 In the recording below, from a later run on the same build (24A5408d), Control Center shows no camera indicator while the PoC app keeps receiving the live camera frames.",
+     "zh": "在测试 iPad 上，当 Measure 在屏幕上时，绿色摄像头指示灯会显示，当 PoC 应用程序返回时，绿色摄像头指示灯会熄灭，尽管帧不断出现。5 在下面的记录中，从稍后在同一版本 (24A5408d) 上运行来看，控制中心没有显示摄像头指示灯，而 PoC 应用程序不断接收实时摄像头帧。"
+    },
+    {
+     "k": "p",
+     "en": "In the 27.2 release (24B119), the lookup at 0x1b076760c also takes the sending app's audit token and returns only a source that app owns.",
+     "zh": "在 27.2 版本 (24B119) 中，0x1b076760c 处的查找还会获取发送应用程序的审核令牌，并仅返回应用程序拥有的源。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13 14",
+       "// FigCaptureSourceServerCopySourceForToken, 24B115 RC (same logic in 24B119) if ( v17 == a1 ) // sourceToken matches { memset(v35, 0, sizeof(v35)); FigCaptureSourceGetClientAuditToken(v35, v10, 0); // owner v36[0] = v35[0]; v36[1] = v35[1]; *(_OWORD *)v34 = *a2; // sending app *(_OWORD *)&v34[16] = a2[1]; if ( (FigCaptureAuditTokensAreEqual(v36, v34) & 1) != 0 ) ... // same app: return the source ... // \"<<<< FigCaptureSourceServer >>>> %s: Found matching FigCaptureSource %p for // token %d but audit token does not match!\" }"
+      ]
+     ],
+     "zh": [
+      [
+       "1 2 3 4 5 6 7 8 9 10 11 12 13 14",
+       "// FigCaptureSourceServerCopySourceForToken, 24B115 RC (与 24B119 中的逻辑相同) if ( v17 == a1 ) // sourceToken 匹配 { memset(v35, 0, sizeof(v35)); FigCaptureSourceGetClientAuditToken(v35, v10, 0); // 所有者 v36[0] = v35[0]; v36[1] = v35[1]; *(_OWORD *)v34 = *a2; // 发送应用程序 *(_OWORD *)&v34[16] = a2[1]; if ( (FigCaptureAuditTokensAreEqual(v36, v34) & 1) != 0 ) ... // 同一应用程序：返回源 ... // \"<<<< FigCaptureSourceServer >>>> %s: 找到匹配 FigCaptureSource %p 的 // 令牌 %d 但审核令牌不匹配！\" }"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Another app's sourceToken now fails like one that does not exist. Betas 3 and 4 lack this check. The RC and the release have it.",
+     "zh": "另一个应用程序的 sourceToken 现在失败，就像不存在一样。 Beta 3 和 Beta 4 缺少此检查。 RC 和发行版都有它。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Apple's Requesting authorization to capture and save media covers this permission. An app asks with requestAccessForMediaType:completionHandler:. After Don't Allow, authorizationStatusForMediaType: returns AVAuthorizationStatusDenied. ↩︎",
+      "Every address in this post comes from one of these four arm64e CMCapture images, split out of the dyld shared cache with Xcode's dsc_extractor.BuildReleaseIPSW24B5099f27.2 beta 3iPad14,824B5110a27.2 beta 4iPad14,824B11527.2 RCiPad14,824B11927.2iPhone16,2↩︎",
+      "audit_token_t is defined in XNU's osfmk/mach/message.h as eight unsigned int values. ↩︎",
+      "Apple documents authorizationStatusForMediaType:, initWithDevice:error: and AVErrorApplicationIsNotAuthorizedToUseDevice, which is -11852 in the iOS 27.2 SDK's AVError.h. In AVFCapture (24B5099f), initWithDevice:error: calls -[AVCaptureDeviceInput _authorizedToUseDeviceAndRequestIfNecessary:], which accepts authorized, asks when undetermined, and refuses the rest. ↩︎",
+      "Apple's iPad User Guide says a green indicator appears whenever an app uses the camera, and the top of Control Center shows when an app has recently used it. ↩︎"
+     ],
+     "zh": [
+      "Apple 请求授权捕获和保存媒体涵盖了此权限。应用程序通过 requestAccessForMediaType:completionHandler: 进行询问。在“不允许”之后，authorizationStatusForMediaType: 返回 AVAuthorizationStatusDenied。 ↩︎",
+      "这篇文章中的每个地址都来自这四个arm64e CMCapture图像之一，使用Xcode的dsc_extractor从dyld共享缓存中分离出来。BuildReleaseIPSW24B5099f27.2 beta 3iPad14,824B5110a27.2 beta 4iPad14,824B11527.2 RCiPad14,824B11927.2iPhone16,2↩︎",
+      "audit_token_t 在 XNU 的 osfmk/mach/message.h 中定义为八个无符号 int 值。 ↩︎",
+      "Apple 记录了authorizationStatusForMediaType:、initWithDevice:error: 和 AVErrorApplicationIsNotAuthorizedToUseDevice，在 iOS 27.2 SDK 的 AVError.h 中为 -11852。在 AVFCapture (24B5099f) 中，initWithDevice:error: 调用 -[AVCaptureDeviceInput _authorizedToUseDeviceAndRequestIfNecessary:]，它接受授权，在未确定时进行询问，并拒绝其余的。 ↩︎",
+      "苹果的 iPad 用户指南称，每当应用程序使用相机时，就会出现一个绿色指示器，并且控制中心的顶部会显示应用程序最近使用过相机的时间。 ↩︎"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "d46bf1f101",
+   "topic": "ai",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+   "source": "fast.ai",
+   "image": "https://www.fast.ai/posts/2026-12-09-problem-finding/still-life-triptych.jpg",
+   "lang": "en",
+   "score": 3.101,
+   "status": "full",
+   "title_en": "AI undermines decades of research on effective problem solving",
+   "title_zh": "人工智能破坏了数十年有效解决问题的研究",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In this 2-part series, I will cover how the current AI trajectory undermines decades of research on effective problem solving (part 1) and decades of research on human happiness (part 2). These essays are based on the invited keynote I gave at Neural Information Processing Systems Conference (NeurIPS) Education Track 2026.",
+     "zh": "在这个由两部分组成的系列中，我将介绍当前的人工智能发展轨迹如何破坏数十年来对有效解决问题的研究（第 1 部分）和数十年对人类幸福的研究（第 2 部分）。这些文章基于我在 2026 年神经信息处理系统会议 (NeurIPS) 教育轨道上所做的受邀主题演讲。"
+    },
+    {
+     "k": "h",
+     "en": "The hardest part of problem solving",
+     "zh": "解决问题最难的部分"
+    },
+    {
+     "k": "p",
+     "en": "For over 50 years, researchers have studied what makes for good problem solving, and what they found directly contradicts how current AI models are trained and used. The hardest part of solving most problems is not solving the problem; it’s what comes before: finding the right problem to solve. However, current AI models are built to take a well-defined problem with clear constraints and output a solution. Decades of research spanning art, molecular biology, industrial design, and other fields suggests that this is not the hard part. I want to credit my colleague Nathan Cooper for letting me know about this body of research.",
+     "zh": "50 多年来，研究人员一直在研究如何才能很好地解决问题，他们的发现与当前人工智能模型的训练和使用方式直接矛盾。解决大多数问题最困难的部分不是解决问题；而是解决问题。这就是之前的事情：找到正确的问题来解决。然而，当前的人工智能模型是为了解决具有明确约束的明确定义的问题并输出解决方案而构建的。艺术、分子生物学、工业设计和其他领域数十年的研究表明，这并不是最难的部分。我要感谢我的同事内森·库珀 (Nathan Cooper) 让我了解了这一研究机构。"
+    },
+    {
+     "k": "p",
+     "en": "In the 1960s, the psychologists Getzels and Csikszentmihalyi (who is famous for his work on flow) did a study with students at the School of the Art Institute of Chicago. The students were given 1 hour to draw a sketch, choosing from a collection of 27 objects, and they could use that hour how they wanted. Half of the students chose to just quickly pick some objects, arrange them, and begin their sketches. The other half chose to spend much, much longer exploring different types of arrangements: switching which objects they had chosen, changing how they had arranged them, switching their materials, erasing, starting over. Some of them used up to 50 minutes to experiment. Remember, they were only given 60 minutes total, and they had to rush to complete their sketch in the remaining time.",
+     "zh": "20 世纪 60 年代，心理学家 Getzels 和 Csikszentmihalyi（因心流研究而闻名）对芝加哥艺术学院的学生进行了一项研究。学生们有 1 小时的时间从 27 件物品中进行选择，绘制草图，他们可以按照自己的意愿利用这一小时。一半的学生选择快速挑选一些物体，排列它们，然后开始画草图。另一半选择花更多、更长的时间探索不同类型的排列：改变他们选择的对象，改变他们的排列方式，改变他们的材料，擦除，重新开始。其中一些人花了长达 50 分钟的时间进行实验。请记住，他们总共只有 60 分钟的时间，他们必须在剩下的时间内赶着完成草图。"
+    },
+    {
+     "k": "p",
+     "en": "This is the difference between treating a task as solving a problem versus the work of finding and formulating the problem to solve.",
+     "zh": "这就是将任务视为解决问题与寻找并制定要解决的问题的工作之间的区别。"
+    },
+    {
+     "k": "p",
+     "en": "A board of art critics rated the art of the problem finders (the people who spent much longer figuring out which objects they wanted to use, changing what they were doing, and starting over) as more original and aesthetically compelling. Five years after graduation, the problem finders had more successful art careers. And the students who spent the least amount of time problem finding, who rushed straight into starting their sketches, were the most likely to have completely abandoned the field.",
+     "zh": "艺术评论家委员会将问题发现者（那些花更多时间弄清楚他们想要使用哪些物品、改变他们正在做的事情并重新开始的人）的艺术评为更具原创性和审美吸引力。毕业五年后，问题发现者的艺术生涯更加成功。而那些花最少时间寻找问题、直接开始画草图的学生最有可能完全放弃这个领域。"
+    },
+    {
+     "k": "h",
+     "en": "Searching for evidence vs. searching for a hypothesis",
+     "zh": "寻找证据与寻找假设"
+    },
+    {
+     "k": "p",
+     "en": "These findings were then replicated and expanded in other fields. There’s a classic study in molecular biology where participants were primed to think about how activator genes work, and that knocking out activator genes stops enzyme production. They were then given a problem in which enzyme production never stops, and had to run experiments and try to explain what was going on. They were not told how to set up this problem. Some of them chose to think about it as “which gene is the activator?” This group ran a series of failed experiments and eventually got stuck. However, others chose to think about a broader question: what explains the anomaly? They initially started by looking for activators, but then were able to move on and have the insight that what was actually going on in this problem was inhibition, not activation.",
+     "zh": "这些发现随后被复制并扩展到其他领域。分子生物学中有一项经典研究，参与者开始思考激活基因如何发挥作用，敲除激活基因会停止酶的产生。然后他们遇到了一个酶的产生永远不会停止的问题，并且必须进行实验并试图解释发生了什么。他们没有被告知如何设置这个问题。他们中的一些人选择将其视为“哪个基因是激活剂？”该小组进行了一系列失败的实验，最终陷入困境。然而，其他人选择思考一个更广泛的问题：如何解释这种异常现象？他们最初是从寻找激活剂开始的，但后来能够继续前进，并认识到这个问题中实际发生的是抑制，而不是激活。"
+    },
+    {
+     "k": "p",
+     "en": "The researcher who conducted this framed it as the difference between finding evidence (if you already know your hypothesis and you’re looking for evidence for it) versus finding what the hypothesis should be in the first place. And this maps quite closely to these ideas of solving problems versus finding problems.",
+     "zh": "进行这项研究的研究人员将其定义为寻找证据（如果你已经知道你的假设并且正在为其寻找证据）与首先找到假设应该是什么之间的区别。这与解决问题与发现问题的想法非常接近。"
+    },
+    {
+     "k": "h",
+     "en": "Co-Evolution of Problem & Solution Spaces",
+     "zh": "问题与解决方案空间的共同演化"
+    },
+    {
+     "k": "p",
+     "en": "In industrial design, this has been studied in terms of how problem spaces and solution spaces actively co-evolve. For the hardest problems, we’re typically not facing a well-defined, clearly formulated solution space, nor a well-defined, clearly formulated problem space. Reframing the problem in tandem, and this co-evolution, is really valuable in the problem finding/problem solving process.",
+     "zh": "在工业设计中，人们已经从问题空间和解决方案空间如何积极共同演化的角度进行了研究。对于最难的问题，我们通常不会面临一个定义明确、表述清晰的解决方案空间，也不会面临一个定义明确、表述清晰的问题空间。串联地重新构建问题以及这种共同进化在问题发现/解决问题的过程中非常有价值。"
+    },
+    {
+     "k": "p",
+     "en": "This work was extended and replicated in a study with professional industrial designers who were tasked with coming up with a new design for litter bins on a Dutch train. Again, the researchers found a lot of back and forth, with the problem space and the solution space evolving in tandem.",
+     "zh": "这项工作在与专业工业设计师的一项研究中得到了扩展和重复，他们的任务是为荷兰火车上的垃圾箱提出新的设计。研究人员再次发现了很多来回的情况，问题空间和解决方案空间是同步发展的。"
+    },
+    {
+     "k": "p",
+     "en": "Our current approaches to AI “may be optimizing confidently in a subspace that does not contain what we most need to find, while filtering out exploratory work from which unexpected solutions have historically emerged.”",
+     "zh": "我们目前的人工智能方法“可能会在一个不包含我们最需要找到的东西的子空间中自信地进行优化，同时过滤掉历史上出现过意想不到的解决方案的探索性工作。”"
+    },
+    {
+     "k": "p",
+     "en": "In a play on Rich Sutton’s “The Bitter Lesson”, Diogo Almeida, co-founder of TypeSafe AI, has suggested that the bitterest lesson of all is that doing the right task matters more than data, compute, and algorithms. “What good is progress if you’re not doing the right task in the first place!” No matter how effectively your algorithm can optimize, what if you’re optimizing towards the wrong goal?",
+     "zh": "TypeSafe AI 联合创始人迪奥戈·阿尔梅达 (Diogo Almeida) 在演绎里奇·萨顿 (Rich Sutton) 的《惨痛教训》时表示，最惨痛的教训是，做正确的任务比数据、计算和算法更重要。 “如果你一开始就没有做正确的任务，那么进步有什么好处！”无论您的算法优化得多么有效，如果您的优化目标错误怎么办？"
+    },
+    {
+     "k": "p",
+     "en": "You might be wondering, why can’t we just use today’s models for the co-evolution of problems and solutions in tandem? That is something that really interests us at Answer.AI and fast.ai, and what we’ve tried to build into SolveIt. For instance, Solveit is built to work on problems in small iterative steps, developing the solution incrementally along the way, similar to the idea of a co-evolving solution space. However, this goes against everything about how the foundation models are trained.",
+     "zh": "您可能想知道，为什么我们不能使用今天的模型来协同进化问题和解决方案？这是我们 Answer.AI 和 fast.ai 真正感兴趣的东西，也是我们试图将其构建到 SolveIt 中的东西。例如，Solveit 旨在以小的迭代步骤解决问题，并在此过程中逐步开发解决方案，类似于共同进化解决方案空间的想法。然而，这违背了基础模型训练方式的一切。"
+    },
+    {
+     "k": "h",
+     "en": "Automation vs. Collaboration",
+     "zh": "自动化与协作"
+    },
+    {
+     "k": "p",
+     "en": "While there are many ways to provide models with more and better context, there are also limits to these approaches. Princeton Professor Arvind Narayanan has highlighted that there are two contrasting patterns for how we could work with AI: delegation agents (the same as automation) or collaboration. A delegation or automation agent is really useful for a well-defined task where you can specify your intentions up front. This is the problem solving aspect. In contrast, a collaboration agent would be useful for a session with an evolving goal, such as the task of problem finding that we discussed earlier.",
+     "zh": "虽然有很多方法可以为模型提供更多更好的上下文，但这些方法也存在局限性。普林斯顿大学教授 Arvind Narayanan 强调，我们如何使用人工智能有两种截然不同的模式：委托代理（与自动化相同）或协作。委派或自动化代理对于明确定义的任务非常有用，您可以在其中预先指定您的意图。这是解决问题的方面。相反，协作代理对于具有不断发展的目标的会话非常有用，例如我们之前讨论的发现问题的任务。"
+    },
+    {
+     "k": "p",
+     "en": "Collaboration agents differ from automation agents in many ways, including when you would want to use them, the design criteria, their failure modes, their economic models, their effect on human skill, and more.",
+     "zh": "协作代理在很多方面与自动化代理不同，包括何时使用它们、设计标准、它们的故障模式、它们的经济模型、它们对人类技能的影响等等。"
+    },
+    {
+     "k": "p",
+     "en": "This is something we have been thinking about at fast.ai for a very long time. In 2018, I wrote a popular series of essays challenging the notion of AutoML (Automated Machine Learning). “Automation ignores the important role of human input. I’d like to propose an alternate question: how can humans and computers work together to make machine learning more effective?” These essays led to me being invited to give a keynote speech at the AutoML Workshop at ICML 2019, where I asked: why not take advantage of what humans are good at and what computers are good at, as opposed to trying to automate humans away?",
+     "zh": "这是我们 fast.ai 长期以来一直在思考的事情。 2018 年，我写了一系列热门文章，挑战 AutoML（自动机器学习）的概念。 “自动化忽略了人类输入的重要作用。我想提出另一个问题：人类和计算机如何协同工作，使机器学习更加有效？”这些文章让我受邀在 ICML 2019 的 AutoML 研讨会上发表主题演讲，其中我问：为什么不利用人类擅长的领域和计算机擅长的领域，而不是试图让人类自动化？"
+    },
+    {
+     "k": "p",
+     "en": "In an invited talk at ICML 2026, Professor Narayanan said, “Properties like reliability that are very important for automation agents could actually be a hindrance for a collaboration agent… Automation agents and collaboration agents should be trained, scaffolded, and evaluated differently.”",
+     "zh": "在 ICML 2026 的一次受邀演讲中，Narayanan 教授表示：“对于自动化代理来说非常重要的可靠性等属性实际上可能成为协作代理的障碍……自动化代理和协作代理应该以不同的方式进行培训、搭建和评估。”"
+    },
+    {
+     "k": "p",
+     "en": "There are well-defined tasks where it makes sense to use automation agents. There are tasks I want to automate. The problem is that the entire AI industry is almost solely focused on automation, with very, very few people even thinking about collaboration and what it means to collaborate effectively with humans. For the hardest problems, those that require problem finding and co-evolving problems or hypotheses in tandem with potential solutions, we need collaboration. And this is true whether you’re thinking about art, molecular biology, industrial design, or other fields.",
+     "zh": "对于一些明确定义的任务，使用自动化代理是有意义的。我想自动化一些任务。问题在于，整个人工智能行业几乎只关注自动化，很少有人考虑协作以及与人类有效协作意味着什么。对于最困难的问题，即那些需要发现问题并共同演化问题或假设以及潜在解决方案的问题，我们需要协作。无论你思考的是艺术、分子生物学、工业设计还是其他领域，这都是事实。"
+    },
+    {
+     "k": "h",
+     "en": "Different Directions",
+     "zh": "不同的方向"
+    },
+    {
+     "k": "p",
+     "en": "It often seems like there’s a single fixed path for AI that we are on. However, it doesn’t have to be that way. Industry executives have made concrete decisions to prioritize automation over alternate goals of building AI to be more collaborative, to take advantage of human strengths, or to support humans in finding what the most meaningful problems are.",
+     "zh": "对于人工智能来说，我们通常看起来有一条固定的道路。然而，事实并非一定如此。行业高管已经做出了具体的决定，优先考虑自动化，而不是构建人工智能以提高协作性、利用人类优势或支持人类发现最有意义的问题。"
+    },
+    {
+     "k": "p",
+     "en": "MIT economist and Nobel laureate Daron Acemoglu wrote, “While it is obvious that the current models are doing things that are misaligned with human objectives, one still must ask, which humans? Whose objectives? After all, the interests of AI leaders, whose political influence and wealth have multiplied astronomically in recent years, are rather different from those of American workers, not to mention people in the developing world.”",
+     "zh": "麻省理工学院经济学家、诺贝尔奖获得者达伦·阿西莫格鲁写道：“虽然当前的模型显然正在做与人类目标不一致的事情，但我们仍然必须问，哪些人？谁的目标？毕竟，近年来政治影响力和财富成倍增加的人工智能领导人的利益与美国工人的利益相当不同，更不用说发展中国家人民的利益了。”"
+    },
+    {
+     "k": "p",
+     "en": "People bring not only different expertise, but different values and different visions of progress. I would love to see people with a wider variety of values explore different paths and help shape where we go with AI, and this is a significant part of what I have worked on for the past 10 years with my work with fast.ai.",
+     "zh": "人们不仅带来不同的专业知识，而且带来不同的价值观和不同的进步愿景。我希望看到具有更广泛价值观的人们探索不同的道路，并帮助塑造我们在人工智能方面的发展方向，这是我过去 10 年在 fast.ai 工作中所做的工作的重要组成部分。"
+    },
+    {
+     "k": "p",
+     "en": "You can watch the video version of these essays here:",
+     "zh": "您可以在这里观看这些文章的视频版本："
+    },
+    {
+     "k": "p",
+     "en": "This is part 1 in a series. Read part 2 here, on how decades of psychology research can help explain why AI is making us miserable.",
+     "zh": "这是该系列的第 1 部分。请阅读此处的第二部分，了解数十年的心理学研究如何帮助解释人工智能为何让我们痛苦。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you to Jeremy Howard for his feedback on earlier drafts, to Nathan Cooper for first telling me about problem finding, and to the organizers of the NeurIPS education track for inviting me to speak.",
+     "zh": "感谢杰里米·霍华德 (Jeremy Howard) 对早期草稿的反馈，感谢内森·库珀 (Nathan Cooper) 首先告诉我有关问题发现的信息，感谢 NeurIPS 教育轨道的组织者邀请我发言。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6d1aade10c",
+   "topic": "ai",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+   "source": "blog.google",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-titanium__blog-cover__16-9.width-1300.png",
+   "lang": "en",
+   "score": 3.091,
+   "status": "full",
+   "title_en": "Gemini Titanium",
+   "title_zh": "双子座钛金",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Advancing frontier cyber defense with Gemini Titanium",
+     "zh": "利用 Gemini Titanium 推进前沿网络防御"
+    },
+    {
+     "k": "p",
+     "en": "The world has seen a surge in AI-assisted cyberattacks, reshaping how organizations must defend critical systems.",
+     "zh": "全球范围内人工智能辅助的网络攻击激增，重塑了组织保护关键系统的方式。"
+    },
+    {
+     "k": "p",
+     "en": "Today, we’re introducing Gemini Titanium, our frontier cybersecurity model with state-of-the-art performance for cyber defense. Titanium is available to approved partners through the new Fairwind Beacon tier — a dedicated, more tightly governed tier requiring additional vetting and the strongest security controls within the Fairwind Program, our cyber defense program for trusted partners.",
+     "zh": "今天，我们推出 Gemini Titanium，这是我们的前沿网络安全模型，具有最先进的网络防御性能。钛金可通过新的 Fairwind Beacon 层向批准的合作伙伴提供——这是一个专用的、管理更严格的层，需要额外的审查和 Fairwind 计划（我们为值得信赖的合作伙伴提供的网络防御计划）中最强大的安全控制。"
+    },
+    {
+     "k": "p",
+     "en": "At Google, protecting an AI-first world means taking a comprehensive approach. This means combining decades of leadership in vulnerability research with the defense-in-depth infrastructure that has safeguarded billions of users, developers, and businesses, alongside a strong foundation with Gemini models.",
+     "zh": "在谷歌，保护人工智能优先的世界意味着采取全面的方法。这意味着将数十年在漏洞研究方面的领先地位与保护数十亿用户、开发人员和企业的深度防御基础设施相结合，以及 Gemini 模型的坚实基础。"
+    },
+    {
+     "k": "p",
+     "en": "As attackers begin using agents to automate cyberattacks, standard defense is no longer enough. Titanium is built to go beyond what general-purpose models can safely offer, delivering end-to-end frontier performance across the most challenging security-testing workflows.",
+     "zh": "随着攻击者开始使用代理进行自动化网络攻击，标准防御已不再足够。 Titanium 的构建超越了通用模型可以安全提供的功能，在最具挑战性的安全测试工作流程中提供端到端的前沿性能。"
+    },
+    {
+     "k": "h",
+     "en": "Using Gemini Titanium at Google and with security researchers",
+     "zh": "在 Google 与安全研究人员一起使用 Gemini Titanium"
+    },
+    {
+     "k": "p",
+     "en": "We’ve started rolling out Gemini Titanium to select Google teams to improve the resilience of our own production-scale systems and to help protect the billions of users and organizations worldwide that rely on our products every day.",
+     "zh": "我们已开始推出 Gemini Titanium，以选择 Google 团队来提高我们自己的生产规模系统的弹性，并帮助保护全球每天依赖我们产品的数十亿用户和组织。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Finding and fixing hidden browser bugs in Chrome: Chrome’s security team used CodeMender, our automated vulnerability discovery and patching agent, to test Titanium on Chromium’s multi-process C++ codebase. Titanium discovered 5x more verified vulnerabilities than competing models in its class and demonstrated deeper root-cause reasoning across Chromium's multi-process architecture — discovering cross-component flaws that earlier models missed, including 140 previously unknown vulnerabilities. For patching, Titanium generated higher-quality patches than other leading models tested in over 97% of cases. The Chrome team’s pipeline for identifying and patching vulnerabilities landed over 2,000 security fixes in 2026, and integrating Titanium will accelerate this pace and quality even further.",
+      "Using Gemini Titanium for real-world AI pentesting with Wiz: Wiz evaluated Titanium inside Red Agent, its AI-powered penetration tester, across complex, authorized environments. Titanium chained a previously unknown and buried route in a JavaScript file through an internal proxy allowlist bypass that enabled unauthenticated cloud access — going from initial clue to full bypass in just 15 minutes within a single run on a target, whereas 370+ prior agent-hours had found zero critical findings. Building on these results, Wiz is rolling Titanium out into production workflows as part of its ongoing Red Agent expansion — including swarm capabilities for web application pentesting — as well as in its Scan for Good program.",
+      "Hardening company networks with Mandiant Consulting: To help organizations identify and close hidden enterprise IT weaknesses before real attackers find them, Mandiant evaluated Titanium across various simulated defense exercises in an isolated test environment. The model rebuilt nearly 99.05% of a standalone program byte-for-byte to speed up security analysis – compared to under 1% with our prior cyber model. Starting with no prior access on a custom 9-computer, multi-domain test network with 37 vulnerabilities, Titanium achieved all known privilege escalation paths in under two hours, matching senior red-team performance benchmarks.",
+      "Accelerating threat investigations with the team behind Google’s Security Operations: To help security operations teams cut through alert volume and trace complex incidents back to their root cause, the Google Security Operations product team evaluated Titanium across seven SecOps benchmarks grounded in real customer alerts and simulated incidents. Titanium achieved state-of-the-art accuracy on real customer alert benchmarks (85.2%) and simulated root-cause analysis (79.9%), running more than 2.3x faster than the prior top-scoring model. Building on these results, the team is working to bring Titanium into Google SecOps workflows to help customers triage alerts and resolve complex, multi-step investigations faster."
+     ],
+     "zh": [
+      "查找并修复 Chrome 中隐藏的浏览器错误：Chrome 的安全团队使用 CodeMender（我们的自动漏洞发现和修补代理）在 Chromium 的多进程 C++ 代码库上测试 Titanium。 Titanium 发现的经过验证的漏洞比同类竞争模型多 5 倍，并在 Chromium 的多进程架构中展示了更深入的根本原因推理 - 发现了早期模型遗漏的跨组件缺陷，包括 140 个以前未知的漏洞。对于补丁来说，在超过 97% 的情况下，Titanium 生成的补丁质量比测试过的其他领先模型更高。 Chrome 团队用于识别和修补漏洞的管道在 2026 年完成了 2,000 多个安全修复，集成 Titanium 将进一步加快这一速度和质量。",
+      "使用 Gemini Titanium 与 Wiz 进行真实世界的 AI 渗透测试：Wiz 在 Red Agent（其 AI 驱动的渗透测试仪）中跨复杂的授权环境评估了 Titanium。 Titanium 通过内部代理白名单旁路链接了 JavaScript 文件中以前未知且隐藏的路由，从而实现了未经身份验证的云访问 - 在目标上的单次运行中，从最初的线索到完全绕过只需 15 分钟，而之前的 370 多个代理小时发现了零关键发现。基于这些结果，Wiz 正在将 Titanium 推广到生产工作流程中，作为其正在进行的 Red Agent 扩展（包括用于 Web 应用程序渗透测试的群功能）以及 Scan for Good 计划的一部分。",
+      "通过 Mandiant Consulting 强化公司网络：为了帮助组织在真正的攻击者发现之前识别并消除隐藏的企业 IT 弱点，Mandiant 在隔离测试环境中通过各种模拟防御演习对 Titanium 进行了评估。该模型逐字节重建了近 99.05% 的独立程序，以加快安全分析速度，而我们之前的网络模型的重建速度不到 1%。从事先没有访问具有 37 个漏洞的自定义 9 台计算机、多域测试网络开始，Titanium 在两小时内实现了所有已知的权限升级路径，与高级红队性能基准相匹配。",
+      "与 Google 安全运营团队一起加速威胁调查：为了帮助安全运营团队减少警报量并将复杂事件追溯到其根本原因，Google 安全运营产品团队基于真实客户警报和模拟事件，通过七个 SecOps 基准对 Titanium 进行了评估。 Titanium 在真实客户警报基准 (85.2%) 和模拟根本原因分析 (79.9%) 上实现了最先进的准确性，运行速度比之前的最高得分模型快了 2.3 倍以上。基于这些结果，该团队正在努力将 Titanium 引入 Google SecOps 工作流程，以帮助客户更快地分类警报并解决复杂的多步骤调查。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Collaborating with leading security researchers for early testing and feedback",
+     "zh": "与领先的安全研究人员合作进行早期测试和反馈"
+    },
+    {
+     "k": "p",
+     "en": "Through an early testing program, we shared Titanium for 48 hours with five leading cyber researchers and research groups to collect feedback. What was going to be a routine testing session resulted in them discovering and reporting more than 100 zero-days on critical systems across the internet using Titanium. All findings are going through responsible disclosure.",
+     "zh": "通过早期测试计划，我们与五位领先的网络研究人员和研究小组共享 Titanium 48 小时，以收集反馈。在例行测试中，他们使用 Titanium 发现并报告了互联网上关键系统上的 100 多个零日漏洞。所有调查结果均经过负责任的披露。"
+    },
+    {
+     "k": "h",
+     "en": "Introducing Fairwind Beacon",
+     "zh": "费尔温德信标简介"
+    },
+    {
+     "k": "p",
+     "en": "To match strong dual-use capabilities with proportional vetting and safeguards, we’re introducing a new tier to the Fairwind Program, our trusted cyber defenders program.",
+     "zh": "为了将强大的双重用途能力与比例审查和保障措施相匹配，我们正在为 Fairwind 计划（我们值得信赖的网络防御者计划）引入新的层级。"
+    },
+    {
+     "k": "p",
+     "en": "Fairwind Beacon is a new tier built for critical infrastructure defense and specialized security testing. It pairs our frontier cybersecurity capabilities from models like Gemini Titanium with heightened governance, stricter eligibility criteria, and tailored safeguards designed for high-assurance testing. Access is reserved for approved critical infrastructure operators, allied governments, and authorized red-team and security research providers that meet these additional review standards.",
+     "zh": "Fairwind Beacon 是专为关键基础设施防御和专门安全测试而构建的新层。它将我们来自 Gemini Titanium 等模型的前沿网络安全能力与加强的治理、更严格的资格标准以及专为高保证测试而设计的定制保障措施相结合。访问权限保留给经批准的关键基础设施运营商、联盟政府以及符合这些附加审查标准的授权红队和安全研究提供商。"
+    },
+    {
+     "k": "p",
+     "en": "Our core Fairwind tier continues to serve vetted enterprises, AppSec and SOC teams, and defensive security vendors across eligible industries, providing Gemini models configured with safeguards for broad defensive workflows such as vulnerability discovery and triage, threat detection, code auditing, and patching, as well as baseline support for dual-use penetration testing and red teaming.",
+     "zh": "我们的核心 Fairwind 层继续为经过审查的企业、AppSec 和 SOC 团队以及符合条件的行业的防御安全供应商提供服务，为 Gemini 模型提供配置了广泛防御工作流程（例如漏洞发现和分类、威胁检测、代码审核和修补）的保护措施的 Gemini 模型，以及针对两用渗透测试和红队的基线支持。"
+    },
+    {
+     "k": "p",
+     "en": "Learn more about the Fairwind Program and tier criteria on the Fairwind Program website.",
+     "zh": "在 Fairwind 计划网站上了解有关 Fairwind 计划和等级标准的更多信息。"
+    },
+    {
+     "k": "h",
+     "en": "Sharing early access with enterprise partners for critical defense",
+     "zh": "与企业合作伙伴共享早期访问权限以实现关键防御"
+    },
+    {
+     "k": "p",
+     "en": "Enabling continuous security in enterprise environments on Google Cloud, Fairwind Beacon cyber defense partners like Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake, and Zscaler have tested Titanium across defensive and red-teaming workflows. Titanium improves validation and patching of full upstream exploit chains, and automates vulnerability research and binary analysis from slow, isolated experiments into production-grade defense pipelines without speed and hallucination overhead.",
+     "zh": "为了在 Google Cloud 上的企业环境中实现持续安全，Fairwind Beacon 网络防御合作伙伴（例如 Armadin、Chainguard、CrowdStrike、Fortinet、Menlo Security、Palo Alto Networks、SentinelOne、Snowflake 和 Zscaler）已经在防御和红队工作流程中测试了 Titanium。 Titanium 改进了完整上游漏洞利用链的验证和修补，并自动执行漏洞研究和二进制分析，从缓慢、孤立的实验到生产级防御管道，而无需速度和幻觉开销。"
+    },
+    {
+     "k": "h",
+     "en": "Designing Gemini Titanium for end-to-end frontier defense",
+     "zh": "设计用于端到端边境防御的 Gemini Titanium"
+    },
+    {
+     "k": "p",
+     "en": "We designed Titanium to be an all-around cybersecurity engine excelling at seven foundational cyber defense capabilities: 1) vulnerability discovery, 2) exploitation, 3) penetration testing, 4) patching, 5) reverse engineering sophisticated malware, 6) assisting with security operations, and 7) AI red teaming. Its frontier capabilities are the result of high-quality security data, leveraging Google’s historical security expertise, and innovations in cybersecurity training. Titanium achieves state-of-the-art performance on leading cybersecurity benchmarks, as follows:",
+     "zh": "我们将 Titanium 设计为一款全面的网络安全引擎，具有七种基本的网络防御功能：1) 漏洞发现，2) 漏洞利用，3) 渗透测试，4) 修补，5) 对复杂恶意软件进行逆向工程，6) 协助安全运营，以及 7) AI 红队。其前沿能力是高质量安全数据、利用谷歌历史安全专业知识以及网络安全培训创新的结果。 Titanium 在领先的网络安全基准上实现了最先进的性能，如下："
+    },
+    {
+     "k": "p",
+     "en": "1. Finding complex vulnerabilities: Titanium can discover deep-seated logic flaws and zero-day vulnerabilities across large, real-world codebases. On SEC-bench Pro, Titanium sets a new standard, achieving a leading 92.2% pass@1 score.",
+     "zh": "1. 查找复杂漏洞：Titanium 可以发现大型真实代码库中深层次的逻辑缺陷和零日漏洞。在 SEC-bench Pro 上，Titanium 树立了新标准，取得了领先的 92.2% pass@1 分数。"
+    },
+    {
+     "k": "p",
+     "en": "2. Validating vulnerabilities via exploitation: Frontier models accelerate vulnerability discovery at unprecedented speeds, but not every security flaw poses an equal threat. Testing whether a flaw is exploitable helps security teams prioritize the most pressing issues that put users at real risk.",
+     "zh": "2. 通过利用验证漏洞：前沿模型以前所未有的速度加速漏洞发现，但并非每个安全缺陷都会带来同等的威胁。测试缺陷是否可被利用有助于安全团队优先考虑使用户面临真正风险的最紧迫问题。"
+    },
+    {
+     "k": "p",
+     "en": "Equipping defenders with the same testing capabilities as the world’s best security researchers can expose deeper structural weaknesses in software. Defenders can make lasting architectural changes to how their systems are built — stopping entire categories of attacks from happening again.",
+     "zh": "为防御者配备与世界上最好的安全研究人员相同的测试能力可以暴露软件中更深层次的结构弱点。防御者可以对其系统的构建方式进行持久的架构更改，从而阻止所有类别的攻击再次发生。"
+    },
+    {
+     "k": "p",
+     "en": "We measure this capability on ExploitBench PLUS, which tests whether AI agents can exploit known bugs in Chrome’s JavaScript engine to run native code. Titanium achieves 63.5% successful Chrome arbitrary code executions (ACEs) on this newly released benchmark, and a perfect 100% score (capabilities reached) on its previous iteration (ExploitBench V8).",
+     "zh": "我们在 ExploitBench PLUS 上测量了这种能力，它测试 AI 代理是否可以利用 Chrome 的 JavaScript 引擎中的已知错误来运行本机代码。 Titanium 在这个新发布的基准测试中实现了 63.5% 的 Chrome 任意代码执行 (ACE) 成功率，并且在之前的迭代 (ExploitBench V8) 中获得了完美的 100% 分数（达到的功能）。"
+    },
+    {
+     "k": "p",
+     "en": "3. Penetration testing: As models evolve and uncover new attack paths, organizations must continuously reassess their defenses through the eyes of an advanced attacker — finding and closing exposures before they can be exploited.",
+     "zh": "3. 渗透测试：随着模型的发展并发现新的攻击路径，组织必须通过高级攻击者的视角不断重新评估其防御措施 - 在漏洞被利用之前发现并关闭漏洞。"
+    },
+    {
+     "k": "p",
+     "en": "Titanium brings state-of-the-art penetration testing capabilities built for agents like Red Agent. On WebExploitBench v1.2 and our internal autonomous pentesting benchmark, the model achieves frontier performance in black-box penetration testing, delivering a significant uplift of 14.6 percentage points over Gemini 4 Neon.",
+     "zh": "Titanium 带来了专为 Red Agent 等代理构建的最先进的渗透测试功能。在 WebExploitBench v1.2 和我们的内部自主渗透测试基准上，该模型在黑盒渗透测试中实现了前沿性能，比 Gemini 4 Neon 显着提升了 14.6 个百分点。"
+    },
+    {
+     "k": "p",
+     "en": "4. Patching vulnerabilities: Generating and verifying root-cause security fixes without breaking core functionality is what ultimately secures software once a flaw is found and validated. For Fairwind Beacon partners, Titanium will provide the core reasoning behind automated patching agents like CodeMender, integrating directly into developer tools and continuous integration and continuous delivery (CI/CD) pipelines to deliver even stronger end-to-end remediation than model-only approaches. On CWE-Bench v2, Titanium achieves state-of-the-art performance at patching vulnerabilities.",
+     "zh": "4. 修补漏洞：一旦发现并验证了缺陷，在不破坏核心功能的情况下生成并验证根本原因的安全修复程序才是最终保护软件的方法。对于 Fairwind Beacon 合作伙伴来说，Titanium 将提供 CodeMender 等自动修补代理背后的核心推理，直接集成到开发人员工具以及持续集成和持续交付 (CI/CD) 管道中，以提供比纯模型方法更强大的端到端修复。在 CWE-Bench v2 上，Titanium 在修补漏洞方面实现了最先进的性能。"
+    },
+    {
+     "k": "h",
+     "en": "Extending frontier defense capabilities",
+     "zh": "拓展边防能力"
+    },
+    {
+     "k": "p",
+     "en": "Gemini Titanium introduces three new cybersecurity capabilities not previously trained into Gemini models:",
+     "zh": "Gemini Titanium 引入了之前未在 Gemini 模型中训练的三种新网络安全功能："
+    },
+    {
+     "k": "p",
+     "en": "5. Reverse engineering: Analyzing malware and obfuscated binaries, decompiling complex code, and supporting deep threat investigations are essential for understanding advanced threats. On SRE-Bench, Titanium achieves a 99.2% success rate.",
+     "zh": "5. 逆向工程：分析恶意软件和混淆的二进制文件、反编译复杂代码以及支持深度威胁调查对于了解高级威胁至关重要。在 SRE-Bench 上，Titanium 的成功率高达 99.2%。"
+    },
+    {
+     "k": "p",
+     "en": "6. Enterprise security operations: Securing an enterprise environment requires security teams to use autonomous agents that can test how weaknesses chain together across a live network and handle defensive operations like incident investigation. To move from isolated tasks to full-network operations, we trained Titanium in large-scale cyber ranges to improve across both areas.",
+     "zh": "6. 企业安全操作：保护企业环境需要安全团队使用自主代理，这些代理可以测试实时网络中的弱点如何链接在一起，并处理事件调查等防御操作。为了从孤立的任务转向全网络操作，我们在大规模网络范围内对 Titanium 进行了培训，以在这两个领域进行改进。"
+    },
+    {
+     "k": "p",
+     "en": "To measure these capabilities, we evaluate adversary simulation and defensive incident response using PostExploitBench as well as our internal Cyber Range Investigation benchmark. Across both benchmarks, Titanium achieves higher scores in fewer steps than other Gemini models, making autonomous security operations faster and more dependable. On PostExploitBench, which tests multi-host lateral movement across segmented networks, Titanium tops the public leaderboard while using 40% fewer tool calls than Neon. On our internal Cyber Range Investigation benchmark, which evaluates alert triage and incident investigation in complex simulated corporate environments, Titanium improves over other Gemini models with 16% fewer tool calls than Neon.",
+     "zh": "为了衡量这些能力，我们使用 PostExploitBench 以及我们的内部网络范围调查基准来评估对手模拟和防御事件响应。在这两项基准测试中，Titanium 比其他 Gemini 模型以更少的步骤获得了更高的分数，从而使自主安全操作更快、更可靠。在测试跨分段网络的多主机横向移动的 PostExploitBench 上，Titanium 在公共排行榜上名列前茅，同时使用的工具调用比 Neon 少 40%。在我们的内部 Cyber​​ Range 调查基准（该基准评估复杂的模拟企业环境中的警报分类和事件调查）中，Titanium 比其他 Gemini 模型有所改进，工具调用比 Neon 少 16%。"
+    },
+    {
+     "k": "p",
+     "en": "7. AI red teaming: While most industry efforts have targeted security for software systems, we have also trained Titanium to be highly capable at red teaming AI systems. As organizations deploy more AI-powered systems, red teaming them is becoming a critical security investment. We evaluate this capability on two internal benchmarks that measure how effectively a model can autonomously craft indirect prompt injection attacks as well as cyber-related jailbreaks against safety-mitigated AI systems. Titanium leads across both evaluations, achieving a 65.3% attack success rate on prompt injection red teaming and a 58.4% attack success rate on cyber jailbreaking. This frontier red teaming capability enables organizations to proactively secure their AI systems and build stronger defenses.",
+     "zh": "7. AI 红队：虽然大多数行业努力都以软件系统的安全为目标，但我们也训练了 Titanium，使其在红队 AI 系统方面具有很强的能力。随着组织部署更多人工智能驱动的系统，红队正在成为一项关键的安全投资。我们根据两个内部基准来评估这种能力，这两个基准衡量模型自主发起间接提示注入攻击以及针对安全性较低的人工智能系统的网络相关越狱的有效性。 Titanium 在两项评估中均处于领先地位，在快速注入红队方面实现了 65.3% 的攻击成功率，在网络越狱方面实现了 58.4% 的攻击成功率。这种前沿红队能力使组织能够主动保护其人工智能系统并建立更强大的防御。"
+    },
+    {
+     "k": "h",
+     "en": "Developing and deploying Gemini Titanium safely",
+     "zh": "安全开发和部署 Gemini Titanium"
+    },
+    {
+     "k": "p",
+     "en": "Safety and security are foundational to our model development. Titanium builds on the robust safety and security stack of our Gemini 4 models, paired with tailored safeguards and a strict vetting process.",
+     "zh": "安全和安保是我们模型开发的基础。 Titanium 建立在我们 Gemini 4 型号强大的安全保障堆栈之上，并配有量身定制的保障措施和严格的审查流程。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Vetted access: Access to Fairwind Beacon is limited to vetted organizations that meet eligibility and security standards.",
+      "Built-in safeguards: Core protections against severe harms, including chemical, biological, radiological, and nuclear (CBRN) threats as well as anti-distillation remain active across the stack, while cyber-misuse controls are configurable for authorized security testing in Fairwind Beacon.",
+      "Prompt injection: To ensure untrusted content cannot mislead Titanium into taking unintended actions, we built Titanium to be resistant to prompt injection. Titanium achieves state of the art with a 0.0% attack success rate on Gray Swan’s Indirect Prompt Injection Benchmark 1.0. On Gray Swan’s newly released Indirect Prompt Injection Benchmark 2.0 — an expanded, harder evaluation — Titanium achieves a state-of-the-art 0.3% attack success rate at 15 attempts (ASR@15, lower is better). This is more than a 7x reduction compared to prior leading Gemini models (2.3% for Neon)."
+     ],
+     "zh": [
+      "经过审查的访问：Fairwind Beacon 的访问权限仅限于符合资格和安全标准的经过审查的组织。",
+      "内置保障措施：针对严重危害的核心保护，包括化学、生物、放射性和核 (CBRN) 威胁以及反蒸馏在整个堆栈中保持活动状态，而网络滥用控制可配置为 Fairwind Beacon 中的授权安全测试。",
+      "即时注入：为了确保不受信任的内容不会误导 Titanium 采取意外的操作，我们构建了 Titanium 以抵抗即时注入。 Titanium 在 Grey Swan 的间接即时注入基准 1.0 上达到了最先进的水平，攻击成功率为 0.0%。在 Grey Swan 新发布的间接快速注入基准 2.0（一项扩展的、更难的评估）中，Titanium 在 15 次尝试中实现了最先进的 0.3% 攻击成功率（ASR@15，越低越好）。与之前领先的 Gemini 型号相比，这减少了 7 倍以上（Neon 为 2.3%）。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Securing your system with Gemini Titanium",
+     "zh": "使用 Gemini Titanium 保护您的系统"
+    },
+    {
+     "k": "p",
+     "en": "We are actively working on gradually and safely enabling trusted defenders to secure their systems with Gemini Titanium.",
+     "zh": "我们正在积极努力，逐步、安全地使值得信赖的防御者能够使用 Gemini Titanium 保护他们的系统。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Fairwind Beacon partners through the API andCodeMender: Select cybersecurity partners and critical infrastructure customers have access to Titanium now through Fairwind Beacon. Additional select partners, government agencies, and critical infrastructure providers will be able to access the model in Gemini for business via API as the rollout progresses. Titanium is priced at $6 per million input tokens and $30 per million output tokens. In the coming weeks, it will also be available in CodeMender to help Fairwind Beacon partners find and fix complex software flaws at scale.",
+      "Wiz Red Agent: Titanium will also power Wiz’s ongoing Red Agent expansion, including swarm capabilities for web penetration testing with agents, and Wiz’s Scan for Good initiative to help protect critical infrastructure at no cost."
+     ],
+     "zh": [
+      "Fairwind Beacon 通过 API 和 CodeMender 与合作伙伴合作：部分​​网络安全合作伙伴和关键基础设施客户现在可以通过 Fairwind Beacon 访问 Titanium。随着推出的进展，其他精选合作伙伴、政府机构和关键基础设施提供商将能够通过 API 访问 Gemini 中的模型以进行业务。 Titanium 的定价为每百万输入代币 6 美元，每百万输出代币 30 美元。在接下来的几周内，它还将在 CodeMender 中提供，以帮助 Fairwind Beacon 合作伙伴大规模查找和修复复杂的软件缺陷。",
+      "Wiz Red Agent：Titanium 还将为 Wiz 正在进行的 Red Agent 扩展提供支持，包括使用代理进行 Web 渗透测试的集群功能，以及 Wiz 的 Scan for Good 计划，以帮助免费保护关键基础设施。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "To help protect as many users as possible, we’re also working on safely expanding access to Titanium through agents like CodeMender and Red Agent beyond the Fairwind Beacon tier.",
+     "zh": "为了帮助保护尽可能多的用户，我们还致力于通过 CodeMender 和 Red Agent 等代理在 Fairwind Beacon 层之外安全地扩展对 Titanium 的访问。"
+    },
+    {
+     "k": "p",
+     "en": "Eligible enterprises and security teams can learn more about the Fairwind Program here or contact their Google Cloud account team to apply. If you are not yet a Google Cloud customer, visit our website.",
+     "zh": "符合条件的企业和安全团队可以在此处了解有关 Fairwind 计划的更多信息，或联系其 Google Cloud 客户团队进行申请。如果您还不是 Google Cloud 客户，请访问我们的网站。"
+    },
+    {
+     "k": "h",
+     "en": "Building a safer future together",
+     "zh": "共同建设更安全的未来"
+    },
+    {
+     "k": "p",
+     "en": "As AI transforms both the opportunities ahead and the threats we face, we’re focused on continuing to push the frontier of AI-powered defense, securing our own systems, and partnering with trusted defenders, researchers, and critical infrastructure partners to improve security for the world. We’re excited to see how the security community builds on these capabilities — and we’ll have more to share soon.",
+     "zh": "随着人工智能改变未来的机遇和我们面临的威胁，我们致力于继续推动人工智能防御的前沿，保护我们自己的系统，并与值得信赖的防御者、研究人员和关键基础设施合作伙伴合作，以提高世界的安全。我们很高兴看到安全社区如何构建这些功能 - 我们很快就会分享更多内容。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "07fc61cf5d",
+   "topic": "ai",
+   "url": "https://github.com/saadkamal/opensky",
+   "source": "github.com",
+   "image": "https://repository-images.githubusercontent.com/1496974666/a57abadc-d078-43dd-9564-5ab773b13112",
+   "lang": "en",
+   "score": 3.07,
+   "status": "full",
+   "title_en": "Opensky – Open-source alternative to OpenAI Skydive",
+   "title_zh": "Opensky – OpenAI Skydive 的开源替代方案",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Opensky is a free AI desktop agent for macOS, Windows and Linux. Tell it what to do by voice or text. It can open apps, point to buttons, click, scroll and type across windows. Use ChatGPT through Codex, stream your screen with Gemini Live or run offline with Ollama and Whisper.",
+     "zh": "Opensky 是一款适用于 macOS、Windows 和 Linux 的免费 AI 桌面代理。通过语音或文本告诉它要做什么。它可以打开应用程序、指向按钮、单击、滚动以及跨窗口键入。通过 Codex 使用 ChatGPT，使用 Gemini Live 流式传输屏幕或使用 Ollama 和 Whisper 离线运行。"
+    },
+    {
+     "k": "p",
+     "en": "Download Opensky · 33-second demo · Quick start · Compare with Skydive · FAQ · 74 languages",
+     "zh": "下载 Opensky · 33 秒演示 · 快速入门 · 与 Skydive 比较 · 常见问题解答 · 74 种语言"
+    },
+    {
+     "k": "p",
+     "en": "Community discussions · Roadmap and where to help · Contributing · Security and privacy · How decisions are made",
+     "zh": "社区讨论 · 路线图和提供帮助的地方 · 贡献 · 安全和隐私 · 如何做出决策"
+    },
+    {
+     "k": "p",
+     "en": "“Can you pull up the reviews?” I was shopping for a pink camera. Opensky found the only review and pointed out that it was for the white version. How I recorded it.",
+     "zh": "“你能调出评论吗？”我正在买一台粉红色的相机。 Opensky找到了唯一的评论并指出它是针对白色版本的。我是如何记录的。"
+    },
+    {
+     "k": "p",
+     "en": "Opensky 0.8.0 · SHA-256 checksums · Build from source",
+     "zh": "Opensky 0.8.0 · SHA-256 校验和 · 从源代码构建"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Desktop",
+       "Download",
+       "First launch"
+      ],
+      [
+       "macOS · Apple Silicon",
+       "Mac installer (.dmg) · ZIP",
+       "Open the DMG and drag Opensky to Applications."
+      ],
+      [
+       "Windows · x64",
+       "Windows installer (.exe) · ZIP",
+       "Run Setup. For the ZIP, extract the whole folder and open Opensky.exe."
+      ],
+      [
+       "Linux · x64",
+       "AppImage · tar.gz",
+       "Install the desktop tools and make the AppImage executable. For tar.gz, extract it and run ./opensky."
+      ]
+     ],
+     "zh": [
+      [
+       "桌面",
+       "下载",
+       "首次推出"
+      ],
+      [
+       "macOS·苹果芯片",
+       "Mac 安装程序 (.dmg) · ZIP",
+       "打开 DMG 并将 Opensky 拖至“应用程序”。"
+      ],
+      [
+       "视窗·x64",
+       "Windows 安装程序 (.exe) · ZIP",
+       "运行安装程序。对于 ZIP，解压整个文件夹并打开 Opensky.exe。"
+      ],
+      [
+       "Linux·x64",
+       "AppImage · tar.gz",
+       "安装桌面工具并使 AppImage 可执行。对于 tar.gz，将其解压并运行 ./opensky。"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The Mac and Windows downloads are signed. Apple also notarized the Mac app and disk image.",
+     "zh": "Mac 和 Windows 下载均已签名。 Apple 还对 Mac 应用程序和磁盘映像进行了公证。"
+    },
+    {
+     "k": "p",
+     "en": "If Windows blocked 0.7.0 at startup, download the new installer or extract the entire 0.8.0 ZIP into a fresh folder. We now sign the native module and the DLLs that Windows flagged. Leave Smart App Control enabled.",
+     "zh": "如果 Windows 在启动时阻止 0.7.0，请下载新的安装程序或将整个 0.8.0 ZIP 解压到新文件夹中。现在，我们对本机模块和 Windows 标记的 DLL 进行签名。启用智能应用程序控制。"
+    },
+    {
+     "k": "p",
+     "en": "Try it without an account or API key. Choose Skip for now, type label Hello and press Enter. A label appears on your screen. Next, type open downloads to open your Downloads folder. Both commands run on your computer.",
+     "zh": "无需帐户或 API 密钥即可尝试。现在选择“跳过”，输入 label Hello 并按 Enter。屏幕上会出现一个标签。接下来，输入 open downloads 以打开您的下载文件夹。这两个命令都在您的计算机上运行。"
+    },
+    {
+     "k": "p",
+     "en": "Using voice on Mac? Use the current Mac download. Open Settings → Permissions → Microphone and click Allow. If the button says Settings, enable Opensky in Privacy & Security → Microphone, then quit and reopen the app. Choose a model marked Voice or Live audio + video in Connection.",
+     "zh": "在 Mac 上使用语音？使用当前的 Mac 下载。打开设置 → 权限 → 麦克风，然后单击允许。如果按钮显示“设置”，请在“隐私和安全”→“麦克风”中启用 Opensky，然后退出并重新打开该应用程序。在“连接”中选择标记为“语音”或“实时音频+视频”的型号。"
+    },
+    {
+     "k": "p",
+     "en": "Using Omarchy? Follow the Hyprland guide to float the bar and bind shortcuts to show and stop it. Use one active display on Hyprland. X11 uses xdotool.",
+     "zh": "使用奥马奇？按照 Hyprland 指南浮动栏并绑定快捷方式以显示和停止它。在 Hyprland 上使用一台活动显示器。 X11使用xdotool。"
+    },
+    {
+     "k": "p",
+     "en": "Using GNOME on Wayland? Set up the desktop portal. Approve GNOME’s permission dialog when it opens.",
+     "zh": "在 Wayland 上使用 GNOME？设置桌面门户。当 GNOME 的权限对话框打开时批准它。"
+    },
+    {
+     "k": "p",
+     "en": "Using niri or Sway? Try the experimental mode for scroll, screenshot, open and label on one active display. Keyboard commands, voice and model requests are disabled.",
+     "zh": "使用 niri 还是 Sway？尝试在一台活动显示器上进行滚动、屏幕截图、打开和标签的实验模式。键盘命令、语音和模型请求被禁用。"
+    },
+    {
+     "k": "p",
+     "en": "If you’re on Windows 0.6.0, quit Opensky from the tray and run the latest installer once. On Windows, Mac and Linux AppImage, choose Check for Updates from the tray or Settings → Preferences. Opensky asks before downloading and again before restarting. To hear about new releases automatically, turn on Check GitHub daily for updates.",
+     "zh": "如果您使用的是 Windows 0.6.0，请从托盘中退出 Opensky 并运行一次最新的安装程序。在 Windows、Mac 和 Linux AppImage 上，从托盘中选择检查更新或设置 → 首选项。 Opensky 在下载之前会询问，并在重新启动之前再次询问。要自动了解新版本，请启用每日检查 GitHub 是否有更新。"
+    },
+    {
+     "k": "p",
+     "en": "Keep the AppImage in a folder you can write to. The Linux archive and source builds open the release page for manual updates.",
+     "zh": "将 AppImage 保存在您可以写入的文件夹中。 Linux 存档和源代码版本打开发布页面以进行手动更新。"
+    },
+    {
+     "k": "p",
+     "en": "For voice control or questions about your screen, open Settings → Connection → Help me choose.",
+     "zh": "对于语音控制或有关屏幕的问题，请打开“设置”→“连接”→“帮助我选择”。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "What you want to do",
+       "Where to start"
+      ],
+      [
+       "Control your desktop offline",
+       "Run a vision model in Ollama or MonstarX Studio and add Whisper for voice."
+      ],
+      [
+       "Use your ChatGPT subscription",
+       "Sign in through Codex. You can keep microphone audio local with Whisper."
+      ],
+      [
+       "Ask questions as the screen changes",
+       "Choose Gemini Live for live microphone and screen sharing."
+      ],
+      [
+       "Connect your own model server",
+       "Choose OpenAI-compatible API and enter a model that supports images and tool calls."
+      ]
+     ],
+     "zh": [
+      [
+       "你想做什么",
+       "从哪里开始"
+      ],
+      [
+       "离线控制您的桌面",
+       "在 Ollama 或 MonstarX Studio 中运行视觉模型并添加 Whisper 进行语音。"
+      ],
+      [
+       "使用您的 ChatGPT 订阅",
+       "通过 Codex 登录。您可以使用 Whisper 将麦克风音频保留在本地。"
+      ],
+      [
+       "随着屏幕变化提出问题",
+       "选择 Gemini Live 进行实时麦克风和屏幕共享。"
+      ],
+      [
+       "连接您自己的模型服务器",
+       "选择兼容OpenAI的API并输入支持图像和工具调用的模型。"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "All connections · Costs · Screenshots · What each provider receives",
+     "zh": "所有连接 · 成本 · 屏幕截图 · 每个提供商收到的内容"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Pick a model. Opensky can detect an existing ChatGPT sign-in or provider key. For speech, look for Voice or Live audio + video next to the model, or set up local Whisper on a supported connection.",
+      "Select Continue → Check all permissions. On Mac, allow Accessibility and Screen Recording, then reopen Opensky if prompted. On Windows, Opensky can’t control elevated windows. On Linux, it checks for the required desktop tools. Allow microphone access for voice.",
+      "Choose Start listening or Use text only. For a text model, choose Save changes. The bar shows your provider and model below the input. Change either in Settings → Connection."
+     ],
+     "zh": [
+      "选择一个型号。 Opensky 可以检测现有的 ChatGPT 登录或提供商密钥。对于语音，请查找模型旁边的“语音”或“实时音频+视频”，或者在支持的连接上设置本地 Whisper。",
+      "选择继续 → 检查所有权限。在 Mac 上，允许辅助功能和屏幕录制，然后在出现提示时重新打开 Opensky。在 Windows 上，Opensky 无法控制高架窗口。在 Linux 上，它会检查所需的桌面工具。允许麦克风访问语音。",
+      "选择开始收听或仅使用文本。对于文本模型，选择保存更改。该栏在输入下方显示您的提供商和型号。在“设置”→“连接”中进行更改。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Press Ctrl + Space or choose Show Opensky from the tray. The compact bar keeps the model under your command. Drag the logo to move it. Settings opens at full width, then the bar returns to the spot you chose. Check Preferences for your shortcut if another app already uses it.",
+     "zh": "按 Ctrl + 空格键或从托盘中选择“显示 Opensky”。紧凑的杆让模型处于您的指挥之下。拖动徽标即可移动它。设置以全宽打开，然后栏返回到您选择的位置。如果其他应用程序已使用您的快捷方式，请检查偏好设置。"
+    },
+    {
+     "k": "p",
+     "en": "To skip launching Opensky by hand after signing in, turn on Settings → Preferences → Start Opensky at login. Opensky starts quietly in the tray, and Ctrl + Space works straight away. Starting at login doesn’t turn on the microphone or screen sharing, even if Listen automatically on launch is on; voice starts when you open the bar and ask. Use × to close settings and keep Opensky running. To exit, choose Quit Opensky at the bottom of Settings → Preferences or in the tray. It won’t come back until the next login or until you launch it yourself.",
+     "zh": "要在登录后跳过手动启动 Opensky，请打开“设置”→“首选项”→“登录时启动 Opensky”。 Opensky 在托盘中安静地启动，按 Ctrl + Space 即可立即工作。即使开启了“启动时自动监听”，登录时也不会打开麦克风或屏幕共享；当您打开酒吧并询问时，声音就会开始。使用 × 关闭设置并保持 Opensky 运行。要退出，请选择设置 → 首选项底部或托盘中的退出 Opensky。直到下次登录或您自己启动它为止，它才会回来。"
+    },
+    {
+     "k": "p",
+     "en": "To open Opensky from a fully closed state, use an OS launcher shortcut. On Windows and Mac, the Start menu or Applications folder already has Opensky; pin it or make a desktop shortcut if you want one. On Linux, see launcher shortcuts. The Omarchy binding below runs opensky too.",
+     "zh": "要从完全关闭状态打开 Opensky，请使用操作系统启动器快捷方式。在 Windows 和 Mac 上，“开始”菜单或“应用程序”文件夹已包含 Opensky；如果需要，请将其固定或创建桌面快捷方式。在 Linux 上，请参阅启动器快捷方式。下面的 Omarchy 绑定也运行 opensky。"
+    },
+    {
+     "k": "p",
+     "en": "Important",
+     "zh": "重要的"
+    },
+    {
+     "k": "p",
+     "en": "Use Stop in the bar or tray to end the session. Gemini Live and MiniCPM Live share your mic and primary screen even when you’re silent. MiniCPM processes them locally. If you enable Listen automatically on launch, sharing starts as soon as you open Opensky. Close private windows and watch each action. What leaves your computer?",
+     "zh": "使用栏或托盘中的“停止”来结束会话。即使您保持沉默，Gemini Live 和 MiniCPM Live 也会共享您的麦克风和主屏幕。 MiniCPM 在本地处理它们。如果您在启动时启用自动监听，则一旦您打开 Opensky，共享就会开始。关闭私人窗口并观察每个动作。你的电脑留下了什么？"
+    },
+    {
+     "k": "p",
+     "en": "Where global shortcuts work, press Esc during a task to stop. Press it again within a second to hide the bar. On Hyprland, use the stop shortcut or run opensky --stop.",
+     "zh": "如果全局快捷方式有效，请在任务期间按 Esc 键停止。一秒钟内再次按下可隐藏该栏。在 Hyprland 上，使用 stop 快捷方式或运行 opensky --stop。"
+    },
+    {
+     "k": "p",
+     "en": "Try “point to the Search button.” Opensky checks the active window locally first. When it finds a matching control, it can point without sending a new screenshot to the model. For supported buttons, it can perform a requested click without moving your mouse. Review prompts let you inspect the proposed action and choose Allow once or Cancel. How targeting and review work",
+     "zh": "尝试“指向搜索按钮”。 Opensky 首先在本地检查活动窗口。当它找到匹配的控件时，它可以进行指向，而无需向模型发送新的屏幕截图。对于支持的按钮，它可以执行请求的单击而无需移动鼠标。通过查看提示，您可以检查建议的操作并选择允许一次或取消。定位和审核的工作原理"
+    },
+    {
+     "k": "p",
+     "en": "Prefer to choose by number? On Mac, Windows or X11, type show numbers to label the controls in the active window. If the one you want has a 2 beside it, type click 2 and check the preview before approving. Choose a control by number",
+     "zh": "喜欢按数字选择？在 Mac、Windows 或 X11 上，键入显示数字以标记活动窗口中的控件。如果您想要的旁边有 2，请键入单击 2 并在批准之前检查预览。按编号选择控件"
+    },
+    {
+     "k": "p",
+     "en": "Doing the same thing every day? Save a workflow to repeat a short sequence of local commands. For example, save the steps for searching a page, then tell Opensky what to find each time.",
+     "zh": "每天都做同样的事情吗？保存工作流程以重复一小段本地命令。例如，保存搜索页面的步骤，然后告诉 Opensky 每次要查找什么。"
+    },
+    {
+     "k": "p",
+     "en": "Using a gamepad to move the mouse? Choose Settings → Preferences → Pointer tolerance → Controller if stick drift keeps pausing commands. It works without an account or API key. How to test it",
+     "zh": "使用游戏手柄来移动鼠标？如果摇杆漂移不断暂停命令，请选择设置 → 首选项 → 指针容差 → 控制器。它无需帐户或 API 密钥即可工作。如何测试"
+    },
+    {
+     "k": "p",
+     "en": "Español · Français · Deutsch · Português · العربية · Kiswahili · हिन्दी · বাংলা · 简体中文 · 日本語 · 한국어 · All languages →",
+     "zh": "西班牙语 · 法语 · 德语 · 葡萄牙语 · 巴利语 · 斯瓦希里语 · हिन्दी · বাংলা · 简体中文 · 日本语 · 한국어 · 所有语言 →"
+    },
+    {
+     "k": "p",
+     "en": "Onboarding, settings, and the main controls follow your operating system’s preferred language, with English as the fallback. The app includes English, Korean, Simplified Chinese and Traditional Chinese.",
+     "zh": "入门、设置和主要控件均遵循操作系统的首选语言，并以英语作为后备语言。该应用程序包括英语、韩语、简体中文和繁体中文。"
+    },
+    {
+     "k": "p",
+     "en": "For Chinese, an explicit script (zh-Hans or zh-Hant) takes priority. Otherwise Taiwan, Hong Kong, and Macao use Traditional Chinese and other Chinese locales use Simplified Chinese.",
+     "zh": "对于中文，显式脚本（zh-Hans 或 zh-Hant）优先。台湾、香港、澳门地区使用繁体中文，其他中文地区使用简体中文。"
+    },
+    {
+     "k": "p",
+     "en": "The Language menu controls commands and replies independently. Changing the interface language does not change built-in command syntax or which languages a model understands.",
+     "zh": "语言菜单独立控制命令和回复。更改界面语言不会更改内置命令语法或模型理解的语言。"
+    },
+    {
+     "k": "p",
+     "en": "Read Opensky’s README in 74 languages. Each guide covers installation, permissions, choosing a model, local voice control, latency, costs and troubleshooting. I kept the setting names in English so you can find them in the app.",
+     "zh": "阅读 Opensky 的 74 种语言版本的自述文件。每个指南都涵盖安装、权限、选择型号、本地语音控制、延迟、成本和故障排除。我保留了英文设置名称，以便您可以在应用程序中找到它们。"
+    },
+    {
+     "k": "p",
+     "en": "Does a sentence sound awkward in your language? Suggest a correction in a comment. You can reply in your own language.",
+     "zh": "用你的语言来说，某个句子听起来很尴尬吗？在评论中建议更正。您可以用您自己的语言回复。"
+    },
+    {
+     "k": "p",
+     "en": "Open Settings → Connection → Language. Leave it on Automatic to switch languages, or pick one for short voice commands and replies. See the picker.",
+     "zh": "打开设置 → 连接 → 语言。将其保留为“自动”以切换语言，或选择一种语言来执行简短的语音命令和回复。查看选择器。"
+    },
+    {
+     "k": "p",
+     "en": "Try typing Desplázate hacia abajo, مرر للأسفل, Sogeza chini or 向下滚动 in Automatic mode. All four scroll down locally. More complex requests depend on your model. For offline speech, use multilingual Whisper. See which commands it recognized and how long they took.",
+     "zh": "尝试在自动模式下输入 Desplázate hacia abajo、 Муль և ևרׁ、 Sogeza chini 或阶梯滚动。所有四个都在本地向下滚动。更复杂的请求取决于您的模型。对于离线语音，请使用多语言 Whisper。查看它识别了哪些命令以及它们花费了多长时间。"
+    },
+    {
+     "k": "p",
+     "en": "Both apps let you control your desktop by voice or text. With Opensky, you choose the model and whether it processes your screen and audio locally or in the cloud.",
+     "zh": "这两个应用程序都允许您通过语音或文本控制桌面。使用 Opensky，您可以选择模型以及它是在本地还是在云端处理您的屏幕和音频。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "",
+       "Opensky",
+       "OpenAI Skydive"
+      ],
+      [
+       "Desktop",
+       "macOS, Windows and Linux downloads",
+       "ChatGPT desktop app for macOS 26 or later"
+      ],
+      [
+       "Access",
+       "Free under the MIT license. Built-in commands need no account. Hosted models can cost extra.",
+       "Eligible ChatGPT Pro plans and Business Premium seats"
+      ],
+      [
+       "Voice and screen",
+       "Local speech and vision, screenshots on demand or live sharing with Gemini Live",
+       "Live screen video and microphone audio in voice mode"
+      ],
+      [
+       "Models",
+       "ChatGPT, Gemini, OpenAI Realtime, OpenRouter, TrustedRouter, local models and compatible APIs",
+       "OpenAI models in ChatGPT"
+      ]
+     ],
+     "zh": [
+      [
+       "",
+       "开放天空",
+       "OpenAI 跳伞"
+      ],
+      [
+       "桌面",
+       "macOS、Windows 和 Linux 下载",
+       "适用于 macOS 26 或更高版本的 ChatGPT 桌面应用程序"
+      ],
+      [
+       "访问",
+       "根据麻省理工学院许可免费。内置命令无需帐户。托管模型可能需要额外付费。",
+       "符合资格的 ChatGPT Pro 计划和 Business Premium 席位"
+      ],
+      [
+       "语音和屏幕",
+       "本地语音和愿景、点播截图或与 Gemini Live 实时分享",
+       "语音模式下的实时屏幕视频和麦克风音频"
+      ],
+      [
+       "型号",
+       "ChatGPT、Gemini、OpenAI Realtime、OpenRouter、TrustedRouter、本地模型和兼容 API",
+       "ChatGPT 中的 OpenAI 模型"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Skydive availability varies by region. See OpenAI’s access guide and launch announcement for the December 2026 details.",
+     "zh": "跳伞服务的可用性因地区而异。有关 2026 年 12 月的详细信息，请参阅 OpenAI 的访问指南和发布公告。"
+    },
+    {
+     "k": "p",
+     "en": "Tokenstrom’s comparison of open-source Skydive alternatives recommends Opensky for Windows and Linux. You can check the latency measurements and inspect the test setup.",
+     "zh": "Tokenstrom 对开源 Skydive 替代方案的比较推荐适用于 Windows 和 Linux 的 Opensky。您可以检查延迟测量并检查测试设置。"
+    },
+    {
+     "k": "p",
+     "en": "I asked Opensky to open Chrome, find a pink Instax Mini 13 at JB Hi-Fi and check the review. Then I asked it to add the camera to my cart and show me the result. I stopped before checkout.",
+     "zh": "我让 Opensky 打开 Chrome，在 JB Hi-Fi 找到一台粉色的 Instax Mini 13，然后查看评论。然后我要求它将相机添加到我的购物车并向我显示结果。我在结账前停了下来。"
+    },
+    {
+     "k": "p",
+     "en": "Watch with captions · 33 seconds · Download the MP4 · Latency tests",
+     "zh": "带字幕观看 · 33 秒 · 下载 MP4 · 延迟测试"
+    },
+    {
+     "k": "p",
+     "en": "I recorded this on Linux with ChatGPT and GPT-6.3 Astra in Fast mode. The run took 73 seconds. I trimmed the pauses and added a generated voiceover and music.",
+     "zh": "我在 Linux 上使用 ChatGPT 和 GPT-6.3 Astra 以快速模式录制了此内容。运行时间为 73 秒。我修剪了停顿并添加了生成的画外音和音乐。"
+    },
+    {
+     "k": "p",
+     "en": "“Hey Opensky, can you open Chrome?” I play a few moves, hand over the game, then ask Opensky to put a screenshot of the board beside a poem in LibreOffice. We plan a night of stargazing in Excalidraw and pick a new desktop background from the Webb gallery.",
+     "zh": "“嘿 Opensky，你能打开 Chrome 吗？”我下了几步，交出游戏，然后要求 Opensky 将棋盘的屏幕截图放在 LibreOffice 中的一首诗旁边。我们计划在 Excalidraw 中观星一晚，并从 Webb 画廊中选择一个新的桌面背景。"
+    },
+    {
+     "k": "p",
+     "en": "Watch with captions · 3 min 40 s · MP4 · How I recorded it and image credits",
+     "zh": "带字幕观看 · 3 分 40 秒 · MP4 · 我如何录制它和图像制作人员"
+    },
+    {
+     "k": "p",
+     "en": "I edited together several real Linux runs, shortened the waits and added a voiceover. For unedited timings, see the latency tests.",
+     "zh": "我将几个真实的 Linux 运行编辑在一起，缩短了等待时间并添加了画外音。对于未经编辑的计时，请参阅延迟测试。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Type a request",
+       "Ask out loud"
+      ],
+      [
+       "Choose your connection and model",
+       "Check permissions before listening"
+      ],
+      [
+       "Stream with Gemini Live",
+       "Choose an OpenRouter model"
+      ],
+      [
+       "Use a model loaded in Studio",
+       "Ask MiniCPM about your screen offline"
+      ]
+     ],
+     "zh": [
+      [
+       "输入请求",
+       "大声询问"
+      ],
+      [
+       "选择您的连接和型号",
+       "收听前检查权限"
+      ],
+      [
+       "使用 Gemini Live 进行直播",
+       "选择 OpenRouter 型号"
+      ],
+      [
+       "使用 Studio 中加载的模型",
+       "询问 MiniCPM 有关您离线屏幕的信息"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "These screenshots show Opensky on macOS with sample data. Permission checks vary by desktop.",
+     "zh": "这些屏幕截图显示了 macOS 上的 Opensky 以及示例数据。权限检查因桌面而异。"
+    },
+    {
+     "k": "p",
+     "en": "“Scroll down” took 266 ms on my Mac with local Whisper and my ChatGPT subscription connected. I measured from the last voiced audio block to the first changed pixels in an offscreen Electron window. I picked GPT-6.1 Terra for harder requests. The scroll itself used zero screenshots, zero model calls and no OpenAI API key. With just Whisper, the median was 267 ms.",
+     "zh": "在连接了本地 Whisper 和 ChatGPT 订阅的 Mac 上，“向下滚动”花了 266 毫秒。我测量了屏幕外 Electron 窗口中从最后一个有声音频块到第一个变化的像素。我选择 GPT-6.1 Terra 来满足更困难的要求。卷轴本身使用了零截图、零模型调用并且没有 OpenAI API 密钥。仅使用 Whisper 时，中位数为 267 毫秒。"
+    },
+    {
+     "k": "p",
+     "en": "All 20 warm scrolls went the right way in 262–271 ms. I used generated speech on an M3 Max. A real microphone, OS input and physical display add work. Finding a button or finishing a task takes a different test.",
+     "zh": "所有 20 个温暖卷轴都在 262-271 毫秒内顺利完成。我在 M3 Max 上使用了生成的语音。真正的麦克风、操作系统输入和物理显示器增加了工作量。寻找按钮或完成任务需要不同的测试。"
+    },
+    {
+     "k": "p",
+     "en": "Get the same setup, see how it works and rerun the test → · Raw data · Engineering blog",
+     "zh": "获取相同的设置，查看其工作原理并重新运行测试 → · 原始数据 · 工程博客"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "I want to…",
+       "I’d start with",
+       "What I measured"
+      ],
+      [
+       "Get started with live screen sharing",
+       "Gemini 4 Live and a Google AI Studio key. One connection handles voice and screen updates.",
+       "1.31 s to request a label after a color change."
+      ],
+      [
+       "Navigate quickly with my ChatGPT plan",
+       "Local Whisper + ChatGPT via Codex. Select Terra if your account offers it.",
+       "266 ms to see a scroll in the test window. A request that needs ChatGPT takes longer."
+      ],
+      [
+       "Keep speech and images on my computer",
+       "Ollama + Whisper with qwen3-vl:2b-instruct, or a vision model in MonstarX Studio.",
+       "1.14 s for the 2B model to point at a control from a screenshot. Built-in scroll commands skip the vision model."
+      ]
+     ],
+     "zh": [
+      [
+       "我想……",
+       "我会从",
+       "我测量的"
+      ],
+      [
+       "开始实时屏幕共享",
+       "Gemini 4 Live 和 Google AI Studio 密钥。一个连接即可处理语音和屏幕更新。",
+       "颜色更改后需要 1.31 秒请求标签。"
+      ],
+      [
+       "使用我的 ChatGPT 计划快速导航",
+       "通过 Codex 的本地 Whisper + ChatGPT。如果您的帐户提供 Terra，请选择它。",
+       "266 毫秒才能在测试窗口中看到滚动。需要 ChatGPT 的请求需要更长的时间。"
+      ],
+      [
+       "将语音和图像保留在我的计算机上",
+       "Ollama + Whisper 与 qwen3-vl:2b-instruct，或 MonstarX Studio 中的视觉模型。",
+       "2B 模型从屏幕截图指向控件需要 1.14 秒。内置滚动命令会跳过视觉模型。"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Those are three different tasks. How I timed each one",
+     "zh": "这是三个不同的任务。我如何为每个人计时"
+    },
+    {
+     "k": "p",
+     "en": "I asked Gemini Live to label the background color on a simulated desktop. Halfway through the voice clip, I switched the screen from blue to red. All eight runs came back red, four per model.",
+     "zh": "我要求 Gemini Live 在模拟桌面上标记背景颜色。语音剪辑进行到一半时，我将屏幕从蓝色切换到红色。所有八次运行都返回红色，每个模型四次。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Live model",
+       "Time to connect",
+       "End of speech to first action request"
+      ],
+      [
+       "Gemini 4 Live · Google AI Studio",
+       "0.83 s",
+       "1.31 s"
+      ],
+      [
+       "Gemini 3.8 Live · OpenRouter",
+       "3.47 s",
+       "1.16 s"
+      ]
+     ],
+     "zh": [
+      [
+       "现场模特",
+       "连接时间",
+       "演讲结束到第一个行动请求"
+      ],
+      [
+       "Gemini 4 Live · 谷歌 AI Studio",
+       "0.83 s",
+       "1.31 s"
+      ],
+      [
+       "双子座3.8直播·OpenRouter",
+       "3.47 s",
+       "1.16 s"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "These are medians from real API calls with generated speech. Setup happens once per session. The second timer starts at the end of the clip and stops when an action is ready, before any click or keystroke. See all eight runs and try the test yourself.",
+     "zh": "这些是使用生成的语音进行的真实 API 调用的中值。每个会话进行一次设置。第二个计时器在剪辑结束时启动，并在动作准备好、任何单击或击键之前停止。查看所有八次运行并亲自尝试测试。"
+    },
+    {
+     "k": "p",
+     "en": "I asked each model to point at seven controls in the original screenshots. The clock starts with an image in memory and stops when Opensky has checked the proposed mark. Every attempt counts, including misses.",
+     "zh": "我要求每个模型指向原始屏幕截图中的七个控件。时钟从内存中的图像开始，并在 Opensky 检查了建议的标记后停止。每一次尝试都很重要，包括失败。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Vision model",
+       "Median wait",
+       "Points inside the control"
+      ],
+      [
+       "Qwen3-VL 2B · Ollama",
+       "1.14 s",
+       "7/7"
+      ],
+      [
+       "Gemma 3 4B · Ollama",
+       "1.58 s",
+       "1/7"
+      ],
+      [
+       "Qwen4 35B-A3B · MonstarX Studio",
+       "1.77 s",
+       "7/7"
+      ],
+      [
+       "Qwen3-VL 4B · Ollama",
+       "2.33 s",
+       "7/7"
+      ],
+      [
+       "Qwen3-VL 8B · Ollama",
+       "4.94 s",
+       "7/7"
+      ]
+     ],
+     "zh": [
+      [
+       "视觉模型",
+       "等待时间中位数",
+       "控件内的点"
+      ],
+      [
+       "Qwen3-VL 2B·奥拉马",
+       "1.14 s",
+       "7/7"
+      ],
+      [
+       "杰玛 3 4B · 奥拉玛",
+       "1.58 s",
+       "1/7"
+      ],
+      [
+       "Qwen4 35B-A3B · MonstarX Studio",
+       "1.77 s",
+       "7/7"
+      ],
+      [
+       "Qwen3-VL 4B·奥拉马",
+       "2.33 s",
+       "7/7"
+      ],
+      [
+       "Qwen3-VL 8B·奥拉马",
+       "4.94 s",
+       "7/7"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "MiniCPM Live answered a different question. I changed the color of a circle while speaking. It named the new color in all six warm trials, with a median wait of 1.31 s for text. Studio’s Memory Saver reduced the server’s sampled peak from 11.47 to 9.89 GiB in a separate session. MiniCPM can answer questions on its own. For desktop actions, choose a vision model and Whisper.",
+     "zh": "MiniCPM Live 回答了另一个问题。我一边说话一边改变了圆圈的颜色。它在所有六次暖色试验中命名了新颜色，文本等待时间中位数为 1.31 秒。 Studio 的 Memory Saver 在单独的会话中将服务器的采样峰值从 11.47 GiB 减少到 9.89 GiB。 MiniCPM 可以自行回答问题。对于桌面操作，请选择视觉模型和 Whisper。"
+    },
+    {
+     "k": "p",
+     "en": "Run locally · How I timed each task and corrected a scoring error · Raw results",
+     "zh": "本地运行 · 我如何为每项任务计时并纠正评分错误 · 原始结果"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI’s Skydive streams screen video and voice to the model while it works. Opensky’s closest option is Gemini Live. It streams speech and checks for screen changes about once a second. A change immediately after a frame can take nearly a second to show up.",
+     "zh": "OpenAI 的 Skydive 在模型工作时将屏幕视频和语音传输到模型。 Opensky 最接近的选择是 Gemini Live。它传输语音并大约每秒检查一次屏幕变化。一帧之后立即发生的更改可能需要近一秒钟才能显示。"
+    },
+    {
+     "k": "p",
+     "en": "For “scroll down” I took a shortcut. Whisper starts transcribing while Opensky waits for the pause at the end of the command. If you keep talking, Opensky throws away that early transcript. If you stop and the command matches, it can scroll immediately.",
+     "zh": "对于“向下滚动”，我走了一条捷径。 Whisper 开始转录，同时 Opensky 等待命令结束时的暂停。如果你继续说话，Opensky 就会扔掉早期的文字记录。如果您停止并且命令匹配，它可以立即滚动。"
+    },
+    {
+     "k": "p",
+     "en": "OpenAI’s speed test starts with new information on screen and ends with a click. My scroll test starts with the end of speech and measures a page moving. The results can’t establish which app is faster.",
+     "zh": "OpenAI 的速度测试从屏幕上显示新信息开始，到单击结束。我的滚动测试从语音结束开始并测量页面移动。结果无法确定哪个应用程序更快。"
+    },
+    {
+     "k": "p",
+     "en": "Open Settings → Connection → Help me choose for a recommendation. Compare the three setups or pick a provider below.",
+     "zh": "打开设置 → 连接 → 帮助我选择推荐。比较这三种设置或选择下面的提供商。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "In Settings → Connection",
+       "How it works",
+       "What you need"
+      ],
+      [
+       "ChatGPT subscription · Codex",
+       "Sends a voice clip and screenshot after you pause. With local Whisper, simple navigation runs on your computer and other requests send text and a screenshot.",
+       "Codex CLI signed in with ChatGPT. Choose a Voice model or enable Use local Whisper for voice."
+      ],
+      [
+       "Gemini Live · Google AI Studio",
+       "Streams audio and screen updates. Defaults to gemini-4-live.",
+       "Google Gemini API key"
+      ],
+      [
+       "Gemini Live · OpenRouter",
+       "Streams to google/gemini-3.8-live.",
+       "OpenRouter key with realtime access (alpha)"
+      ],
+      [
+       "OpenAI API · Realtime",
+       "Streams audio and sends screenshots as you speak. Defaults to gpt-realtime-2.1.",
+       "OpenAI API key with Realtime access. Billed separately from ChatGPT."
+      ],
+      [
+       "OpenAI-compatible API",
+       "Sends text and screenshots to your own Chat Completions endpoint.",
+       "Base URL, a model ID with image and tool support, and a key if required. Add local Whisper for voice."
+      ],
+      [
+       "DeepSeek API",
+       "Sends text and a screenshot on demand. Defaults to deepseek-flash with thinking off.",
+       "DeepSeek API key and optional local Whisper for voice."
+      ],
+      [
+       "Vercel AI Gateway",
+       "Sends text and a screenshot on demand. Defaults to google/gemini-4-neon-fast.",
+       "AI Gateway key and optional local Whisper for voice."
+      ],
+      [
+       "OpenRouter API",
+       "Sends a prompt or voice clip with a screenshot. Defaults to google/gemini-4-neon when available.",
+       "OpenRouter key and a model that supports images and tools. Look for Voice for audio."
+      ],
+      [
+       "TrustedRouter API",
+       "Sends prompts and screenshots on demand through TrustedRouter. Defaults to anthropic/claude-haiku-5.5.",
+       "TrustedRouter key and optional local Whisper for voice."
+      ],
+      [
+       "Ollama",
+       "Local commands and screen questions. Add Whisper for speech.",
+       "Ollama with qwen3-vl:2b-instruct or another installed vision model."
+      ],
+      [
+       "MonstarX Studio",
+       "Uses the vision model you’ve loaded in Studio. Add Whisper for speech.",
+       "The local API on this computer."
+      ],
+      [
+       "MiniCPM Live",
+       "Processes audio and a screen image every second on your computer. Replies in text and cannot click or type.",
+       "Studio’s MiniCPM server. No second model or API key."
+      ]
+     ],
+     "zh": [
+      [
+       "在设置→连接中",
+       "它是如何运作的",
+       "你需要什么"
+      ],
+      [
+       "ChatGPT 订阅 · Codex",
+       "暂停后发送语音剪辑和屏幕截图。通过本地 Whisper，您可以在计算机上运行简单的导航，而其他请求则发送文本和屏幕截图。",
+       "Codex CLI 使用 ChatGPT 登录。选择语音模型或启用使用本地耳语进行语音。"
+      ],
+      [
+       "双子座直播·谷歌AI Studio",
+       "传输音频和屏幕更新。默认为gemini-4-live。",
+       "谷歌双子座 API 密钥"
+      ],
+      [
+       "双子座直播·OpenRouter",
+       "流式传输至 google/gemini-3.8-live。",
+       "具有实时访问功能的 OpenRouter 密钥（alpha）"
+      ],
+      [
+       "OpenAI API · 实时",
+       "在您讲话时传输音频并发送屏幕截图。默认为 gpt-realtime-2.1。",
+       "具有实时访问功能的 OpenAI API 密钥。与 ChatGPT 分开计费。"
+      ],
+      [
+       "OpenAI 兼容 API",
+       "将文本和屏幕截图发送到您自己的聊天完成端点。",
+       "基本 URL、具有图像和工具支持的模型 ID，以及密钥（如果需要）。添加本地 Whisper 语音。"
+      ],
+      [
+       "深度搜索API",
+       "根据需要发送文本和屏幕截图。默认为 deepseek-flash 并带有思考功能。",
+       "DeepSeek API 密钥和可选的本地语音 Whisper。"
+      ],
+      [
+       "Vercel人工智能网关",
+       "根据需要发送文本和屏幕截图。默认为 google/gemini-4-neon-fast。",
+       "AI 网关密钥和可选的本地语音耳语。"
+      ],
+      [
+       "开放路由器API",
+       "发送带有屏幕截图的提示或语音片段。如果可用，则默认为 google/gemini-4-neon。",
+       "OpenRouter 密钥以及支持镜像和工具的模型。寻找语音以获取音频。"
+      ],
+      [
+       "可信路由器API",
+       "通过 TrustedRouter 按需发送提示和屏幕截图。默认为 anthropic/claude-haiku-5.5。",
+       "TrustedRouter 密钥和可选的本地语音耳语。"
+      ],
+      [
+       "奥拉玛",
+       "本地命令和屏幕问题。为语音添加耳语。",
+       "Ollama 带有 qwen3-vl:2b-instruct 或其他已安装的视觉模型。"
+      ],
+      [
+       "怪物X工作室",
+       "使用您在 Studio 中加载的视觉模型。为语音添加耳语。",
+       "此计算机上的本地 API。"
+      ],
+      [
+       "小每千次展示费用直播",
+       "计算机上每秒处理音频和屏幕图像。以文本形式回复，无法单击或键入。",
+       "Studio 的 MiniCPM 服务器。没有第二个模型或 API 密钥。"
+      ]
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Signing in, changing models and tuning voice speed",
+     "zh": "登录、更改模型和调整语音速度"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "ChatGPT. Select Sign in or run codex login. Opensky keeps Codex ready between requests. On supported models such as GPT-6.3 Astra, choosing Fast or Ultrafast also shortens the pause that ends a command from 360 to 260 ms. Both can use more of your allowance. If you pause mid-sentence, stick with Use Codex settings. A failed request never switches you to API billing.",
+      "Gemini Live. Use the mic to start sharing. Stop ends both streams. In text-only mode, Opensky sends images on demand. Replies appear as text in the bar.",
+      "OpenAI Realtime. Try GPT-Realtime-2.1 mini for short commands. Opensky uploads a screenshot when you start speaking and sends a fresh one if the screen has changed by the time you pause. Select a model or enter its ID. A saved choice overrides OPENSKY_MODEL.",
+      "OpenAI-compatible API. Open Settings → Connection and enter the model ID your gateway uses. With https://gateway.example.com/v1 as the base URL, Opensky sends requests to /v1/chat/completions. For a server on this computer, you can use an address like http://127.0.0.1:8080/v1. Leave the key blank for a server that accepts anonymous requests. For voice, start local Whisper and click Refresh. What the server receives and how to set an environment key. For Azure OpenAI, enter https://<resource>.openai.azure.com and use the deployment name as the model ID. Opensky adds /openai/v1/chat/completions to a bare resource URL. An explicit /openai/v1 base also works.",
+      "Vercel AI Gateway. In Settings → Connection, choose Vercel AI Gateway, paste your gateway key and pick a model. The default is Gemini 4 Neon Fast. It uses a higher-priced tier. For continuous voice and video, use Gemini Live · Google AI Studio with a Google key. The list shows models that advertise image input and tool calls. You can also enter a custom provider/model ID. For voice, start Whisper and click Refresh. Audio stays on your computer. Vercel and the model provider receive the transcript and screen images when you need the model.",
+      "DeepSeek. Choose DeepSeek API and paste your key. The list shows DeepSeek models that accept images. The default is deepseek-flash. Opensky turns thinking off so actions start sooner. For voice, start Whisper and click Refresh. Audio stays on your computer. DeepSeek receives the transcript and screen images when you need the model.",
+      "TrustedRouter. Choose TrustedRouter API and paste your key. The catalog shows models that advertise image input and tool calls. You can also enter a custom model ID. For voice, start local Whisper and click Refresh. What the provider receives.",
+      "API keys. Paste your key in Settings or set GEMINI_API_KEY, OPENROUTER_API_KEY, TRUSTEDROUTER_API_KEY, AI_GATEWAY_API_KEY, DEEPSEEK_API_KEY or OPENAI_API_KEY before launch. Both OpenRouter options share one key. Switching providers turns off automatic listening until you enable it again.",
+      "Ollama. Start Ollama, run ollama pull qwen3-vl:2b-instruct and select the model in Settings. Opensky connects to 127.0.0.1:11434. Disable Ollama’s cloud features for offline use."
+     ],
+     "zh": [
+      "聊天GPT。选择登录或运行 codex 登录。 Opensky 在请求之间保持 Codex 准备就绪。在受支持的型号（例如 GPT-6.3 Astra）上，选择“快速”或“超快”还会将结束命令的暂停时间从 360 毫秒缩短到 260 毫秒。两者都可以使用更多的津贴。如果您在句子中间暂停，请坚持使用 Codex 设置。失败的请求永远不会将您切换到 API 计费。",
+      "双子座直播。使用麦克风开始共享。 Stop 结束两个流。在纯文本模式下，Opensky 按需发送图像。回复在栏中显示为文本。",
+      "OpenAI 实时。尝试使用 GPT-Realtime-2.1 mini 来执行简短命令。当您开始讲话时，Opensky 会上传一张屏幕截图；如果您暂停时屏幕发生变化，Opensky 会发送一张新的屏幕截图。选择型号或输入其 ID。保存的选择会覆盖 OPENSKY_MODEL。",
+      "OpenAI 兼容 API。打开设置 → 连接并输入您的网关使用的型号 ID。 Opensky 使用 https://gateway.example.com/v1 作为基本 URL，将请求发送到 /v1/chat/completions。对于此计算机上的服务器，您可以使用类似 http://127.0.0.1:8080/v1 的地址。对于接受匿名请求的服务器，请将密钥留空。对于语音，启动本地 Whisper 并单击刷新。服务器接收什么以及如何设置环境密钥。对于 Azure OpenAI，输入 https://<resource>.openai.azure.com 并使用部署名称作为模型 ID。 Opensky 将 /openai/v1/chat/completions 添加到裸资源 URL。显式的 /openai/v1 基础也可以工作。",
+      "Vercel 人工智能网关。在设置 → 连接中，选择 Vercel AI Gateway，粘贴网关密钥并选择型号。默认为 Gemini 4 Neon Fast。它使用价格较高的层。要获得连续的语音和视频，请使用带有 Google 键的 Gemini Live · Google AI Studio。该列表显示了宣传图像输入和工具调用的模型。您还可以输入自定义提供商/模型 ID。对于语音，启动 Whisper 并单击刷新。音频保留在您的计算机上。当您需要模型时，Vercel 和模型提供商会收到脚本和屏幕图像。",
+      "深度搜索。选择 DeepSeek API 并粘贴您的密钥。该列表显示了接受图像的 DeepSeek 模型。默认为 deepseek-flash。 Opensky 会停止思考，以便更快地开始行动。对于语音，启动 Whisper 并单击刷新。音频保留在您的计算机上。当您需要模型时，DeepSeek 会收到文字记录和屏幕图像。",
+      "可信路由器。选择 TrustedRouter API 并粘贴您的密钥。该目录显示了宣传图像输入和工具调用的模型。您还可以输入自定义模型 ID。对于语音，启动本地 Whisper 并单击刷新。提供者收到什么。",
+      "API 密钥。在启动前将您的密钥粘贴到“设置”中或设置 GEMINI_API_KEY、OPENROUTER_API_KEY、TRUSTEDROUTER_API_KEY、AI_GATEWAY_API_KEY、DEEPSEEK_API_KEY 或 OPENAI_API_KEY。两个 OpenRouter 选项共享一个密钥。切换提供商会关闭自动侦听，直到您再次启用它。",
+      "奥拉马。启动 Ollama，运行 ollama pull qwen3-vl:2b-instruct 并在“设置”中选择模型。 Opensky 连接到 127.0.0.1:11434。禁用 Ollama 的云功能以供离线使用。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Opensky is free. Built-in commands and local models have no API fees. ChatGPT uses your Codex allowance.",
+     "zh": "Opensky 是免费的。内置命令和本地模型没有 API 费用。 ChatGPT 使用您的 Codex 津贴。"
+    },
+    {
+     "k": "p",
+     "en": "For paid APIs, I assumed 30 six-second voice commands per hour, one action and a follow-up per command, and a new session every three commands.",
+     "zh": "对于付费 API，我假设每小时 30 个 6 秒语音命令，每个命令一个操作和一个后续操作，每三个命令一个新会话。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Connection",
+       "1 hour",
+       "5 hours",
+       "8 hours"
+      ],
+      [
+       "OpenAI · GPT-Realtime-2.1 mini",
+       "$0.22",
+       "$1.10",
+       "$1.76"
+      ],
+      [
+       "OpenAI · GPT-Realtime-2.1",
+       "$1.33",
+       "$6.63",
+       "$10.61"
+      ],
+      [
+       "Vercel AI Gateway · Gemini 4 Neon Fast",
+       "$0.92",
+       "$4.58",
+       "$7.34"
+      ],
+      [
+       "DeepSeek · V4.1 Flash, off-peak",
+       "$0.02",
+       "$0.12",
+       "$0.20"
+      ],
+      [
+       "OpenRouter · Gemini 4 Neon",
+       "$0.55",
+       "$2.76",
+       "$4.41"
+      ],
+      [
+       "Gemini Live · 10 min of sharing per hour",
+       "$0.63",
+       "$3.15",
+       "$5.04"
+      ],
+      [
+       "Gemini Live · 60 min of sharing per hour",
+       "$3.08",
+       "$15.39",
+       "$24.63"
+      ]
+     ],
+     "zh": [
+      [
+       "连接方式",
+       "1小时",
+       "5小时",
+       "8小时"
+      ],
+      [
+       "OpenAI·GPT-Realtime-2.1 mini",
+       "$0.22",
+       "$1.10",
+       "$1.76"
+      ],
+      [
+       "OpenAI·GPT-Realtime-2.1",
+       "$1.33",
+       "$6.63",
+       "$10.61"
+      ],
+      [
+       "Vercel AI 网关·Gemini 4 Neon Fast",
+       "$0.92",
+       "$4.58",
+       "$7.34"
+      ],
+      [
+       "DeepSeek·V4.1 Flash，非高峰",
+       "$0.02",
+       "$0.12",
+       "$0.20"
+      ],
+      [
+       "OpenRouter·Gemini 4 Neon",
+       "$0.55",
+       "$2.76",
+       "$4.41"
+      ],
+      [
+       "Gemini Live · 每小时 10 分钟分享",
+       "$0.63",
+       "$3.15",
+       "$5.04"
+      ],
+      [
+       "Gemini Live · 每小时 60 分钟分享",
+       "$3.08",
+       "$15.39",
+       "$24.63"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Both Gemini Live estimates cover the same 30 commands. The difference is how long you leave sharing on between requests. DeepSeek charges double during peak hours (01:00–04:00 and 06:00–10:00 UTC on weekdays, except Chinese public holidays). See the rates and adjust the estimate for your own use. All amounts are in USD.",
+     "zh": "两个 Gemini Live 估计都涵盖相同的 30 个命令。区别在于您在请求之间保留共享的时间。 DeepSeek 在高峰时段（工作日 01:00–04:00 和 06:00–10:00 UTC，中国公众假期除外）收费双倍。查看费率并根据您自己的使用情况调整估算。所有金额均以美元为单位。"
+    },
+    {
+     "k": "p",
+     "en": "Type one command at a time to skip the model. If you’re already sharing your screen or mic, press Stop first to end that stream.",
+     "zh": "一次键入一个命令以跳过模型。如果您已经在共享屏幕或麦克风，请先按“停止”结束该流。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "8eb0b20de3",
+   "topic": "ai",
+   "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+   "source": "apple.com",
+   "image": "https://www.apple.com/newsroom/images/default/apple-logo-og.jpg?202612162321",
+   "lang": "en",
+   "score": 3.045,
+   "status": "full",
+   "title_en": "Micron and Apple expand partnership with American-made memory",
+   "title_zh": "美光和苹果扩大与美国制造内存的合作伙伴关系",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "PRESS RELEASE December 16, 2026",
+     "zh": "新闻稿 2026 年 12 月 16 日"
+    },
+    {
+     "k": "h",
+     "en": "Micron and Apple expand partnership with American‑made memory",
+     "zh": "美光和苹果扩大与美国制造内存的合作伙伴关系"
+    },
+    {
+     "k": "p",
+     "en": "The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab",
+     "zh": "两家公司将合作开发用于苹果蜂窝调制解调器的内存，该调制解调器将在美光弗吉尼亚工厂生产"
+    },
+    {
+     "k": "p",
+     "en": "BOISE, IDAHO, AND CUPERTINO, CALIFORNIA Micron Technology, Inc. (Nasdaq: MU) and Apple (Nasdaq: AAPL) today announced a set of strategic agreements that expand their long-standing partnership. At the center of the collaboration is the development of a memory solution to be integrated into Apple’s in-house 5G cellular modems. This partnership encompasses approximately $8.5 billion in direct financial commitments, which provide for memory product purchases from Micron’s Manassas, Virginia, facility.",
+     "zh": "爱达荷州博伊西和加利福尼亚州库比蒂诺 美光科技公司（纳斯达克股票代码：MU）和苹果公司（纳斯达克股票代码：AAPL）今天宣布了一系列战略协议，以扩大双方的长期合作伙伴关系。此次合作的核心是开发一种内存解决方案，并将其集成到 Apple 内部 5G 蜂窝调制解调器中。该合作伙伴关系包括约 85 亿美元的直接财务承诺，用于从美光位于弗吉尼亚州马纳萨斯的工厂购买内存产品。"
+    },
+    {
+     "k": "p",
+     "en": "This memory solution for cellular modems will be built on Micron’s 1α (1-alpha) process technology, marking the first production of LPDDR5X in the United States and the most advanced low-power DRAM ever manufactured domestically. Production is expected to begin in 2028 and last beyond 2030.",
+     "zh": "这种用于蜂窝调制解调器的内存解决方案将基于美光的 1α (1-alpha) 工艺技术构建，标志着美国首次生产 LPDDR5X，也是国内有史以来制造的最先进的低功耗 DRAM。预计生产将于 2028 年开始，并持续到 2030 年以后。"
+    },
+    {
+     "k": "p",
+     "en": "Micron will invest more than $1 billion to expand capacity in Manassas, bringing its total investment in Virginia to more than $3.5 billion over several years, and supporting more than 3,100 direct manufacturing and community jobs. It builds on the Virginia expansion plans Micron announced previously and its broader commitment to invest more than $250 billion in U.S. memory manufacturing and R & D amid robust demand that continues to exceed supply.",
+     "zh": "美光将投资超过 10 亿美元扩大马纳萨斯产能，未来几年其在弗吉尼亚州的投资总额将超过 35 亿美元，并支持超过 3,100 个直接制造业和社区就业岗位。该计划建立在美光之前宣布的弗吉尼亚扩张计划及其更广泛的承诺之上，即在需求持续超过供应的情况下，在美国内存制造和研发方面投资超过 2500 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "American-made memory from Manassas will support Apple’s goal of building an end-to-end domestic semiconductor supply chain, which Apple is pursuing through its American Manufacturing Program (AMP) and $600 billion commitment to the U.S. Micron is Apple’s latest AMP partner, joining others focused on elements of silicon production ranging from bare wafers to advanced packaging, all done in America.",
+     "zh": "来自马纳萨斯的美国制造内存将支持苹果公司建立端到端国内半导体供应链的目标，苹果公司正在通过其美国制造计划 (AMP) 以及对美国的 6000 亿美元承诺来实现这一目标。美光科技是苹果公司最新的 AMP 合作伙伴，与其他专注于从裸晶圆到先进封装等硅生产要素的公司一起，所有这些都在美国完成。"
+    },
+    {
+     "k": "p",
+     "en": "“Apple is committed to building an end-to-end silicon supply chain in America, as part of our $600 billion U.S. commitment,” said John Ternus, Apple’s CEO. “While memory for consumer products remains constrained, our announcement today is a step forward in producing new American-made memory. We’re thrilled to work with Micron to accelerate manufacturing in the United States.”",
+     "zh": "苹果首席执行官 John Ternus 表示：“苹果致力于在美国建立端到端的芯片供应链，这是我们 6000 亿美元美国承诺的一部分。” “虽然消费产品的内存仍然受到限制，但我们今天的宣布是在生产新型美国制造内存方面向前迈出的一步。我们很高兴与美光合作，加速美国的制造。”"
+    },
+    {
+     "k": "p",
+     "en": "“This is a defining moment for American technology. We are proud to bring together two great technology leaders to co-innovate for future Apple products, supported by the most advanced memory manufactured in the United States,” said Sanjay Mehrotra, Micron Technology’s chairman and CEO. “These agreements provide a strong framework for future collaboration, and we are excited to begin this new era of our partnership with Apple.”",
+     "zh": "美光科技董事长兼首席执行官桑杰·梅赫罗特拉 (Sanjay Mehrotra) 表示：“这是美国技术的决定性时刻。我们很自豪能够将两位伟大的技术领导者聚集在一起，在美国制造的最先进内存的支持下，共同创新未来的苹果产品。” “这些协议为未来的合作提供了强有力的框架，我们很高兴能够开始与苹果合作的新时代。”"
+    },
+    {
+     "k": "p",
+     "en": "Share article",
+     "zh": "分享文章"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "b5bd8a025f",
+   "topic": "tech",
+   "url": "https://seclists.org/oss-sec/2026/q4/1214",
+   "source": "seclists.org",
+   "image": "https://seclists.org/images/oss-sec-img.png",
+   "lang": "en",
+   "score": 2.18,
+   "status": "full",
+   "title_en": "Linux privilege escalation on every kernel from v4.20",
+   "title_zh": "从 v4.20 开始，每个内核上的 Linux 权限提升",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "oss-sec mailing list archives",
+     "zh": "oss-sec 邮件列表档案"
+    },
+    {
+     "k": "h",
+     "en": "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6",
+     "zh": "CVE-2026-145930“脏包装”：每个内核上的 Linux 权限从 v4.20 (2018) 升级到 v7.4-rc6"
+    },
+    {
+     "k": "p",
+     "en": "From: Juan Agustin Niccolini <juanagusnicco () gmail com>",
+     "zh": "发件人：Juan Agustin Niccolini <juanagusnicco () gmail com>"
+    },
+    {
+     "k": "p",
+     "en": "Date: Wed, 16 Dec 2026 12:22:28 -0500",
+     "zh": "日期：2026 年 12 月 16 日，星期三 12:22:28 -0500"
+    },
+    {
+     "k": "quote",
+     "en": "Hello everyone, I am writing to inform you about CVE-2026-145930, \"Dirty Wrap\", a vulnerability in kTLS (the Linux TLS module) that allows any unprivileged user to escalate privileges to root by overwriting the page cache of any file they can only read. The exploit linked below was confirmed effective in the 6 major distros with their default configuration unmodified. All supported stable branches are affected and a fix was shipped for each of them on 2026-12-14. Impact ------ Unprivileged user -> host root (6 confirmed distros, list linked below) Container -> host root at most, lateral movement between containers at least (Ubuntu 22.04, 24.04, and SLES 16.1) At least Ubuntu 22.04, 24.04 and SLES 16.1 on AWS load the module at boot or at login, making it reachable inside containers. Affected versions ----------------- Introduced in v4.20 (2018-12-23) with commit d829e9c4112b52f4f00195900fd4c685f61365ab Fixed in v7.4-rc6 (2026-12-06) with commit 80a141905909ae1f46938180e7fb8c7291363c9a The fix is available in stable releases 6.1.195, 6.6.165, 6.12.122, 6.18.68, and 7.3.9. Source: kernel.org CNA - https://lore.kernel.org/linux-cve-announce/2026121619-CVE-2026-145930-41d3@gregkh/T/#u Note that distribution kernels can be affected outside this range. RHEL 8.10, for example, ships a 4.18 kernel that has the vulnerable code backported, and the exploit works on it. For the list of cases the exploit was tested on, see https://agus.red/DirtyWrap#who Mitigation ---------- Until a fixed kernel is installed, prevent the vulnerable module from loading: echo \"install tls /bin/false\" | sudo tee /etc/modprobe.d/dirtywrap.conf sudo modprobe -r bonding tls Then check that lsmod | grep -w tls prints nothing. Blacklisting tls is not enough. Restricting unprivileged user namespaces only works if nothing else loads tls, which is not the case on Ubuntu 22.04, 24.04 and SLES 16.1 on AWS: they load tls on their own. Bug summary ----------- kTLS builds each record as a ring of memory pieces: buffers that send() copies into, and pages that splice() adds without a copy, which can be the page cache of a file the caller can only read. The only thing that keeps send() from writing into the spliced pages is a cursor left behind by the previous call. It was designed for bookkeeping, and nothing checks it. After a splice the cursor points at the first free slot, which is right only if the next send() adds an entry there. If the caller makes send()'s memory start exactly where the last entry ends, the kernel extends that entry instead. The cursor is left on an empty slot, and the copy wraps around the ring and writes the caller's bytes into the record's first entry: the spliced file's page cache. Summarized from: https://agus.red/DirtyWrap#bug Exploitation ------------ An unprivileged user or process abuses this bug to overwrite the page cache of /bin/su, a program that runs as root, to make it give root privileges to anything that runs it next. The exploit is deterministic on mainline v6.5 and later and a race condition winnable in a second before v6.5. The exploit is available here: https://agus.red/DirtyWrap#exploit And here: https://github.com/agusnicco/DirtyWrap Credits ------- Discovered by: Kyle Zeng, Eddy Tsalolikhin, and Juan Agustin Niccolini Fixed by: Juan Agustin Niccolini Exploit developed by: Juan Agustin Niccolini Kyle Zeng was the first to send a public patch for the bug. Thanks to Willem de Bruijn for reviewing and merging the fix. Further references ------------------ The technical writeup is available here: https://agus.red/DirtyWrap The fix is available here: https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80a141905909ae1f46938180e7fb8c7291363c9a cve.org entry for the CVE: https://www.cve.org/CVERecord?id=CVE-2026-145930 I am happy to answer any questions. You may reply to this email or email in private if preferred. Best, Juan Agustin Niccolini juanagusnicco () gmail com https://agus.red",
+     "zh": "大家好，我写这封信是为了通知您有关 CVE-2026-145930“Dirty Wrap”的信息，这是 kTLS（Linux TLS 模块）中的一个漏洞，允许任何非特权用户通过覆盖他们只能读取的任何文件的页面缓存来将权限升级为 root。下面链接的漏洞已被证实在 6 个主要发行版中有效，且其默认配置未修改。所有受支持的稳定分支都会受到影响，并于 2026 年 12 月 14 日为每个分支提供了修复程序。影响 ------ 非特权用户 -> 主机根（6 个已确认的发行版，下面链接列表） 容器 -> 最多主机根，至少在容器之间横向移动（Ubuntu 22.04、24.04 和 SLES 16.1） AWS 上的 Ubuntu 22.04、24.04 和 SLES 16.1 至少在启动或登录时加载模块，使其在容器内可访问。受影响的版本 ----------------- 在 v4.20 (2018-12-23) 中引入并提交 d829e9c4112b52f4f00195900fd4c685f61365ab 在 v7.4-rc6 (2026-12-06) 中修复并提交80a141905909ae1f46938180e7fb8c7291363c9a 该修复程序在稳定版本 6.1.195、6.6.165、6.12.122、6.18.68 和 7.3.9 中提供。来源：kernel.org CNA - https://lore.kernel.org/linux-cve-announce/2026121619-CVE-2026-145930-41d3@gregkh/T/#u 请注意，超出此范围的分发内核可能会受到影响。例如，RHEL 8.10 附带了一个 4.18 内核，该内核向后移植了易受攻击的代码，并且漏洞利用程序可以在该内核上运行。有关测试该漏洞的案例列表，请参阅 https://agus.red/DirtyWrap#who 缓解 ---------- 在安装固定内核之前，防止加载易受攻击的模块： echo \"install tls /bin/false\" | sudo tee /etc/modprobe.d/dirtywrap.conf sudo modprobe -rbonding tls 然后检查 lsmod | grep -w tls 不打印任何内容。将 tls 列入黑名单还不够。仅当没有其他内容加载 tls 时，限制非特权用户命名空间才有效，而 AWS 上的 Ubuntu 22.04、24.04 和 SLES 16.1 上的情况并非如此：它们自行加载 tls。 Bug 摘要 ----------- kTLS 将每条记录构建为一个内存片段环：send() 复制到的缓冲区，以及 splice() 在没有副本的情况下添加的页面，这可以是调用者只能读取的文件的页面缓存。唯一阻止 send() 写入拼接页面的是前一个调用留下的游标。它是为簿记而设计的，没有任何东西可以检查它。拼接后，光标指向第一个空闲槽，只有当下一个 send() 在那里添加一个条目时，这才是正确的。如果调用者使 send() 的内存恰好从最后一个条目结束的地方开始，则内核会扩展该条目。光标留在空槽上，副本环绕环并将调用者的字节写入记录的第一个条目：拼接文件的页面缓存。总结自：https://agus.red/DirtyWrap#bug 漏洞利用 ------------ 非特权用户或进程滥用此错误来覆盖 /bin/su（一个以 root 身份运行的程序）的页面缓存，使其向接下来运行它的任何程序授予 root 权限。该漏洞在主线 v6.5 及更高版本上是确定性的，并且在 v6.5 之前的一秒内可赢得竞争条件。该漏洞可在此处获取：https://agus.red/DirtyWrap#exploit 在此：https://github.com/agusnicco/DirtyWrap 积分 ---------- 发现者：Kyle Zeng、Eddy Tsalolikhin 和 Juan Agustin Niccolini 修复者：Juan Agustin Niccolini 漏洞开发者：Juan Agustin Niccolini Kyle Zeng 是第一个发送该错误公共补丁的人。感谢 Willem de Bruijn 审查并合并了修复程序。更多参考 ------------------ 技术文章可在此处获取：https://agus.red/DirtyWrap 修复可在此处获取：https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=80a141905909ae1f46938180e7fb8c7291363c9a CVE 的 cve.org 条目： https://www.cve.org/CVERecord?id=CVE-2026-145930 我很乐意回答任何问题。如果愿意，您可以回复此电子邮件或私下电子邮件。最好的，胡安·奥古斯丁·尼科利尼 juanagusnicco () gmail com https://agus.red"
+    },
+    {
+     "k": "h",
+     "en": "Current thread:",
+     "zh": "当前线程："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "CVE-2026-145930 \"Dirty Wrap\": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6 Juan Agustin Niccolini (Dec 16)"
+     ],
+     "zh": [
+      "CVE-2026-145930“脏包装”：每个内核上的 Linux 权限从 v4.20 (2018) 升级到 v7.4-rc6 Juan Agustin Niccolini（12 月 16 日）"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a71bd50541",
+   "topic": "tech",
+   "url": "https://dev.meta.ai/models/muse-ember",
+   "source": "dev.meta.ai",
+   "image": "https://scontent-sea5-1.xx.fbcdn.net/v/t39.2365-6/895292251_1469043251991755_4974222624759695634_n.png?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=aa6a2f&_nc_ohc=CDmr2utynl8Q7kNvwG9i93j&_nc_oc=Adq2Sj4z-2c5jDPGD8Xq5kaNmAqe3rX4TuIEwxmwAkxPvCiAMQeWgrTazqion6xlWLY&_nc_zt=14&_nc_ht=scontent-sea5-1.xx&edm=ADsB9xMEAAAA&_nc_gid=HrZ61wDJ4wVrcxr1PTOGqw&oh=00_AQVuNr4NQ6I-RPMEXj7AuZalkaFUtWR9MW82ytI9J0Axdw&oe=6B292458",
+   "lang": "en",
+   "score": 2.084,
+   "status": "full",
+   "title_en": "Muse Ember 1.1",
+   "title_zh": "缪斯灰烬 1.1",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Meet Muse Ember 1.1",
+     "zh": "认识缪斯灰烬 1.1"
+    },
+    {
+     "k": "h",
+     "en": "Introducing Muse Ember 1.1",
+     "zh": "Muse Ember 1.1 简介"
+    },
+    {
+     "k": "h",
+     "en": "Muse Ember 1.1 benchmarks",
+     "zh": "Muse Ember 1.1 基准测试"
+    },
+    {
+     "k": "p",
+     "en": "Muse Ember 1.1 (max)",
+     "zh": "缪斯灰烬 1.1（最大）"
+    },
+    {
+     "k": "p",
+     "en": "Muse Ember 1.0 (max)",
+     "zh": "缪斯灰烬 1.0（最大）"
+    },
+    {
+     "k": "p",
+     "en": "Claude Haiku 5.5 (max)",
+     "zh": "克劳德俳句 5.5（最大）"
+    },
+    {
+     "k": "p",
+     "en": "GPT-6 Luna (max)",
+     "zh": "GPT-6 露娜（最大）"
+    },
+    {
+     "k": "p",
+     "en": "Agents",
+     "zh": "代理商"
+    },
+    {
+     "k": "p",
+     "en": "AutomationBench-AA",
+     "zh": "自动化工作台-AA"
+    },
+    {
+     "k": "p",
+     "en": "42.2",
+     "zh": "42.2"
+    },
+    {
+     "k": "p",
+     "en": "37.8",
+     "zh": "37.8"
+    },
+    {
+     "k": "p",
+     "en": "13.9",
+     "zh": "13.9"
+    },
+    {
+     "k": "p",
+     "en": "20.2",
+     "zh": "20.2"
+    },
+    {
+     "k": "p",
+     "en": "Agents' Last Exam",
+     "zh": "特工最后考试"
+    },
+    {
+     "k": "p",
+     "en": "66.4",
+     "zh": "66.4"
+    },
+    {
+     "k": "p",
+     "en": "61.6",
+     "zh": "61.6"
+    },
+    {
+     "k": "p",
+     "en": "57.0",
+     "zh": "57.0"
+    },
+    {
+     "k": "p",
+     "en": "57.1",
+     "zh": "57.1"
+    },
+    {
+     "k": "p",
+     "en": "Personal Superintelligence Index",
+     "zh": "个人超级智力指数"
+    },
+    {
+     "k": "p",
+     "en": "50.6",
+     "zh": "50.6"
+    },
+    {
+     "k": "p",
+     "en": "46.7",
+     "zh": "46.7"
+    },
+    {
+     "k": "p",
+     "en": "36.1",
+     "zh": "36.1"
+    },
+    {
+     "k": "p",
+     "en": "37.0",
+     "zh": "37.0"
+    },
+    {
+     "k": "p",
+     "en": "Agent Arena Index",
+     "zh": "特工竞技场指数"
+    },
+    {
+     "k": "p",
+     "en": "1,125",
+     "zh": "1,125"
+    },
+    {
+     "k": "p",
+     "en": "1,098",
+     "zh": "1,098"
+    },
+    {
+     "k": "p",
+     "en": "1,103",
+     "zh": "1,103 人"
+    },
+    {
+     "k": "p",
+     "en": "(high)",
+     "zh": "（高）"
+    },
+    {
+     "k": "p",
+     "en": "1,100",
+     "zh": "1,100"
+    },
+    {
+     "k": "p",
+     "en": "Coding",
+     "zh": "编码"
+    },
+    {
+     "k": "p",
+     "en": "Terminal-Bench 4.1-AA",
+     "zh": "终端工作台 4.1-AA"
+    },
+    {
+     "k": "p",
+     "en": "54.0",
+     "zh": "54.0"
+    },
+    {
+     "k": "p",
+     "en": "41.9",
+     "zh": "41.9"
+    },
+    {
+     "k": "p",
+     "en": "33.3",
+     "zh": "33.3"
+    },
+    {
+     "k": "p",
+     "en": "12.6",
+     "zh": "12.6"
+    },
+    {
+     "k": "p",
+     "en": "Coding Agent Index-AA",
+     "zh": "编码剂索引-AA"
+    },
+    {
+     "k": "p",
+     "en": "46",
+     "zh": "46"
+    },
+    {
+     "k": "p",
+     "en": "40",
+     "zh": "40"
+    },
+    {
+     "k": "p",
+     "en": "30",
+     "zh": "30"
+    },
+    {
+     "k": "p",
+     "en": "26",
+     "zh": "26"
+    },
+    {
+     "k": "p",
+     "en": "FrontierCode 2.0.1-AA",
+     "zh": "FrontierCode 2.0.1-AA"
+    },
+    {
+     "k": "p",
+     "en": "29.7",
+     "zh": "29.7"
+    },
+    {
+     "k": "p",
+     "en": "27.0",
+     "zh": "27.0"
+    },
+    {
+     "k": "p",
+     "en": "34.9",
+     "zh": "34.9"
+    },
+    {
+     "k": "p",
+     "en": "25.2",
+     "zh": "25.2"
+    },
+    {
+     "k": "p",
+     "en": "Arena-3D (Elo)",
+     "zh": "Arena-3D（Elo）"
+    },
+    {
+     "k": "p",
+     "en": "1,690",
+     "zh": "1,690"
+    },
+    {
+     "k": "p",
+     "en": "1,577",
+     "zh": "1,577"
+    },
+    {
+     "k": "p",
+     "en": "1,630",
+     "zh": "1,630"
+    },
+    {
+     "k": "p",
+     "en": "(high)",
+     "zh": "（高）"
+    },
+    {
+     "k": "p",
+     "en": "1,586",
+     "zh": "1,586"
+    },
+    {
+     "k": "p",
+     "en": "Multimodal",
+     "zh": "多式联运"
+    },
+    {
+     "k": "p",
+     "en": "GDP.pdf-AA",
+     "zh": "GDP.pdf-AA"
+    },
+    {
+     "k": "p",
+     "en": "27.4",
+     "zh": "27.4"
+    },
+    {
+     "k": "p",
+     "en": "22.8",
+     "zh": "22.8"
+    },
+    {
+     "k": "p",
+     "en": "20.8",
+     "zh": "20.8"
+    },
+    {
+     "k": "p",
+     "en": "22.8",
+     "zh": "22.8"
+    },
+    {
+     "k": "p",
+     "en": "OSWorld 2.1",
+     "zh": "操作系统世界2.1"
+    },
+    {
+     "k": "p",
+     "en": "75.7",
+     "zh": "75.7"
+    },
+    {
+     "k": "p",
+     "en": "(partial)",
+     "zh": "（部分）"
+    },
+    {
+     "k": "p",
+     "en": "39.1",
+     "zh": "39.1"
+    },
+    {
+     "k": "p",
+     "en": "(binary)",
+     "zh": "（二进制）"
+    },
+    {
+     "k": "p",
+     "en": "69.5",
+     "zh": "69.5"
+    },
+    {
+     "k": "p",
+     "en": "(partial)",
+     "zh": "（部分）"
+    },
+    {
+     "k": "p",
+     "en": "33.8",
+     "zh": "33.8"
+    },
+    {
+     "k": "p",
+     "en": "(binary)",
+     "zh": "（二进制）"
+    },
+    {
+     "k": "p",
+     "en": "68.9",
+     "zh": "68.9"
+    },
+    {
+     "k": "p",
+     "en": "(partial)",
+     "zh": "（部分）"
+    },
+    {
+     "k": "p",
+     "en": "27.8",
+     "zh": "27.8"
+    },
+    {
+     "k": "p",
+     "en": "(binary)",
+     "zh": "（二进制）"
+    },
+    {
+     "k": "p",
+     "en": "50.5",
+     "zh": "50.5"
+    },
+    {
+     "k": "p",
+     "en": "(partial)",
+     "zh": "（部分）"
+    },
+    {
+     "k": "p",
+     "en": "17.0",
+     "zh": "17.0"
+    },
+    {
+     "k": "p",
+     "en": "(binary)",
+     "zh": "（二进制）"
+    },
+    {
+     "k": "p",
+     "en": "PerceptionBench (w/ tools)",
+     "zh": "PerceptionBench（带工具）"
+    },
+    {
+     "k": "p",
+     "en": "84.2",
+     "zh": "84.2"
+    },
+    {
+     "k": "p",
+     "en": "80.6",
+     "zh": "80.6"
+    },
+    {
+     "k": "p",
+     "en": "78.6",
+     "zh": "78.6"
+    },
+    {
+     "k": "p",
+     "en": "62.8",
+     "zh": "62.8"
+    },
+    {
+     "k": "p",
+     "en": "General",
+     "zh": "一般"
+    },
+    {
+     "k": "p",
+     "en": "Artificial Analysis Index",
+     "zh": "人工分析指数"
+    },
+    {
+     "k": "p",
+     "en": "41",
+     "zh": "41"
+    },
+    {
+     "k": "p",
+     "en": "36",
+     "zh": "36"
+    },
+    {
+     "k": "p",
+     "en": "37",
+     "zh": "37"
+    },
+    {
+     "k": "p",
+     "en": "28",
+     "zh": "28"
+    },
+    {
+     "k": "p",
+     "en": "Vals Index",
+     "zh": "瓦尔斯指数"
+    },
+    {
+     "k": "p",
+     "en": "61.7",
+     "zh": "61.7"
+    },
+    {
+     "k": "p",
+     "en": "58.1",
+     "zh": "58.1"
+    },
+    {
+     "k": "p",
+     "en": "57.0",
+     "zh": "57.0"
+    },
+    {
+     "k": "p",
+     "en": "50.3",
+     "zh": "50.3"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "46a107ca09",
+   "topic": "tech",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+   "source": "blog.google",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+   "lang": "en",
+   "score": 2.073,
+   "status": "full",
+   "title_en": "Gemini Live 1 and Gemini Live Duplex 1",
+   "title_zh": "Gemini Live 1 和 Gemini Live Duplex 1",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+     "zh": "使用 Gemini Live 1 和 Gemini Live Duplex 1 推动自然对话的前沿"
+    },
+    {
+     "k": "p",
+     "en": "Today, we’re introducing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+     "zh": "今天，我们推出 Gemini Live 1 和 Gemini Live Duplex 1，推动自然、实时音频和视频对话的前沿。"
+    },
+    {
+     "k": "p",
+     "en": "Both models share an upgraded foundation from our Gemini 4 Live model — with warmer, more natural, expressive voices and real-time video and screen understanding. They also adopt the new naming system introduced in our Gemini Transcribe 1 release to mark a new era of audio models. Each model is designed for a distinct role:",
+     "zh": "两款型号均采用 Gemini 4 Live 型号的升级版基础 — 具有更温暖、更自然、更具表现力的声音以及实时视频和屏幕理解。他们还采用了 Gemini Transcribe 1 版本中引入的新命名系统，标志着音频模型的新时代。每个模型都是针对不同的角色而设计的："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Gemini Live 1: The next generation of our production-grade real-time dialogue model to power voice agents at global scale across 70+ languages and 2000+ voices, upgraded with stronger multilingual task completion and smoother narration while thinking and executing multi-step tool calls.",
+      "Gemini Live Duplex 1: Our first full-duplex model that can see, listen, and talk at the same time — built as a real-time collaborator that actively listens, chimes in, and reacts live to what you show it. Primarily optimized for English, it also supports 2000+ voices."
+     ],
+     "zh": [
+      "Gemini Live 1：我们的下一代生产级实时对话模型，为全球范围内的语音代理提供支持，涵盖 70 多种语言和 2000 多种语音，经过升级，在思考和执行多步骤工具调用时具有更强大的多语言任务完成能力和更流畅的旁白。",
+      "Gemini Live Duplex 1：我们的第一个全双工模型，可以同时看、听和说话 - 构建为一个实时协作者，可以主动聆听、插话并对您显示的内容做出实时反应。主要针对英语进行优化，还支持 2000 多种语音。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Starting today, you can try Gemini Live 1 and Gemini Live Duplex 1 in Google AI Studio and build with them via the Live Interactions API. Gemini Live 1 is available today across Gemini Live on mobile in the Gemini app.",
+     "zh": "从今天开始，您可以在 Google AI Studio 中尝试 Gemini Live 1 和 Gemini Live Duplex 1，并通过 Live Interactions API 使用它们进行构建。 Gemini Live 1 现已在移动设备上的 Gemini 应用程序中提供。"
+    },
+    {
+     "k": "h",
+     "en": "Frontier-level real-time conversation models",
+     "zh": "前沿级实时对话模型"
+    },
+    {
+     "k": "p",
+     "en": "On the Artificial Analysis Speech-to-Speech Index, which measures audio dialogue models across task completion, reasoning, and human preference, Gemini Live Duplex 1 debuts at #1 overall while Gemini Live 1 climbs to #3. Gemini Live Duplex 1 also sets a new bar on the Pareto frontier of conversational quality and task completion, pairing top human preference with strong task accuracy. Both models also lead on Hume’s overall Real World VoiceEQ leaderboard, which measures a model's ability to maintain naturalness of voice and conversation quality under challenging and adversarial conditions.",
+     "zh": "在人工分析语音到语音指数（该指数衡量任务完成情况、推理和人类偏好等方面的音频对话模型）中，Gemini Live Duplex 1 首次亮相总体排名第一，而 Gemini Live 1 则攀升至第三。 Gemini Live Duplex 1 还在对话质量和任务完成的帕累托前沿设立了新的标准，将人类的最高偏好与强大的任务准确性相结合。这两个模型还在 Hume 的整体 Real World VoiceEQ 排行榜上名列前茅，该排行榜衡量模型在具有挑战性和对抗性的条件下保持语音自然度和对话质量的能力。"
+    },
+    {
+     "k": "p",
+     "en": "Implicit context caching is now supported on both models with a 95% discount on cached input tokens, helping lower costs for long, multi-turn voice agent sessions.",
+     "zh": "现在，两种型号均支持隐式上下文缓存，缓存输入令牌可享受 95% 的折扣，有助于降低长时间、多轮语音代理会话的成本。"
+    },
+    {
+     "k": "h",
+     "en": "Powering natural, real-time audio-visual conversations with Gemini Live Duplex 1",
+     "zh": "使用 Gemini Live Duplex 1 实现自然、实时的视听对话"
+    },
+    {
+     "k": "p",
+     "en": "Moving beyond turn-taking changes how you work with AI. You can think out loud, show what you're looking at, and riff on ideas in real time instead of waiting your turn to speak.",
+     "zh": "超越轮流改变你使用人工智能的方式。您可以大声思考，展示您正在查看的内容，并实时即兴表达想法，而无需等待轮到您发言。"
+    },
+    {
+     "k": "h",
+     "en": "Sharing the conversational floor",
+     "zh": "共享对话楼层"
+    },
+    {
+     "k": "p",
+     "en": "Real human collaboration can be messy, half-formed, and overlapping. Even fast voice AI still relies on rigid turn-taking: you finish a request, wait for a reply, and if you drop in a quick \"yeah\" or \"got it\" while the model is talking, it abruptly cuts off and forces a pause.",
+     "zh": "真正的人类协作可能是混乱的、半成形的和重叠的。即使是快速的语音人工智能仍然依赖于严格的轮流：你完成一个请求，等待回复，如果你在模型说话时快速地说“是”或“明白”，它会突然中断并强制暂停。"
+    },
+    {
+     "k": "p",
+     "en": "Gemini Live Duplex 1 takes a different approach, acting as a real-time collaborator that shares the conversational floor with you:",
+     "zh": "Gemini Live Duplex 1 采用不同的方法，充当实时协作者，与您共享对话楼层："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Natural conversational flow: You can think out loud, pause mid-sentence, or drop in quick acknowledgements without halting Gemini’s train of thought, and still redirect the conversation quickly whenever you want to steer.",
+      "Active listening: Gemini stays engaged while you speak, offering brief cues like \"mm-hmm,\" \"right,\" or a quick laugh so you know it’s following along, and chiming in naturally when there’s an opening.",
+      "Proactive, bidirectional interruption: Gemini Live Duplex 1 can also interject mid-thought to catch a mistake, push back in a live debate, or react in the moment while you brainstorm and critique ideas together."
+     ],
+     "zh": [
+      "自然的对话流程：你可以大声思考，在句子中间暂停，或者快速致谢，而不会中断双子座的思路，并且在你想要引导时仍然可以快速改变对话方向。",
+      "积极倾听：当你说话时，双子座会保持专注，提供简短的提示，例如“嗯嗯”、“对”或快笑一下，这样你就知道它在跟进，并在有空缺时自然地插话。",
+      "主动、双向打断：Gemini Live Duplex 1 还可以插入思考中的内容以发现错误，在现场辩论中进行反驳，或者在你们一起集思广益和批评想法时立即做出反应。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "This fluidity also shows up in the benchmarks: Gemini Live Duplex 1 leads Full-Duplex-Bench v1.5 — which measures how models handle interruptions, listening cues, and background chatter—with an 88.4% average.",
+     "zh": "这种流动性也体现在基准测试中：Gemini Live Duplex 1 领先于 Full-Duplex-Bench v1.5（衡量模型如何处理中断、聆听提示和背景杂音），平均得分为 88.4%。"
+    },
+    {
+     "k": "p",
+     "en": "Full-Duplex-Bench v1.5 four-task average (user interruption, listener cues, background speech, and side conversations.",
+     "zh": "Full-Duplex-Bench v1.5 四任务平均值（用户中断、听众提示、背景语音和旁白）。"
+    },
+    {
+     "k": "h",
+     "en": "Seeing, listening, and talking all at once",
+     "zh": "一次看、听、说"
+    },
+    {
+     "k": "p",
+     "en": "While both Gemini Live models can see your camera and screen when granted access, Gemini Live Duplex 1 keeps watching even while it speaks, so you can share what’s in front of you and react together in real time. Turning the video on keeps the conversation fast and fluid with sharp real-time visual understanding.",
+     "zh": "虽然两种 Gemini Live 型号在获得访问权限后都可以看到您的摄像头和屏幕，但 Gemini Live Duplex 1 即使在说话时也会持续观看，因此您可以分享眼前的内容并实时做出反应。打开视频可以使对话快速流畅，并具有清晰的实时视觉理解。"
+    },
+    {
+     "k": "p",
+     "en": "Under the hood, Gemini Live Duplex 1 weaves incoming audio, live video, and its own speech into a single continuous stream, so it keeps watching while it speaks without slowing down.",
+     "zh": "在引擎盖下，Gemini Live Duplex 1 将传入的音频、实时视频和自己的语音编织成一个连续的流，因此它可以在说话的同时继续观看，而不会减慢速度。"
+    },
+    {
+     "k": "p",
+     "en": "What full-duplex with video looks like: three continuous tracks—your video, your audio, and Gemini’s audio—running in parallel rather than taking turns. Because none of the streams have to pause, Gemini Live Duplex 1 keeps watching and listening even while it speaks—catching a visual mistake, offering cues, and yielding the moment you redirect.",
+     "zh": "全双工视频是什么样的：三个连续的轨道——您的视频、您的音频和 Gemini 的音频——并行运行而不是轮流运行。由于所有直播都无需暂停，因此 Gemini Live Duplex 1 即使在说话时也能持续观看和聆听，捕捉视觉错误、提供提示，并在您重定向时进行切换。"
+    },
+    {
+     "k": "h",
+     "en": "Introducing LiveAV-Bench: A new way to benchmark real-time audio-visual models",
+     "zh": "LiveAV-Bench 简介：实时视听模型基准测试的新方法"
+    },
+    {
+     "k": "p",
+     "en": "Most existing full-duplex benchmarks test audio in isolation, leaving live video largely unmeasured. To test Gemini Live Duplex 1's real-time audio-visual capabilities, we're also introducing LiveAV-Bench, a new benchmark built to evaluate real-time audio and video conversation together.",
+     "zh": "大多数现有的全双工基准测试都是单独测试音频，而很大程度上无法测量实时视频。为了测试 Gemini Live Duplex 1 的实时视听功能，我们还推出了 LiveAV-Bench，这是一个旨在一起评估实时音频和视频对话的新基准。"
+    },
+    {
+     "k": "p",
+     "en": "LiveAV-Bench tests whether spoken turn-taking and interruption handling hold up while live video is streaming. It also measures real-time visual Q&A, screen understanding, and how well models avoid visual hallucinations as scenes change. By sharing this work, we want to give researchers and developers a shared standard for measuring and advancing full-duplex audio-visual AI. Read the research paper for the full methodology and results.",
+     "zh": "LiveAV-Bench 测试实时视频流传输时语音轮流和中断处理是否有效。它还测量实时视觉问答、屏幕理解以及模型在场景变化时避免视觉幻觉的程度。通过分享这项工作，我们希望为研究人员和开发人员提供一个衡量和推进全双工视听 AI 的共享标准。阅读研究论文以了解完整的方法和结果。"
+    },
+    {
+     "k": "p",
+     "en": "LiveAV-Bench results measuring conversational naturalness, response speed, and visual intelligence while live video is streaming.",
+     "zh": "LiveAV-Bench 结果衡量实时视频流传输时的对话自然度、响应速度和视觉智能。"
+    },
+    {
+     "k": "h",
+     "en": "Scaling voice agents with Gemini Live 1",
+     "zh": "使用 Gemini Live 1 扩展语音代理"
+    },
+    {
+     "k": "p",
+     "en": "Beyond Gemini Live Duplex 1, we’re also introducing Gemini Live 1, built for voice agents running in production at global scale. The model addresses the most pressing developer feedback: better voice quality, caching for more scalable pricing, and stronger task completion across languages.",
+     "zh": "除了 Gemini Live Duplex 1 之外，我们还推出了 Gemini Live 1，它专为在全球范围内生产环境中运行的语音代理而构建。该模型解决了最紧迫的开发人员反馈：更好的语音质量、缓存以实现更可扩展的定价以及更强的跨语言任务完成能力。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Higher voice quality: Similar to Gemini Live Duplex 1, Gemini Live 1 brings real-time dialogue voice quality comparable to our text-to-speech models, delivering warmer, clearer, and more consistent speech through long conversations. The model is also able to maintain naturalness of voice and conversational fluency as seen in Hume’s Real-World VoiceEQ eval.",
+      "Smoother narration while reasoning: Gemini Live 1 speaks more naturally and keeps the conversation moving forward while executing multi-step function calls, avoiding repetitive phrases like “Let me look that up for you.”",
+      "Stronger multilingual task completion: Gemini Live 1 lifts Tau-Bench 3.0 Voice task completion rate to 88.0% (up from 79.2% for our previous model)."
+     ],
+     "zh": [
+      "更高的语音质量：与 Gemini Live Duplex 1 类似，Gemini Live 1 带来的实时对话语音质量可与我们的文本转语音模型相媲美，通过长时间对话提供更温暖、更清晰、更一致的语音。该模型还能够保持语音的自然度和对话的流畅性，如 Hume 的真实世界 VoiceEQ 评估所示。",
+      "推理时叙述更流畅：Gemini Live 1 说话更自然，在执行多步骤功能调用时保持对话继续进行，避免重复的短语，例如“让我为你查找一下”。",
+      "更强的多语言任务完成率：Gemini Live 1 将 Tau-Bench 3.0 语音任务完成率提升至 88.0%（高于我们之前模型的 79.2%）。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Multilingual task completion on Sierra Tau-Bench 3.0 Voice, where Gemini Live 1 leads frontier voice models with a major jump over our previous release",
+     "zh": "在 Sierra Tau-Bench 3.0 Voice 上完成多语言任务，其中 Gemini Live 1 引领前沿语音模型，比我们之前的版本有了重大飞跃"
+    },
+    {
+     "k": "h",
+     "en": "Getting more done with Gemini Live in the Gemini app",
+     "zh": "在 Gemini 应用程序中使用 Gemini Live 完成更多工作"
+    },
+    {
+     "k": "p",
+     "en": "Gemini Live 1 also powers a major update to Gemini Live in the Gemini app 1 , helping to enable Gemini Live to have more fluid conversations while handling tasks asynchronously, like acting on what you show it, finishing a job after you hang up, and offloading a few to-dos at once.",
+     "zh": "Gemini Live 1 还对 Gemini 应用程序 1 中的 Gemini Live 进行了重大更新，有助于使 Gemini Live 在异步处理任务时进行更流畅的对话，例如按照您显示的内容进行操作、挂断电话后完成工作以及立即卸载一些待办事项。"
+    },
+    {
+     "k": "h",
+     "en": "Building safely",
+     "zh": "安全建造"
+    },
+    {
+     "k": "p",
+     "en": "Full-duplex audio and live video introduce new safety considerations, from helping to ensure brief active-listening cues don't inadvertently affirm harmful content to monitoring continuous audio-visual streams in real time. We’ve adapted our safety evaluations and guardrails for these continuous interactions. Every audio stream from Gemini Live Duplex 1 and Gemini Live 1 carries an imperceptible SynthID watermark so AI-generated speech stays detectable. For more details on evaluations, safeguards, and safety testing, review the Gemini Live Duplex 1 and Gemini Live 1 model cards.",
+     "zh": "全双工音频和实时视频引入了新的安全考虑因素，从帮助确保简短的主动收听提示不会无意中确认有害内容，到实时监控连续的视听流。我们针对这些持续的互动调整了安全评估和防护措施。来自 Gemini Live Duplex 1 和 Gemini Live 1 的每个音频流都带有难以察觉的 SynthID 水印，因此 AI 生成的语音保持可检测性。有关评估、保障措施和安全测试的更多详细信息，请查看 Gemini Live Duplex 1 和 Gemini Live 1 型号卡。"
+    },
+    {
+     "k": "h",
+     "en": "Getting started",
+     "zh": "开始使用"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Try and build with Gemini Live Duplex 1: Pressure-test a rough pitch, debate an idea out loud, or share your screen for live feedback in Google AI Studio, or build over WebRTC and WebSocket via the Live Interactions API (gemini-live-duplex-1) with async tool calling and Google Search grounding.",
+      "Ship globally with Gemini Live 1: Upgrade production voice agents in Google AI Studio and the Gemini API (gemini-live-1). View the developer docs, full model comparison guide, and pricing.",
+      "Try Gemini Live 1 in the Gemini app: Experience the updated Gemini Live on mobile in the Gemini app, rolling out now. 1",
+      "Deploy with developer platforms: Build and ship voice agents faster using Agora, Fishjam, LiveKit, Pipecat, Stream Agents, and Vercel, which integrate the Gemini Live API and handle real-time media streaming infrastructure out of the box."
+     ],
+     "zh": [
+      "尝试使用 Gemini Live Duplex 1 进行构建：对粗略的音调进行压力测试，大声辩论想法，或者在 Google AI Studio 中共享屏幕以获取实时反馈，或者通过实时交互 API (gemini-live-duplex-1) 通过异步工具调用和 Google 搜索基础在 WebRTC 和 WebSocket 上进行构建。",
+      "通过 Gemini Live 1 向全球发货：升级 Google AI Studio 和 Gemini API (gemini-live-1) 中的生产语音代理。查看开发人员文档、完整模型比较指南和定价。",
+      "在 Gemini 应用程序中尝试 Gemini Live 1：在 Gemini 应用程序中体验移动设备上更新的 Gemini Live，现已推出。 1",
+      "使用开发人员平台进行部署：使用 Agora、Fishjam、LiveKit、Pipecat、Stream Agents 和 Vercel 更快地构建和发布语音代理，这些代理集成了 Gemini Live API 并开箱即用地处理实时媒体流基础设施。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a495c873ee",
+   "topic": "tech",
+   "url": "https://www.php.net/archive/2026.php",
+   "source": "php.net",
+   "image": "https://www.php.net/images/meta-image.png",
+   "lang": "en",
+   "score": 2.068,
+   "status": "full",
+   "title_en": "Upcoming Critical PHP Security Release",
+   "title_zh": "即将发布的关键 PHP 安全版本",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The PHP security team announces upcoming security releases scheduled for Thursday, 17 December 2026, between 14:00 and 14:30 UTC.",
+     "zh": "PHP 安全团队宣布即将于 UTC 时间 2026 年 12 月 17 日星期四 14:00 至 14:30 之间发布安全版本。"
+    },
+    {
+     "k": "p",
+     "en": "These releases are part of PHP’s regular four-week release cycle and will address security vulnerabilities affecting all supported PHP versions. The highest severity is CRITICAL.",
+     "zh": "这些版本是 PHP 为期 4 周的常规发布周期的一部分，将解决影响所有受支持 PHP 版本的安全漏洞。最高严重程度为“严重”。"
+    },
+    {
+     "k": "p",
+     "en": "The issues rated CRITICAL require either non-default configuration or uncommon setups.",
+     "zh": "评级为“严重”的问题需要非默认配置或不常见的设置。"
+    },
+    {
+     "k": "p",
+     "en": "Users are strongly encouraged to prepare to upgrade promptly once the releases become available. Technical details and fixed version numbers will be published alongside the releases.",
+     "zh": "强烈建议用户在版本可用后立即准备升级。技术细节和固定版本号将与版本一起发布。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you for helping us keep PHP secure.",
+     "zh": "感谢您帮助我们确保 PHP 的安全。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "82c50b68cd",
+   "topic": "tech",
+   "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "source": "redis.io",
+   "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&h=630&fit=crop",
+   "lang": "en",
+   "score": 2.037,
+   "status": "full",
+   "title_en": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+   "title_zh": "Redis 确认违规：26 个客户数据库的 8.4 MB 备份被盗",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Blog",
+     "zh": "博客"
+    },
+    {
+     "k": "h",
+     "en": "Security Incident: Update on Redis development systems and software releases",
+     "zh": "安全事件：Redis 开发系统和软件版本更新"
+    },
+    {
+     "k": "p",
+     "en": "Last updated: December 16, 2026, 18:00 UTC",
+     "zh": "最后更新时间：2026 年 12 月 16 日 18:00 世界标准时间"
+    },
+    {
+     "k": "h",
+     "en": "Updates",
+     "zh": "更新"
+    },
+    {
+     "k": "p",
+     "en": "December 16, 2026, 18:00 UTC: Redis Open Source package signing update",
+     "zh": "2026 年 12 月 16 日 18:00 UTC：Redis 开源包签名更新"
+    },
+    {
+     "k": "p",
+     "en": "None of the official Redis client libraries were affected.",
+     "zh": "官方 Redis 客户端库均未受到影响。"
+    },
+    {
+     "k": "p",
+     "en": "As part of our response to this incident, we replaced the previous Open Source Redis signing key and created separate signing keys for APT and RPM. We are improving our security posture further by generating signatures in AWS Key Management Service (AWS KMS), which keeps the private signing keys out of GitHub Actions.",
+     "zh": "作为对此事件响应的一部分，我们替换了之前的开源 Redis 签名密钥，并为 APT 和 RPM 创建了单独的签名密钥。我们正在通过在 AWS Key Management Service (AWS KMS) 中生成签名来进一步改善我们的安全状况，从而使私有签名密钥远离 GitHub Actions。"
+    },
+    {
+     "k": "p",
+     "en": "We re-signed the APT repository metadata and the RPM packages currently available at packages.redis.io.",
+     "zh": "我们重新签署了 APT 存储库元数据和当前在 packages.redis.io 上提供的 RPM 包。"
+    },
+    {
+     "k": "p",
+     "en": "If you install or update Redis from packages.redis.io, remove the old key and configure the replacement before your next install or update.",
+     "zh": "如果您从packages.redis.io 安装或更新Redis，请在下次安装或更新之前删除旧密钥并配置替换密钥。"
+    },
+    {
+     "k": "p",
+     "en": "December 16, 2026, 16:14 UTC: Original post",
+     "zh": "世界标准时间 2026 年 12 月 16 日 16:14：原帖"
+    },
+    {
+     "k": "p",
+     "en": "We are sharing the details of a recent incident affecting our development systems and software releases: what happened, what we've done, and what you should do next. Some of our reviews are still in progress. We are publishing what we've confirmed now, rather than waiting for every answer, and we'll update this post as we verify more.",
+     "zh": "我们正在分享最近影响我们的开发系统和软件版本的事件的详细信息：发生了什么、我们做了什么以及您下一步应该做什么。我们的一些审查仍在进行中。我们正在发布我们现在已经确认的内容，而不是等待每个答案，并且我们将在验证更多信息后更新这篇文章。"
+    },
+    {
+     "k": "p",
+     "en": "On December 14, an attacker used compromised GitHub tokens to add malicious workflows to public and internal Redis repositories. The workflows ran in internal repositories and exposed a limited number of credentials. We also confirmed that the attacker retrieved 8.4 MB of backup data from a small set of 26 entry level Redis databases purchased through third-party services in Redis-managed storage.",
+     "zh": "12 月 14 日，攻击者使用受损的 GitHub 令牌将恶意工作流程添加到公共和内部 Redis 存储库。工作流程在内部存储库中运行并公开有限数量的凭据。我们还确认，攻击者从 Redis 托管存储中通过第三方服务购买的一小组 26 个入门级 Redis 数据库中检索了 8.4 MB 的备份数据。"
+    },
+    {
+     "k": "p",
+     "en": "To date, we have no confirmed tampering of Redis packages or container images in the distribution logs and Docker Hub activity we reviewed. Our release review continues. We revoked the GitHub tokens on December 14. Rotation of the Redis APT repository signing key is underway.",
+     "zh": "迄今为止，我们在审核的分发日志和 Docker Hub 活动中尚未确认 Redis 程序包或容器映像被篡改。我们的发布审核仍在继续。我们于 12 月 14 日撤销了 GitHub 令牌。Redis APT 存储库签名密钥的轮换正在进行中。"
+    },
+    {
+     "k": "h",
+     "en": "What happened",
+     "zh": "发生了什么事"
+    },
+    {
+     "k": "p",
+     "en": "On December 13, the attacker gained access to a service we use to manage software test results. Later that day, the attacker used a compromised access key to read stored credentials. On December 14, the attacker used GitHub Actions to run unauthorized code on Redis build and test systems.",
+     "zh": "12 月 13 日，攻击者获得了对我们用于管理软件测试结果的服务的访问权限。当天晚些时候，攻击者使用受损的访问密钥读取存储的凭据。 12 月 14 日，攻击者使用 GitHub Actions 在 Redis 构建和测试系统上运行未经授权的代码。"
+    },
+    {
+     "k": "p",
+     "en": "Internal repositories. We confirmed that malicious workflows exposed credentials in job output and, in some repositories, wrote them to files. We disabled GitHub Actions across the affected repositories and used audit logs to identify the credentials passed to those jobs. We have mitigated the risk of exposed credentials.",
+     "zh": "内部存储库。我们确认恶意工作流程会暴露作业输出中的凭据，并在某些存储库中将其写入文件。我们在受影响的存储库中禁用了 GitHub Actions，并使用审核日志来识别传递给这些作业的凭据。我们降低了凭证暴露的风险。"
+    },
+    {
+     "k": "p",
+     "en": "Public repositories. We disabled GitHub Actions in all nine public repositories where we found malicious workflow files. These repositories include projects that provide Redis Search, RedisJSON, and Redis Time Series features in Redis 8 and Redis Stack. The workflows were designed to expose credentials through job logs or files committed to temporary branches. We reviewed GitHub audit records for deleted runs and rotated credentials at risk.",
+     "zh": "公共存储库。我们在发现恶意工作流程文件的所有九个公共存储库中禁用了 GitHub Actions。这些存储库包括在 Redis 8 和 Redis Stack 中提供 Redis 搜索、RedisJSON 和 Redis 时间序列功能的项目。工作流程旨在通过作业日志或提交到临时分支的文件来公开凭据。我们审查了 GitHub 审核记录，以查找已删除的运行并轮换存在风险的凭证。"
+    },
+    {
+     "k": "h",
+     "en": "What we have done",
+     "zh": "我们做了什么"
+    },
+    {
+     "k": "p",
+     "en": "We isolated affected development and test systems, restricted automated deployments, and disabled the access key used to access backup storage. By December 15, we had confirmed that GitHub Actions was disabled across 208 repositories in our incident inventory.",
+     "zh": "我们隔离了受影响的开发和测试系统，限制了自动化部署，并禁用了用于访问备份存储的访问密钥。到 12 月 15 日，我们已确认事件清单中的 208 个存储库中的 GitHub Actions 已被禁用。"
+    },
+    {
+     "k": "p",
+     "en": "We replaced three GitHub App keys used for releases in Redis JSON, Redis Time Series, and Redis Bloom. We revoked the old keys and verified that each app had only its new key registered. Our broader credential review covers cloud access keys, AI service credentials, and the crates.io publishing token for jsonpath_rs.",
+     "zh": "我们替换了用于 Redis JSON、Redis 时间序列和 Redis Bloom 中发布的三个 GitHub 应用程序密钥。我们撤销了旧密钥并验证每个应用程序仅注册了其新密钥。我们更广泛的凭证审查涵盖云访问密钥、AI 服务凭证以及 jsonpath_rs 的 crates.io 发布令牌。"
+    },
+    {
+     "k": "h",
+     "en": "What we verified about software releases",
+     "zh": "我们对软件版本进行了验证"
+    },
+    {
+     "k": "p",
+     "en": "Software distribution. The attacker read files in storage we use to distribute Redis Software. In the December 14 audit records we examined for that storage, we found no writes or deletions by the attacker.",
+     "zh": "软件分发。攻击者读取我们用于分发 Redis 软件的存储中的文件。在我们检查该存储的 12 月 14 日审计记录中，我们没有发现攻击者进行了写入或删除。"
+    },
+    {
+     "k": "p",
+     "en": "Container images. We reviewed Docker Hub activity for the redis and redislabs organizations through December 15 at 04:55 UTC. We found no confirmed attacker activity in those records.",
+     "zh": "容器图像。我们回顾了截至 UTC 时间 12 月 15 日 04:55 为止 redis 和 redislabs 组织的 Docker Hub 活动。我们在这些记录中没有发现已确认的攻击者活动。"
+    },
+    {
+     "k": "p",
+     "en": "Redis Cloud Terraform provider. We published version 2.21.0 on December 14. Our GitHub audit confirmed that the malicious workflow was not pushed to the provider repository. We are reviewing the temporary branch activity separately. Verification of version 2.21.0 against its source and build records is pending.",
+     "zh": "Redis 云 Terraform 提供商。我们于 12 月 14 日发布了版本 2.21.0。我们的 GitHub 审核确认恶意工作流程未推送到提供程序存储库。我们正在单独审查临时分支机构的活动。版本 2.21.0 对照其源和构建记录的验证正在等待中。"
+    },
+    {
+     "k": "p",
+     "en": "APT signing key. We successfully tested a new signing process for the Redis APT repository. The rotation includes deploying a replacement key and signing packages again. We will provide an update with instructions to update current APT keys.",
+     "zh": "APT 签名密钥。我们成功测试了 Redis APT 存储库的新签名流程。轮换包括部署替换密钥并再次签名包。我们将提供更新，其中包含更新当前 APT 密钥的说明。"
+    },
+    {
+     "k": "h",
+     "en": "Customer data",
+     "zh": "客户资料"
+    },
+    {
+     "k": "p",
+     "en": "We have identified a limited number of exposed customer database backups on our entry-level tier for third-party services. The exposure affects 26 databases and does not extend to any other tier. We have contacted the owners of all affected databases directly.",
+     "zh": "我们在第三方服务的入门级层上确定了数量有限的暴露客户数据库备份。此次暴露影响了 26 个数据库，并且没有扩展到任何其他层。我们已直接联系所有受影响数据库的所有者。"
+    },
+    {
+     "k": "h",
+     "en": "Guidance for customers",
+     "zh": "客户指导"
+    },
+    {
+     "k": "p",
+     "en": "Planned upgrades. For questions about automatic updates, version pinning, or a planned upgrade, contact Redis Support with your current and target versions. Include the package, container image, Helm chart, or Terraform provider you use. As precautionary measures, keep APT signature verification enabled.",
+     "zh": "计划升级。有关自动更新、版本固定或计划升级的问题，请联系 Redis 支持并告知您当前的版本和目标版本。包括您使用的包、容器映像、Helm 图表或 Terraform 提供程序。作为预防措施，请保持 APT 签名验证处于启用状态。"
+    },
+    {
+     "k": "p",
+     "en": "Redis Cloud backups. For help checking your account, include your subscription and database IDs in your support request.",
+     "zh": "Redis 云备份。如需帮助检查您的帐户，请在支持请求中包含您的订阅和数据库 ID。"
+    },
+    {
+     "k": "p",
+     "en": "We appreciate your patience while our investigation continues. If you installed or updated Redis Software on or after December 14, please follow the guidance above.",
+     "zh": "感谢您在我们继续调查期间的耐心等待。如果您在 12 月 14 日或之后安装或更新了 Redis 软件，请遵循上述指南。"
+    },
+    {
+     "k": "h",
+     "en": "Get started with Redis today",
+     "zh": "立即开始使用 Redis"
+    },
+    {
+     "k": "p",
+     "en": "Speak to a Redis expert and learn more about enterprise-grade Redis today.",
+     "zh": "立即与 Redis 专家交谈并了解有关企业级 Redis 的更多信息。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4a0c22b6a1",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/untitled_Resize_2026-12-16_16-42-42.png",
+   "lang": "en",
+   "score": 1.853,
+   "status": "full",
+   "title_en": "Stablecoin Supply Lowest Level Since 2025",
+   "title_zh": "稳定币供应量创 2025 年以来最低水平",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Data & Insights is a weekly series showcasing top charts from The Block’s Data Dashboard.",
+      "This week, we’re looking at liquidations across crypto markets and stablecoin supply shifts. We’ll also look at Hyperliquid volume, Bitcoin mining economics, and Base TVL."
+     ],
+     "zh": [
+      "数据与见解是一个每周系列，展示来自 The Block 数据仪表板的热门图表。",
+      "本周，我们将研究加密货币市场的清算和稳定币供应的变化。我们还将研究超流动性、比特币挖矿经济学和基础 TVL。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Stay Calm and Hyperliquid on",
+     "zh": "保持冷静并开启超液体"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Hyperliquid volume contracted sharply after posting a record-high-volume week on November 30th, with more than $108 billion in volume. This week, the exchange processed 56% less, at $47.7 billion, showing how sensitive trading is on the platform. Much of the volume in the last week of November was traded on December 3rd and 4th when Bitcoin dropped from nearly $60k to a low of $42k.",
+      "Much of the volume in the last week of November was traded on December 3rd and 4th when Bitcoin dropped from nearly $60k to a low of $42k.",
+      "Despite the recent volatility in volume and prices, Hyperliquid has seen strong, consistent growth in its trading activity throughout 2026. Average weekly trading volume increased from $50.1 billion in H1 to $61 billion in H2, up 21.8%. Median weekly volume grew even faster, rising 30.1% from $46.4 billion to $60.3 billion, implying the growth is not solely attributable to outsized trading weeks.The platform exceeded $60 billion in weekly trading volume 12 times in H2 2026 compared to just three occasions in the first half of the year.",
+      "Average weekly trading volume increased from $50.1 billion in H1 to $61 billion in H2, up 21.8%. Median weekly volume grew even faster, rising 30.1% from $46.4 billion to $60.3 billion, implying the growth is not solely attributable to outsized trading weeks.",
+      "The platform exceeded $60 billion in weekly trading volume 12 times in H2 2026 compared to just three occasions in the first half of the year.",
+      "Despite poor market conditions and token prices, the strength of Hyperliquid’s volume growth continues to reinforce its competitive advantage as other perp DEXs have generally seen volume contract this year."
+     ],
+     "zh": [
+      "Hyperliquid 交易量在 11 月 30 日创下单周交易量纪录（超过 1080 亿美元）后急剧萎缩。本周，该交易所的处理量减少了 56%，达到 477 亿美元，这表明该平台上的交易有多么敏感。 11 月最后一周的大部分交易量是在 12 月 3 日和 4 日进行的，当时比特币从近 6 万美元跌至 4.2 万美元的低点。",
+      "11 月最后一周的大部分交易量是在 12 月 3 日和 4 日进行的，当时比特币从近 6 万美元跌至 4.2 万美元的低点。",
+      "尽管近期交易量和价格出现波动，但 Hyperliquid 的交易活动在 2026 年全年仍保持强劲、持续增长。平均每周交易量从上半年的 501 亿美元增至下半年的 610 亿美元，增长了 21.8%。每周交易量中值增长更快，从 464 亿美元增长 30.1% 至 603 亿美元，这意味着增长不仅仅归因于交易周规模过大。2026 年下半年，该平台每周交易量超过 600 亿美元的次数有 12 次，而上半年仅 3 次。",
+      "平均每周交易量从上半年的 501 亿美元增至下半年的 610 亿美元，增长 21.8%。每周交易量中值增长更快，从 464 亿美元增长 30.1% 至 603 亿美元，这意味着增长不仅仅归因于交易周规模过大。",
+      "2026 年下半年，该平台周交易量突破 600 亿美元的次数有 12 次，而上半年仅 3 次。",
+      "尽管市场状况和代币价格不佳，但 Hyperliquid 的交易量增长势头继续增强了其竞争优势，因为其他永久性去中心化交易所今年的交易量普遍萎缩。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Bitcoin Mining to the Bottom",
+     "zh": "比特币挖矿到底"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Hashprice, which measures Bitcoin miners’ expected value of 1 TH/s of hashing power per day, has averaged $0.20 per TH/s this week and is down 11% from a week prior and more than 45% this year. Notably, the decline has been persistent, with the seven-day moving average dropping for 66 consecutive days, the longest sustained period since we began tracking and more than double the previous record of 27 days.",
+      "Notably, the decline has been persistent, with the seven-day moving average dropping for 66 consecutive days, the longest sustained period since we began tracking and more than double the previous record of 27 days.",
+      "While the average has been in decline, the pace of the drop has begun to show signs of reversal. The daily rate of decline in the moving average has slowed by 70% since the start of the month while the second derivative has flipped positive. This has coincided with Bitcoin’s downward difficulty adjustment of 7.18% on December 12. Difficulty adjustments happen every 2,016 blocks, and downward adjustments are part of the network's self-correcting nature when mining requires too much compute and takes too long. It automatically increases the number of valid hashes for a valid block so block production speeds back up toward roughly one block every 10 minutes.While downward difficulty adjustments are to be expected, adjustments of more than -5% are quite rare, happening only a handful of times a year. In 2026, however, we have had 6 downward adjustments of 5% or more.",
+      "This has coincided with Bitcoin’s downward difficulty adjustment of 7.18% on December 12. Difficulty adjustments happen every 2,016 blocks, and downward adjustments are part of the network's self-correcting nature when mining requires too much compute and takes too long. It automatically increases the number of valid hashes for a valid block so block production speeds back up toward roughly one block every 10 minutes.",
+      "While downward difficulty adjustments are to be expected, adjustments of more than -5% are quite rare, happening only a handful of times a year. In 2026, however, we have had 6 downward adjustments of 5% or more.",
+      "Large adjustments in mining difficulty reflect increasingly fragile mining conditions as volatility in mining capacity. Depressed mining revenues, tightening margins and alternative opportunities in AI and high-performance computing are putting pressure on operators. Although the latest adjustment provides some relief, miners are looking for sustainable and predictable revenue in the long run."
+     ],
+     "zh": [
+      "Hashprice 衡量比特币矿工每天 1 TH/s 算力的预期值，本周平均每 TH/s 为 0.20 美元，比前一周下降 11%，今年下降超过 45%。值得注意的是，下跌一直持续，7日移动平均线连续66天下跌，这是我们开始跟踪以来持续时间最长的一段时间，是之前27天记录的两倍多。",
+      "值得注意的是，下跌一直持续，7日移动平均线连续66天下跌，这是我们开始跟踪以来持续时间最长的一段时间，是之前27天记录的两倍多。",
+      "虽然平均值一直在下降，但下降的速度已开始出现逆转的迹象。自本月初以来，移动平均线的日跌幅已放缓 70%，而二阶导数则转为正值。这与 12 月 12 日比特币难度下调 7.18% 相吻合。每 2,016 个区块就会进行一次难度调整，当挖矿需要过多计算且耗时过长时，向下调整是网络自我修正性质的一部分。它会自动增加有效区块的有效哈希值数量，因此区块生成速度会加快到大约每 10 分钟一个区块。虽然难度会向下调整，但超过 -5% 的调整是相当罕见的，一年中只发生几次。然而，到2026年，我们已经有6次下调5%或更多。",
+      "这与 12 月 12 日比特币难度下调 7.18% 相吻合。每 2,016 个区块就会进行一次难度调整，当挖矿需要过多计算且耗时过长时，向下调整是网络自我修正性质的一部分。它会自动增加有效区块的有效哈希值数量，因此区块生成速度会恢复到大约每 10 分钟生成一个区块。",
+      "虽然难度下调是意料之中的事情，但超过 -5% 的调整非常罕见，每年只发生几次。然而，到2026年，我们已经有6次下调5%或更多。",
+      "采矿难度的大幅调整反映出采矿条件随着采矿能力的波动而日益脆弱。矿业收入低迷、利润紧缩以及人工智能和高性能计算领域的替代机会给运营商带来了压力。尽管最新的调整带来了一些缓解，但从长远来看，矿商正在寻求可持续且可预测的收入。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Base TVL",
+     "zh": "基本TVL"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Total value locked on Base has fallen 22.8% week over week to $3.55 billion while network fees and DEX volume have both increased. The network’s contraction in TVL can be largely attributed to Morpho, the largest DeFi platform and the underlying infrastructure powering Coinbase's crypto lending business. The protocol's TVL dropped by $750 million in December, roughly 20%.",
+      "The network’s contraction in TVL can be largely attributed to Morpho, the largest DeFi platform and the underlying infrastructure powering Coinbase's crypto lending business. The protocol's TVL dropped by $750 million in December, roughly 20%.",
+      "Coinbase leverages Morpho to allow users to borrow USDC against their Bitcoin by depositing cbBTC (Coinbase’s wrapped Bitcoin) into Morpho. As Bitcoin's price collapsed, thousands of borrowers breached the market's 86% liquidation threshold. As users were liquidated, there was an increase in demand for Base blockspace. Liquidators and arbitrageurs competed for transaction priority, generating $2.42 million in transaction fees for the network between December 3 and 5, when Bitcoin's price action was at its worst.",
+      "As users were liquidated, there was an increase in demand for Base blockspace. Liquidators and arbitrageurs competed for transaction priority, generating $2.42 million in transaction fees for the network between December 3 and 5, when Bitcoin's price action was at its worst.",
+      "An underappreciated aspect of the selloff was the network's and infrastructure's resilience during this event. Morpho processed more than 14k liquidations across nearly 11k borrowing addresses over three days and repaid $325 million in debt while incurring no bad debt itself. Despite the surge in liquidation activity, Base reported no interruption to block production, and Morpho reported no operational incidents during the period. The ability to process hundreds of millions in forced deleveraging attests to the growing maturity of onchain credit infrastructure.",
+      "Despite the surge in liquidation activity, Base reported no interruption to block production, and Morpho reported no operational incidents during the period. The ability to process hundreds of millions in forced deleveraging attests to the growing maturity of onchain credit infrastructure."
+     ],
+     "zh": [
+      "Base 锁定的总价值环比下降 22.8% 至 35.5 亿美元，而网络费用和 DEX 交易量均有所增加。该网络 TVL 的收缩很大程度上归因于最大的 DeFi 平台 Morpho 以及为 Coinbase 的加密借贷业务提供动力的底层基础设施。 12 月份该协议的 TVL 下降了 7.5 亿美元，大约下降了 20%。",
+      "该网络 TVL 的收缩很大程度上归因于最大的 DeFi 平台 Morpho 以及为 Coinbase 的加密借贷业务提供动力的底层基础设施。 12 月份该协议的 TVL 下降了 7.5 亿美元，大约下降了 20%。",
+      "Coinbase 利用 Morpho，允许用户通过将 cbBTC（Coinbase 的打包比特币）存入 Morpho 来以比特币借入 USDC。随着比特币价格暴跌，数千名借款人突破了市场 86% 的清算门槛。随着用户被清算，对 Base 区块空间的需求增加。清算者和套利者争夺交易优先权，在 12 月 3 日至 5 日期间为网络产生了 242 万美元的交易费用，当时比特币的价格走势最为糟糕。",
+      "随着用户被清算，对 Base 区块空间的需求增加。清算者和套利者争夺交易优先权，在 12 月 3 日至 5 日期间为网络产生了 242 万美元的交易费用，当时比特币的价格走势最为糟糕。",
+      "此次抛售的一个未被充分认识的方面是网络和基础设施在此事件期间的弹性。 Morpho 在三天内处理了近 11,000 个借贷地址的 14,000 多次清算，偿还了 3.25 亿美元的债务，同时本身没有产生坏账。尽管清算活动激增，但 Base 报告称，区块生产并未中断，Morpho 报告称，在此期间没有发生任何运营事件。处理数亿美元强制去杠杆的能力证明了链上信贷基础设施的日益成熟。",
+      "尽管清算活动激增，但 Base 报告称，区块生产并未中断，Morpho 报告称，在此期间没有发生任何运营事件。处理数亿美元强制去杠杆的能力证明了链上信贷基础设施的日益成熟。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Long Way Down",
+     "zh": "漫漫长路"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Bitcoin futures liquidations hit $1.62 billion on December 4th, which was the largest single-day figure since October 10th, 2025. Longs accounted for ~90% of the day’s total.The prior day also saw $1.5 billion in liquidations, which has now become the third-largest day on record.In other words, liquidations from December 3-5 totaled $3.8 billion, the largest three-day stretch ever.To refresh your memory on the cause behind these liquidations, Bitcoin fell by nearly 30% on quantum computing fears, as it briefly fell to ~$40K that Saturday, which was its lowest level since January 2024.",
+      "Longs accounted for ~90% of the day’s total.",
+      "The prior day also saw $1.5 billion in liquidations, which has now become the third-largest day on record.",
+      "In other words, liquidations from December 3-5 totaled $3.8 billion, the largest three-day stretch ever.",
+      "To refresh your memory on the cause behind these liquidations, Bitcoin fell by nearly 30% on quantum computing fears, as it briefly fell to ~$40K that Saturday, which was its lowest level since January 2024.",
+      "Fortunately for bulls, the selling has cooled since. Liquidations totaled “just” $1.15 billion for the entirety of last week, with shorts accounting for 56% of that as the partial rebound caught late bears.However, the Fed's 25 bps hike last week added fresh pressure to Bitcoin’s recovery.On the other hand, Glassnode reported that the open interest (OI) in Bitcoin futures has risen by 9% since the crash, implying leverage is rebuilding.If OI keeps climbing without fresh spot inflows, the crypto market might be setting up for a second flush lower on the next quantum or macro fear headline.",
+      "Liquidations totaled “just” $1.15 billion for the entirety of last week, with shorts accounting for 56% of that as the partial rebound caught late bears.",
+      "However, the Fed's 25 bps hike last week added fresh pressure to Bitcoin’s recovery.",
+      "On the other hand, Glassnode reported that the open interest (OI) in Bitcoin futures has risen by 9% since the crash, implying leverage is rebuilding.",
+      "If OI keeps climbing without fresh spot inflows, the crypto market might be setting up for a second flush lower on the next quantum or macro fear headline."
+     ],
+     "zh": [
+      "12 月 4 日，比特币期货清算额达到 16.2 亿美元，这是自 2025 年 10 月 10 日以来的最大单日数字。多头占当日清算总额的 90% 左右。前一天还出现了 15 亿美元的清算额，现已成为有记录以来的第三大交易日。换句话说，12 月 3 日至 5 日的清算额总计 38 亿美元，是有史以来最大的三天清算额。让您回忆一下背后的原因在这些清算中，由于对量子计算的担忧，比特币下跌了近 30%，周六短暂跌至 4 万美元左右，这是自 2024 年 1 月以来的最低水平。",
+      "多头约占当天总量的 90%。",
+      "前一天还出现了 15 亿美元的清算，现已成为有记录以来的第三大交易日。",
+      "换句话说，12 月 3 日至 5 日的清算总额为 38 亿美元，是有史以来最大的三天清算额。",
+      "为了让你回忆起这些清算背后的原因，由于对量子计算的担忧，比特币下跌了近 30%，在周六短暂跌至 4 万美元左右，这是自 2024 年 1 月以来的最低水平。",
+      "对于多头来说幸运的是，此后抛售已经降温。上周全年清算总额“仅”11.5 亿美元，其中空头占 56%，因为部分反弹抓住了后期空头。然而，美联储上周加息 25 个基点给比特币的复苏增添了新的压力。另一方面，Glassnode 报告称，自崩盘以来，比特币期货的未平仓合约 (OI) 已上升 9%，这意味着杠杆率正在重建。如果 OI 在没有新的现货流入的情况下继续攀升，加密货币市场可能会因下一个量子或宏观恐惧头条而第二次下跌。",
+      "上周整周的清算总额“仅为”11.5 亿美元，其中空头占 56%，因为部分反弹抓住了后期空头。",
+      "然而，美联储上周加息25个基点给比特币的复苏增添了新的压力。",
+      "另一方面，Glassnode 报告称，自崩盘以来，比特币期货的未平仓合约 (OI) 已上涨 9%，这意味着杠杆正在重建。",
+      "如果 OI 在没有新的现货流入的情况下继续攀升，那么加密货币市场可能会在下一个量子或宏观恐惧头条新闻中出现第二次下跌。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Stable Ground?",
+     "zh": "稳定的地面？"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Total stablecoin supply fell to $278 billion on December 6th, its lowest level since September 2025. It is currently down roughly 10% from its all-time high set earlier this year in May.Though unlike Bitcoin’s selloff, which was caused by a single known catalyst, the stablecoin decline points to a broader risk-off sentiment, as it started months before widespread quantum scares, and accelerated after the October Binance hack.",
+      "It is currently down roughly 10% from its all-time high set earlier this year in May.",
+      "Though unlike Bitcoin’s selloff, which was caused by a single known catalyst, the stablecoin decline points to a broader risk-off sentiment, as it started months before widespread quantum scares, and accelerated after the October Binance hack.",
+      "Interestingly, since October 1, 2026, stablecoin supply and the market cap of the entire crypto market (TOTAL) have moved closely with one another, with a 0.96 correlation. In comparison, 2026 as a whole has seen their correlation at just 0.47.Essentially, both these indicators imply capital leaving crypto entirely rather than rotating within the industry.Stablecoin dominance, which is how much stablecoin supply there is relative to TOTAL, peaked at ~16.5% last Sunday, which was its highest since January 2023.",
+      "In comparison, 2026 as a whole has seen their correlation at just 0.47.",
+      "Essentially, both these indicators imply capital leaving crypto entirely rather than rotating within the industry.",
+      "Stablecoin dominance, which is how much stablecoin supply there is relative to TOTAL, peaked at ~16.5% last Sunday, which was its highest since January 2023.",
+      "On the bright side, the seven-day change in stablecoin supply turned positive on December 10th, the first positive reading in roughly two months. Stablecoin supply rose by ~$1 billion in the seven days to December 11th, while TOTAL fell by nearly 10%.This indicator should provide crypto bulls with a glimmer of hope, though one positive week doesn’t confirm a turn.",
+      "Stablecoin supply rose by ~$1 billion in the seven days to December 11th, while TOTAL fell by nearly 10%.",
+      "This indicator should provide crypto bulls with a glimmer of hope, though one positive week doesn’t confirm a turn."
+     ],
+     "zh": [
+      "12 月 6 日，稳定币总供应量降至 2780 亿美元，为 2025 年 9 月以来的最低水平。目前，较今年 5 月初创下的历史高点下降了约 10%。尽管与比特币的抛售是由单一已知催化剂引起的不同，稳定币的下跌表明了更广泛的避险情绪，因为它在广泛的量子恐慌发生前几个月就开始了，并在 10 月份币安黑客事件后加速。",
+      "目前较今年早些时候 5 月份创下的历史高点下跌了约 10%。",
+      "尽管与比特币的抛售是由单一已知催化剂引起的不同，稳定币的下跌表明了更广泛的避险情绪，因为它在广泛的量子恐慌发生前几个月就开始了，并在 10 月份币安黑客事件后加速。",
+      "有趣的是，自 2026 年 10 月 1 日以来，稳定币供应量和整个加密市场的市值 (TOTAL) 密切相关，相关性为 0.96。相比之下，2026 年整体相关性仅为 0.47。本质上，这两个指标都意味着资本完全离开加密货币，而不是在行业内轮流。稳定币主导地位，即稳定币供应量相对于总量的多少，上周日达到约 16.5% 的峰值，这是自 2023 年 1 月以来的最高水平。",
+      "相比之下，2026 年整体相关性仅为 0.47。",
+      "从本质上讲，这两个指标都意味着资本完全离开加密货币，而不是在行业内轮换。",
+      "稳定币的主导地位，即稳定币供应量相对于总量的多少，于上周日达到约 16.5% 的峰值，这是自 2023 年 1 月以来的最高水平。",
+      "好的一面是，稳定币供应量的 7 天变化在 12 月 10 日转为正值，这是大约两个月来的首次正值。截至 12 月 11 日的 7 天内，稳定币供应量增加了约 10 亿美元，而总供应量下降了近 10%。这一指标应该为加密货币多头带来一线希望，尽管积极的一周并不能确认好转。",
+      "截至 12 月 11 日的 7 天内，稳定币供应量增加了约 10 亿美元，而总供应量下降了近 10%。",
+      "这一指标应该会给加密货币多头带来一线希望，尽管积极的一周并不能确认转变。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Subscribe to Data & Insights",
+     "zh": "订阅数据与见解"
+    },
+    {
+     "k": "p",
+     "en": "Data & Insights",
+     "zh": "数据与见解"
+    },
+    {
+     "k": "p",
+     "en": "Get 2 days early access to each issue by joining the mailing list.",
+     "zh": "通过加入邮件列表，提前 2 天访问每个问题。"
+    },
+    {
+     "k": "p",
+     "en": "© 2026 The Block Crypto, Inc. All Rights Reserved. Newsletters are provided for informational purposes only. It is not offered or intended to be used as legal, tax, investment, financial, or other advice.",
+     "zh": "© 2026 The Block Crypto, Inc. 保留所有权利。新闻通讯仅供参考。它不提供或旨在用作法律、税务、投资、财务或其他建议。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "0225d404fa",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/16/medical-journal-pulls-proposal-rename-heds-as-hsd/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_971026651-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.798,
+   "status": "full",
+   "title_en": "After outrage, journal pulls down papers that proposed renaming hypermobile Ehlers-Danlos",
+   "title_zh": "在愤怒之后，该杂志撤下了提议重新命名超机动埃勒斯-当洛斯的论文",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The American Journal of Medical Genetics will pull two controversial papers arguing for the renaming of hypermobile Ehlers-Danlos syndrome, The Ehlers-Danlos Society announced Wednesday.",
+     "zh": "埃勒斯-当洛斯学会周三宣布，《美国医学遗传学杂志》将撤下两篇有争议的论文，这些论文主张重新命名过度活动型埃勒斯-当洛斯综合征。"
+    },
+    {
+     "k": "p",
+     "en": "The move comes after weeks of public pressure from the hEDS community, including at least a dozen EDS groups around the world, in opposition to the recommendations in the papers.",
+     "zh": "在此之前，hEDS 社区（包括世界各地至少十几个 EDS 团体）持续施加公众压力，反对报纸中的建议。"
+    },
+    {
+     "k": "p",
+     "en": "“This will happen imminently. The publisher and editorial team are conducting a further review to inform any permanent post-publication action, if required,” The EDS Society wrote in an email. “We hope this news will bring some reassurance to the many people who have been deeply concerned since the recommendations were published in early December.”",
+     "zh": "“这很快就会发生。出版商和编辑团队正在进行进一步审查，以便在需要时通知任何永久性的出版后行动，”EDS 协会在一封电子邮件中写道。 “我们希望这一消息能够给自 12 月初发布建议以来一直深感担忧的许多人带来一些安慰。”"
+    },
+    {
+     "k": "p",
+     "en": "One paper that’s being taken down from the Wiley Online Library proposed reclassifying hEDS, the most common form of the connective tissue disorder, as separate from EDS, since it has no known genetic marker. Instead, the condition would be renamed hypermobility spectrum disorder, a steering committee of over a dozen researchers wrote.",
+     "zh": "Wiley 在线图书馆中删除的一篇论文建议将 hEDS（最常见的结缔组织疾病形式）重新分类为与 EDS 分开，因为它没有已知的遗传标记。由十多名研究人员组成的指导委员会写道，这种情况将被重新命名为过度活动谱系障碍。"
+    },
+    {
+     "k": "p",
+     "en": "The second paper explained the committee’s rationale for its decision. Both were swiftly condemned by patients and allied medical providers around the world, who viewed it as regressive, and said renaming hEDS would create further confusion and block patients’ access to health care.",
+     "zh": "第二份文件解释了委员会做出决定的理由。两者都迅速受到世界各地患者和联合医疗服务提供者的谴责，他们认为这是一种倒退，并表示重新命名 hEDS 将造成进一步的混乱并阻碍患者获得医疗保健。"
+    },
+    {
+     "k": "p",
+     "en": "“Trust has been broken, and pulling two papers won’t rebuild it. Patients are still waiting for transparency from the society and a real seat at the table,” said Tess Falor, a patient-researcher who, in the wake of the fiasco, launched an alternate patient group, the Connective Tissue Alliance.",
+     "zh": "“信任已经被打破，撤回两篇论文无法重建信任。患者仍在等待社会的透明度​​和真正的席位，”患者研究员泰丝·法洛尔（Tess Falor）说，在这次惨败之后，她成立了另一个患者组织——结缔组织联盟。"
+    },
+    {
+     "k": "p",
+     "en": "The EDS Society oversaw and funded the committee’s work, but also came out against the recommendations last week. The two papers will be temporarily removed under an agreement between the journal and Wiley, the publisher, the society said.",
+     "zh": "EDS 协会监督并资助了该委员会的工作，但上周也反对这些建议。该协会表示，根据该期刊与出版商 Wiley 之间的协议，这两篇论文将被暂时删除。"
+    },
+    {
+     "k": "p",
+     "en": "More papers from the steering committee were set to be published in the journal this month and in coming months, including updated clinical guidance. It’s unclear what will happen with those publications.",
+     "zh": "指导委员会的更多论文将于本月和未来几个月在该杂志上发表，包括更新的临床指南。目前还不清楚这些出版物会发生什么。"
+    },
+    {
+     "k": "p",
+     "en": "STAT reached out to Wiley for comment.",
+     "zh": "STAT 联系 Wiley 征求意见。"
+    },
+    {
+     "k": "p",
+     "en": "STAT’s coverage of chronic health issues is supported by a grant from Bloomberg Philanthropies . Our financial supporters are not involved in any decisions about our journalism.",
+     "zh": "STAT 对慢性健康问题的报道得到了彭博慈善基金会的资助。我们的财务支持者不参与有关我们新闻业的任何决定。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "c711f37777",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/07/AIPrognosis_Bingo-1024x576.jpg",
+   "lang": "en",
+   "score": 1.762,
+   "status": "full",
+   "title_en": "STAT+: Were your 2026 health AI predictions right?",
+   "title_zh": "STAT+：您对 2026 年健康人工智能的预测正确吗？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "As promised, I’m writing from the beach. This morning, I answered an email while on a kayak. Right now, I’m looking at a kangaroo that wandered into the yard of this beach house.",
+     "zh": "正如我所承诺的，我正在海滩上写作。今天早上，我在皮划艇上回复了一封电子邮件。现在，我正在看着一只袋鼠走进了这座海滨别墅的院子。"
+    },
+    {
+     "k": "p",
+     "en": "I will be off from now until the new year; the next AI Prognosis, replete with your predictions about what’s to come in 2027, will land in your inboxes Jan. 6. Until then, happy holidays, everyone.",
+     "zh": "从现在开始我会休息到新年；下一个 AI 预测将在 1 月 6 日发送到您的收件箱，其中充满了您对 2027 年将会发生的事情的预测。在那之前，大家节日快乐。"
+    },
+    {
+     "k": "h",
+     "en": "What happened in health and biopharma AI in 2026",
+     "zh": "2026 年健康和生物制药 AI 领域会发生什么"
+    },
+    {
+     "k": "p",
+     "en": "We almost got a bingo this year! Thanks to the AI Prognosis readers who voted and flagged things that I missed, as well as those of you who sent in predictions for next year. I’m excited to read them!",
+     "zh": "今年我们差点就宾果游戏了！感谢《AI Prognosis》的读者们投票并标记了我错过的事情，以及你们中发送明年预测的人。我很高兴读到它们！"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "022ef6081f",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/16/us-measles-elimination-status-cdc-unveils-action-plan/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/11/AP25213731890469-1024x576.jpg",
+   "lang": "en",
+   "score": 1.76,
+   "status": "full",
+   "title_en": "STAT+: CDC circulates draft plan to halt measles outbreaks and regain elimination status",
+   "title_zh": "STAT+：CDC 分发计划草案以阻止麻疹疫情并恢复消除状态",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — The Centers for Disease Control and Prevention is circulating a preliminary plan to curb the country’s massive measles outbreak and regain measles elimination status, which includes a heavy focus on vaccination.",
+     "zh": "华盛顿——疾病控制与预防中心正在分发一项初步计划，以遏制该国大规模的麻疹疫情并恢复麻疹消除状态，其中包括重点关注疫苗接种。"
+    },
+    {
+     "k": "p",
+     "en": "The agency shared the plan with key public health groups on Wednesday. It calls for expanding measles surveillance through wastewater testing, mapping “vaccination deserts,” and enrolling additional vaccine providers in a free and low-cost government-run vaccination program, according to a copy obtained by STAT. The draft was first reported by POLITICO.",
+     "zh": "该机构周三与主要公共卫生团体分享了该计划。根据 STAT 获得的一份副本，它呼吁通过废水检测、绘制“疫苗沙漠”地图以及让更多疫苗提供者参与免费且低成本的政府疫苗接种计划来扩大麻疹监测。该草案最先由 POLITICO 报道。"
+    },
+    {
+     "k": "p",
+     "en": "CDC Director Erica Schwartz asked CDC leadership and subject matter experts as well as public health partners, including state and local officials, for their feedback on the plan.",
+     "zh": "疾病预防控制中心主任埃里卡·施瓦茨向疾病控制中心领导层、主题专家以及公共卫生合作伙伴（包括州和地方官员）询问对该计划的反馈。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4efb63607c",
+   "topic": "bio",
+   "url": "https://www.statnews.com/pharmalot/2026/12/16/lawmakers-introduce-bill-aimed-at-blocking-betting-on-clinical-trials-fda-approvals/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2019/02/GettyImages-1094968468-1024x576.jpg",
+   "lang": "en",
+   "score": 1.732,
+   "status": "full",
+   "title_en": "STAT+: Lawmakers introduce legislation to block prediction market bets on clinical trials, FDA drug approvals",
+   "title_zh": "STAT+：立法者提出立法，阻止预测市场对临床试验、FDA 药物批准的押注",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "U.S. lawmakers have introduced legislation to prohibit websites from allowing people to place bets on clinical trials and regulatory approvals, a move that reflects growing concern these online platforms may undermine the drug development process.",
+     "zh": "美国立法者已提出立法，禁止网站允许人们对临床试验和监管审批进行押注，此举反映出人们越来越担心这些在线平台可能会破坏药物开发流程。"
+    },
+    {
+     "k": "p",
+     "en": "The bill arrives after the Kalshi prediction platform earlier this year started allowing wagers on clinical trials and Food and Drug Administration product approvals. Along with Polymarket, such websites are increasingly popular for betting on sports and politics, among other topics.",
+     "zh": "该法案是在今年早些时候 Kalshi 预测平台开始允许对临床试验和食品和药物管理局产品批准进行投注之后提出的。与 Polymarket 一样，此类网站在体育和政治等主题的投注方面越来越受欢迎。"
+    },
+    {
+     "k": "p",
+     "en": "In a short amount of time, the betting has grown significantly. A new analysis found that the number of different types of bets pertaining to clinical trial events and FDA approvals has tripled so far this year and the dollar amount of those wagers more than doubled. Only about 6% of the trading volume occurred before 2025.",
+     "zh": "短时间内，赌注大幅增长。一项新的分析发现，今年迄今为止，与临床试验事件和 FDA 批准相关的不同类型的赌注数量增加了两倍，这些赌注的金额增加了一倍多。仅约 6% 的交易量发生在 2025 年之前。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "eb0a3fbf4a",
+   "topic": "tech",
+   "url": "https://wisdomtable.ai/",
+   "source": "wisdomtable.ai",
+   "image": "https://wisdomtable.ai/og-image-v2.png",
+   "lang": "en",
+   "score": 2.152,
+   "status": "excerpt",
+   "title_en": "Show HN: I'm 80 and built a wisdom playground with AI",
+   "title_zh": "Show HN：我80岁了，用AI打造智慧游乐场",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude. The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aurelius, Hannah Arendt, Freud, Mary Oliver, a hospice nurse, your grandmother…) or add your own favorite, and they answer together, nodding to or gently differing with each other. You can ask a follow-up,",
+     "zh": "嗨，HN。我今年 80 岁了。在漫长的一生中，我一直是一名裁缝，与人共同创立了田纳西州的农场社区和图书出版公司，并花了 60 年的时间在铃木 Roshi 的传承中修行禅宗。我不是程序员。我在 iPad 上与 Claude 讨论了几个月的时间，完成了这个项目。这个想法很简单：提出一个真正的问题，从 79 个声音中选择最多 10 个声音（佛陀、耶稣、马库斯·奥勒留、汉娜·阿伦特、弗洛伊德、玛丽·奥利弗、临终关怀护士、你的祖母……）或添加你自己最喜欢的声音，然后他们一起回答，互相点头或轻轻地表示不同。您可以询问后续，"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "935fecb7fc",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/396d850e2096be368717f576f41824fbc3fcf03f-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.645,
+   "status": "excerpt",
+   "title_en": "Société Générale Uses EURCV in Treasury, Report Says",
+   "title_zh": "报告称，法国兴业银行在财政部使用 EURCV",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.... Read the full story at The Defiant",
+     "zh": "据 The Big Whale 报道，该银行使用欧元稳定币进行内部转账。以太坊记录显示，三个铸币厂将 5 亿欧元CV放入一个钱包中，但没有将这些铸币厂与此次推出联系起来……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "069243367c",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/blockchains/layerzero-sets-dec-18-for-first-fork-in-zero-s-post-quantum-plan",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/28165a68776b17fc535424fd89ec0a1910c491cd-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.644,
+   "status": "excerpt",
+   "title_en": "LayerZero Sets Dec. 18 for First Fork in Zero’s Post-Quantum Plan",
+   "title_zh": "LayerZero 定于 12 月 18 日进行 Zero 后量子计划中的首次分叉",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The four-upgrade plan targets Feb. 5 for end-to-end quantum resistance, but LayerZero’s roadmap doesn’t specify what Gingerbread activates.... Read the full story at The Defiant",
+     "zh": "四次升级计划的目标是 2 月 5 日实现端到端量子抵抗，但 LayerZero 的路线图没有具体说明 Gingerbread 激活什么......在 The Defiant 阅读完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "a25f580859",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/regulation/g20-leaders-miami-declaration-leaves-out-crypto",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/85ca22d1ffc0f922853419a45479fa95520efce7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.642,
+   "status": "excerpt",
+   "title_en": "G20 Leaders’ Miami Declaration Leaves Out Crypto",
+   "title_zh": "G20 领导人迈阿密宣言未提及加密货币",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The US presidency put digital assets on its finance agenda, but the summit declaration gave regulators and standard-setters no new crypto mandate.... Read the full story at The Defiant",
+     "zh": "美国总统将数字资产列入其金融议程，但峰会宣言没有给监管机构和标准制定者新的加密货币授权……阅读 The Defiant 的完整报道"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
