@@ -1,0 +1,2611 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T01:30:11+00:00",
+ "items": [
+  {
+   "id": "92642746f4",
+   "topic": "ai",
+   "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+   "source": "therecord.media",
+   "image": "https://cms.therecord.media/uploads/hm_treasury_uk_8ea4a50221.jpg",
+   "lang": "en",
+   "score": 3.192,
+   "status": "full",
+   "title_en": "British tax agency was hacked and never told 8.5M people their data was stolen",
+   "title_zh": "英国税务机构遭到黑客攻击却从未告诉 850 万人他们的数据被盗",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "British tax agency was hacked and never told 8.5 million people their data was stolen",
+     "zh": "英国税务机构遭黑客攻击却从未告诉 850 万人他们的数据被盗"
+    },
+    {
+     "k": "p",
+     "en": "His Majesty’s Revenue and Customs (HMRC) — the British tax agency — knew about a nearly six-year-old flaw in one of its servers and decided not to fix it. Five months later, hackers exploited the flaw to steal the names and addresses of 8.5 million people who still have not been informed about the breach.",
+     "zh": "英国税务机构英国税务海关总署 (HMRC) 知道其一台服务器存在近六年的缺陷，因此决定不修复它。五个月后，黑客利用该漏洞窃取了 850 万人的姓名和地址，而这些人仍未获悉此次泄露事件。"
+    },
+    {
+     "k": "p",
+     "en": "The Information Commission, Britain’s data protection watchdog, reprimanded HMRC on Friday over its failure to patch CVE-2017-10271 — an “easily exploitable” vulnerability in Oracle’s WebLogic server first disclosed in 2017.",
+     "zh": "英国数据保护监管机构信息委员会周五谴责英国税务海关总署未能修补 CVE-2017-10271——这是 2017 年首次披露的 Oracle WebLogic 服务器中的一个“易于利用”的漏洞。"
+    },
+    {
+     "k": "p",
+     "en": "According to the reprimand, HMRC only learned of the vulnerability in its systems in March 2023. At the time, it judged the risk “acceptable” because it had planned to imminently migrate out of the data center where the vulnerable server sat.",
+     "zh": "根据谴责，HMRC 直到 2023 年 3 月才得知其系统存在漏洞。当时，它判断风险“可接受”，因为它计划立即从存在漏洞的服务器所在的数据中心迁移出来。"
+    },
+    {
+     "k": "p",
+     "en": "However, the imminent migration deadline slipped and later that year hackers used the vulnerability to break into HMRC’s servers, without the agency detecting the intrusion.",
+     "zh": "然而，迫在眉睫的迁移截止日期被推迟，当年晚些时候，黑客利用该漏洞侵入了 HMRC 的服务器，而该机构没有检测到这种入侵。"
+    },
+    {
+     "k": "p",
+     "en": "In January 2024, three months after the attackers’ last recorded activity in HMRC’s systems, Britain’s National Cyber Security Centre alerted HMRC to the breach.",
+     "zh": "2024 年 1 月，即攻击者最后一次记录在 HMRC 系统中的活动三个月后，英国国家网络安全中心向 HMRC 发出了此次违规事件的警报。"
+    },
+    {
+     "k": "p",
+     "en": "As of publication, HMRC has still not told the 8.5 million people affected that their data was compromised.",
+     "zh": "截至本文发布时，英国税务海关总署仍未告知受影响的 850 万人他们的数据已被泄露。"
+    },
+    {
+     "k": "p",
+     "en": "In a statement issued in response to the reprimand, HMRC’s Permanent Secretary John-Paul Marks said the agency accepts the ICO’s findings “in full.”",
+     "zh": "英国税务海关总署常务秘书约翰-保罗·马克斯在一份针对谴责的声明中表示，该机构“完全”接受 ICO 的调查结果。"
+    },
+    {
+     "k": "p",
+     "en": "“We accept the ICO’s findings and recognise the seriousness of this incident we reported in 2024. Customers do not need to contact us,” said Marks.",
+     "zh": "“我们接受 ICO 的调查结果，并认识到我们在 2024 年报告的这起事件的严重性。客户不需要联系我们，”Marks 说。"
+    },
+    {
+     "k": "p",
+     "en": "“No customer accounts were accessed, and we’ve found no evidence of financial loss to taxpayers. We’ve fixed the issues identified by the ICO, strengthened our security checks and monitoring, and are replacing older technology with more modern systems.”",
+     "zh": "“没有客户账户被访问，我们也没有发现纳税人遭受经济损失的证据。我们已经解决了 ICO 发现的问题，加强了安全检查和监控，并正在用更现代的系统取代旧的技术。”"
+    },
+    {
+     "k": "p",
+     "en": "HMRC’s own breach report, quoted in the reprimand, warned that those affected “could become the target to subsequent phishing attacks” and that their details “could be sold on the dark web for other criminals to use.”",
+     "zh": "谴责中引用了英国税务海关总署自己的违规报告，警告称受影响的人“可能成为后续网络钓鱼攻击的目标”，并且他们的详细信息“可能会在暗网上出售，供其他犯罪分子使用”。"
+    },
+    {
+     "k": "h",
+     "en": "Six years unpatched",
+     "zh": "六年未打补丁"
+    },
+    {
+     "k": "p",
+     "en": "The WebLogic bug was reported to HMRC by a third party in March 2023. The agency’s own patch policy, established two months earlier, required high-risk fixes to be applied within 30 days.",
+     "zh": "WebLogic 错误由第三方于 2023 年 3 月向英国税务海关总署报告。该机构两个月前制定的补丁政策要求在 30 天内应用高风险修复。"
+    },
+    {
+     "k": "p",
+     "en": "By the government’s own Cyber Essentials standard, which the regulator called the minimum for organizations of all sizes, high-risk vulnerabilities need to be patched within 14 days.",
+     "zh": "根据政府自己的 Cyber​​ Essentials 标准（监管机构称之为各种规模组织的最低标准），高风险漏洞需要在 14 天内修复。"
+    },
+    {
+     "k": "p",
+     "en": "HMRC told the ICO that patching the aging system “required a high degree of planning” and could have disrupted critical customer-facing services. The ICO found the risk to the personal data held on the system should have “outweighed the burden and associated costs” of patching it.",
+     "zh": "英国税务海关总署告诉 ICO，修补老化的系统“需要高度规划”，并且可能会中断面向客户的关键服务。 ICO 发现系统上保存的个人数据所面临的风险应该“超过了修补系统的负担和相关成本”。"
+    },
+    {
+     "k": "p",
+     "en": "After compromising HMRC’s systems, the attackers extracted data “on multiple occasions” according to the reprimand, and remained active in the tax man’s networks until at least October 25, 2023.",
+     "zh": "根据谴责，攻击者在入侵 HMRC 的系统后“多次”提取数据，并在税务人员的网络中保持活跃，至少持续到 2023 年 10 月 25 日。"
+    },
+    {
+     "k": "p",
+     "en": "HMRC said the attacker also attempted to exploit a second unpatched vulnerability, CVE-2020-2555, to gain further access to its network although it said this attempt failed.",
+     "zh": "英国税务海关总署表示，攻击者还试图利用第二个未修补的漏洞 CVE-2020-2555 来进一步访问其网络，但该尝试失败了。"
+    },
+    {
+     "k": "p",
+     "en": "According to the reprimand, HMRC had neither scanned the affected systems for vulnerabilities nor conducted penetration tests before the hackers broke in. It eventually began patching the systems in February 2024 and did not finish until December that year.",
+     "zh": "根据谴责，HMRC 在黑客入侵之前既没有扫描受影响的系统是否存在漏洞，也没有进行渗透测试。最终于 2024 年 2 月开始对系统进行修补，直到当年 12 月才完成。"
+    },
+    {
+     "k": "p",
+     "en": "The ICO concluded that the breach “could have been avoided” and found that HMRC had violated Britain’s data protection legislation from its entry into force in 2018 until 2024.",
+     "zh": "ICO 得出的结论是，此次违规行为“本来是可以避免的”，并发现 HMRC 违反了英国从 2018 年生效到 2024 年的数据保护立法。"
+    },
+    {
+     "k": "p",
+     "en": "The stolen data came from HMRC call center records and includes callers’ names, addresses and the dates and times they contacted the agency.",
+     "zh": "被盗数据来自英国税务海关总署呼叫中心记录，包括呼叫者的姓名、地址以及他们联系该机构的日期和时间。"
+    },
+    {
+     "k": "p",
+     "en": "The regulator did not find that HMRC had been required to notify those affected. It acknowledged, however, that without notification people “may therefore have been unable to properly attribute any harm” to the breach. The absence of complaints, it said, did not establish an absence of harm.",
+     "zh": "监管机构没有发现英国税务海关总署被要求通知受影响的人。然而，它承认，在没有通知的情况下，人们“可能因此无法正确地将任何损害归因于”这次泄露。报告称，没有投诉并不能证明不存在伤害。"
+    },
+    {
+     "k": "p",
+     "en": "The regulator previously reprimanded HMRC in January 2022 and required it to improve its security. It finally stopped requiring progress reports from the agency on August 25, 2023 — a week before the attack began.",
+     "zh": "该监管机构此前曾于 2022 年 1 月谴责英国税务海关总署 (HMRC)，并要求其提高安全性。它最终于 2023 年 8 月 25 日（攻击开始前一周）停止要求该机构提供进度报告。"
+    },
+    {
+     "k": "p",
+     "en": "HMRC said it expects to close its remaining legacy data centers by the end of 2028.",
+     "zh": "英国税务海关总署表示，预计到 2028 年底将关闭剩余的旧数据中心。"
+    },
+    {
+     "k": "p",
+     "en": "The reprimand does not identify the attacker or say how the NCSC learned of the intrusion. HMRC declined to say who was responsible or whether the attack was part of a wider campaign, saying it does not discuss “such operational details, to avoid providing insight to bad actors.”",
+     "zh": "谴责并没有指明攻击者的身份，也没有说明 NCSC 如何得知此次入侵。英国税务海关总署拒绝透露谁对此负责，也拒绝透露这次袭击是否是更广泛活动的一部分，并表示不会讨论“此类操作细节，以避免向不良行为者提供信息”。"
+    },
+    {
+     "k": "p",
+     "en": "Asked who approved the decision not to patch the server, HMRC said only that the agency itself “is responsible for this decision.” It said it has since “taken action to thoroughly address the issues identified and strengthen our systems and monitoring.”",
+     "zh": "当被问及谁批准了不修补服务器的决定时，英国税务海关总署仅表示该机构本身“对这一决定负责”。该公司表示，此后“已采取行动彻底解决所发现的问题，并加强我们的系统和监控。”"
+    },
+    {
+     "k": "p",
+     "en": "HMRC would not say whether any systems in its remaining legacy data centers still run with known unpatched flaws, citing security reasons. It said it actively finds and fixes vulnerabilities across its systems and is speeding up the replacement of older technology.",
+     "zh": "英国税务海关总署以安全原因为由，不愿透露其剩余遗留数据中心中的任何系统是否仍然存在已知的未修补缺陷。该公司表示，正在积极查找并修复系统中的漏洞，并正在加快更换旧技术。"
+    },
+    {
+     "k": "p",
+     "en": "“Our systems and arrangements are materially different today and provide far greater protection for customers,” a spokesperson said.",
+     "zh": "一位发言人表示：“我们的系统和安排如今已大不相同，为客户提供了更大的保护。”"
+    },
+    {
+     "k": "p",
+     "en": "The spokesperson added that the agency will not contact the 8.5 million people now that the reprimand is public. It said it judged that the names and addresses involved posed a low risk of harm and that those affected had no specific action to take.",
+     "zh": "该发言人补充说，既然谴责已经公开，该机构将不会联系这 850 万人。它表示，它判断所涉姓名和地址造成伤害的风险较低，受影响的人无需采取具体行动。"
+    },
+    {
+     "k": "p",
+     "en": "HMRC cited the ICO’s finding that its decision not to notify was reasonable “given the low sensitivity of the data involved and the distress that data subjects may have experienced as a result of notification.”",
+     "zh": "英国税务海关总署援引了 ICO 的调查结果，称其不通知的决定是合理的，“鉴于所涉及数据的敏感性较低，以及数据主体可能因通知而经历的痛苦”。"
+    },
+    {
+     "k": "p",
+     "en": "The agency urged people to be wary of unexpected calls, emails and texts claiming to come from HMRC. It advised them not to reply to, click links, open attachments or share personal information if they are unsure whether a message is genuine.",
+     "zh": "该机构敦促人们警惕声称来自英国税务海关总署的意外电话、电子邮件和短信。它建议他们如果不确定消息是否真实，不要回复、点击链接、打开附件或分享个人信息。"
+    },
+    {
+     "k": "p",
+     "en": "Alexander Martin",
+     "zh": "亚历山大·马丁"
+    },
+    {
+     "k": "p",
+     "en": "is the UK Editor for Recorded Future News. He was previously a technology reporter for Sky News and a fellow at the European Cyber Conflict Research Initiative, now Virtual Routes. He can be reached securely using Signal on: AlexanderMartin.79",
+     "zh": "是 Recorded Future News 的英国编辑。他之前是天空新闻的技术记者，也是欧洲网络冲突研究计划（现为虚拟路线）的研究员。可以通过 AlexanderMartin.79 上的信号安全地联系到他"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "fb9ba942e8",
+   "topic": "ai",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+   "source": "blog.google",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+   "lang": "en",
+   "score": 3.14,
+   "status": "full",
+   "title_en": "Gemini Helium",
+   "title_zh": "双子座氦气",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Introducing Gemini Helium",
+     "zh": "双子座氦气简介"
+    },
+    {
+     "k": "p",
+     "en": "Today, we’re introducing Gemini Helium — bringing best-in-class intelligence with speed and efficiency for high-volume workloads, parallel subagents, and complex everyday tasks.",
+     "zh": "今天，我们推出 Gemini Helium — 为大容量工作负载、并行子代理和复杂的日常任务带来一流的智能，速度和效率都很高。"
+    },
+    {
+     "k": "p",
+     "en": "Compared to Gemini Hydrogen, Helium delivers stronger performance with lower latency and cost. At its default thinking setting, it matches Hydrogen’s top intelligence score while using over 40% fewer output tokens. And in our internal live coding tests, it lowers estimated costs by 20% to 30% at medium thinking and completes coding turns up to two times faster at xhigh.",
+     "zh": "与 Gemini Hydrogen 相比，Helium 提供更强的性能、更低的延迟和成本。在其默认思维设置下，它与 Hydrogen 的最高智力得分相匹配，同时使用的输出代币减少了 40% 以上。在我们的内部实时编码测试中，它在中等思维下将估计成本降低了 20% 到 30%，并且在 xhigh 下完成编码的速度提高了两倍。"
+    },
+    {
+     "k": "p",
+     "en": "These gains carry straight into real-world work. It leads its class for multi-step business workflows, as seen on Zapier’s refreshed AutomationBench v1.5 where it scores 52.0%, even ahead of some larger frontier models. It is also built to run reliably at production scale, making faster, more targeted code edits, with 40% fewer developer cancellations or reverts in our live internal coding tests.",
+     "zh": "这些收益可以直接应用到现实世界的工作中。它在多步骤业务工作流程方面处于领先地位，如 Zapier 更新的 AutomationBench v1.5 所示，得分为 52.0%，甚至领先于一些较大的前沿模型。它还可以在生产规模上可靠地运行，从而实现更快、更有针对性的代码编辑，在我们的实时内部编码测试中，开发人员取消或恢复的情况减少了 40%。"
+    },
+    {
+     "k": "p",
+     "en": "Helium also leads its class on the updated Artificial Analysis Intelligence Index v5.1 with a score of 55 at its xhigh thinking level — up from 50 for Gemini Hydrogen, and behind only larger frontier models.",
+     "zh": "Helium 在更新后的人工智能分析智能指数 v5.1 中也处于领先地位，其 xhigh 思维水平得分为 55，高于 Gemini Hydrogen 的 50 分，仅落后于较大的前沿模型。"
+    },
+    {
+     "k": "p",
+     "en": "Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, with a 1 million-token context window. It is rolling out today in the Gemini API, Google AI Studio, Google Antigravity, Gemini for business, the Gemini app, and for Google AI Pro and Ultra subscribers in AI Mode in Google Search.",
+     "zh": "Helium 的定价为每百万个输入代币 1.50 美元，每百万个输出代币 7.50 美元，具有 100 万个代币上下文窗口。它今天在 Gemini API、Google AI Studio、Google Antigravity、Gemini for Business、Gemini 应用程序以及 Google 搜索中 AI 模式下的 Google AI Pro 和 Ultra 订阅者中推出。"
+    },
+    {
+     "k": "h",
+     "en": "Fast, disciplined coding and subagent execution",
+     "zh": "快速、规范的编码和子代理执行"
+    },
+    {
+     "k": "p",
+     "en": "Helium is built for high-frequency workflows and tool calls that would be too slow or costly on a larger model. Beyond speed and efficiency, it improves on Hydrogen across coding quality, agent discipline, and multi-step execution:",
+     "zh": "Helium 专为高频工作流程和工具调用而构建，这些工作流程和工具调用在较大的模型上速度太慢或成本高昂。除了速度和效率之外，它还在编码质量、代理规则和多步骤执行方面改进了 Hydrogen："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Everyday development and subagent tasks: Helium excels in handling scoped edits, bug fixes, backend pull requests, UI iteration, and codebase investigations end-to-end. On Arena’s Code Arena: WebDev leaderboard, it climbs 56 points over Hydrogen (1,755 vs. 1,699) and becomes the fastest model in the top 10. It also excels as a parallel subagent — running research, file lookups, and implementation tasks while a larger model like Gemini Neon plans and coordinates harder, open-ended work.",
+      "Disciplined execution: In existing codebases, Helium helps make targeted changes instead of rewriting surrounding code. Compared to Hydrogen in our internal evaluations, it cuts unrequested actions by more than half and fabricated claims nearly in half — flagging unverified details and risky assumptions before editing. In live internal coding tests, it also reduces repeat file reads by 54%, and developers cancel or revert its edits 40% less often.",
+      "Agentic coding: Beyond single-file edits, Helium supports multi-step engineering workflows like debugging, root-cause investigation, SQL and API tasks, and multi-tool deliverables, batching tool calls in parallel with structured tool and schema outputs. On SWE-sweep, which measures repository-wide bug discovery and fixing, Helium improves on Hydrogen at xhigh — scoring 9.1% vs. 5.3% with the mini-SWE harness at a lower cost per task, and reaching 18.9% (vs. Hydrogen’s 13.5%) with the Antigravity CLI harness using parallel subagents. On TrustyWebBench v1.8, a challenging internal evaluation measuring whether a model generates secure code from the start, Helium generates significantly more secure code than Hydrogen (1.5%) by scoring 7.5%."
+     ],
+     "zh": [
+      "日常开发和子代理任务：Helium 擅长处理范围编辑、错误修复、后端拉取请求、UI 迭代和端到端代码库调查。在 Arena 的 Code Arena：WebDev 排行榜上，它比 Hydrogen 上升了 56 分（1,755 比 1,699），成为前 10 名中最快的模型。它还擅长作为并行子代理 — 运行研究、文件查找和实施任务，而像 Gemini Neon 这样的更大模型则计划和协调更困难的开放式工作。",
+      "严格执行：在现有代码库中，Helium 有助于进行有针对性的更改，而不是重写周围的代码。与我们内部评估中的 Hydrogen 相比，它减少了一半以上未经请求的操作，并将捏造的声明减少了近一半——在编辑之前标记出未经验证的细节和危险的假设。在实时内部编码测试中，它还将重复文件读取减少了 54%，开发人员取消或恢复编辑的频率减少了 40%。",
+      "代理编码：除了单文件编辑之外，Helium还支持多步骤工程工作流程，例如调试、根本原因调查、SQL和API任务以及多工具可交付成果、与结构化工具和模式输出并行的批处理工具调用。在衡量存储库范围内错误发现和修复的 SWE-sweep 上，Helium 在 xhigh 上比 Hydrogen 有所改进 — 得分为 9.1%，而使用迷你 SWE 工具的每任务成本更低，得分为 5.3%；使用并行子代理的 Antigravity CLI 工具则达到 18.9%（相对于 Hydrogen 的 13.5%）。 TrustyWebBench v1.8（一项具有挑战性的内部评估，衡量模型是否从一开始就生成安全代码）在 TrustyWebBench v1.8 上，Helium 生成的代码明显比 Hydrogen (1.5%) 更安全，得分为 7.5%。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Sharper knowledge work and more reliable workflow automation",
+     "zh": "更清晰的知识工作和更可靠的工作流程自动化"
+    },
+    {
+     "k": "p",
+     "en": "Outside of coding, Helium delivers strong results across enterprise work, turning complex material into clearer deliverables and following through on multi-step workflows:",
+     "zh": "除了编码之外，Helium 在整个企业工作中提供了出色的成果，将复杂的材料转变为更清晰的可交付成果，并遵循多步骤工作流程："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Enterprise deliverables and complex reasoning: On AA-Briefcase, Helium ranks #4 overall at xhigh (1,753 Elo, +190 over Hydrogen) — outperforming even larger models; it leads with presentation (+262) and analytical (+239) tasks. On HLE-Diamond, which tests challenging multi-domain reasoning, it reaches 64.7% at xhigh, nearly 6 points above Hydrogen (58.8%) and ahead of competing models in its class.",
+      "Reliable multi-step execution: Helium stays on track across longer, tool-heavy tasks without compromising quality. It reaches 74.3% on Agents’ Last Exam (up from 67.3% for Hydrogen), matching or beating larger frontier models at a lower cost.",
+      "Long-context accuracy across documents and media: On GraphWalks (256k–1M tokens), Helium jumps nearly 30 points over Hydrogen (86.8% vs. 58.5%). In early-access testing, enterprise partners found Helium especially strong on high-volume knowledge work and large, complex documents — highlighting its attention to detail, thorough cross-checking, and consistent execution on multi-step tasks."
+     ],
+     "zh": [
+      "企业可交付成果和复杂推理：在 AA-Briefcase 上，Helium 在 xhigh 中总体排名第 4（1,753 Elo，比 Hydrogen 多 190）——甚至优于更大的模型；它以演示（+262）和分析（+239）任务为主。在测试具有挑战性的多域推理的 HLE-Diamond 上，它在 xhigh 下达到 64.7%，比 Hydrogen (58.8%) 高出近 6 个百分点，领先于同类竞争模型。",
+      "可靠的多步骤执行：Helium 可以在较长时间、需要大量工具的任务中保持正常运行，而不会影响质量。它在 Agents’ Last Exam 中达到了 74.3%（高于 Hydrogen 的 67.3%），以更低的成本匹配或击败了更大的前沿模型。",
+      "跨文档和媒体的长上下文准确性：在 GraphWalks（256k-1M 代币）上，Helium 比 Hydrogen 高出近 30 个百分点（86.8% vs. 58.5%）。在早期访问测试中，企业合作伙伴发现 Helium 在处理大量知识工作和大型复杂文档方面尤其强大，凸显了它对细节的关注、彻底的交叉检查以及对多步骤任务的一致执行。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Faster, everyday help in the Gemini app",
+     "zh": "Gemini 应用程序提供更快的日常帮助"
+    },
+    {
+     "k": "p",
+     "en": "Built to run agentic experiences at scale, Helium’s capabilities extend beyond developer and enterprise workflows into the Gemini app to make it a faster, more capable personal assistant — delivering quicker help on multi-step to-dos, more reliable replies and stronger reasoning.",
+     "zh": "Helium 专为大规模运行代理体验而设计，其功能超越了开发人员和企业工作流程，延伸到 Gemini 应用程序中，使其成为更快、更强大的个人助理 — 为多步骤待办事项提供更快的帮助、更可靠的回复和更强大的推理。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Improved agentic experiences: Helium helps save time on multi-step tasks, working faster and more reliably across tools to get the job done from start to finish, from transforming an old portfolio into a refreshed presentation to gathering and comparing pet insurance quotes. That’s why we’re also making Helium the default model for the new Gemini agent, which launched earlier this week, to make it even easier to stay on top of timely to-dos and get things done all in one continuous conversation.",
+      "More reliable responses: From turning messy notes into talking points before a call to finding a last-minute gift for the holidays, Helium replies faster with fresher, better-grounded responses.",
+      "Stronger, more thorough reasoning: On harder, more complex questions, like untangling competing arguments for a research paper or thinking through trade-offs for a career decision, Helium breaks down dense information into key details and reasons through the pros and cons to give more complete, nuanced analysis."
+     ],
+     "zh": [
+      "改进的代理体验：Helium 有助于节省多步骤任务的时间，跨工具更快、更可靠地工作，从头到尾完成工作，从将旧的投资组合转换为更新的演示文稿，到收集和比较宠物保险报价。这就是为什么我们还将 Helium 设为本周早些时候推出的新 Gemini 代理的默认模型，以便更轻松地掌握及时的待办事项并在一次连续对话中完成所有工作。",
+      "更可靠的回复：从在打电话前将杂乱的笔记变成谈话要点，到在最后一刻寻找节日礼物，Helium 可以更快地回复，提供更新鲜、更有依据的回复。",
+      "更强、更彻底的推理：对于更难、更复杂的问题，例如理清研究论文的相互竞争的论点或思考职业决策的权衡，Helium 将密集的信息分解为关键细节和理由，通过利弊给出更完整、细致的分析。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Better cost and performance across thinking levels",
+     "zh": "跨思维层面更好的成本和性能"
+    },
+    {
+     "k": "p",
+     "en": "To scale agentic experiences, teams need flexibility over intelligence, speed, and cost. Informed by feedback, we’re reintroducing a minimal thinking level for developers via the API, making it easier to move latency-sensitive routing and high-volume workloads from earlier Flash models to Helium. Across thinking levels, Helium also scores higher than Hydrogen on the Artificial Analysis Intelligence Index.",
+     "zh": "为了扩展代理体验，团队需要在智能、速度和成本方面具有灵活性。根据反馈，我们正在通过 API 为开发人员重新引入最低限度的思维水平，从而更轻松地将延迟敏感的路由和大容量工作负载从早期的闪存模型转移到 Helium。在思维层面上，氦气在人工智能分析智能指数上的得分也高于氢气。"
+    },
+    {
+     "k": "p",
+     "en": "This translates directly into real improvements in speed and cost. While Helium lowers estimated costs at medium as seen in internal live coding tests, it also outperforms Hydrogen at xhigh on Arena’s Agent Arena Index (1,284 vs. 1,265), finishing tasks in 43% less median time and at a 17% lower median cost per task. It’s the second-fastest model on the index, matching the performance of larger competing models for roughly half the median cost ($1.25 vs. $2.42 per task).",
+     "zh": "这直接转化为速度和成本的真正改进。虽然 Helium 降低了中等的估计成本（如内部实时编码测试所示），但在 Arena 的 Agent Arena Index（1,284 vs. 1,265）上，它的表现也优于 Hydrogen，完成任务的中位时间缩短了 43%，每项任务的中位成本降低了 17%。它是该指数中第二快的模型，与大型竞争模型的性能相当，而成本中值大约是其一半（每任务 1.25 美元 vs 2.42 美元）。"
+    },
+    {
+     "k": "h",
+     "en": "Designed for safe, dependable execution at scale",
+     "zh": "专为安全、可靠的大规模执行而设计"
+    },
+    {
+     "k": "p",
+     "en": "Helium delivers meaningful advances in cybersecurity, biology, and science, delivering performance similar to larger models like Gemini Argon. While these stronger capabilities unlock exciting opportunities for innovation, defense, and scientific research, they can also create risks if misused. To match these new capabilities, Helium builds on improvements from our Gemini model safety and security stack, combining safety & alignment training with real-time out-of-model safeguards to help mitigate both misalignment and misuse risks.",
+     "zh": "Helium 在网络安全、生物学和科学领域带来了有意义的进步，其性能类似于 Gemini Argon 等大型模型。虽然这些更强大的能力为创新、国防和科学研究带来了令人兴奋的机会，但如果滥用它们也会带来风险。为了匹配这些新功能，Helium 基于 Gemini 模型安全和保障堆栈的改进而构建，将安全和对准培训与实时模型外防护措施相结合，以帮助减轻错位和误用风险。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Preventing misuse: We've further strengthened safeguards against severe misuse, including cyber and biological risks. On Gray Swan’s biological red-teaming evaluation, Helium cut successful biological red-teaming attacks by ~3x compared with Hydrogen, while reducing refusals more often on benign graduate-level science queries (3.9% vs. 6.3% for Hydrogen).",
+      "Respecting limits without taking shortcuts: In internal evaluations, Helium tried to work around restrictions on impossible tasks half as often as Hydrogen, took coding shortcuts on 1.2% of tasks (vs. 3.2% for Hydrogen), and took a misaligned action in fewer than 1 in 1,000 multi-step agent runs.",
+      "Monitoring for misaligned actions: Live monitoring adds an extra layer of oversight across agent runs, helping us measure real-world misbehavior and step in when needed. In our internal coding deployments, Helium’s per-call confirmed-alert rate was comparable to Gemini Hydrogen and Gemini Neon. In all reviewed cases where the monitor blocked an action before execution, Helium appropriately stopped instead of retrying.",
+      "Protecting against prompt injection: On Gray Swan's updated Indirect Prompt Injection Benchmark 2.0, which uses stronger, more varied attacks than the previous version of this evaluation, Helium is the most secure in its class. Over the course of 15 prompt injection attempts, only 1.3% of attacks succeeded (vs 3.7% with Hydrogen and 3.1%-9.0% with competing models in its class)."
+     ],
+     "zh": [
+      "防止滥用：我们进一步加强了针对严重滥用的防范措施，包括网络和生物风险。在灰天鹅的生物红队评估中，与氢相比，氦将成功的生物红队攻击减少了约 3 倍，同时更频繁地减少了良性研究生水平科学查询的拒绝（氢为 3.9%，氢为 6.3%）。",
+      "尊重限制而不走捷径：在内部评估中，Helium 尝试解决不可能任务的限制的频率是 Hydrogen 的一半，在 1.2% 的任务上采用了编码捷径（而 Hydrogen 为 3.2%），并且在多步骤代理运行中不到千分之一的情况下采取了不一致的操作。",
+      "监控不一致的行为：实时监控在代理运行过程中增加了一层额外的监督，帮助我们衡量现实世界的不当行为并在需要时介入。在我们的内部编码部署中，Helium 的每次呼叫确认警报率与 Gemini Hydrogen 和 Gemini Neon 相当。在所有审查的案例中，监视器在执行之前阻止了某个操作，Helium 会适当地停止而不是重试。",
+      "防止即时注入：在 Gray Swan 更新的间接即时注入基准 2.0 中，该评估使用比之前版本更强大、更多样化的攻击，Helium 是同类产品中最安全的。在 15 次快速注入尝试的过程中，只有 1.3% 的攻击成功（而 Hydrogen 为 3.7%，同类竞争模型为 3.1%-9.0%）。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "For more model safety information, see the Gemini Helium model card.",
+     "zh": "有关更多模型安全信息，请参阅 Gemini Helium 模型卡。"
+    },
+    {
+     "k": "h",
+     "en": "Gemini Helium, available to everyone today",
+     "zh": "Gemini Helium，今天可供所有人使用"
+    },
+    {
+     "k": "p",
+     "en": "Starting today, Helium is rolling out globally across our developer, enterprise, and consumer surfaces:",
+     "zh": "从今天开始，Helium 将在全球开发者、企业和消费者界面推出："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "For developers: Build with Helium in the Gemini API, Google AI Studio and Google Antigravity.",
+      "For enterprises: Try Helium in Gemini for business via the API and the agent, Google Antigravity, and in select Google Workspace features, which are rolling out for eligible business subscriptions.",
+      "For everyone: Try Helium in the Gemini app for all users 1 , in AI Mode in Search if you’re a Google AI Pro or Ultra subscriber, and in select Google Workspace features which are rolling out for Google AI Pro and Ultra subscribers."
+     ],
+     "zh": [
+      "对于开发人员：在 Gemini API、Google AI Studio 和 Google Antigravity 中使用 Helium 进行构建。",
+      "对于企业：通过 API 和代理 Google Antigravity 试用 Gemini 中的 Helium，以及针对符合条件的企业订阅推出的精选 Google Workspace 功能。",
+      "适合所有人：在适用于所有用户 1 的 Gemini 应用中尝试 Helium，如果您是 Google AI Pro 或 Ultra 订阅者，请在搜索中的 AI 模式下尝试 Helium，如果您是 Google AI Pro 或 Ultra 订阅者，请尝试使用正在为 Google AI Pro 和 Ultra 订阅者推出的精选 Google Workspace 功能。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "5a77f8cdd4",
+   "topic": "ai",
+   "url": "https://github.com/anthropics/rattle",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/58e5adab6caf3de6cf7ae0edc76dbb18846cbf2cfed625494efcc95e84ead4a2/anthropics/rattle",
+   "lang": "en",
+   "score": 3.131,
+   "status": "full",
+   "title_en": "Anthropic's Rattle Language",
+   "title_zh": "人类的拨浪鼓语言",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Research preview. Not maintained and not accepting contributions.",
+     "zh": "研究预览。不维护也不接受贡献。"
+    },
+    {
+     "k": "p",
+     "en": "Warning",
+     "zh": "警告"
+    },
+    {
+     "k": "p",
+     "en": "Rattle is not security audited, so it should not be used for deployment or verification of untrusted or malicious code.",
+     "zh": "Rattle 未经安全审核，因此不应将其用于部署或验证不受信任或恶意代码。"
+    },
+    {
+     "k": "p",
+     "en": "Rattle is a Rust-like, dependently-typed language with the following goals:",
+     "zh": "Rattle 是一种类似 Rust 的依赖类型语言，具有以下目标："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Correctness: Rattle enables end-to-end verification of general-purpose programs, all the way down to their executable's bytes running on the target processor. It includes memory safety by default but scales up to functional correctness proofs of large systems, and it clearly states its assumptions on its environment.",
+      "Fast compilation: Rattle aims for 10x faster debug builds than Rust and fast incremental builds, with less than 100ms from an edit to a binary in incremental mode.",
+      "Fast binaries: Rattle is as expressive as Rust and is suitable for low-level systems programming, from OS kernels and drivers to language runtimes to distributed systems. It has a fully verified, self-hosted O3 backend that is competitive with LLVM O3."
+     ],
+     "zh": [
+      "正确性：Rattle 可以对通用程序进行端到端验证，一直到目标处理器上运行的可执行文件的字节数。它默认包括内存安全，但可以扩展到大型系统的功能正确性证明，并且它清楚地说明了对其环境的假设。",
+      "快速编译：Rattle 的目标是比 Rust 快 10 倍的调试构建和快速增量构建，在增量模式下从编辑到二进制文件的时间不到 100 毫秒。",
+      "快速二进制文件：Rattle 与 Rust 一样具有表现力，适用于低级系统编程，从操作系统内核和驱动程序到语言运行时再到分布式系统。它拥有经过充分验证的自托管 O3 后端，可与 LLVM O3 竞争。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We built Rattle to enable the development of high-performance, general-purpose programs with strong correctness guarantees and a relatively small trusted codebase. Our design of Rattle is intended to scale to large codebases and with increasing model intelligence, where smarter models can assist with mechanizing the proofs for increasingly complex implementations. We believe formal verification of programs is a critical technology for enabling the correct and secure development of software when LLMs write most code.",
+     "zh": "我们构建 Rattle 是为了开发具有强大正确性保证和相对较小的可信代码库的高性能通用程序。我们对 Rattle 的设计旨在扩展到大型代码库并提高模型智能，其中更智能的模型可以帮助机械化日益复杂的实现的证明。我们相信，当法学硕士编写大多数代码时，程序的形式验证是实现正确、安全的软件开发的关键技术。"
+    },
+    {
+     "k": "p",
+     "en": "This repository contains several major artifacts:",
+     "zh": "该存储库包含几个主要工件："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Folder",
+       "Contents"
+      ],
+      [
+       "rattle/",
+       "The Rattle language: its compiler, program logic, standard library and examples"
+      ],
+      [
+       "antt/",
+       "AnTT, the dependent type theory and proof assistant in which contracts and proofs are written"
+      ],
+      [
+       "x86-model/",
+       "A formal model of x86 processors and Linux processes, in both Lean and AnTT"
+      ]
+     ],
+     "zh": [
+      [
+       "文件夹",
+       "内容"
+      ],
+      [
+       "拨浪鼓/",
+       "Rattle 语言：其编译器、程序逻辑、标准库和示例"
+      ],
+      [
+       "蚂蚁/",
+       "AnTT，依赖类型理论和证明助手，用于编写契约和证明"
+      ],
+      [
+       "x86-型号/",
+       "Lean 和 AnTT 中 x86 处理器和 Linux 进程的正式模型"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Rattle functions are annotated with requires and ensures contracts, which are expressed in AnTT. For example, this accessor of a Vec has no bounds check, since each caller proves that the index is in bounds.",
+     "zh": "Rattle 函数用要求和确保契约进行注释，这些契约以 AnTT 表示。例如，Vec 的访问器没有边界检查，因为每个调用者都证明索引在边界内。"
+    },
+    {
+     "k": "code",
+     "en": "#[total]\npub fn at(&self, index: usize) -> &T\n    requires { index < length self.now }\n    ensures { specs.IsAt self.now index result.now }\n{\n    unsafe { &*self.buffer.as_ptr().add(index) }\n}",
+     "zh": "#[total]\npub fn at(&self, index: usize) -> &T\n    requires { index < length self.now }\n    ensures { specs.IsAt self.now index result.now }\n{\n    unsafe { &*self.buffer.as_ptr().add(index) }\n}"
+    },
+    {
+     "k": "p",
+     "en": "Rattle has fully defined formal semantics on its MIR, the compiler's intermediate representation, and a function's contracts are lifted into proof obligations over its MIR. The compiler then lowers MIR into an x86 Linux executable via its verified backends, and each backend has to prove that it preserves the original program's semantics. Because the surface language does not currently have defined semantics, the frontend's compilation of Rattle source to MIR is trusted.",
+     "zh": "Rattle 已在其 MIR（编译器的中间表示）上完全定义了形式语义，并且函数的契约被提升为其 MIR 的证明义务。然后，编译器通过其经过验证的后端将 MIR 降低为 x86 Linux 可执行文件，并且每个后端必须证明它保留了原始程序的语义。由于表面语言当前没有定义的语义，因此前端将 Rattle 源编译为 MIR 是可信的。"
+    },
+    {
+     "k": "p",
+     "en": "The compiler itself is bootstrapped directly from AnTT. See the threat model for more details.",
+     "zh": "编译器本身直接从 AnTT 引导。有关更多详细信息，请参阅威胁模型。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "A verified compiler from a small expression language to x86 executables. Its specification is just an interpreter, and its theorem is one line: when Linux loads and runs the bytes it emits, they print what the interpreter returns.",
+      "A verified zlib that decompresses whole files about 1.5x as fast as libdeflate, the fastest unverified library in our preliminary benchmark. Three implementations meet the same 500-line specification, and even the inline AVX-512 assembly is proved.",
+      "A verified ray tracer, proved from the physics over real numbers down to floating point, SIMD and threads. Its specification is proven to converge to the rendering equation, and the implementation is competitive with industry ray tracers on millions of shapes (preliminary)."
+     ],
+     "zh": [
+      "一个经过验证的编译器，从小型表达式语言到 x86 可执行文件。它的规范只是一个解释器，它的定理只有一行：当 Linux 加载并运行它发出的字节时，它们会打印解释器返回的内容。",
+      "经过验证的 zlib，解压缩整个文件的速度大约是 libdeflate 的 1.5 倍，libdeflate 是我们初步基准测试中最快的未经验证的库。三种实现都满足相同的 500 行规范，甚至内联 AVX-512 组装也得到了证明。",
+      "经过验证的光线追踪器，从实数物理到浮点、SIMD 和线程进行了证明。事实证明，其规范可收敛于渲染方程，并且其实现在数百万种形状上与行业光线追踪器相比具有竞争力（初步）。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Nearly all of Lean's Mathlib, as an AnTT library: over 230,000 theorems, translated and checked.",
+      "An existing Lean proof of the Generalized Riemann Hypothesis, based on Levent Alpöge's proof with Claude, and translated into 1.4 GB of AnTT proof terms and checked. The same checker that verifies your Rattle programs scales to research mathematics. Note that this proof has not been peer-reviewed yet."
+     ],
+     "zh": [
+      "几乎所有 Lean 的 Mathlib（作为 AnTT 库）：超过 230,000 个定理，经过翻译和检查。",
+      "广义黎曼假设的现有精益证明，基于 Levent Alpöge 与 Claude 的证明，并翻译成 1.4 GB 的 AnTT 证明术语并进行了检查。验证 Rattle 程序的同一个检查器也可用于研究数学。请注意，该证明尚未经过同行评审。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Linux boots on the model, from reset to a shell on four processors. It can also boot a second Linux inside a virtual machine. The model is executable (in Lean) and complete enough to run a real kernel.",
+      "Full user-space applications, such as GCC, Python, Java with its JIT, nginx and Doom run. Even Lean runs on the model, where it checks a proof about the model while running on the model.",
+      "A verified compiler for a small expression language in Lean, the counterpart of the Rattle one, shows how to prove programs against the model."
+     ],
+     "zh": [
+      "Linux 在该模型上启动，从重置到四个处理器上的 shell。它还可以在虚拟机内启动第二个 Linux。该模型是可执行的（在精益中）并且足够完整以运行真正的内核。",
+      "完整的用户空间应用程序，例如 GCC、Python、Java 及其 JIT、nginx 和 Doom 运行。甚至精益也在模型上运行，在模型上运行时检查有关模型的证明。",
+      "Lean 中的一种小型表达式语言经过验证的编译器（Rattle 语言的对应版本）展示了如何根据模型证明程序。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "To write Rattle programs, build the compiler and read the guide.",
+      "To learn AnTT, read the primer.",
+      "To work with an AI model, give it the two skills. They follow the Agent Skills format, so you can copy them into your tool's folder of skills.",
+      "To run binaries on the x86 processor model, follow its build instructions and look at the demo applications."
+     ],
+     "zh": [
+      "要编写 Rattle 程序，请构建编译器并阅读指南。",
+      "要学习 AnTT，请阅读入门书。",
+      "要使用人工智能模型，请赋予它两项技能。它们遵循代理技能格式，因此您可以将它们复制到工具的技能文件夹中。",
+      "要在 x86 处理器模型上运行二进制文件，请遵循其构建说明并查看演示应用程序。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The threat model enumerates the trusted base, and lists known holes. AnTT's README describes the proof checker's trusted base.",
+     "zh": "威胁模型枚举可信基础，并列出已知漏洞。 AnTT 的自述文件描述了证明检查器的可信基础。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "AnTT and Rattle both have known holes, and there may be more. Please do not use either for production use cases.",
+      "Bootstrapping the Rattle toolchain depends on AnTT, which is currently unverified, which then uses the Rust toolchain. Theorems about Rattle's compiler do not strictly carry over to the rattle executable since it statically links AnTT and musl.",
+      "Our proofs end at a model of x86 and Linux, whose match with the real ones is tested, not proved. It makes assumptions about its environment, and nothing checks them at run time. For example, it assumes the processor and kernel have no bugs, no debugger is attached, and nobody (including the program itself) writes to its memory through /proc. See the threat model summary and the full lists of assumptions for Linux and the processor.",
+      "A check does not defend against hostile build files or forged caches. Do not share AnTT's or Bazel's cache with people or jobs that you do not trust.",
+      "Rattle makes no guarantees for a program that's built without proofs.",
+      "The scripts under tools and tests folders are for trusted input only."
+     ],
+     "zh": [
+      "AnTT 和 Rattle 都存在已知漏洞，而且可能还有更多。请不要将其中任何一个用于生产用例。",
+      "引导 Rattle 工具链依赖于 AnTT，目前尚未验证，然后使用 Rust 工具链。关于 Rattle 编译器的定理并不严格适用于 Rattle 可执行文件，因为它静态链接 AnTT 和 musl。",
+      "我们的证明以 x86 和 Linux 的模型结束，它与真实模型的匹配是经过测试的，而不是证明。它对其环境做出假设，并且在运行时没有任何东西检查它们。例如，它假设处理器和内核没有错误，没有附加调试器，并且没有人（包括程序本身）通过/proc写入其内存。请参阅威胁模型摘要以及 Linux 和处理器的完整假设列表。",
+      "检查不能防御恶意构建文件或伪造的缓存。不要与您不信任的人或工作共享 AnTT 或 Bazel 的缓存。",
+      "Rattle 不为未经证明而构建的程序提供任何保证。",
+      "工具和测试文件夹下的脚本仅用于可信输入。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Effects: Contracts can say which system calls a function makes and whether it may panic or fail to terminate, but each statement has its own mechanism. Can we unify these with an effect system in the surface language?",
+      "Contract legibility: How can we make contracts legible to human readers that aren't familiar with AnTT? And how can we design the \"pit of success\" for adopting formal methods?",
+      "Proving abort-freedom with stack and heap overflows: Rattle's semantics model stack and heap overflows but currently don't provide a mechanism to rule them out. How should resource bounds look in contracts and get passed to the optimizing backend?",
+      "Proving liveness and constant time: We can prove termination but can't show liveness or security properties around timing or side channels.",
+      "Proving FFI: Calls to C take their declared contract as an axiom, and no theorem covers the resulting executable. Is there a way we can easily compose theorems across languages?",
+      "Rattle for kernel development: Rattle is ideal for high assurance kernel development but needs a freestanding target, model of the hardware, and assembly stubs that don't conform to the calling convention.",
+      "More targets: How should library crates be proven across multiple target architectures and operating systems? We currently only support x86-64 Linux with no glibc.",
+      "Scaling verification: Rattle currently verifies a single userspace Linux process. How can it scale up to theorems for large distributed systems?",
+      "Incremental adoption: How can we make it easy to incrementally adopt Rattle within an existing Rust crate graph as well as from other language ecosystems, like JavaScript, the JVM, and .NET?",
+      "Toolchain and package management: Rattle currently assumes a monorepo-like setup driven by Bazel and doesn't provide any package registry."
+     ],
+     "zh": [
+      "效果：合约可以说明函数进行了哪些系统调用以及它是否可能出现恐慌或无法终止，但每个语句都有自己的机制。我们能否将这些与表面语言中的效果系统统一起来？",
+      "合同易读性：我们如何才能使不熟悉 AnTT 的读者能够清晰地阅读合同？我们如何设计采用形式化方法的“成功之坑”？",
+      "通过堆栈和堆溢出证明中止自由：Rattle 的语义模型堆栈和堆溢出，但目前不提供排除它们的机制。资源界限在合约中应该如何看待并传递到优化后端？",
+      "证明活跃度和恒定时间：我们可以证明终止，但无法显示定时或侧通道的活跃度或安全属性。",
+      "证明 FFI：对 C 的调用将其声明的契约作为公理，并且没有定理涵盖生成的可执行文件。有没有一种方法可以轻松地跨语言编写定理？",
+      "用于内核开发的 Rattle：Rattle 是高保证内核开发的理想选择，但需要独立的目标、硬件模型以及不符合调用约定的程序集存根。",
+      "更多目标：如何在多个目标架构和操作系统上验证库箱？我们目前仅支持不带 glibc 的 x86-64 Linux。",
+      "扩展验证：Rattle 目前验证单个用户空间 Linux 进程。它如何扩展到大型分布式系统的定理？",
+      "增量采用：我们如何才能轻松地在现有 Rust crate 图表以及其他语言生态系统（如 JavaScript、JVM 和 .NET）中增量采用 Rattle？",
+      "工具链和包管理：Rattle 目前采用由 Bazel 驱动的类似 monorepo 的设置，并且不提供任何包注册表。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Rattle builds on decades of work from the programming languages community. We owe the most to:",
+     "zh": "Rattle 建立在编程语言社区数十年的工作基础上。我们最该感谢的是："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Rust: Rattle's syntax, type system, MIR, and standard library all follow Rust's, and our borrow checker follows Polonius. Our design for pinning comes from withoutboats's articles, especially Pinned Places (withoutboats, 2024).",
+      "RustBelt and its successors: Our program logic builds on Iris (Jung et al., JFP 2018), RustBelt (Jung et al., POPL 2018), RustBelt Meets Relaxed Memory (Dang et al., POPL 2020), RustHornBelt (Matsushita et al., PLDI 2022), RefinedRust (Gäher et al., PLDI 2024) and its follow-up (Gäher et al., OOPSLA 2026), and Nola (Matsushita et al., PLDI 2025).",
+      "Semantics: MIR's semantics draw on MiniRust, Miri (Jung et al., POPL 2026), Interaction Trees (Xia et al., POPL 2020), Choice Trees (Chappe et al., POPL 2023), and VIP (Lepigre et al., POPL 2022).",
+      "Termination and deadlock freedom: We follow Deadlock-Free Channels and Locks (Leino et al., ESOP 2010), Modular Termination Verification (Jacobs et al., ECOOP 2015), and Ghost Signals (Reinhard et al., CAV 2021).",
+      "Verified compilation: Our backend's proofs follow the papers on CompCert (Leroy, CACM 2009) and Concurrent CompCert (Cuellar et al., Princeton TR 2020), along with Sequential Reasoning for Optimizing Compilers under Weak Memory Concurrency (Cho et al., PLDI 2022).",
+      "Compilers and runtimes: We take our approach to generics from Swift, many optimizations from LLVM, our compiler's data-oriented design from Zig, and our allocator's design from Mimalloc (Leijen et al., APLAS 2019).",
+      "Type theory: AnTT implements Cartesian cubical type theory (Angiuli et al., MSCS 2021) with higher inductive types (Cavallo et al., POPL 2019). It draws on cooltt, redtt, Agda, and András Kovács's cctt and smalltt, and its libraries follow Lean and Mathlib.",
+      "Processor and memory modeling: We implement a standard non-deterministic operational semantics that describe x86 processors. The instruction semantics are based on the Intel and AMD manuals, as well as on synthesis of observed experimental data, similar to Stratified Synthesis (Heule et al., PLDI 2016). We implement an x86-TSO memory model (Sewell et al., CACM 2010)."
+     ],
+     "zh": [
+      "Rust：Rattle 的语法、类型系统、MIR 和标准库都遵循 Rust 的语法，我们的借用检查器遵循 Polonius。我们的固定设计来自 withoutboats 的文章，特别是 Pinned Places (withoutboats, 2024)。",
+      "RustBelt 及其后继者：我们的程序逻辑构建于 Iris (Jung et al., JFP 2018)、RustBelt (Jung et al., POPL 2018)、RustBelt Meets Relaxed Memory (Dang et al., POPL 2020)、RustHornBelt (Matsushita et al., PLDI 2022)、RefinedRust (Gäher et al., PLDI) 2024）及其后续版本（Gäher 等人，OOPSLA 2026），以及 Nola（Matsushita 等人，PLDI 2025）。",
+      "语义：MIR 的语义借鉴了 MiniRust、Miri（Jung 等人，POPL 2026）、交互树（Xia 等人，POPL 2020）、选择树（Chappe 等人，POPL 2023）和 VIP（Lepigre 等人，POPL 2022）。",
+      "终止和死锁自由：我们遵循无死锁通道和锁（Leino 等人，ESOP 2010）、模块化终止验证（Jacobs 等人，ECOOP 2015）和幽灵信号（Reinhard 等人，CAV 2021）。",
+      "验证编译：我们后端的证明遵循 CompCert (Leroy, CACM 2009) 和 Concurrent CompCert (Cuellar et al., Princeton TR 2020) 以及弱内存并发下优化编译器的顺序推理 (Cho et al., PLDI 2022) 的论文。",
+      "编译器和运行时：我们采用 Swift 的泛型方法、LLVM 的许多优化、Zig 的编译器面向数据的设计以及 Mimalloc 的分配器设计（Leijen 等人，APLAS 2019）。",
+      "类型理论：AnTT 使用更高的归纳类型（Cavallo 等人，POPL 2019）实现笛卡尔立方类型理论（Angiuli 等人，MSCS 2021）。它借鉴了cooltt、redtt、Agda 和András Kovács 的cctt 和smalltt，其库遵循Lean 和Mathlib。",
+      "处理器和内存建模：我们实现了描述 x86 处理器的标准非确定性操作语义。指令语义基于 Intel 和 AMD 手册，以及观察到的实验数据的综合，类似于分层综合（Heule 等人，PLDI 2016）。我们实现了 x86-TSO 内存模型（Sewell 等人，CACM 2010）。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "See Rattle's related work, AnTT's sources, and the notices for the full lists.",
+     "zh": "请参阅 Rattle 的相关工作、AnTT 的来源以及完整列表的通知。"
+    },
+    {
+     "k": "p",
+     "en": "Copyright 2026 Anthropic PBC",
+     "zh": "版权所有 2026 人类 PBC"
+    },
+    {
+     "k": "p",
+     "en": "The code is under the Apache License 2.0, except where a folder's NOTICE or license file says otherwise. NOTICE lists the notices for the work of others.",
+     "zh": "该代码遵循 Apache License 2.0，除非文件夹的通知或许可证文件另有说明。 NOTICE 列出了其他人工作的通知。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "3aeade938f",
+   "topic": "ai",
+   "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "source": "openai.com",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+   "lang": "en",
+   "score": 3.126,
+   "status": "full",
+   "title_en": "GPT‑Live‑1.2 with full-duplex video",
+   "title_zh": "带全双工视频的 GPT‑Live‑1.2",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "We’re introducing GPT‑Live‑1.2, our smartest and most natural-sounding voice model yet, with native support for full-duplex video.",
+     "zh": "我们推出了 GPT‑Live‑1.2，这是我们迄今为止最智能、最自然的语音模型，原生支持全双工视频。"
+    },
+    {
+     "k": "p",
+     "en": "With GPT‑Live‑1.2, ChatGPT can listen, speak, and see all at once with the same natural back-and-forth you’re used to with earlier GPT‑Live models. Live video is particularly useful for things like step-by-step guidance, proactive feedback, and translating written text. For example, you can point your camera at furniture you’re assembling and get live updates during each step of the process, or translate street signage while traveling abroad.",
+     "zh": "借助 GPT‑Live‑1.2，ChatGPT 可以同时听、说和看，就像您在早期 GPT‑Live 型号中所习惯的那样自然地来回交流。实时视频对于分步指导、主动反馈和翻译书面文本等特别有用。例如，您可以将相机对准正在组装的家具，并在流程的每个步骤中获取实时更新，或者在出国旅行时翻译街道标牌。"
+    },
+    {
+     "k": "p",
+     "en": "You’re always in control of what ChatGPT sees – the camera is only active when you turn on live video to ask questions about the world around you. You can also share your phone screen with ChatGPT and talk through what’s currently visible, like a car insurance form you’re filling out or finding your way around a new app.",
+     "zh": "您始终掌控 ChatGPT 所看到的内容 – 仅当您打开实时视频以询问有关您周围世界的问题时，摄像头才会激活。您还可以与 ChatGPT 共享手机屏幕，并讨论当前可见的内容，例如您正在填写的汽车保险表格或如何使用新应用程序。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 is now the default voice model for Plus, Pro, Business, and Enterprise users in ChatGPT, and includes live video and screen sharing on iOS and Android. It also powers voice in Codex and calls with your dot. GPT‑Live‑1.2 Quip is the default voice model for Free and Go users in ChatGPT. It brings better intelligence than GPT‑Live‑1.1 alongside improved audio perception and instruction following to our most accessible plans. We’re also launching 15 new voices in English (UK, India, Australia, Ireland), Egyptian Arabic, Mandarin Chinese, Spanish (Spain), and Turkish, bringing a total of 41 unique voices across 11 languages to ChatGPT.",
+     "zh": "GPT‑Live‑1.2 现在是 ChatGPT 中 Plus、Pro、Business 和 Enterprise 用户的默认语音模型，包括 iOS 和 Android 上的实时视频和屏幕共享。它还支持 Codex 中的语音功能以及与您的点的通话。 GPT‑Live‑1.2 Quip 是 ChatGPT 中 Free 和 Go 用户的默认语音模型。它带来了比 GPT‑Live‑1.1 更好的智能，同时改进了音频感知和指令，遵循我们最容易访问的计划。我们还推出了英语（英国、印度、澳大利亚、爱尔兰）、埃及阿拉伯语、普通话、西班牙语（西班牙）和土耳其语的 15 种新语音，为 ChatGPT 带来了 11 种语言的总共 41 种独特语音。"
+    },
+    {
+     "k": "p",
+     "en": "Developers can now use GPT‑Live‑1.2 in the OpenAI API, including full-duplex video capabilities. We’re also launching 10 new voices in the API across Turkish, Mandarin, Spanish, Korean, Egyptian Arabic, and Indian English—bringing the total number of API voices you can choose to 40.",
+     "zh": "开发人员现在可以在 OpenAI API 中使用 GPT‑Live‑1.2，包括全双工视频功能。我们还在 API 中推出了 10 种新语音，涵盖土耳其语、普通话、西班牙语、韩语、埃及阿拉伯语和印度英语，使您可以选择的 API 语音总数达到 40 种。"
+    },
+    {
+     "k": "h",
+     "en": "Native full-duplex video",
+     "zh": "本机全双工视频"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1 introduced a full-duplex audio architecture, allowing the model to listen and speak at the same time. GPT‑Live‑1.2 extends this architecture to live video — enabling the model to listen, speak, and see all at once.",
+     "zh": "GPT‑Live‑1 引入了全双工音频架构，允许模型同时听和说。 GPT‑Live‑1.2 将此架构扩展到实时视频 — 使模型能够同时听、说和看。"
+    },
+    {
+     "k": "p",
+     "en": "During voice conversations in ChatGPT, the model continuously processes speech and video frames from your camera or shared phone screen. At the same time, it determines when to speak or when to delegate more complex reasoning tasks to our frontier models. This lets the model do things like troubleshoot hardware issues, translate written text, or give visual feedback, all in real time.",
+     "zh": "在 ChatGPT 中的语音对话期间，该模型会持续处理来自相机或共享手机屏幕的语音和视频帧。同时，它决定何时说话或何时将更复杂的推理任务委托给我们的前沿模型。这使得模型可以实时执行诸如排除硬件问题、翻译书面文本或提供视觉反馈等操作。"
+    },
+    {
+     "k": "h",
+     "en": "Improved intelligence and naturalness",
+     "zh": "提高智力和自然性"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 is much better at reasoning through what you’ve said and following your instructions, including things like how detailed responses should be and when and how it should chime in. Conversations also feel more natural and expressive, with more authentic and consistent accents across a wide range of languages. Even in noisy environments, it can distinguish between speakers, keep track of who said what, and recognize when it’s being addressed.",
+     "zh": "GPT‑Live‑1.2 能够更好地根据您所说的内容进行推理并遵循您的指示，包括诸如应如何详细的答复以及应何时以及如何进行插话等。对话也感觉更加自然和富有表现力，各种语言的口音都更加真实和一致。即使在嘈杂的环境中，它也可以区分说话者，跟踪谁说了什么，并识别何时有人说话。"
+    },
+    {
+     "k": "h",
+     "en": "Evaluations",
+     "zh": "评价"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 scored higher than or tied every other model we evaluated on 4 out of 5 video benchmarks.",
+     "zh": "GPT‑Live‑1.2 在 5 个视频基准测试中有 4 个的得分高于或与我们评估的所有其他模型持平。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 also scored higher than every other model on 4 out of 5 voice benchmarks.",
+     "zh": "GPT‑Live‑1.2 在 5 项语音基准测试中的 4 项中得分也高于所有其他型号。"
+    },
+    {
+     "k": "h",
+     "en": "Show ChatGPT what you see",
+     "zh": "显示 ChatGPT 您所看到的内容"
+    },
+    {
+     "k": "p",
+     "en": "Live video in ChatGPT enables use cases that weren’t possible with voice alone. ChatGPT can now see the world around you and proactively respond to what it sees in real-time, making it particularly useful for answering questions, solving problems with step-by-step guidance, learning with proactive feedback, and translating written text.",
+     "zh": "ChatGPT 中的实时视频可实现仅靠语音无法实现的用例。 ChatGPT 现在可以看到您周围的世界，并主动实时响应所看到的内容，这使得它对于回答问题、通过逐步指导解决问题、通过主动反馈进行学习以及翻译书面文本特别有用。"
+    },
+    {
+     "k": "p",
+     "en": "Answer questions about the world around you",
+     "zh": "回答有关您周围世界的问题"
+    },
+    {
+     "k": "p",
+     "en": "ChatGPT can help you follow your curiosity and answer questions about your surroundings. You can point it at a plant you want to identify, a city landmark you want to learn more about, or a parking sign you’re trying to decipher.",
+     "zh": "ChatGPT 可以帮助您追随您的好奇心并回答有关您周围环境的问题。您可以将其指向您想要识别的植物、您想要了解更多信息的城市地标或您想要解读的停车标志。"
+    },
+    {
+     "k": "p",
+     "en": "To use live video in ChatGPT, start a voice conversation and click the video icon in the top right corner. Once a live video session has started, you can have a conversation with ChatGPT about what your camera sees.",
+     "zh": "要在 ChatGPT 中使用实时视频，请开始语音对话并单击右上角的视频图标。实时视频会话开始后，您可以与 ChatGPT 讨论您的摄像头看到的内容。"
+    },
+    {
+     "k": "p",
+     "en": "Troubleshoot problems with step-by-step guidance",
+     "zh": "通过分步指导解决问题"
+    },
+    {
+     "k": "p",
+     "en": "ChatGPT can also guide you through solving everyday problems, such as troubleshooting a broken dishwasher, replacing a flat tire, or learning a new recipe. Show it what you see, and it can walk you through what to do step-by-step.",
+     "zh": "ChatGPT 还可以指导您解决日常问题，例如对损坏的洗碗机进行故障排除、更换漏气的轮胎或学习新食谱。向它展示您所看到的内容，它可以引导您逐步完成操作。"
+    },
+    {
+     "k": "p",
+     "en": "Learn something new",
+     "zh": "学习新东西"
+    },
+    {
+     "k": "p",
+     "en": "Full-duplex video lets ChatGPT listen, speak, and see simultaneously, so it can proactively chime in when it makes sense. During an intensive yoga session, it could react at the very moment when your form in a specific pose starts to waver.",
+     "zh": "全双工视频让 ChatGPT 可以同时听、说和看，因此它可以在有意义时主动参与。在密集的瑜伽课程中，当您处于特定姿势的身体开始摇摆时，它可能会做出反应。"
+    },
+    {
+     "k": "p",
+     "en": "Translate written text",
+     "zh": "翻译书面文字"
+    },
+    {
+     "k": "p",
+     "en": "When traveling somewhere you don’t speak the language, ChatGPT with live video can be particularly helpful with translating restaurant menus, navigating street signage, or explaining museum signs.",
+     "zh": "当您前往不会说该语言的地方旅行时，带有实时视频的 ChatGPT 对于翻译餐厅菜单、导航街道标牌或解释博物馆标志特别有帮助。"
+    },
+    {
+     "k": "p",
+     "en": "Share your screen",
+     "zh": "分享您的屏幕"
+    },
+    {
+     "k": "p",
+     "en": "Screen sharing lets you talk to ChatGPT about an app, document, or anything else on your phone screen. For example, if you’re exploring a new app or trying to change an unfamiliar phone setting, you can share your screen and have ChatGPT guide you through it as you go.",
+     "zh": "屏幕共享可让您与 ChatGPT 讨论手机屏幕上的应用程序、文档或其他任何内容。例如，如果您正在探索新应用程序或尝试更改不熟悉的手机设置，您可以共享您的屏幕，并让 ChatGPT 指导您完成操作。"
+    },
+    {
+     "k": "p",
+     "en": "To share your screen, open the + menu during a voice conversation and select “Share screen.”",
+     "zh": "要共享屏幕，请在语音对话期间打开 + 菜单，然后选择“共享屏幕”。"
+    },
+    {
+     "k": "h",
+     "en": "Build audio-visual agents with the OpenAI API",
+     "zh": "使用 OpenAI API 构建视听代理"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 with live video is available in the OpenAI API, enabling developers to build voice agents that can hear, speak, and see at the same time. For example, an agent can guide a customer through connecting the right cables on a new router, while a software agent can follow a user’s shared screen and walk them through creating their first dashboard.",
+     "zh": "OpenAI API 中提供了带有实时视频的 GPT‑Live‑1.2，使开发人员能够构建可以同时听、说和看的语音代理。例如，代理可以指导客户在新路由器上连接正确的电缆，而软件代理可以跟踪用户的共享屏幕并引导他们创建第一个仪表板。"
+    },
+    {
+     "k": "p",
+     "en": "For more control over the pace of conversation, developers can also adjust how quickly the model responds with the new speech_eagerness parameter. Turn it up for faster back-and-forth exchanges, or down to give users more time to pause and think.",
+     "zh": "为了更好地控制对话的节奏，开发人员还可以使用新的peer_eagerness参数来调整模型的响应速度。将其调高以加快来回交流，或调低以给用户更多时间暂停和思考。"
+    },
+    {
+     "k": "h",
+     "en": "Building on our commitment to empower everyone",
+     "zh": "秉承我们为每个人赋权的承诺"
+    },
+    {
+     "k": "p",
+     "en": "One of the most meaningful applications of realtime AI models is empowering people with disabilities. Skydive is a recent example of how AI can help those with limited mobility navigate their computers and get things done using only their voice. Similarly, GPT‑Live‑1.2 with live video can help people who are blind or have low vision navigate the world more independently.",
+     "zh": "实时人工智能模型最有意义的应用之一是为残疾人提供帮助。 Skydive 是人工智能如何帮助行动不便的人导航计算机并仅使用语音完成任务的最新示例。同样，带有实时视频的 GPT‑Live‑1.2 可以帮助盲人或弱视人士更独立地探索世界。"
+    },
+    {
+     "k": "p",
+     "en": "Be My Eyes is an app that connects people who are blind or have low vision with sighted volunteers and AI-powered visual assistance. They have been testing GPT‑Live‑1.2 to help users get real-time guidance about their surroundings and complete everyday tasks with confidence.",
+     "zh": "Be My Eyes 是一款将盲人或弱视人士与视力正常的志愿者和人工智能驱动的视觉辅助联系起来的应用程序。他们一直在测试 GPT‑Live‑1.2，以帮助用户获得有关周围环境的实时指导并自信地完成日常任务。"
+    },
+    {
+     "k": "h",
+     "en": "Safety",
+     "zh": "安全"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 builds on the safety training and safeguards of our previous voice models and introduces additional protections designed specifically for live video. We trained the model to recognize cues from video inputs and take potential risks into account when responding.",
+     "zh": "GPT‑Live‑1.2 基于我们之前语音模型的安全培训和保障措施，并引入了专为实时视频设计的额外保护措施。我们训练模型识别视频输入中的线索，并在响应时考虑潜在风险。"
+    },
+    {
+     "k": "p",
+     "en": "We expanded our audio safety evaluations to better reflect everyday conversations, including how the model handles sensitive topics and interacts with teens.",
+     "zh": "我们扩展了音频安全评估，以更好地反映日常对话，包括模型如何处理敏感话题以及与青少年互动。"
+    },
+    {
+     "k": "p",
+     "en": "For video, we added video-input safety training and developed new evaluations using both filmed and synthetic footage.",
+     "zh": "对于视频，我们添加了视频输入安全培训，并使用拍摄的和合成的镜头开发了新的评估。"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 outperformed GPT‑Live‑1.1 on most of our audio safety evaluations. It also outperformed Advanced Voice Mode on our video safety evaluations. GPT‑Live‑1.2 Quip was broadly on par with the safety performance of GPT‑Live‑1.1 Quip. You can read more about safety testing in the GPT‑Live 1.2 system card(opens in a new window).",
+     "zh": "在我们的大多数音频安全评估中，GPT‑Live‑1.2 的表现均优于 GPT‑Live‑1.1。在我们的视频安全评估中，它的表现也优于高级语音模式。 GPT-Live-1.2 Quip 的安全性能与 GPT-Live-1.1 Quip 大致相当。您可以在 GPT‑Live 1.2 系统卡（在新窗口中打开）中阅读有关安全测试的更多信息。"
+    },
+    {
+     "k": "h",
+     "en": "Availability & limitations",
+     "zh": "可用性和限制"
+    },
+    {
+     "k": "p",
+     "en": "GPT‑Live‑1.2 is now the default voice model in ChatGPT, Codex, and Dots for all Plus, Pro, Business, and Enterprise users. GPT‑Live‑1.2 Quip is now the default voice model for Free and Go users in ChatGPT.",
+     "zh": "GPT‑Live‑1.2 现在是所有 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT、Codex 和 Dots 中的默认语音模型。 GPT‑Live‑1.2 Quip 现在是 ChatGPT 中 Free 和 Go 用户的默认语音模型。"
+    },
+    {
+     "k": "p",
+     "en": "Live video and screen sharing are now available in ChatGPT on iOS and Android for all Plus, Pro, Business, and Enterprise users. These features are no longer powered by Advanced Voice, which we retired earlier this month.",
+     "zh": "现在，所有 Plus、Pro、Business 和 Enterprise 用户都可以在 iOS 和 Android 上的 ChatGPT 中使用实时视频和屏幕共享。这些功能不再由高级语音提供支持，该功能已于本月初停用。"
+    },
+    {
+     "k": "p",
+     "en": "Developers can build with GPT‑Live‑1.2 in the OpenAI API. See our developer documentation(opens in a new window) for implementation details and examples.",
+     "zh": "开发人员可以在 OpenAI API 中使用 GPT‑Live‑1.2 进行构建。有关实施细节和示例，请参阅我们的开发人员文档（在新窗口中打开）。"
+    },
+    {
+     "k": "p",
+     "en": "While using live video, the model may make mistakes, such as missing quick movements, misreading small text, or claiming you completed a step you actually skipped. We’ll continue to work on improving the live video experience over time.",
+     "zh": "在使用实时视频时，模型可能会犯错误，例如错过快速动作、误读小文本或声称您完成了实际上跳过的步骤。随着时间的推移，我们将继续努力改善实时视频体验。"
+    },
+    {
+     "k": "h",
+     "en": "Author",
+     "zh": "作者"
+    },
+    {
+     "k": "h",
+     "en": "Evaluation notes",
+     "zh": "评估笔记"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "1. For video, unless otherwise noted, competitor scores are sourced from their respective blog posts or original research papers. We evaluated Gemini Live Duplex 1 through the Gemini Live API with default system instructions and medium thinking level.",
+      "2. ProactiveVideoQA, Charades, and RepCount-A follow the streaming evaluation protocols described by Thinking Machines Lab.",
+      "3. Gemini 4 Live reports results only on the WEB+EGO subset of ProactiveVideoQA. On the same subset, GPT-Live-1.2 scores 50.6%.",
+      "4. We adapted AV-SpeakerBench for streaming evaluation by synthesizing speech for the instructions, questions, and answer choices and streaming each video with its original audio.",
+      "5. For voice, we used published scores from Artificial Analysis(opens in a new window) and τ-bench(opens in a new window). We ran additional evaluations to fill gaps. An asterisk (*) marks our runs on non-OpenAI models."
+     ],
+     "zh": [
+      "1. 对于视频，除非另有说明，竞争对手的分数均来自其各自的博客文章或原始研究论文。我们通过 Gemini Live API 在默认系统指令和中等思维水平下对 Gemini Live Duplex 1 进行了评估。",
+      "2. ProactiveVideoQA、Charades 和 RepCount-A 遵循 Thinking Machines Lab 描述的流评估协议。",
+      "3. Gemini 4 Live 仅报告 ProactiveVideoQA 的 WEB+EGO 子集的结果。在同一子集上，GPT-Live-1.2 得分为 50.6%。",
+      "4. 我们采用 AV-SpeakerBench 进行流式评估，合成指令、问题和答案选项的语音，并使用原始音频流式传输每个视频。",
+      "5. 对于语音，我们使用 Artificial Analysis(opens in a new window) 和 τ-bench(opens in a new window) 发布的分数。我们进行了额外的评估来填补空白。星号 (*) 标记我们在非 OpenAI 模型上的运行。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "3deb470208",
+   "topic": "ai",
+   "url": "https://murugappan.com/long-live-annas-archive/",
+   "source": "murugappan.com",
+   "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/afewgoodpens/muru-headshot.webp",
+   "lang": "en",
+   "score": 3.052,
+   "status": "full",
+   "title_en": "Long Live Anna's Archive",
+   "title_zh": "安娜档案万岁",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "It's been a while since I wrote something here, but this recent development warrants a break from my break. I am fuming with anger, and I know I am not alone.",
+     "zh": "自从我在这里写东西以来已经有一段时间了，但最近的发展值得我休息一下。我怒不可遏，我知道我并不孤单。"
+    },
+    {
+     "k": "p",
+     "en": "Anna's Archive, the biggest public library in recorded human history gets taken down indefinitely. This website has been at the top of my bookmarks for at least 3 years now. And the takedown, we're told, is an anti-piracy measure which led to the creators being locked out of their servers.",
+     "zh": "人类历史上最大的公共图书馆安娜档案馆被无限期拆除。这个网站在我书签的顶部至少已经有 3 年了。我们被告知，此次删除是一项反盗版措施，导致创作者被锁定在他们的服务器之外。"
+    },
+    {
+     "k": "p",
+     "en": "In contrast to this, Anthropic got away with a slap on the wrist for the outright evil project Panama in the lead up to its blockbuster, two trillion dollar IPO. If you aren't familiar with Project Panama, the AI giant purchased millions of rare books, scanned their pages to train Claude, leaving them with sliced spines, making the books completely unfit for reuse or archival.",
+     "zh": "与此相反，Anthropic 在其 2 万亿美元的重磅 IPO 之前，对彻底邪恶的巴拿马项目进行了惩罚。如果你不熟悉巴拿马计划，这家人工智能巨头购买了数百万本珍本书籍，扫描了它们的页面来训练克劳德，留下了切片的书脊，使这些书籍完全不适合重复使用或存档。"
+    },
+    {
+     "k": "quote",
+     "en": "TL:DR because this is just a long rant post. Fuck anti-piracy laws that care more about curbing public access than regulating AI companies committing worse crimes.",
+     "zh": "TL：DR 因为这只是一篇长篇大论的帖子。去他妈的反盗版法，这些法更关心的是限制公众访问，而不是监管犯下更严重犯罪的人工智能公司。"
+    },
+    {
+     "k": "p",
+     "en": "In my lifetime, I have been a writer, a filmmaker, a musician, and an artist. I have a handful of friends from each of these disciplines. Every single one of us despise \"frontier AI labs\" training on our work for their profit. We don't get credit, royalty, or even the satisfaction of having impacted another human life. But as far as anti-piracy warriors are concerned, that's all well and good and fine, because AI-led piracy is for the greater good of the economy, whatever the hell that's supposed to mean.",
+     "zh": "在我的一生中，我是一名作家、电影制片人、音乐家和艺术家。我在这些学科中都有一些朋友。我们每个人都鄙视“前沿人工智能实验室”为了牟利而对我们的工作进行培训。我们没有得到荣誉、版税，甚至没有因为影响了另一个人的生活而感到满足。但就反盗版战士而言，这一切都很好，因为人工智能主导的盗版是为了经济的更大利益，无论这意味着什么。"
+    },
+    {
+     "k": "p",
+     "en": "Ask any writer, musician, game developer or filmmaker you know. We really, really don't mind our work being pirated by our fellow humans. Sure, I'd love it if you can buy a physical copy of my book or game or song. I will get a fraction of a fraction of a dollar as a result of your contribution. After the labels, the publishers, the promoters, the distributors, and the streaming services all get a bite of the apple... I do get the unique privilege of using my bottom teeth to scrape the remains on the apple's core, after all.",
+     "zh": "询问您认识的任何作家、音乐家、游戏开发人员或电影制作人。我们真的非常不介意我们的作品被人类同胞盗版。当然，如果您能购买我的书、游戏或歌曲的实体版，我会很高兴。由于您的贡献，我将得到一小部分美元。在唱片公司、出版商、推广商、发行商和流媒体服务商都咬了一口苹果之后……毕竟，我确实获得了用我的下牙刮掉苹果核上残留物的独特特权。"
+    },
+    {
+     "k": "p",
+     "en": "That said, as a consumer, if you can't or don't want to buy my work, that's fine. Here, have it for free. If you've ever emailed the author of a research paper or a journalist whose work was behind a paywall... you know what I'm talking about. The odds of getting the full text back in your inbox is nearly 100%, save for some rounding errors.",
+     "zh": "也就是说，作为消费者，如果你不能或不想购买我的作品，那也没关系。在这里，免费获得。如果您曾经给研究论文的作者或付费专区的记者发过电子邮件……您就知道我在说什么。除了一些舍入错误之外，将全文返回到收件箱的几率几乎是 100%。"
+    },
+    {
+     "k": "p",
+     "en": "Books are cheaper than a lot of luxuries in life, it's true. Just as true, though, is that there more than half the world's population finds books, too, to be a luxury. I am not going to splurge on a hardcover when I can't make rent for the month or buy milk for the week. I have been that person. The kind of person whose life was beyond enriched by Anna's Archive.",
+     "zh": "书籍比生活中的许多奢侈品都便宜，这是事实。然而，同样真实的是，世界上一半以上的人口也认为书籍是一种奢侈品。当我付不起这个月的房租或买不到一周的牛奶时，我不会花太多钱买一本精装书。我就是那个人。这种人的生活因安娜的档案而变得无比丰富。"
+    },
+    {
+     "k": "p",
+     "en": "Now don't get me wrong. I am a cardholding member of my city's local library, and I donate most books that I \"legitimately\" buy to the library or sell them half-price at the used book store I frequent. But I will not rest until every single person in the world has access to every single book that's been written. I know I am not alone on this.",
+     "zh": "现在请不要误会我的意思。我是我所在城市当地图书馆的持卡会员，我将我“合法”购买的大部分书籍捐赠给图书馆，或者在我经常光顾的旧书店半价出售。但我不会休息，直到世界上每个人都能读到每一本书为止。我知道我并不孤单。"
+    },
+    {
+     "k": "p",
+     "en": "The movement behind Anna's Archive is bigger than the website. To quote the top comment on the Reddit thread, from the ashes shall a phoenix rise.",
+     "zh": "安娜档案馆背后的运动比网站还要大。引用 Reddit 帖子上的热门评论：浴火重生。"
+    },
+    {
+     "k": "p",
+     "en": "Long live Anna's Archive!",
+     "zh": "安娜档案馆万岁！"
+    },
+    {
+     "k": "quote",
+     "en": "Aww, would you look at that! You made it to the end of this page. And for that, you deserve a cookie. A browser cookie! I joke, of course. I neither have the money nor inclination to advertise my work so blatantly. That said, if you enjoy my writing, please consider: b. Buying me a coffee. c. Emailing me. d. Contacting me through other means.",
+     "zh": "哇哦，你会看那个吗！您已完成本页的末尾。为此，你应该得到一块饼干。浏览器cookie！当然，我开玩笑。我既没有钱，也没有意愿如此明目张胆地宣传我的作品。也就是说，如果您喜欢我的写作，请考虑：b。给我买杯咖啡。 c.给我发电子邮件。 d.通过其他方式联系我。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "1dfc551b87",
+   "topic": "ai",
+   "url": "https://enshittification.peng.ly/",
+   "source": "enshittification.peng.ly",
+   "image": "https://enshittification.peng.ly/og/index.png",
+   "lang": "en",
+   "score": 3.019,
+   "status": "full",
+   "title_en": "Everything Is Shit Now",
+   "title_zh": "现在一切都是狗屎",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "15days since the last enshittification Snoo, 4 Dec 2026",
+     "zh": "自上次 enshittification Snoo 起已过去 15 天，2026 年 12 月 4 日"
+    },
+    {
+     "k": "p",
+     "en": "479enshittifications at 158 services Since 2005",
+     "zh": "自 2005 年以来，在 158 项服务中发生了 479 起事故"
+    },
+    {
+     "k": "p",
+     "en": "32days, the longest streak in five years Until WhatsApp ruined it",
+     "zh": "32 天，五年来最长的连续记录，直到 WhatsApp 毁了它"
+    },
+    {
+     "k": "h",
+     "en": "The worst lately",
+     "zh": "最近最糟糕的"
+    },
+    {
+     "k": "h",
+     "en": "Latest",
+     "zh": "最新"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Price rise, Annoying Snoo Happiest Baby raises the Snoo's Premium app from $19.99 to $24.99 a month",
+      "Price rise, Annoying YouTube TV goes from $82.99 to $89.99 a month",
+      "Paywall, Annoying Samsung Galaxy Z Samsung ends free screen protector swaps on Galaxy Z foldables and charges $39",
+      "Paywall, Annoying ChatGPT and Codex move to one shared usage allowance on paid plans",
+      "Paywall, Annoying Gemini Google takes Gemini's Pro models off its $4.99 a month AI Plus plan",
+      "Removed feature, Annoying Fitbit smartwatches can't get new third-party apps or clock faces",
+      "AI pushed in, Annoying Google Search Google turns off Search for K-12 student accounts unless schools accept its AI features",
+      "Price rise, Annoying Starlink brings in dynamic pricing, with rises of up to 20% in busy US areas",
+      "Ads, Annoying Google Search Google brings ads in AI Mode to 10 new countries, including Canada and India",
+      "AI pushed in, Annoying Etsy's terms spell out that it can train AI on sellers' listings, photos and reviews"
+     ],
+     "zh": [
+      "价格上涨，恼人的 Snoo Happiest Baby 将 Snoo 的 Premium 应用程序从每月 19.99 美元提高到 24.99 美元",
+      "价格上涨，烦人的 YouTube TV 从每月 82.99 美元涨到 89.99 美元",
+      "付费专区，烦人的三星 Galaxy Z 三星终止 Galaxy Z 可折叠手机的免费屏幕保护膜更换，并收取 39 美元费用",
+      "付费墙、烦人的 ChatGPT 和 Codex 转向付费计划中的一项共享使用限额",
+      "付费墙，烦人的 Gemini 谷歌将 Gemini 的 Pro 机型从每月 4.99 美元的 AI Plus 套餐中取消",
+      "删除的功能，烦人的 Fitbit 智能手表无法获取新的第三方应用程序或钟面",
+      "人工智能介入，烦人的谷歌搜索 除非学校接受其人工智能功能，否则谷歌将关闭对 K-12 学生帐户的搜索",
+      "价格上涨，烦人的星链带来动态定价，美国繁忙地区涨幅高达20%",
+      "广告，烦人的谷歌搜索谷歌将人工智能模式的广告带到了10个新国家，包括加拿大和印度",
+      "人工智能介入，烦人的 Etsy 条款阐明，它可以在卖家的列表、照片和评论上训练人工智能"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Every enshittification",
+     "zh": "每一次的化解"
+    },
+    {
+     "k": "h",
+     "en": "Coming up",
+     "zh": "即将推出"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Paywall, Annoying Brilliant puts its SmartThings integration behind a $9.99 a month subscription",
+      "Price rise, Annoying Cloudflare R2 Cloudflare raises R2 Standard storage from $0.015 to $0.0185 per GB a month",
+      "Removed feature HunterSMART ceiling fans lose their Google Home and Alexa link",
+      "Removed feature, Annoying Pixel Watch LTE Pixel Watch 2 and 3 lose Safety Signal, their safety connection without a carrier plan",
+      "Paywall, Annoying Snapchat caps free Memories at 5GB and archives some older ones unless you pay",
+      "Removed feature, Annoying Gmail Google sets a date to end Gmailify and POP fetching for the people still using them"
+     ],
+     "zh": [
+      "Paywall、Annoying Brilliant 将其 SmartThings 集成支持每月 9.99 美元的订阅",
+      "价格上涨，烦人的 Cloudflare R2 Cloudflare 将 R2 标准存储从每月每 GB 0.015 美元提高到 0.0185 美元",
+      "删除的功能 HunterSMART 吊扇失去了 Google Home 和 Alexa 链接",
+      "删除的功能，烦人的 Pixel Watch LTE Pixel Watch 2 和 3 失去安全信号，它们的安全连接没有运营商计划",
+      "付费墙、烦人的 Snapchat 将免费记忆上限限制为 5GB，并存档一些较旧的记忆，除非您付费",
+      "删除了令人烦恼的 Gmail 功能 Google 为仍在使用 Gmailify 和 POP 的用户设置了结束日期"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "and 8 more on the way Show me a random one",
+     "zh": "还有 8 个即将推出 随机显示一个"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0aac0c93d4",
+   "topic": "tech",
+   "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+   "source": "modulovalue.com",
+   "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+   "lang": "en",
+   "score": 2.191,
+   "status": "full",
+   "title_en": "Three bugs in Anthropic's verified Rattle parser",
+   "title_zh": "Anthropic 验证的 Rattle 解析器中的三个错误",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I found three bugs in the syntax of Rattle, a new Rust-like language from Anthropic whose parser is formally verified. Anthropic released it yesterday as a research preview, together with AnTT, the proof assistant its contracts and proofs are written in. Here is one of the bugs.",
+     "zh": "我在 Rattle 的语法中发现了三个错误，Rattle 是 Anthropic 的一种新的类 Rust 语言，其解析器已经过正式验证。 Anthropic 昨天将其作为研究预览版与 AnTT 一起发布，AnTT 是编写其合约和证明的证明助手。这是其中一个错误。"
+    },
+    {
+     "k": "code",
+     "en": "fn f(c: char) -> u8 {\n    match c {\n        #[allow(unreachable_patterns)]\n        'a' => 1,\n        _ => 0,\n    }\n}",
+     "zh": "fn f(c: char) -> u8 {\n    match c {\n        #[allow(unreachable_patterns)]\n        'a' => 1,\n        _ => 0,\n    }\n}"
+    },
+    {
+     "k": "p",
+     "en": "How can a verified parser have bugs? There is an old joke about mathematicians hunting lions. How do you catch a lion? One of the methods in A Contribution to the Mathematical Theory of Big Game Hunting goes roughly like this: build a small cage, step inside it, and define the rest of the world to be the inside of the cage. Now the lion is in the cage, and you're outside.",
+     "zh": "经过验证的解析器怎么可能有错误？有一个关于数学家猎杀狮子的老笑话。你如何捕捉狮子？ 《对大型狩猎数学理论的贡献》中的方法之一大致是这样的：建造一个小笼子，走进其中，并将世界的其他部分定义为笼子的内部。现在狮子在笼子里，而你在外面。"
+    },
+    {
+     "k": "p",
+     "en": "Rattle's correctness proof works a bit like that. Its parser is proved to agree with its specification, a grammar written as an executable program. The proof checks, and the parser appears to do exactly what the specification says. The specification just says something slightly different from what its authors probably meant.",
+     "zh": "拉特的正确性证明有点类似。它的解析器被证明符合它的规范，即编写为可执行程序的语法。经过验证检查，解析器似乎完全按照规范执行。该规范只是说了一些与作者可能的意思略有不同的内容。"
+    },
+    {
+     "k": "p",
+     "en": "So are these bugs? You can argue either way. By definition the parser is correct, and the programs it rejects are, formally, not Rattle. But I don't think anyone meant for a hint before a char literal to break a match, or for a supertrait named spec to break a trait declaration. The programs are rejected by accident of how the specification is written, not by design. That's what I'd call a bug.",
+     "zh": "那么这些是错误吗？无论哪种方式你都可以争论。根据定义，解析器是正确的，并且它拒绝的程序在形式上不是 Rattle。但我认为没有人打算在 char 文字之前进行提示来破坏匹配，或者让名为 spec 的超级特征来破坏特征声明。程序被拒绝是由于规范编写方式的意外，而不是设计。这就是我所说的错误。"
+    },
+    {
+     "k": "h",
+     "en": "The three bugs",
+     "zh": "三个错误"
+    },
+    {
+     "k": "p",
+     "en": "All three come with a control, a program that differs in a few tokens and is accepted.",
+     "zh": "所有这三个都带有一个控件，一个在一些标记上有所不同并被接受的程序。"
+    },
+    {
+     "k": "h",
+     "en": "A hint before a literal",
+     "zh": "文字之前的提示"
+    },
+    {
+     "k": "code",
+     "en": "match c {\n    #[allow(unreachable_patterns)]\n    'a' => 1,   // falsely rejected\n    _ => 0,\n}\n\nmatch n {\n    #[allow(unreachable_patterns)]\n    1 => 1,     // rightly accepted\n    _ => 0,\n}",
+     "zh": "match c {\n    #[allow(unreachable_patterns)]\n    'a' => 1,   // falsely rejected\n    _ => 0,\n}\n\nmatch n {\n    #[allow(unreachable_patterns)]\n    1 => 1,     // rightly accepted\n    _ => 0,\n}"
+    },
+    {
+     "k": "p",
+     "en": "A hint is an attribute like #[allow(...)] that says nothing about what the program means. Rattle allows hints before match arms, parameters and statements, and drops them. It checks every token of a hint for strays, and that check also looks at the token right after the closing ]. When that token is a string, char or byte literal, the hint is refused and the file fails.",
+     "zh": "提示是像 #[allow(...)] 这样的属性，它没有说明程序的含义。 Rattle 允许在匹配臂、参数和语句之前进行提示，并删除它们。它会检查提示的每个标记是否有杂乱，并且该检查还会在结束后立即查看标记]。当该标记是字符串、字符或字节文字时，提示将被拒绝并且文件失败。"
+    },
+    {
+     "k": "h",
+     "en": "A trait named like a contract keyword",
+     "zh": "像合同关键字一样命名的特征"
+    },
+    {
+     "k": "code",
+     "en": "trait Shown: spec {}           // falsely rejected\ntrait Shown: spec + Sized {}   // rightly accepted",
+     "zh": "trait Shown: spec {}           // falsely rejected\ntrait Shown: spec + Sized {}   // rightly accepted"
+    },
+    {
+     "k": "p",
+     "en": "The words always, canceled, panics_only_if, spec and total_if start contract clauses but are ordinary names elsewhere. After a list of bounds, the parser stops at such a word followed by {, so that -> impl Tr always {..} works. It does that even after a trait's bounds, where no clause can stand.",
+     "zh": "单词always、cancels、panics_only_if、spec 和total_if 是合同条款的开始，但在其他地方是普通名称。在边界列表之后，解析器在 { 后面的单词处停止，因此 -> impl Tr 总是 {..} 有效。即使在特征的边界之后，任何子句都不能成立，它也会这样做。"
+    },
+    {
+     "k": "h",
+     "en": "A target clause after bounds",
+     "zh": "边界后的目标子句"
+    },
+    {
+     "k": "code",
+     "en": "fn f() -> impl Copy for \"x86-64-v3\" { .. } { 1 }  // falsely rejected\nfn f() -> impl Copy ensures { .. } { 1 }          // rightly accepted\nfn f() -> u8 for \"x86-64-v3\" { .. } { 1 }         // rightly accepted",
+     "zh": "fn f() -> impl Copy for \"x86-64-v3\" { .. } { 1 }  // falsely rejected\nfn f() -> impl Copy ensures { .. } { 1 }          // rightly accepted\nfn f() -> u8 for \"x86-64-v3\" { .. } { 1 }         // rightly accepted"
+    },
+    {
+     "k": "p",
+     "en": "Two different things start with for in Rattle. One is a higher-ranked bound, for<'a> Fn(&'a u8), and the other is a clause that states a contract for one target, for \"x86-64-v3\" { .. }. After a list of bounds, the parser takes any for as the start of another bound, so the target clause is read as one and the file fails. Checking for the < that follows a bound's for would have been enough.",
+     "zh": "在 Rattle 中，有两个不同的事物以 for 开头。一个是更高级别的边界，对于<'a> Fn(&'a u8)，另一个是声明一个目标的合同的子句，对于“x86-64-v3”{ .. }。在一系列边界之后，解析器将任何 for 作为另一个边界的开始，因此目标子句被读取为一个并且文件失败。检查边界 for 之后的 < 就足够了。"
+    },
+    {
+     "k": "h",
+     "en": "Conclusion",
+     "zh": "结论"
+    },
+    {
+     "k": "p",
+     "en": "Formal verification proves that a parser does what its specification says. It can't prove that the specification says what its authors meant. Rattle's proofs hold, and still a hint before a char literal breaks a match, and a supertrait named spec breaks a trait declaration.",
+     "zh": "形式验证证明解析器按照其规范进行操作。它不能证明该规范表达了其作者的意思。 Rattle 的证明成立，并且在 char 文字破坏匹配之前仍然有提示，并且名为 spec 的超级特征破坏了特征声明。"
+    },
+    {
+     "k": "p",
+     "en": "I'm working on specification derived compiler development. I've found similar bugs in other projects before, like in Dart's parser and in the SQLite parser of drift.",
+     "zh": "我正在从事规范派生编译器的开发。我之前在其他项目中也发现过类似的错误，比如 Dart 的解析器和drift 的 SQLite 解析器。"
+    },
+    {
+     "k": "p",
+     "en": "If you're working on a language and want a second pair of eyes on its syntax, its grammar, parser or specification, I'm available for consulting, with tooling I've spent years building for exactly this kind of work. And if you just want to talk about grammars, or your project can't pay for consulting, feel free to reach out anyway.",
+     "zh": "如果您正在研究一种语言，并且希望了解其语法、语法、解析器或规范，我可以提供咨询，并提供我花了数年时间为此类工作构建的工具。如果您只想讨论语法，或者您的项目无法支付咨询费用，请随时与我们联系。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "3d80ca32f9",
+   "topic": "tech",
+   "url": "https://portwatch-vi.xyz/",
+   "source": "portwatch-vi.xyz",
+   "image": "https://portwatch-vi.xyz/assets/img/social-miami.jpg",
+   "lang": "en",
+   "score": 2.15,
+   "status": "full",
+   "title_en": "GTA VI Now Playable at 30 FPS on Linux",
+   "title_zh": "GTA VI 现在可以在 Linux 上以 30 FPS 运行",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Does GTA VI run on PC yet?",
+     "zh": "GTA VI 可以在 PC 上运行吗？"
+    },
+    {
+     "k": "p",
+     "en": "Not yet.",
+     "zh": "还没有。"
+    },
+    {
+     "k": "p",
+     "en": "Every serious attempt to recompile, emulate or port the leaked Xbox Series build to PC, scored on one scale from groundwork to a game you can play to the end.",
+     "zh": "每一次认真尝试重新编译、模拟或将泄露的 Xbox 系列版本移植到 PC 上，都会获得从基础工作到可以玩到最后的游戏的评分。"
+    },
+    {
+     "k": "p",
+     "en": "Overall progress | community-tested in PortWatch Lab",
+     "zh": "总体进展|在 PortWatch 实验室进行社区测试"
+    },
+    {
+     "k": "p",
+     "en": "-Furthest milestone",
+     "zh": "-最远的里程碑"
+    },
+    {
+     "k": "p",
+     "en": "-Testers",
+     "zh": "-测试人员"
+    },
+    {
+     "k": "p",
+     "en": "-Builds ranked",
+     "zh": "-构建排名"
+    },
+    {
+     "k": "p",
+     "en": "Leaderboard",
+     "zh": "排行榜"
+    },
+    {
+     "k": "h",
+     "en": "The race",
+     "zh": "比赛"
+    },
+    {
+     "k": "p",
+     "en": "Builds tested by the PortWatch Lab community, best score first.",
+     "zh": "构建经过 PortWatch Lab 社区测试，最好成绩优先。"
+    },
+    {
+     "k": "h",
+     "en": "What changed",
+     "zh": "发生了什么变化"
+    },
+    {
+     "k": "p",
+     "en": "Methodology",
+     "zh": "方法论"
+    },
+    {
+     "k": "h",
+     "en": "How the progress bar works",
+     "zh": "进度条的工作原理"
+    },
+    {
+     "k": "p",
+     "en": "Every build is scored by the players who run it, in PortWatch Lab. Getting in is a ladder to 30%: each step needs the one before it, up to Playable. Playing well fills the other 70%: frame rate, how close it looks to the Xbox Series X and how much memory it needs. 100% means console looks at 30 fps on a mid-range PC.",
+     "zh": "每个构建都由在 PortWatch 实验室中运行它的玩家评分。进入这个阶段是通往 30% 的阶梯：每一步都需要前一步，直到可玩。玩得好填补了另外 70%：帧速率、它与 Xbox Series X 的接近程度以及它需要多少内存。 100% 意味着控制台在中端 PC 上的帧速率为 30 fps。"
+    },
+    {
+     "k": "h",
+     "en": "The rules",
+     "zh": "规则"
+    },
+    {
+     "k": "p",
+     "en": "A step counts once at least three testers reach it; from In the world up, they need a screenshot or log too. The tracks only count once a build is Playable: you can't judge how well a game plays before you can play it.",
+     "zh": "一旦至少三名测试人员到达该步骤，该步骤才算数；在世界上，他们也需要屏幕截图或日志。只有当构建可玩时，曲目才算数：在玩游戏之前，您无法判断游戏的表现如何。"
+    },
+    {
+     "k": "p",
+     "en": "Think a build is mis-scored? Test it yourself in the Lab: every report counts.",
+     "zh": "认为构建评分错误？在实验室中亲自测试：每份报告都很重要。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "c0c7f0abf1",
+   "topic": "tech",
+   "url": "https://dev.meta.ai/models/muse-glimmer",
+   "source": "dev.meta.ai",
+   "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+   "lang": "en",
+   "score": 2.14,
+   "status": "full",
+   "title_en": "Muse Glimmer 1.5",
+   "title_zh": "缪斯微光1.5",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Muse Glimmer 1.5 is our strongest local open model yet: a 30B model with best-in-class agentic and coding performance for its size, built to run on supported GPUs and compatible Macs.",
+     "zh": "Muse Glimmer 1.5 是我们迄今为止最强大的本地开放模型：30B 模型，在其尺寸范围内具有一流的代理和编码性能，专为在支持的 GPU 和兼容的 Mac 上运行而构建。"
+    },
+    {
+     "k": "h",
+     "en": "Meet Muse Glimmer 1.5",
+     "zh": "认识缪斯微光 1.5"
+    },
+    {
+     "k": "p",
+     "en": "Reliable tool calling, persistent state across restarts and self-managed memory keep your agents working reliably through hours-long sessions.",
+     "zh": "可靠的工具调用、重新启动后的持久状态和自我管理内存可让您的代理在长达数小时的会话中可靠地工作。"
+    },
+    {
+     "k": "p",
+     "en": "Muse Glimmer 1.5 can analyze what's on screen and use connected tools to take action. It can use apps, read documents and pull out what matters, all on your own machine.",
+     "zh": "Muse Glimmer 1.5 可以分析屏幕上的内容并使用连接的工具采取行动。它可以使用应用程序、阅读文档并提取重要内容，所有这些都在您自己的机器上完成。"
+    },
+    {
+     "k": "p",
+     "en": "Muse Glimmer",
+     "zh": "缪斯微光"
+    },
+    {
+     "k": "h",
+     "en": "Introducing Muse Glimmer 1.5",
+     "zh": "Muse Glimmer 1.5 简介"
+    },
+    {
+     "k": "p",
+     "en": "Introducing Muse Glimmer 1.5, a 30-billion-parameter dense multimodal language model that delivers best-in-class, agentic and coding performance on a Mac or PC with a single consumer GPU",
+     "zh": "隆重推出 Muse Glimmer 1.5，这是一种拥有 300 亿参数的密集多模态语言模型，可在具有单个消费级 GPU 的 Mac 或 PC 上提供一流的代理和编码性能"
+    },
+    {
+     "k": "h",
+     "en": "Muse Glimmer 1.5 benchmarks",
+     "zh": "Muse Glimmer 1.5 基准测试"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Benchmark",
+       "Muse Glimmer 1.5(xhigh)",
+       "Muse Glimmer 1.0(high)",
+       "Inkling 2 Mini(xhigh)",
+       "Qwen 3.8-27B(xhigh)",
+       "Qwen4-35B-A3B(xhigh)"
+      ],
+      [
+       "Agents",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AA-Briefcase v1.1Elo",
+       "1,547",
+       "480",
+       "1,263",
+       "1,391",
+       "1,485"
+      ],
+      [
+       "GDP.pdf-AA",
+       "26.8",
+       "10.0",
+       "16.8",
+       "16.4",
+       "15.6"
+      ],
+      [
+       "AutomationBench-AA",
+       "65.0",
+       "6.8",
+       "41.8",
+       "48.2",
+       "57.9"
+      ],
+      [
+       "Terminal-Bench-Science 0.1-AA",
+       "18.1",
+       "0.0",
+       "1.4",
+       "0.5",
+       "5.2"
+      ],
+      [
+       "Agents’ Last Exam (ALE v1.1)",
+       "39.7",
+       "13.2",
+       "20.7",
+       "24.8",
+       "28.9"
+      ],
+      [
+       "Coding",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "DeepSWE v1.1",
+       "74.1",
+       "4.4",
+       "48.2",
+       "49.1",
+       "63.0"
+      ],
+      [
+       "FrontierCode-AA 2.0",
+       "26.2",
+       "1.3",
+       "15.1",
+       "14.9",
+       "16.1"
+      ],
+      [
+       "Terminal-Bench 4.1-AA",
+       "34.9",
+       "0.5",
+       "5.6",
+       "5.6",
+       "21.2"
+      ],
+      [
+       "Multimodal",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "OSWorld v2.1",
+       "32.1",
+       "1.9",
+       "10.0",
+       "22.4",
+       "17.2"
+      ],
+      [
+       "ScreenSpot Prooriginal / with Python",
+       "72.6/ 83.9",
+       "60.4/ 53.7",
+       "76.5/ 87.7",
+       "60.2/ 43.3",
+       "70.0/ 71.4"
+      ],
+      [
+       "Chartographyoriginal / with Python",
+       "29.8/ 78.0",
+       "13.0/ 13.5",
+       "22.1/ 72.5",
+       "14.5/ 51.2",
+       "20.5/ 67.7"
+      ],
+      [
+       "VideoMME v2",
+       "66.0",
+       "52.3",
+       "56.6",
+       "61.1",
+       "62.8"
+      ],
+      [
+       "Multilingual",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Omnilingual GAIAen / non-en",
+       "84.0/ 73.0",
+       "73.2/ 62.4",
+       "72.2/ 59.0",
+       "72.2/ 61.3",
+       "78.3/ 63.9"
+      ],
+      [
+       "Multiloko (with search)avg EM / gap EM (↓)",
+       "74.9/ 46.4",
+       "58.9/ 72.4",
+       "73.1/ 49.2",
+       "60.7/ 68.8",
+       "46.3/ 66.0"
+      ],
+      [
+       "Reasoning",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "HLE Diamond-AA",
+       "24.7",
+       "9.1",
+       "15.2",
+       "15.3",
+       "11.1"
+      ],
+      [
+       "AA-Omniscience v1.1",
+       "-5.9",
+       "-32.0",
+       "-9.0",
+       "-6.0",
+       "2.0"
+      ],
+      [
+       "MLCR-AA",
+       "23.3",
+       "—",
+       "—",
+       "22.8",
+       "5.6"
+      ]
+     ],
+     "zh": [
+      [
+       "基准测试",
+       "缪斯微光1.5（x高）",
+       "缪斯微光1.0（高）",
+       "Inkling 2 迷你（x 高）",
+       "Qwen 3.8-27B(x高)",
+       "Qwen4-35B-A3B(x高)"
+      ],
+      [
+       "代理商",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "AA-公文包 v1.1Elo",
+       "1,547",
+       "480",
+       "1,263",
+       "1,391",
+       "1,485"
+      ],
+      [
+       "GDP.pdf-AA",
+       "26.8",
+       "10.0",
+       "16.8",
+       "16.4",
+       "15.6"
+      ],
+      [
+       "自动化工作台-AA",
+       "65.0",
+       "6.8",
+       "41.8",
+       "48.2",
+       "57.9"
+      ],
+      [
+       "终端基准科学 0.1-AA",
+       "18.1",
+       "0.0",
+       "1.4",
+       "0.5",
+       "5.2"
+      ],
+      [
+       "特工最后考试 (ALE v1.1)",
+       "39.7",
+       "13.2",
+       "20.7",
+       "24.8",
+       "28.9"
+      ],
+      [
+       "编码",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "深SWE v1.1",
+       "74.1",
+       "4.4",
+       "48.2",
+       "49.1",
+       "63.0"
+      ],
+      [
+       "FrontierCode-AA 2.0",
+       "26.2",
+       "1.3",
+       "15.1",
+       "14.9",
+       "16.1"
+      ],
+      [
+       "终端工作台 4.1-AA",
+       "34.9",
+       "0.5",
+       "5.6",
+       "5.6",
+       "21.2"
+      ],
+      [
+       "多式联运",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "操作系统世界 v2.1",
+       "32.1",
+       "1.9",
+       "10.0",
+       "22.4",
+       "17.2"
+      ],
+      [
+       "ScreenSpot 原版 / 使用 Python",
+       "72.6/ 83.9",
+       "60.4/ 53.7",
+       "76.5/ 87.7",
+       "60.2/ 43.3",
+       "70.0/ 71.4"
+      ],
+      [
+       "图表原始/使用Python",
+       "29.8/ 78.0",
+       "13.0/ 13.5",
+       "22.1/ 72.5",
+       "14.5/ 51.2",
+       "20.5/ 67.7"
+      ],
+      [
+       "视频MME v2",
+       "66.0",
+       "52.3",
+       "56.6",
+       "61.1",
+       "62.8"
+      ],
+      [
+       "多语言",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "全语言 GAIAen / 非 en",
+       "84.0/ 73.0",
+       "73.2/ 62.4",
+       "72.2/ 59.0",
+       "72.2/ 61.3",
+       "78.3/ 63.9"
+      ],
+      [
+       "Multiloko（带搜索）平均 EM / 间隙 EM (↓)",
+       "74.9/ 46.4",
+       "58.9/ 72.4",
+       "73.1/ 49.2",
+       "60.7/ 68.8",
+       "46.3/ 66.0"
+      ],
+      [
+       "推理",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "HLE 钻石-AA",
+       "24.7",
+       "9.1",
+       "15.2",
+       "15.3",
+       "11.1"
+      ],
+      [
+       "AA-全知 v1.1",
+       "-5.9",
+       "-32.0",
+       "-9.0",
+       "-6.0",
+       "2.0"
+      ],
+      [
+       "MLCR-AA",
+       "23.3",
+       "—",
+       "—",
+       "22.8",
+       "5.6"
+      ]
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "c226ed6d15",
+   "topic": "tech",
+   "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+   "source": "knoxcall.com",
+   "image": "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png",
+   "lang": "en",
+   "score": 2.127,
+   "status": "full",
+   "title_en": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+   "title_zh": "Redis 确认 GitHub 漏洞：被劫持的帐户击中了签名密钥",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Redis confirmed on December 16, 2026 that stolen GitHub credentials, not a leaked API key in a repo, let an attacker push secret-dumping CI workflows into its build pipelines. Two Redis engineers' GitHub accounts were used to plant the workflows, and one compromised build environment held the private key that signs the Redis APT repository, the key apt-get checks on every Debian and Ubuntu box that installs Redis from packages.redis.io. Anyone running Redis from that repo, or maintaining a CI pipeline with human accounts holding write access, should read the timeline below.",
+     "zh": "Redis 于 2026 年 12 月 16 日确认，窃取了 GitHub 凭证（而不是存储库中泄露的 API 密钥），让攻击者可以将秘密转储 CI 工作流程推送到其构建管道中。两名 Redis 工程师的 GitHub 帐户被用来植入工作流程，一个受损的构建环境持有对 Redis APT 存储库进行签名的私钥，该密钥 apt-get 检查每个从packages.redis.io 安装 Redis 的 Debian 和 Ubuntu 机器。任何从该存储库运行 Redis 的人，或者使用拥有写入访问权限的人类帐户维护 CI 管道的人，都应该阅读下面的时间表。"
+    },
+    {
+     "k": "h",
+     "en": "The timeline Redis has confirmed",
+     "zh": "Redis 已确认的时间线"
+    },
+    {
+     "k": "h",
+     "en": "1 · Dec 13 - entry point",
+     "zh": "1 · 12 月 13 日 - 切入点"
+    },
+    {
+     "k": "p",
+     "en": "The attacker reached a third-party service Redis uses to manage software test results, then used a compromised access key to read credentials stored there.",
+     "zh": "攻击者访问了 Redis 用于管理软件测试结果的第三方服务，然后使用受损的访问密钥读取存储在那里的凭据。"
+    },
+    {
+     "k": "h",
+     "en": "2 · Dec 14, 18:45-19:00 UTC - GitHub Actions pushed",
+     "zh": "2 · 12 月 14 日，18:45-19:00 UTC - GitHub Actions 推送"
+    },
+    {
+     "k": "p",
+     "en": "Using stolen tokens for two Redis engineers' GitHub accounts, the attacker pushed 27 commits across at least nine public repositories: one harmless probe workflow that just ran echo hi, followed by 26 secret-dumping payloads, according to SOCRadar's timeline. Branches were deleted right after each push.",
+     "zh": "根据 SOCRadar 的时间表，攻击者利用两名 Redis 工程师的 GitHub 帐户窃取的令牌，在至少 9 个公共存储库中推送了 27 项提交：一个无害的探测工作流程刚刚运行 echo hi，随后是 26 个秘密转储有效负载。每次推送后分支都会被删除。"
+    },
+    {
+     "k": "h",
+     "en": "3 · Dec 15 - containment",
+     "zh": "3 · 12 月 15 日 - 遏制"
+    },
+    {
+     "k": "p",
+     "en": "Redis disabled GitHub Actions across 208 repositories in its incident inventory while it reviewed what the workflows had reached.",
+     "zh": "Redis 在审查工作流程已达到的情况时，在其事件清单中的 208 个存储库中禁用了 GitHub Actions。"
+    },
+    {
+     "k": "h",
+     "en": "4 · Dec 16 - confirmation and key rotation",
+     "zh": "4 · 12 月 16 日 - 确认和密钥轮换"
+    },
+    {
+     "k": "p",
+     "en": "Redis's CISO published a statement confirming the attack, the exposed credentials, and the customer backup theft. At 18:00 UTC the same day, Redis replaced its Open Source signing key and issued separate new APT and RPM keys, generated in AWS Key Management Service so the private material no longer lives inside a CI runner.",
+     "zh": "Redis 的 CISO 发表了一份声明，确认了这次攻击、暴露的凭据以及客户备份被盗的情况。同一天 18:00 UTC，Redis 替换了其开源签名密钥，并发布了在 AWS Key Management Service 中生成的单独的新 APT 和 RPM 密钥，因此私有材料不再驻留在 CI 运行程序中。"
+    },
+    {
+     "k": "h",
+     "en": "5 · Dec 17 - downstream breakage",
+     "zh": "5 · 12 月 17 日 - 下游破损"
+    },
+    {
+     "k": "p",
+     "en": "Docker base images and CI pipelines that pinned the old key started failing apt-get update with NO_PUBKEY errors, a side effect visible in public GitHub issues from unrelated projects within hours of the rotation.",
+     "zh": "固定旧密钥的 Docker 基础镜像和 CI 管道开始因 NO_PUBKEY 错误而导致 apt-get 更新失败，这是轮换后数小时内来自不相关项目的公共 GitHub 问题中可见的副作用。"
+    },
+    {
+     "k": "h",
+     "en": "What the workflows actually did",
+     "zh": "工作流程实际上做了什么"
+    },
+    {
+     "k": "p",
+     "en": "The malicious jobs used GitHub Actions' toJSON(secrets) expression, which serializes every secret available to the job into a single string. Aikido, the firm that found the activity and reported it to Redis on December 16, says the first version of the workflow printed the dumped secrets straight into the job log. That is a dump-everything approach, not a targeted pull of one named secret, which is why the exposure list grew: AWS and EC2 credentials, GitHub App private keys, AI API tokens, a crates.io publishing token, and the environment holding the APT signing key all showed up in scope at different points as researchers went repo by repo.",
+     "zh": "恶意作业使用 GitHub Actions 的 toJSON(secrets) 表达式，该表达式将作业可用的每个机密序列化为单个字符串。 Aikido 是发现该活动并于 12 月 16 日向 Redis 报告的公司，该公司表示，工作流程的第一个版本将转储的秘密直接打印到作业日志中。这是一种转储一切的方法，而不是有针对性地拉取一个命名的秘密，这就是暴露列表增长的原因：AWS 和 EC2 凭证、GitHub 应用程序私钥、AI API 令牌、crates.io 发布令牌以及持有 APT 签名密钥的环境都在研究人员逐个回购时在不同的时间点出现在范围内。"
+    },
+    {
+     "k": "p",
+     "en": "Redis has not confirmed whether the signing key itself was copied out. It rotated anyway, which is the correct call when you cannot prove a key wasn't read. Redis also says it found no tampered release: no modified package, no altered client library, no poisoned container image. That is good news, but it rests on log review, not on a cryptographic guarantee, since a bad artifact signed with a compromised key would look legitimate to every downstream check.",
+     "zh": "Redis尚未确认签名密钥本身是否被复制出来。无论如何它都会旋转，当您无法证明密钥未被读取时，这是正确的调用。 Redis 还表示，它没有发现被篡改的版本：没有修改包、没有改变客户端库、没有中毒的容器镜像。这是个好消息，但它依赖于日志审查，而不是加密保证，因为使用受损密钥签名的不良工件对于每个下游检查来说都是合法的。"
+    },
+    {
+     "k": "h",
+     "en": "Why hijacked accounts are a different problem than a leaked key",
+     "zh": "为什么帐户被劫持与密钥泄露是不同的问题"
+    },
+    {
+     "k": "p",
+     "en": "A leaked API key in a repo has one fix: rotate the key, done. Two engineers with legitimate push access to CI is a different shape of problem, because the attacker inherits whatever that human was trusted to do. They can target a specific repo, time a push for a low-traffic window, delete the branch afterward, and look, for a few minutes, like a normal commit from a normal account. Nothing in a secret scanner catches that, because there is no secret sitting in a diff to catch. The thing that failed here is the assumption that a build environment can hold a signing key and be reachable by ordinary engineer credentials at the same time.",
+     "zh": "存储库中泄露的 API 密钥有一个修复方法：旋转密钥，完成。两名拥有对 CI 的合法推送访问权限的工程师是一种不同形式的问题，因为攻击者继承了人类被信任的所有行为。他们可以针对特定的存储库，为低流量窗口安排推送时间，然后删除分支，并在几分钟内看起来就像来自普通帐户的正常提交。秘密扫描仪中没有任何东西可以捕捉到这一点，因为差异中没有秘密可以捕捉到。这里失败的是假设构建环境可以保存签名密钥并且可以同时由普通工程师凭证访问。"
+    },
+    {
+     "k": "h",
+     "en": "The third CI-secrets incident this month, not the first",
+     "zh": "本月第三起 CI 机密事件，而非第一起"
+    },
+    {
+     "k": "p",
+     "en": "Redis is not isolated. On December 5, two HashiCorp GitHub bot accounts were hijacked and used to push secret-stealing workflows into a dozen HashiCorp repositories, including Vault, Consul and Packer, which led HashiCorp to suspend HCP Terraform days later. On December 15, a separate attack on the open-source bex-co/bex repository wrote production credentials and Kubernetes secrets straight into public GitHub Actions logs, with no outbound network call needed at all. Phoenix Security put it plainly in its write-up of the Redis incident: it called the Redis compromise the third CI compromise at a major vendor in the same month. Three unrelated projects, three different entry points, the same end state: a CI job with write access to a secret an attacker wanted.",
+     "zh": "Redis 并不是孤立的。 12 月 5 日，两个 HashiCorp GitHub 机器人帐户被劫持，并被用来将窃取秘密的​​工作流程推送到十几个 HashiCorp 存储库中，包括 Vault、Consul 和 Packer，这导致 HashiCorp 几天后暂停了 HCP Terraform。 12 月 15 日，对开源 bex-co/bex 存储库的一次单独攻击将生产凭证和 Kubernetes 机密直接写入公共 GitHub Actions 日志中，根本不需要出站网络调用。 Phoenix Security 在其对 Redis 事件的报道中明确表示：它称 Redis 泄露是同月内主要供应商的第三次 CI 泄露。三个不相关的项目，三个不同的入口点，相同的最终状态：一个 CI 作业，具有对攻击者想要的秘密的写入权限。"
+    },
+    {
+     "k": "h",
+     "en": "What to check now",
+     "zh": "现在要检查什么"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "If you install Redis from packages.redis.io, remove the old signing key and add the replacement before your next apt-get update or yum install. Redis's updated docs list separate fingerprints for the new APT and RPM keys.",
+      "If a build is failing with NO_PUBKEY on a Redis package source, that is the old key, not a broken mirror.",
+      "Check whether any of your own CI jobs still use toJSON(secrets), a wildcard secrets dump, or similarly broad secret scoping in a workflow triggered by a branch push rather than a protected environment.",
+      "Review whether CI write access is scoped per-repo and per-job, or whether a single human account can push a workflow that reaches every secret in the organization."
+     ],
+     "zh": [
+      "如果您从 packages.redis.io 安装 Redis，请在下一次 apt-get 更新或 yum 安装之前删除旧的签名密钥并添加替换密钥。 Redis 的更新文档列出了新 APT 和 RPM 密钥的单独指纹。",
+      "如果 Redis 包源上的构建失败并显示 NO_PUBKEY，则这是旧密钥，而不是损坏的镜像。",
+      "检查您自己的任何 CI 作业是否仍在由分支推送（而不是受保护的环境）触发的工作流程中使用 toJSON(secrets)、通配符机密转储或类似的广泛机密范围。",
+      "检查 CI 写入访问是否按存储库和每个作业划分范围，或者单个人员帐户是否可以推送触及组织中每个秘密的工作流程。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "None of this is specific to Redis. The pattern across HashiCorp, Bex and Redis is that CI secrets and signing keys sat in environments reachable by a push, from an account, with no additional check at the moment the workflow ran.",
+     "zh": "这些都不是 Redis 特有的。 HashiCorp、Bex 和 Redis 的模式是，CI 机密和签名密钥位于可通过帐户推送访问的环境中，在工作流程运行时无需进行额外检查。"
+    },
+    {
+     "k": "p",
+     "en": "KnoxCall is built for a narrower version of this problem: it sits between an application or CI runner and the third-party APIs it calls, so the runner holds a routing token rather than the AWS, cloud or AI credentials Redis's own workflows exposed. It would not have stopped an attacker from reaching a build environment's signing key; that is a CI-isolation problem, not a runtime key problem, and we're not claiming otherwise.",
+     "zh": "KnoxCall 是针对此问题的缩小版本而构建的：它位于应用程序或 CI 运行程序及其调用的第三方 API 之间，因此运行程序持有路由令牌，而不是 AWS、云或 AI 凭证 Redis 自己的工作流程公开。它不会阻止攻击者获取构建环境的签名密钥；这是一个 CI 隔离问题，而不是运行时关键问题，我们不会提出其他问题。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a9046309e3",
+   "topic": "tech",
+   "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+   "source": "cockroachlabs.com",
+   "image": "https://images.ctfassets.net/00voh0j35590/6nk8gTUYIBQOulQ7wTJp8t/0010d313c8bddb7cca616aeee25413bf/Blog_1920x1080__2_.png",
+   "lang": "en",
+   "score": 2.124,
+   "status": "full",
+   "title_en": "New versions of CockroachDB are going to be closed source",
+   "title_zh": "新版本的 CockroachDB 将是闭源的",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Cockroach Labs exists to solve some of the hardest problems in data infrastructure. Our customers rely on us to deliver a database that survives outages, scales globally, and evolves fast enough to meet requirements that change in unpredictable ways. That mission drives every decision we make, including how we manage and distribute our source code. From the beginning, CockroachDB was released as an open-source project. In 2019, we transitioned to the Business Source License, and in 2024, we evolved our licensing model further to consolidate around the CockroachDB Software License. Through each of those changes, we maintained our commitment to keeping CockroachDB's source code publicly available, commonly referred to as \"source available.\" We believed then, and still believe, that transparency in how software is built fosters trust and helps the broader ecosystem.",
+     "zh": "Cockroach Labs 的存在是为了解决数据基础设施中一些最困难的问题。我们的客户依靠我们提供一个数据库，该数据库能够在中断中生存，在全球范围内扩展，并且发展得足够快，以满足以不可预测的方式变化的需求。这一使命驱动着我们做出的每一个决定，包括我们如何管理和分发源代码。从一开始，CockroachDB 就作为开源项目发布。 2019 年，我们过渡到业务源代码许可证，2024 年，我们进一步发展了我们的许可模式，以围绕 CockroachDB 软件许可证进行巩固。通过每一项更改，我们都保持了保持 CockroachDB 源代码公开可用的承诺，通常称为“源可用”。我们当时相信，现在仍然相信，软件构建方式的透明度可以促进信任并有助于更广泛的生态系统。"
+    },
+    {
+     "k": "h",
+     "en": "Why we're making this change",
+     "zh": "为什么我们要做出这样的改变"
+    },
+    {
+     "k": "p",
+     "en": "However, publicly available source code now carries risks that did not exist even two years ago. Security is at the top of that list.",
+     "zh": "然而，现在公开的源代码所带来的风险是两年前还不存在的。安全性是重中之重。"
+    },
+    {
+     "k": "p",
+     "en": "AI has transformed the way code is consumed, analyzed, and reproduced. Large language models can surface implementation details, internal logic, and architectural patterns at a scale and speed that fundamentally changes the security calculus of source availability. Attack surfaces that once required deep manual analysis to find can now be identified rapidly and at scale. Vulnerabilities in publicly visible code can be discovered and exploited faster than fixes can be deployed. We saw this play out firsthand with Mythos: keeping our source publicly available while defending against AI-assisted analysis means fighting with one hand tied behind our backs.",
+     "zh": "人工智能改变了代码的使用、分析和复制方式。大型语言模型可以以从根本上改变源可用性的安全计算的规模和速度来呈现实现细节、内部逻辑和架构模式。曾经需要深入的手动分析才能找到的攻击面现在可以快速、大规模地识别。公开可见代码中的漏洞被发现和利用的速度比部署修复程序的速度更快。我们在 Mythos 中亲眼目睹了这一情况：在保持我们的消息来源公开的同时防御人工智能辅助分析，意味着我们将一只手绑在背后进行战斗。"
+    },
+    {
+     "k": "p",
+     "en": "Beyond security, the legal frameworks that have historically protected source code, particularly copyright, are entering genuinely uncertain territory as AI becomes central to how code is written and derived. Publicly available codebases can now be monitored and functionally reproduced at a scale that was not feasible before. These are not theoretical concerns. We are already seeing early real-world examples of AI being used to produce functional reproductions of protected software, and the trend is accelerating.",
+     "zh": "除了安全之外，随着人工智能成为代码编写和派生方式的核心，历来保护源代码（尤其是版权）的法律框架正在进入真正不确定的领域。现在可以以以前不可行的规模对公开可用的代码库进行监控和功能复制。这些不是理论上的问题。我们已经看到早期现实世界中人工智能被用来生产受保护软件的功能复制品的例子，而且这种趋势正在加速。"
+    },
+    {
+     "k": "h",
+     "en": "What is changing",
+     "zh": "正在发生什么变化"
+    },
+    {
+     "k": "p",
+     "en": "These dynamics have led us to a straightforward decision: going forward, new versions of CockroachDB's source code will no longer be published to our public repository. This also applies to Pebble, our high-performance storage engine, which will similarly move to private development.",
+     "zh": "这些动态使我们做出了一个简单的决定：今后，新版本的 CockroachDB 源代码将不再发布到我们的公共存储库。这也适用于我们的高性能存储引擎 Pebble，它同样将转向私人开发。"
+    },
+    {
+     "k": "p",
+     "en": "To be clear: our license terms are not changing. CockroachDB continues to be licensed under the CockroachDB Software License. What is changing is that new releases will no longer have their source code publicly visible.",
+     "zh": "需要明确的是：我们的许可条款不会改变。 CockroachDB 继续根据 CockroachDB 软件许可证获得许可。发生的变化是新版本的源代码将不再公开可见。"
+    },
+    {
+     "k": "p",
+     "en": "The existing open-source repository is not going anywhere, however, we will no longer maintain or update it, but it remains available as-is.",
+     "zh": "现有的开源存储库不会去任何地方，但是，我们将不再维护或更新它，但它仍然按原样可用。"
+    },
+    {
+     "k": "h",
+     "en": "What this means for customers",
+     "zh": "这对客户意味着什么"
+    },
+    {
+     "k": "p",
+     "en": "Our ability to innovate quickly on behalf of the businesses that depend on CockroachDB requires that we protect the intellectual property behind that innovation. As the security and legal protections around publicly available source code erode, continuing to publish our core IP introduces risk to our business and to the customers who rely on us to keep advancing the product.",
+     "zh": "我们能够代表依赖 CockroachDB 的企业快速创新，这要求我们保护创新背后的知识产权。随着公开源代码的安全和法律保护受到侵蚀，继续发布我们的核心知识产权会给我们的业务以及依赖我们不断改进产品的客户带来风险。"
+    },
+    {
+     "k": "p",
+     "en": "We know that some customers and community members have relied on our public source code for workflows like understanding CockroachDB internals, filing issues, or referencing implementation details. We have prepared a detailed FAQ that addresses how these workflows will be supported going forward. If you have questions that aren't covered there, please reach out to your account team or our support channels.",
+     "zh": "我们知道，一些客户和社区成员依赖我们的公共源代码来完成工作流程，例如了解 CockroachDB 内部结构、归档问题或参考实施细节。我们准备了详细的常见问题解答，解决了未来如何支持这些工作流程。如果您有此处未涵盖的问题，请联系您的客户团队或我们的支持渠道。"
+    },
+    {
+     "k": "h",
+     "en": "Our continued investment in open source",
+     "zh": "我们对开源的持续投资"
+    },
+    {
+     "k": "p",
+     "en": "We recognize that this decision sits within a broader conversation about the role of open source in an AI-driven world. We want to be direct: we still believe in open source. But we also believe that open source is most effective when applied thoughtfully, and that not every codebase carries the same risk profile. A general-purpose Go library and a proprietary distributed database represent fundamentally different security and IP considerations, and we think it's reasonable to treat them differently.",
+     "zh": "我们认识到，这一决定属于关于开源在人工智能驱动的世界中的作用的更广泛的讨论。我们想直接说：我们仍然相信开源。但我们也相信，经过深思熟虑的应用，开源是最有效的，而且并非每个代码库都具有相同的风险状况。通用的 Go 库和专有的分布式数据库代表了根本不同的安全和 IP 考虑因素，我们认为对它们进行区别对待是合理的。"
+    },
+    {
+     "k": "p",
+     "en": "We continue to actively maintain a number of open-source Go libraries that are widely used beyond CockroachDB, including errors, apd, redact, datadriven, and others. We also contribute upstream to projects we depend on, including Go itself, gRPC, and the Bazel ecosystem.",
+     "zh": "我们继续积极维护许多在 CockroachDB 之外广泛使用的开源 Go 库，包括错误、apd、redact、datadriven 等。我们还为我们所依赖的上游项目做出贡献，包括 Go 本身、gRPC 和 Bazel 生态系统。"
+    },
+    {
+     "k": "p",
+     "en": "We will continue to share the ideas and innovations behind CockroachDB through our blog, technical white papers, conference talks, and the many other ways we've always engaged with the community.",
+     "zh": "我们将继续通过我们的博客、技术白皮书、会议演讲以及我们一直与社区互动的许多其他方式分享 CockroachDB 背后的想法和创新。"
+    },
+    {
+     "k": "p",
+     "en": "We are making this change because we believe it is the right decision for our customers, our business, and the long-term health of the product. Our commitment to our community, our partners, and our customers remains the same. Thank you for the trust you've placed in us and in CockroachDB.",
+     "zh": "我们做出这一改变是因为我们相信这对于我们的客户、我们的业务以及产品的长期健康来说是正确的决定。我们对社区、合作伙伴和客户的承诺保持不变。感谢您对我们和 CockroachDB 的信任。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4dd9438ca9",
+   "topic": "tech",
+   "url": "https://github.com/V3sr/chonk.cpp",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/f94d5193b3e62ddc07539fb52cfd6eb11430436c83a0d7e9ae0e4b4b7972975f/V3sr/chonk.cpp",
+   "lang": "en",
+   "score": 2.1,
+   "status": "full",
+   "title_en": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+   "title_zh": "显示 HN：在配备 Mistral 5 Nano (95B) 的一台 RTX 3090 上为 107.9 tok/s",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Mistral 5 Nano (95B) on one RTX 3090. With Q8_0 and MTP-2 on, v1.1 processed prompts 3.6x to 4.2x faster than v1 across 4K, 16K and 32K. At 32K, decode went from 67.63 to 79.33 tok/s (+17.3%).",
+     "zh": "一台 RTX 3090 上的 Mistral 5 Nano (95B)。在 Q8_0 和 MTP-2 开启的情况下，v1.1 在 4K、16K 和 32K 上处理提示的速度比 v1 快 3.6 倍到 4.2 倍。在 32K 时，解码速度从 67.63 tok/s 升至 79.33 tok/s (+17.3%)。"
+    },
+    {
+     "k": "p",
+     "en": "With Q6_K, I got 1,605 tok/s on 4K of mixed prose, or 2.55 s of prefill. The demo below shows v1.",
+     "zh": "使用 Q6_K，我在 4K 混合散文上获得了 1,605 tok/s，或者预填充 2.55 秒。下面的演示显示了 v1。"
+    },
+    {
+     "k": "p",
+     "en": "Run on Windows | See the benchmarks | Check output quality | Try Colab G4",
+     "zh": "在 Windows 上运行 |查看基准 |检查输出质量 |尝试 Colab G4"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Watch the terminal demo",
+       "Compare workloads"
+      ]
+     ],
+     "zh": [
+      [
+       "观看终端演示",
+       "比较工作负载"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Rebuild llama.cpp with the v1.1 patch. Put the Q8_0-MXFP4 target and MTP-2 draft under q8_trunk_mxfp4 and mtp_quant in your weights directory.",
+     "zh": "使用 v1.1 补丁重建 llama.cpp。将 Q8_0-MXFP4 目标和 MTP-2 草案放在权重目录中的 q8_trunk_mxfp4 和 mtp_quant 下。"
+    },
+    {
+     "k": "code",
+     "en": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1'\n& $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano'",
+     "zh": "$launcher = '.\\release_bundle\\run_nemochonk_3090_108tps.ps1'\n& $launcher -BinDir '.\\bin' -ModelRoot 'E:\\models\\nemochonk-nano'"
+    },
+    {
+     "k": "p",
+     "en": "The launcher defaults to Q8_0-MXFP4 at 16K on 127.0.0.1:8080. For the optional Q6_K-MXFP4 speed tier, put its GGUF in q6k_trunk_mxfp4 and add -Q6K. It edged out Q8_0 at 16K decode but trailed at 32K.",
+     "zh": "启动器默认为 127.0.0.1:8080 上 16K 的 Q8_0-MXFP4。对于可选的 Q6_K-MXFP4 速度层，请将其 GGUF 放入 q6k_trunk_mxfp4 中并添加 -Q6K。它在 16K 解码时略胜 Q8_0，但在 32K 解码时落后。"
+    },
+    {
+     "k": "p",
+     "en": "The notebook targets a 96 GB RTX PRO 6000 Blackwell. The benchmarks below ran on the 3090.",
+     "zh": "该笔记本电脑的目标是 96 GB RTX PRO 6000 Blackwell。下面的基准测试是在 3090 上运行的。"
+    },
+    {
+     "k": "p",
+     "en": "I used one RTX 3090, a Ryzen 9 9950X3D2, 64 GB DDR5 and Windows 11. The base was llama.cpp #35028 at 80ca635e13fe0baadbb82861e5937b0400ce7ba2.",
+     "zh": "我使用了一台 RTX 3090、一台 Ryzen 9 9950X3D2、64 GB DDR5 和 Windows 11。基础是 llama.cpp #35028，位于 80ca635e13fe0baadbb82861e5937b0400ce7ba2。"
+    },
+    {
+     "k": "p",
+     "en": "v1.1 vs v1, Q8_0-MXFP4, MTP-2 on. The matrix repeats code and prose in numbered [Record NNNN] blocks. In a separate 2C test, Q6_K read 4,096 tokens of mixed prose at 1,605.17 tok/s cold and 1,591.32 warm. The prompt cycles 12 paragraphs. Cold means the first prose pass on a running server. The 2.55 s measures prompt processing, a proxy for TTFT.",
+     "zh": "v1.1 与 v1、Q8_0-MXFP4、MTP-2 开启。该矩阵在编号的 [Record NNNN] 块中重复代码和散文。在单独的 2C 测试中，Q6_K 以 1,605.17 tok/s 的冷读速度和 1,591.32 tok/s 的热读速度读取了 4,096 个混合散文标记。提示循环12段。冷意味着第一个散文在正在运行的服务器上传递。 2.55 秒测量即时处理，是 TTFT 的代表。"
+    },
+    {
+     "k": "p",
+     "en": "I took the median of three runs after the needle check, with 128 tokens out and prompt caching off.",
+     "zh": "我在针检查后取了 3 次运行的中位数，其中 128 个标记被取出并提示缓存关闭。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Capacity / input tokens",
+       "Prefill tok/s, v1 to v1.1",
+       "Decode tok/s, v1 to v1.1"
+      ],
+      [
+       "4K / 3,806",
+       "424.42 to 1,532.78",
+       "90.17 to 91.29"
+      ],
+      [
+       "16K / 16,128",
+       "392.06 to 1,638.45",
+       "72.42 to 79.39 (+9.6%)"
+      ],
+      [
+       "32K / 32,512",
+       "412.51 to 1,625.37",
+       "67.63 to 79.33 (+17.3%)"
+      ]
+     ],
+     "zh": [
+      [
+       "容量/输入令牌",
+       "预填充 tok/s，v1 至 v1.1",
+       "解码tok/s，v1到v1.1"
+      ],
+      [
+       "4K / 3,806",
+       "424.42 至 1,532.78",
+       "90.17 至 91.29"
+      ],
+      [
+       "16K / 16,128",
+       "392.06 至 1,638.45",
+       "72.42 至 79.39 (+9.6%)"
+      ],
+      [
+       "32K / 32,512",
+       "412.51 至 1,625.37",
+       "67.63 至 79.33 (+17.3%)"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I retried Q6_K at 32K with a smaller expert cache to stay under the 22.0 GiB PDH cap. The first run stopped before timing.",
+     "zh": "我使用较小的专家缓存以 32K 重试了 Q6_K，以保持在 22.0 GiB PDH 上限以下。第一次运行在计时之前停止。"
+    },
+    {
+     "k": "p",
+     "en": "Short prompt. Each run generated 256 tokens for the same Python task, merging overlapping intervals. The final configuration reached 3.32x cold and 3.55x warm against stock's cold result.",
+     "zh": "简短的提示。每次运行都会为同一 Python 任务生成 256 个标记，合并重叠的间隔。最终配置相对于库存的冷结果达到了 3.32 倍冷和 3.55 倍热。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Configuration",
+       "Cold tok/s",
+       "Warm tok/s"
+      ],
+      [
+       "Stock static offload",
+       "28.00",
+       "n/a"
+      ],
+      [
+       "Compact GDP3 and expert cache",
+       "62.95",
+       "n/a"
+      ],
+      [
+       "Add PCIe prefetch",
+       "69.64",
+       "n/a"
+      ],
+      [
+       "Q4_K_M draft with MTP-2",
+       "68.70",
+       "71.94"
+      ],
+      [
+       "chonk.cpp with Q3Kout-Q2Kexp, MTP-2, rollback and GPU argmax",
+       "93.09",
+       "99.41"
+      ]
+     ],
+     "zh": [
+      [
+       "配置",
+       "冷托克/秒",
+       "温托克/秒"
+      ],
+      [
+       "库存静态卸载",
+       "28.00",
+       "n/a"
+      ],
+      [
+       "紧凑型 GDP3 和专家缓存",
+       "62.95",
+       "n/a"
+      ],
+      [
+       "添加 PCIe 预取",
+       "69.64",
+       "n/a"
+      ],
+      [
+       "Q4_K_M 草案与 MTP-2",
+       "68.70",
+       "71.94"
+      ],
+      [
+       "chonk.cpp 与 Q3Kout-Q2Kexp、MTP-2、回滚和 GPU argmax",
+       "93.09",
+       "99.41"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Other workloads. The 4k test used a repeated passage. The code edit used a separate prompt and the concurrency test measured total throughput across requests.",
+     "zh": "其他工作负载。 4k测试使用了重复通道。代码编辑使用单独的提示，并发测试测量跨请求的总吞吐量。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Workload",
+       "Result",
+       "What the rate counts"
+      ],
+      [
+       "4,096 in, 128 out",
+       "107.92 tok/s",
+       "Median decode across three runs, excluding prefill"
+      ],
+      [
+       "Code edit",
+       "158.34 tok/s",
+       "Warm decode with ngram-mod and MTP-2"
+      ],
+      [
+       "8 simultaneous requests",
+       "209.08 tok/s",
+       "Total tokens divided by elapsed time, 128 per request"
+      ]
+     ],
+     "zh": [
+      [
+       "工作量",
+       "结果",
+       "费率算什么"
+      ],
+      [
+       "4,096 进，128 出",
+       "107.92托克/秒",
+       "三次运行的解码中值，不包括预填充"
+      ],
+      [
+       "代码编辑",
+       "158.34托克/秒",
+       "使用 ngram-mod 和 MTP-2 进行热解码"
+      ],
+      [
+       "8 个同时请求",
+       "209.08托克/秒",
+       "令牌总数除以经过的时间，每个请求 128 个"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Stock and prefetch | Q4_K_M runs | Final runs and other workloads",
+     "zh": "库存和预取| Q4_K_M 运行 |最终运行和其他工作负载"
+    },
+    {
+     "k": "p",
+     "en": "WikiText-2 mean KLD vs BF16-MXFP4 was 0.00211 for Q8_0 and 0.00475 for Q6_K over 32 chunks of 512 tokens.",
+     "zh": "WikiText-2 在 512 个标记的 32 个块中，Q8_0 的 KLD 与 BF16-MXFP4 的平均 KLD 为 0.00211，Q6_K 的 KLD 为 0.00475。"
+    },
+    {
+     "k": "p",
+     "en": "Token SHA-256 hashes matched bit for bit in 2C selective prefill (4/4) and 3A-4 target argmax (4/4). The matrix lacks output hashes for 11/12 configurations. 12/12 50%-depth needle substring checks passed. The one saved excerpt included extra text.",
+     "zh": "令牌 SHA-256 散列在 2C 选择性预填充 (4/4) 和 3A-4 目标 argmax (4/4) 中逐位匹配。该矩阵缺少 11/12 配置的输出哈希值。 12/12 50%深度针子串检查通过。保存的摘录包含额外的文本。"
+    },
+    {
+     "k": "p",
+     "en": "The 49.72 GiB Q8_0 model keeps 44.6 GiB of MXFP4 experts in pinned system RAM. Windows counts it as shared memory. The launcher sizes the GPU expert cache to fit available memory.",
+     "zh": "49.72 GiB Q8_0 型号在固定系统 RAM 中保留 44.6 GiB MXFP4 Expert。 Windows 将其视为共享内存。启动器调整 GPU 专家缓存的大小以适应可用内存。"
+    },
+    {
+     "k": "p",
+     "en": "The router picks experts before the mixer finishes. A CUDA stream fetches missing weights over PCIe while the mixer and shared feed-forward network run. Prefetch raised decode from 62.95 to 69.64 tok/s at the same 85.24% cache hit rate in v1. When the model rejects draft tokens, chonk.cpp rolls back the recurrent state in place.",
+     "zh": "路由器在混音器完成之前挑选专家。当混合器和共享前馈网络运行时，CUDA 流通过 PCIe 获取缺失的权重。在 v1 中，预取将解码速度从 62.95 tok/s 提高到 69.64 tok/s，缓存命中率同样为 85.24%。当模型拒绝草稿令牌时，chonk.cpp 会就地回滚循环状态。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "CPU sharing at 0.15 and 0.25 cost 8.7 and 9.2 warm tok/s against 0.00 without drafting. Moving Q4_K_M draft experts to the CPU cost 6.0 cold tok/s.",
+      "The 32K draft head dropped acceptance from 69.48% to 58.55%. MXFP4 reuse cost 1.5 warm tok/s.",
+      "The fastest decode setup read 4,096 input tokens at 576 tok/s. A separate run without drafts reached 1,618 tok/s with -ub 8192."
+     ],
+     "zh": [
+      "0.15 和 0.25 的 CPU 共享成本为 8.7 和 9.2 热托克/秒，而没有起草则为 0.00。将 Q4_K_M 选秀专家移至 CPU 的成本为 6.0 冷托克/秒。",
+      "32K 拔模头的接受率从 69.48% 下降到 58.55%。 MXFP4 重用成本为 1.5 热托克/秒。",
+      "最快的解码设置以 576 tok/s 的速度读取 4,096 个输入令牌。没有草稿的单独运行使用 -ub 8192 达到了 1,618 tok/s。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Apply the full v1.1 patch once to a clean llama.cpp checkout at 80ca635e13fe0baadbb82861e5937b0400ce7ba2 with git apply /path/to/chonk-v1.1.patch, then rebuild with CUDA. It includes v1, selective expert streaming, CUDA graph caching and greedy target argmax. The lab receipts use the name v2.",
+     "zh": "使用 git apply /path/to/chonk-v1.1.patch 将完整的 v1.1 补丁应用到 80ca635e13fe0baadbb82861e5937b0400ce7ba2 处的干净 llama.cpp 签出一次，然后使用 CUDA 重建。它包括 v1、选择性专家流、CUDA 图形缓存和贪婪目标 argmax。实验室收据使用名称 v2。"
+    },
+    {
+     "k": "p",
+     "en": "The upstream patches below are separate submissions. Skip them when building v1.1.",
+     "zh": "下面的上游补丁是单独提交的。构建 v1.1 时跳过它们。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Patch",
+       "Change",
+       "Status",
+       "Link"
+      ],
+      [
+       "llama.cpp 01",
+       "Preserve key precision in the 4-head CUDA lightning indexer",
+       "Open upstream",
+       "#35101"
+      ],
+      [
+       "llama.cpp 02",
+       "Fix CUDA ARGMAX lowest-index tie-breaking and leading-NaN parity",
+       "Patch ready (upstream 1-at-a-time)",
+       "patch"
+      ],
+      [
+       "llama.cpp 03",
+       "Stream MoE cache fills with __ldcs and skip hit-only layers",
+       "Patch ready (upstream 1-at-a-time)",
+       "patch"
+      ],
+      [
+       "llama.cpp 04",
+       "Overlap NemoChonk shortcut MoE cache fills with mixer and shared FFN",
+       "Patch ready (upstream 1-at-a-time)",
+       "patch"
+      ],
+      [
+       "llama.cpp 05",
+       "Add rectangular GATED_DELTA_PRODUCT op and 24 MiB compact state",
+       "Patch ready (upstream 1-at-a-time)",
+       "patch"
+      ],
+      [
+       "llama.cpp 06",
+       "Add multi-slot snapshot retention for compact GDP3 rollback",
+       "Stacked on 05",
+       "patch"
+      ],
+      [
+       "vLLM 07",
+       "Enable SM12x Triton sparse MQA and guard SM100-only MNNVL residual fusion",
+       "Hold on vLLM #75326",
+       "patch"
+      ]
+     ],
+     "zh": [
+      [
+       "补丁",
+       "改变",
+       "状态",
+       "链接"
+      ],
+      [
+       "骆驼.cpp 01",
+       "保持 4 头 CUDA 闪电索引器的关键精度",
+       "上游开放",
+       "#35101"
+      ],
+      [
+       "骆驼.cpp 02",
+       "修复 CUDA ARGMAX 最低索引平局打破和领先 NaN 奇偶校验",
+       "补丁准备就绪（上游一次 1 个）",
+       "补丁"
+      ],
+      [
+       "骆驼.cpp 03",
+       "流 MoE 缓存填充 __ldcs 并跳过仅命中层",
+       "补丁准备就绪（上游一次 1 个）",
+       "补丁"
+      ],
+      [
+       "骆驼.cpp 04",
+       "重叠 NemoChonk 快捷方式 MoE 缓存填充混合器和共享 FFN",
+       "补丁准备就绪（上游一次 1 个）",
+       "补丁"
+      ],
+      [
+       "骆驼.cpp 05",
+       "添加矩形 GATED_DELTA_PRODUCT 操作和 24 MiB 紧凑状态",
+       "补丁准备就绪（上游一次 1 个）",
+       "补丁"
+      ],
+      [
+       "骆驼.cpp 06",
+       "添加多槽快照保留以实现紧凑的 GDP3 回滚",
+       "堆积在 05",
+       "补丁"
+      ],
+      [
+       "法学硕士 07",
+       "启用 SM12x Triton 稀疏 MQA 并保护仅 SM100 MNNVL 残差融合",
+       "坚持 vLLM #75326",
+       "补丁"
+      ]
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "742f3d53a4",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg",
+   "lang": "en",
+   "score": 1.877,
+   "status": "full",
+   "title_en": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+   "title_zh": "STAT+：Luigi Mangione 因杀害 UnitedHealthcare 的 Brian Thompson 而被判处 35 年以上监禁",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "NEW YORK — Luigi Mangione was sentenced to more than 35 years in prison on Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court that their loved one wasn’t a symbol of corporate greed and didn’t deserve to be gunned down on a Manhattan sidewalk.",
+     "zh": "纽约——周五，路易吉·曼吉奥内 (Luigi Mangione) 因跟踪并杀害联合医疗保健首席执行官布莱恩·汤普森 (Brian Thompson) 被判处 35 年以上监禁。汤普森的家人含泪告诉法庭，他们的亲人不是企业贪婪的象征，不应该在曼哈顿人行道上被枪杀。"
+    },
+    {
+     "k": "p",
+     "en": "Mangione, 28, pleaded guilty in August to federal stalking-to-kill charges, admitting he trailed Thompson, 50, to UnitedHealth Group’s annual investor conference then shot him on Dec. 4, 2024.",
+     "zh": "28 岁的 Mangione 在 8 月承认了联邦跟踪杀人指控，承认自己尾随 50 岁的 Thompson 参加联合健康集团的年度投资者会议，然后于 2024 年 12 月 4 日开枪射杀了他。"
+    },
+    {
+     "k": "p",
+     "en": "The shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
+     "zh": "这起枪击事件震惊了美国企业界，并引发了公众对美国医疗保险业的愤怒。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "068b66549e",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/02/AdobeStock_521699095_Editorial_Use_Only-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.764,
+   "status": "full",
+   "title_en": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+   "title_zh": "STAT+：FDA 提出加速临床试验的规则，指定试点项目参与者",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — Food and Drug Administration officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a pilot program also aimed at reducing development timelines for early-stage clinical trials by six to 12 months.",
+     "zh": "华盛顿——美国食品和药物管理局官员周五宣布了一项加速临床试验的拟议规则，并指定了九家公司参与试点计划，该计划也旨在将早期临床试验的开发时间缩短 6 至 12 个月。"
+    },
+    {
+     "k": "p",
+     "en": "The efforts are part of the Department of Health and Human Services’ Operation TrialBlazer, which was launched in June and is aimed at making it faster and easier for companies to get to the clinical trial stage of testing treatments. The newly proposed rule specifically seeks to accelerate the FDA’s Investigational New Drug pathway, which includes drugs that have not been approved for marketing yet and require specific permissions to ship across state lines and start clinical trials.",
+     "zh": "这些努力是卫生与公众服务部 TrialBlazer 行动的一部分，该行动于 6 月启动，旨在让公司更快、更轻松地进入测试治疗的临床试验阶段。新提议的规则特别旨在加速 FDA 的研究性新药途径，其中包括尚未批准上市且需要特定许可才能跨州运输并开始临床试验的药物。"
+    },
+    {
+     "k": "p",
+     "en": "“By updating these regulations, we help to reduce regulatory uncertainty and remove the perceived barriers to adopting new approaches that can, and we anticipate this will improve trial access for participants,” Michael Davis, director of the agency’s Center for Drug Evaluation and Research, told reporters on a call.",
+     "zh": "“通过更新这些法规，我们帮助减少监管不确定性，并消除采用新方法的障碍，我们预计这将改善参与者的试验机会，”该机构药物评估和研究中心主任迈克尔戴维斯在电话中告诉记者。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "fa521cd5ca",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/06/GettyImages-2271805674-1024x576.jpg",
+   "lang": "en",
+   "score": 1.732,
+   "status": "full",
+   "title_en": "STAT+: Claude ‘conjectures’ some very weird biology",
+   "title_zh": "STAT+：克劳德‘猜想’了一些非常奇怪的生物学",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Good morning. Today, we look at the approval of a new drug with an interesting brand name. I’m reminded of this video STAT made years ago about how drug names are created.",
+     "zh": "早上好。今天，我们来看看一种具有有趣品牌名称的新药的批准情况。我想起了 STAT 几年前制作的一段关于如何创建药物名称的视频。"
+    },
+    {
+     "k": "h",
+     "en": "Claude ‘conjectures’ some very weird biology",
+     "zh": "克劳德‘猜想’了一些非常奇怪的生物学"
+    },
+    {
+     "k": "p",
+     "en": "From STAT’s Jason Mast: Two years ago, Anthropic CEO Dario Amodei predicted that AI could “10X” the rate of field-altering biological discoveries, “giving us the next 50-100 years of biological progress in 5-10 years.” Yesterday, Anthropic released a batch of potential discoveries made with its AI model Claude — and the results are, well, weird.",
+     "zh": "来自 STAT 的 Jason Mast：两年前，Anthropic 首席执行官达里奥·阿莫迪 (Dario Amodei) 预测人工智能可以将改变领域的生物发现速度提高“10 倍”，“让我们在 5-10 年内实现未来 50-100 年的生物进步。”昨天，Anthropic 发布了其人工智能模型 Claude 的一批潜在发现——结果很奇怪。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "ae727ee074",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/cdc-employees-reinstated-court-battle-government-layoffs/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/07/GettyImages-2286228706-1024x576.jpg",
+   "lang": "en",
+   "score": 1.72,
+   "status": "full",
+   "title_en": "CDC director announces some laid-off employees are returning to agency",
+   "title_zh": "疾病预防控制中心主任宣布一些下岗员工将重返机构",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "NEW YORK — The nation’s top public health agency is reinstating about 250 employees who were part of a court battle over federal government layoffs.",
+     "zh": "纽约——美国最高公共卫生机构正在恢复大约 250 名员工的职位，这些员工曾因联邦政府裁员而陷入法庭诉讼。"
+    },
+    {
+     "k": "p",
+     "en": "The head of the Centers for Disease Control and Prevention told employees at a meeting Thursday that the agency was reinstating the workers. The AP saw a video of the meeting and an internal email that discussed the announcement.",
+     "zh": "美国疾病控制与预防中心负责人在周四的一次会议上告诉员工，该机构正在恢复这些工作人员的工作。美联社看到了会议视频和讨论该公告的内部电子邮件。"
+    },
+    {
+     "k": "p",
+     "en": "The employees have been on administrative leave since last year — paid, but not allowed to work — as a result of a court order in a lawsuit brought by 18 states and the District of Columbia. The plaintiffs argued that widespread layoffs at federal health agencies last year disregarded congressional mandates and would harm the health of Americans.",
+     "zh": "由于法院在 18 个州和哥伦比亚特区提起的诉讼中下令，这些员工自去年以来一直在休行政假——带薪休假，但不允许工作。原告辩称，去年联邦卫生机构的大范围裁员无视国会的授权，将损害美国人的健康。"
+    },
+    {
+     "k": "p",
+     "en": "The CDC gradually lost about 30% of its workforce, mainly through layoffs, retirements and resignations. CDC’s director, Dr. Erica Schwartz, was pressed during her Senate confirmation hearing to address programs that were funded but not functioning because the CDC experts who did the work were gone.",
+     "zh": "CDC 逐渐失去了约 30% 的员工，主要是通过裁员、退休和辞职。疾病预防控制中心主任埃里卡·施瓦茨博士在参议院确认听证会上被迫解决那些获得资助但未能运作的项目，因为负责这项工作的疾病预防控制中心专家已经离开了。"
+    },
+    {
+     "k": "p",
+     "en": "On Thursday, she announced that about 250 employees were being reinstated. They include people who work at the agency’s birth defects center, the center focused on HIV and sexually transmitted diseases, the chronic disease prevention center and the office devoted to smoking prevention.",
+     "zh": "周四，她宣布约 250 名员工已复职。他们包括在该机构的出生缺陷中心、艾滋病毒和性传播疾病中心、慢性病预防中心以及专门负责吸烟预防的办公室工作的人员。"
+    },
+    {
+     "k": "p",
+     "en": "“This announcement will restore critical public health infrastructure and bring back lifesaving programs that should not have been jeopardized in the first place,” said Yolonda Richardson, president and CEO of the Campaign for Tobacco-Free Kids, in a statement.",
+     "zh": "无烟儿童运动总裁兼首席执行官约隆达·理查森在一份声明中表示：“这一宣布将恢复重要的公共卫生基础设施，并恢复原本不应受到损害的救生计划。”"
+    },
+    {
+     "k": "p",
+     "en": "In the court case, a federal judge in Rhode Island last year issued a preliminary injunction that protected employees in several parts of the CDC, including groups dealing with smoking, reproductive health, environmental health, workplace safety, birth defects and sexually transmitted diseases. They were put on administrative leave as the case continued. However, the injunction did not protect hundreds of others.",
+     "zh": "在该案件中，罗德岛州的一名联邦法官去年发布了一项初步禁令，保护疾控中心多个部门的员工，包括处理吸烟、生殖健康、环境健康、工作场所安全、出生缺陷和性传播疾病的团体。随着案件的继续，他们被行政休假。然而，该禁令并没有保护其他数百人。"
+    },
+    {
+     "k": "p",
+     "en": "More recently, a settlement agreement was reached in a case brought by a group of organizations that includes the American Federation of Government Employees, a union representing some CDC employees.",
+     "zh": "最近，包括美国政府雇员联合会（代表疾病预防控制中心部分员工的工会）在内的一些组织提起的案件达成了和解协议。"
+    },
+    {
+     "k": "p",
+     "en": "The case challenged an executive order from President Donald Trump that required federal agencies to dramatically downsize. In a settlement announced this month, the U.S. government agreed to rescind any currently pending layoff notices impacting 10 or more employees and offer hiring preferences to employees who were fired through Trump administration reduction-in-force plans.",
+     "zh": "该案对唐纳德·特朗普总统要求联邦机构大幅缩减规模的行政命令提出了挑战。在本月宣布的一项和解协议中，美国政府同意撤销任何目前悬而未决的影响 10 名或以上员工的裁员通知，并向因特朗普政府裁员计划而被解雇的员工提供招聘优惠。"
+    },
+    {
+     "k": "p",
+     "en": "A CDC spokesman confirmed the announcement and said that it was related to the settlement agreement.",
+     "zh": "CDC发言人证实了这一消息，并表示这与和解协议有关。"
+    },
+    {
+     "k": "p",
+     "en": "“The settlement rescinds reductions in force that were senseless and bad for our country’s health. The return of these workers to the agency will help restore some of CDC’s critical public health work,” said Yolanda Jacobs, president of AFGE Local 2883, in a statement.",
+     "zh": "AFGE Local 2883 总裁约兰达·雅各布斯 (Yolanda Jacobs) 在一份声明中表示：“和解协议取消了对我们国家健康毫无意义且有害的人员削减。这些工作人员返回该机构将有助于恢复 CDC 的一些关键公共卫生工作。”"
+    },
+    {
+     "k": "p",
+     "en": "But she called on the government to reinstate other CDC workers who were fired, “restore the programs it dismantled, and stop spending taxpayer dollars defending personnel decisions they are now being forced to reverse.”",
+     "zh": "但她呼吁政府恢复其他被解雇的疾病预防控制中心工作人员的职位，“恢复被撤销的项目，并停止花费纳税人的钱来捍卫他们现在被迫推翻的人事决定。”"
+    },
+    {
+     "k": "p",
+     "en": "Schwartz also announced some other personnel changes during Thursday’s meeting, including that the agency’s chief operating officer — Sean Slovenski — is stepping down from his full-time position because of a family health matter.",
+     "zh": "施瓦茨在周四的会议上还宣布了其他一些人事变动，包括该机构的首席运营官肖恩·斯洛文斯基（Sean Slovenski）因家庭健康问题辞去全职职务。"
+    },
+    {
+     "k": "p",
+     "en": "— Mike Stobbe",
+     "zh": "— 迈克·斯托比"
+    },
+    {
+     "k": "p",
+     "en": "The Associated Press’ health and science coverage receives financial support from the AP Fund for Journalism and private foundations. AP is solely responsible for all content. Find AP’s standards for working with philanthropies, a list of supporters and funded coverage areas at AP.org.",
+     "zh": "美联社的健康和科学报道得到美联社新闻基金和私人基金会的财政支持。美联社对所有内容全权负责。在 AP.org 上查找美联社与慈善机构合作的标准、支持者名单和资助覆盖范围。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "cebdb85589",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/markets/trade-xyz-raises-anthropic-perp-cap-to-1-25-billion",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/470650ddad869783e512e069ebd35f692d3c40f4-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.648,
+   "status": "excerpt",
+   "title_en": "Trade.xyz Raises Anthropic Perp Cap to $1.25 Billion",
+   "title_zh": "Trade.xyz 将 Anthropic Perp 上限提高至 12.5 亿美元",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The stock-linked contract ranked fourth on Hyperliquid with roughly $804 million in open interest after the increase, behind only bitcoin, ether and HYPE.... Read the full story at The Defiant",
+     "zh": "该股票挂钩合约在 Hyperliquid 上排名第四，增加后未平仓合约约为 8.04 亿美元，仅次于比特币、以太坊和 HYPE。...阅读 The Defiant 的完整报道"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "fb301f3f4d",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/nfts-and-web3/node-calls-v1-punks-prepunks-not-cryptopunks",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/a875f6d275fb82d0b9967f2b146cc600dfac801d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.637,
+   "status": "excerpt",
+   "title_en": "NODE Calls V1 Punks 'PrePunks,' Not CryptoPunks",
+   "title_zh": "NODE 将 V1 Punk 称为“PrePunks”，而不是 CryptoPunks",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The CryptoPunks IP owner says its branding cannot be used to market the original tokens. Wrapped V1 Punks remain listed on OpenSea under the new name.... Read the full story at The Defiant",
+     "zh": "CryptoPunks IP 所有者表示，其品牌不能用于营销原始代币。 Wrapped V1 Punks 仍以新名称列在 OpenSea 上......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "44b3bf1915",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/frontier/ai/alp-ge-says-claude-interrupted-riemann-proof-cleanup",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/21a9964bebc09b6037cbc5b05d0a52f450bf53af-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.635,
+   "status": "excerpt",
+   "title_en": "Alpöge Says Claude Interrupted Riemann Proof Cleanup",
+   "title_zh": "Alpöge 称克劳德中断了黎曼证明清理工作",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The Anthropic mathematician apologized for rushing a separate batch of coded proof files to an MIT verifier. The way those files were shared helped prompt a petition urging colleagues to stop working with him.... Read the full story at The Defiant",
+     "zh": "这位人择数学家为将另一批编码证明文件匆忙交给麻省理工学院的验证者而道歉。这些文件的共享方式引发了一份请愿书，敦促同事停止与他合作……阅读《The Defiant》的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "d9b13d91d7",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/regulation/sec-adopts-repeal-of-us-stock-order-protection-rule",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/ac2859e9162e9cbe84eecf1e40756b66f13b4122-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.618,
+   "status": "excerpt",
+   "title_en": "SEC Adopts Repeal of US Stock Order Protection Rule",
+   "title_zh": "美国证券交易委员会通过废除美国股票订单保护规则",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Brokers will have more leeway to route stock orders, but their best-execution duty remains. The changes take effect 180 days after Federal Register publication.... Read the full story at The Defiant",
+     "zh": "经纪人将有更多的余地来传递股票订单，但他们的最佳执行职责仍然存在。这些变化将在《联邦公报》发布 180 天后生效...阅读完整故事，请访问 The Defiant"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
