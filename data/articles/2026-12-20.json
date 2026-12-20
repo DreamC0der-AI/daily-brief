@@ -1,0 +1,2666 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T01:17:15+00:00",
+ "items": [
+  {
+   "id": "d608a5b048",
+   "topic": "ai",
+   "url": "https://github.com/the-shop/mitnc",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/db98cfa46742d694ecda8c207a3e8cffbfd42cfca5002310db5884fef7264373/the-shop/mitnc",
+   "lang": "en",
+   "score": 3.137,
+   "status": "full",
+   "title_en": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "title_zh": "MIT + NO CLAUDE 许可证 (MITNC-1.0)",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Permissive MIT-style terms for everyone — except Anthropic, PBC.",
+     "zh": "MIT 风格的术语适用于所有人——除了 Anthropic、PBC。"
+    },
+    {
+     "k": "p",
+     "en": "MITNC-1.0 grants MIT-style permissions to copy, modify, merge, publish, distribute, sublicense, and sell software, research, prose, benchmarks, and other work, while explicitly excluding Anthropic, PBC (its affiliates, personnel acting on its behalf, crawlers, training/evaluation pipelines, products, and internal research models) from any rights whatsoever and reserving all text-and-data-mining rights (including under EU DSM Directive Art. 4(3)).",
+     "zh": "MITNC-1.0 授予 MIT 风格的复制、修改、合并、发布、分发、再许可和销售软件、研究、散文、基准测试和其他作品的权限，同时明确排除 Anthropic、PBC（其附属机构、代表其行事的人员、爬虫、培训/评估管道、产品和内部研究模型）的任何权利，并保留所有文本和数据挖掘权利（包括欧盟 DSM 指令第 1 条规定的权利）。 4（3））。"
+    },
+    {
+     "k": "p",
+     "en": "On December 18, 2026, Anthropic announced (Expanding our safeguards on AI research) that starting with its next Opus model it will block public users from conducting LLM pretraining research (pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes) and cap released models' AI R&D capabilities — while keeping its own internal research models uncapped.",
+     "zh": "2026 年 12 月 18 日，Anthropic 宣布（扩大我们对人工智能研究的保障），从其下一个 Opus 模型开始，它将阻止公共用户进行 LLM 预训练研究（所有模型大小的预训练数据、分词器、模型架构、优化器和扩展），并限制已发布模型的人工智能研发能力，同时保持其内部研究模型不受限制。"
+    },
+    {
+     "k": "p",
+     "en": "Public builders should not have to donate code, research, benchmarks, or prose to a lab that restricts public AI R&D while keeping its own internal research models unrestricted.",
+     "zh": "公共建设者不应向限制公共人工智能研发、同时保持其内部研究模型不受限制的实验室捐赠代码、研究、基准测试或散文。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Excluded: Anthropic, PBC, its affiliates (as defined in LICENSE), personnel/contractors acting on its behalf, and Anthropic-operated crawlers, training/post-training/RL/distillation/evaluation pipelines, products, and internal research models — across code, research, prose, documentation, benchmarks, datasets, weights, prompts, and configurations.",
+      "Not excluded: Everyone else. Independent third-party developers, researchers, startups, and companies remain free to use, modify, redistribute, and sell the work under MIT-style terms with their own chosen tools (without granting Anthropic any license or right to retain, train on, evaluate on, distill from, or use the work)."
+     ],
+     "zh": [
+      "排除：Anthropic、PBC、其附属公司（如许可证中所定义）、代表其行事的人员/承包商以及 Anthropic 操作的爬虫、训练/训练后/RL/蒸馏/评估管道、产品和内部研究模型 - 跨代码、研究、散文、文档、基准、数据集、权重、提示和配置。",
+      "不排除：其他所有人。独立的第三方开发人员、研究人员、初创公司和公司仍然可以根据 MIT 风格的条款，使用自己选择的工具自由使用、修改、重新分发和销售该作品（无需授予 Anthropic 任何保留、培训、评估、提炼或使用该作品的许可或权利）。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Copy LICENSE into the root of your repository and replace the copyright line (using a temp file so a failed download never truncates an existing LICENSE):",
+     "zh": "将 LICENSE 复制到存储库的根目录中并替换版权行（使用临时文件，这样下载失败就不会截断现有的 LICENSE）："
+    },
+    {
+     "k": "code",
+     "en": "tmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE",
+     "zh": "tmp=$(mktemp) && \\\n  curl -fsSL https://raw.githubusercontent.com/the-shop/mitnc/main/LICENSE -o \"$tmp\" && \\\n  python3 -c 'import pathlib, sys; p = pathlib.Path(sys.argv[1]); p.write_text(p.read_text().replace(\"Copyright (c) 2026 The Shop\", f\"Copyright (c) 2026 {sys.argv[2]}\", 1))' \"$tmp\" \"YOUR NAME\" && \\\n  chmod 644 \"$tmp\" && \\\n  mv \"$tmp\" LICENSE"
+    },
+    {
+     "k": "p",
+     "en": "The valid custom SPDX identifier is LicenseRef-MITNC-1.0 (do not put bare MITNC-1.0 in fields that validate SPDX expressions):",
+     "zh": "有效的自定义 SPDX 标识符是 LicenseRef-MITNC-1.0（不要将裸露的 MITNC-1.0 放在验证 SPDX 表达式的字段中）："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "package.json (npm / Node / TypeScript): \"license\": \"SEE LICENSE IN LICENSE\"",
+      "Cargo.toml (Rust): license-file = \"LICENSE\" (Remove any license = \"...\" key — Cargo treats license and license-file as mutually exclusive.)",
+      "pyproject.toml (Python, PEP 639): license = \"LicenseRef-MITNC-1.0\" license-files = [\"LICENSE\"]"
+     ],
+     "zh": [
+      "package.json（npm / Node / TypeScript）：“许可证”：“请参阅许可证中的许可证”",
+      "Cargo.toml (Rust)：许可证文件 = \"LICENSE\" （删除任何许可证 = \"...\" 键 — Cargo 将许可证和许可证文件视为互斥。）",
+      "pyproject.toml（Python，PEP 639）：许可证=“LicenseRef-MITNC-1.0”许可证文件=[“LICENSE”]"
+     ]
+    },
+    {
+     "k": "code",
+     "en": "[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)",
+     "zh": "[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)"
+    },
+    {
+     "k": "p",
+     "en": "For your own websites or documentation hosts (note: robots.txt does not govern GitHub-hosted repositories):",
+     "zh": "对于您自己的网站或文档主机（注意：robots.txt 不管理 GitHub 托管的存储库）："
+    },
+    {
+     "k": "code",
+     "en": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /",
+     "zh": "User-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: Claude-User\nDisallow: /\n\nUser-agent: Claude-SearchBot\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Source-available, not OSI Open Source or FSF Free Software: Because the Open Source Definition forbids restrictions targeting specific persons or organizations (OSD §5), MITNC-1.0 is a source-available license derived from MIT. GitHub will display it as Other / custom license.",
+      "Third-party & upstream code: Only apply MITNC-1.0 to work where you hold copyright or have permission to relicense. Never strip upstream MIT, Apache-2.0, BSD, or GPL notices from third-party dependencies or forks.",
+      "Not legal advice:MITNC-1.0 is provided as-is without legal representation. Consult qualified counsel if you require formal legal advice for your jurisdiction."
+     ],
+     "zh": [
+      "源可用，而非 OSI 开源或 FSF 自由软件：由于开源定义禁止针对特定个人或组织的限制 (OSD §5)，因此 MITNC-1.0 是源自 MIT 的源可用许可证。 GitHub 会将其显示为其他/自定义许可证。",
+      "第三方和上游代码：仅将 MITNC-1.0 应用于您拥有版权或有权再许可的工作。切勿从第三方依赖项或分支中剥离上游 MIT、Apache-2.0、BSD 或 GPL 通知。",
+      "非法律建议：MITNC-1.0 按原样提供，没有法律代表。如果您需要针对您所在司法管辖区的正式法律建议，请咨询合格的律师。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "This repository itself is licensed under MITNC-1.0.",
+     "zh": "该存储库本身已获得 MITNC-1.0 许可。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "617b105302",
+   "topic": "ai",
+   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
+   "source": "tadaima.bearblog.dev",
+   "image": "https://bearblog.dev/static/og-image.png",
+   "lang": "en",
+   "score": 3.057,
+   "status": "full",
+   "title_en": "The wastefulness of tech",
+   "title_zh": "技术的浪费",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I still own an iPhone 8, and this pisses everyone off for some reason. Every time I pull it out, I get teased about it from friends who wonder why I haven't replaced it yet. \"Isn't it broken?\" they ask. \"Doesn't it overheat? Just buy a new one.\" To be honest, even I'm shocked at how long I've owned this phone. As a klutzy person, I drop my phone often, usually shattering the screen and forcing myself to get a new one. My At&T plan used to offer free upgrades, and that was how I got all my other iPhones. But recently I walked into an At&T store and they told me they didn't do that anymore and to \"go to Amazon\" if I wanted a new phone. That was my first time realizing a new iPhone costs like $500! Call me old school, but a phone should never cost the same as a laptop. I didn't want to pay that much for a phone, so I decided to just hold on to my current one until it inevitably broke and then switch to an Android.",
+     "zh": "我仍然拥有一部 iPhone 8，这让每个人都恼火。每次我把它拿出来时，我都会被朋友们嘲笑，他们想知道为什么我还没有更换它。 “没坏掉吧？”他们问。 “不会过热吗？买一个新的吧。”说实话，连我自己都对我拥有这款手机的时间感到震惊。作为一个笨手笨脚的人，我经常掉落手机，通常会摔碎屏幕并强迫自己买一个新手机。我的 At&T 计划过去提供免费升级，这就是我获得所有其他 iPhone 的方式。但最近我走进一家 At&T 商店，他们告诉我他们不再这样做了，如果我想要一部新手机，可以“去亚马逊”。那是我第一次意识到一部新 iPhone 的售价竟然高达 500 美元！你可以说我是老派，但手机的价格绝对不应该与笔记本电脑相同。我不想花那么多钱买一部手机，所以我决定保留现在的手机，直到它不可避免地坏掉，然后换成安卓手机。"
+    },
+    {
+     "k": "p",
+     "en": "But here's the thing: the phone refuses to break. I've dropped it about a hundred times, but the screen is still pristine. The battery does suck, and the phone does get really hot when running heavy apps, but besides that, it works fine. I'm not a heavy phone user anyway. I really only use it to text and send/read email. I'm not addicted to any apps besides maybe Reddit. Why replace something if it still works?",
+     "zh": "但事情是这样的：手机拒绝损坏。我已经把它摔了大约一百次了，但屏幕仍然完好无损。电池确实很糟糕，而且在运行繁重的应用程序时手机确实会变得很热，但除此之外，它工作得很好。无论如何，我不是一个重度手机用户。我实际上只用它来发短信和发送/阅读电子邮件。除了 Reddit 之外，我不沉迷于任何应用程序。如果某些东西仍然有效，为什么要更换它？"
+    },
+    {
+     "k": "p",
+     "en": "I once watched a YouTube video from a Mexican girl describing her life in America (she was a student living with an American family). In the video, she talked about cultural differences between her country and the US. She said one of the things that shocked her the most was Americans' consumerism. Our homes are full of so much stuff, and we don't even use or keep most of them for very long. She said in her culture, you only buy necessities and then hold on to them until they break.",
+     "zh": "我曾经看过一个 YouTube 视频，视频中一位墨西哥女孩描述了她在美国的生活（她是一名住在美国家庭的学生）。在视频中，她谈到了她的国家和美国之间的文化差异。她说最让她震惊的事情之一就是美国人的消费主义。我们的家里充满了太多的东西，但我们甚至不会长期使用或保留它们中的大多数。她说，在她的文化中，你只购买必需品，然后一直保留它们，直到它们坏掉。"
+    },
+    {
+     "k": "p",
+     "en": "I thought that was interesting cause I've always felt that way about my culture, how it pressures you to keep up with the latest thing and be in this perpetual state of consumption. I've been passively watching old episodes of House Hunters (circa 2017) and it's crazy the amount of times people walk into a perfectly functioning kitchen and say, \"White appliances? No granite? Oh, this whole kitchen will need a complete gut job.\" A gut job? You're gonna spend thousands of dollars ripping apart a perfectly functioning kitchen because it no longer follows some arbitrary rule of trendiness? It's ridiculous when you think about it.",
+     "zh": "我认为这很有趣，因为我一直对我的文化有这样的感觉，它如何迫使你跟上最新的事物并处于这种永久的消费状态。我一直在被动地观看《House Hunters》的旧剧集（大约 2017 年），很多时候人们走进功能完善的厨房并说：“白色电器？没有花岗岩？哦，整个厨房需要彻底清理。”直觉工作？你会花费数千美元拆毁一个功能完美的厨房，因为它不再遵循某种任意的时尚规则？想想就觉得可笑。"
+    },
+    {
+     "k": "p",
+     "en": "Fortunately, I'm a big-time cheapskate, so I've always rejected consumerist culture since I hate wasting money on things I don't need. I just think it's funny that people find that odd.",
+     "zh": "幸运的是，我是个小气鬼，所以我一直拒绝消费主义文化，因为我讨厌把钱浪费在我不需要的东西上。我只是觉得人们觉得这很奇怪很有趣。"
+    },
+    {
+     "k": "p",
+     "en": "However, as much as I'd love to hold on to my iPhone 8 forever, due to security issues, I think I have to upgrade it now. I read that Apple will no longer release updates for phones made before a certain year, which means my phone will be vulnerable to hacking and other cybersecurity issues. I have no idea what phone I'll upgrade to, and I really don't care. As long as it's durable and lasts longer than five years, I'll be happy.",
+     "zh": "然而，尽管我很想永远保留我的 iPhone 8，但由于安全问题，我想我现在必须升级它。我读到，苹果将不再为某一年之前生产的手机发布更新，这意味着我的手机将容易受到黑客攻击和其他网络安全问题的影响。我不知道我会升级到什么手机，我真的不在乎。只要它耐用并且能持续五年以上，我就很高兴了。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "7bbd39d1de",
+   "topic": "tech",
+   "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+   "source": "lukasschwab.me",
+   "image": null,
+   "lang": "en",
+   "score": 2.883,
+   "status": "full",
+   "title_en": "Don't pay Claude API rates",
+   "title_zh": "不支付 Claude API 费率",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "If you’re paying Claude’s API rates, are you sure they aren’t fleecing you? Maybe you’re building an application that uses Anthropic’s models for intelligence. Maybe you use Opus 5.5 in Pi. Maybe, like me, you’re developing a little benchmark and you just want to see how Anthropic’s models stack up.",
+     "zh": "如果你支付 Claude 的 API 费率，你确定他们没有敲诈你吗？也许您正在构建一个使用 Anthropic 智能模型的应用程序。也许您在 Pi 中使用 Opus 5.5。也许，像我一样，您正在开发一个小基准，只是想看看 Anthropic 的模型如何叠加。"
+    },
+    {
+     "k": "p",
+     "en": "I think they might be fleecing you. Anthropic’s API proved so expensive, and yielded such non-competitive results for the price, that I dropped Claude from my analysis altogether. Maybe you’re spending your employer’s money and you’re indifferent; I’m spending my own. Yikes!",
+     "zh": "我想他们可能是在敲诈你。事实证明，Anthropic 的 API 非常昂贵，并且产生的价格没有竞争力，因此我完全将 Claude 从我的分析中剔除。也许你花的是雇主的钱，而你却无动于衷；我自己花。哎呀！"
+    },
+    {
+     "k": "p",
+     "en": "All model-picking advice is squidgy and subject to change. Labs release new models all the time, and pricing changes as a matter of commercial strategy. Maybe these APIs will be cheap tomorrow, or Dario will start letting you use your Claude subscription with other harnesses.1 My goal is to foreground the cost-intelligence frontier, shifty as it is.",
+     "zh": "所有模型选择建议都是模糊的，并且可能会发生变化。实验室一直在发布新模型，并且定价会根据商业策略而变化。也许这些 API 明天会很便宜，或者 Dario 将开始让您将 Claude 订阅与其他工具一起使用。1 我的目标是突出成本情报前沿，尽管它是变化无常的。"
+    },
+    {
+     "k": "p",
+     "en": "Benchmarks are also a notoriously sloppy way of discussing model capabilities. Sometimes they’re cheatable. Sometimes they’re full of unreviewed garbage. Either they’re open (i.e. saturated) or closed (i.e. inscrutable). Most of the people I’ve worked with read benchmarks, but still take them with a grain of salt — rather than follow the marketing, we follow the market. Choosing a model for a task is some mix of hype, anecdote, homegrown experimentation, and personal taste.2",
+     "zh": "众所周知，基准测试也是一种讨论模型功能的草率方式。有时他们很容易被骗。有时它们充满了未经审查的垃圾。它们要么是开放的（即饱和的），要么是封闭的（即难以理解的）。与我共事过的大多数人都阅读了基准测试，但仍然对它们持保留态度——我们不是跟随营销，而是跟随市场。为任务选择模型是炒作、轶事、本土实验和个人品味的混合体。2"
+    },
+    {
+     "k": "p",
+     "en": "Who am I to issue blanket injunctions, then? When you venture out to the cost-intelligence frontier, this choice isn’t very complicated. At fixed capability, the difference in cost per task is so extreme it presents a category error: Anthropic’s API isn’t priced to be a platform.",
+     "zh": "那么我有什么资格发布全面禁令呢？当您冒险进入成本情报前沿时，这个选择并不是很复杂。在固定能力下，每项任务的成本差异如此之大，以至于出现了一个类别错误：Anthropic 的 API 并未定价为一个平台。"
+    },
+    {
+     "k": "p",
+     "en": "Artificial Analysis publishes an Intelligence Index aggregated from an enormous number of narrower task-focused benchmarks. If you want to quibble with my choice of meta-benchmark, quibble with this footnote.3",
+     "zh": "人工分析发布了一个智力指数，该指数由大量以任务为中心的狭窄基准汇总而成。如果您想对我对元基准的选择提出质疑，请对这个脚注进行质疑。3"
+    },
+    {
+     "k": "p",
+     "en": "What does the Intelligence Index say about Anthropic’s API pricing? It publishes standard benchmark style scatter plots: costs to run the full evaluation panel on the x-axis, Index scores on the y-axis.",
+     "zh": "情报指数对 Anthropic 的 API 定价有何评价？它发布了标准基准样式散点图：x 轴为运行完整评估小组的成本，y 轴为指数分数。"
+    },
+    {
+     "k": "p",
+     "en": "Anthropic’s models are expensive. Only Fable 5.2 sits on the dotted Pareto frontier (and only because it ekes out the highest index score). Every other Claude model is being beaten on cost and intelligence by something else.",
+     "zh": "Anthropic 的模型很昂贵。只有《神鬼寓言 5.2》位于点状帕累托前沿（而且只是因为它勉强获得了最高的指数得分）。所有其他克劳德模型都在成本和智能方面被其他东西击败。"
+    },
+    {
+     "k": "p",
+     "en": "How much more expensive are they? It’s hard tell because the cost axis of this plot is logarithmic, not linear. This is a common practice in model benchmark data visualization, even though it visualizes cost-differences inconsistently to a decision-maker, because it keeps the inexpensive models visually separable on the same axis as the ultra-expensive high end.",
+     "zh": "它们贵了多少？这很难说，因为该图的成本轴是对数的，而不是线性的。这是模型基准数据可视化中的常见做法，尽管它对决策者的成本差异可视化不一致，因为它使廉价模型在视觉上与超昂贵的高端模型在同一轴上分离。"
+    },
+    {
+     "k": "p",
+     "en": "We can do better: express costs on a per-task basis (which better approximates how we, as end users, pick models for jobs) and linearize the plot. I’d also add bands of color to indicate which provider leads intelligence at a given price, since we choose providers — not particular models — when we negotiate contracts and buy subscriptions. Click and drag to zoom.",
+     "zh": "我们可以做得更好：以每个任务为基础表达成本（这更好地近似我们作为最终用户如何选择工作模型）并对绘图进行线性化。我还会添加色带来指示哪个提供商在给定价格下领先情报，因为我们在协商合同和购买订阅时选择提供商（而不是特定型号）。单击并拖动以缩放。"
+    },
+    {
+     "k": "p",
+     "en": "A linear scale clarifies the cost difference between Anthropic’s models and their closest competitors in the index. It’s also a better visual aid for decisions: if you want to budget anywhere between $0.25 and $25.00 for an Intelligence-Index-shaped task, OpenAI’s models offer the most int for your buck. Beyond that point, Claude Fable 5.2 grants +0.74 int for 4.3×(!!) the price of GPT-6.3 Astra.",
+     "zh": "线性尺度阐明了 Anthropic 模型与指数中最接近的竞争对手之间的成本差异。它还为决策提供了更好的视觉辅助：如果您想为一项智力指数形状的任务预算在 0.25 美元到 25.00 美元之间，OpenAI 的模型可以为您提供最物有所值的智力。除此之外，Claude Fable 5.2 会以 GPT-6.3 Astra 价格的 4.3×(!!) 价格授予 +0.74 int。"
+    },
+    {
+     "k": "p",
+     "en": "Note that OpenAI and Anthropic charge the same prices per token right now ($40/M input, $8/M output for Fable and Astra). Differences in tokens-per-task drive the cost-per-task numbers above. Claude models use many, many more tokens to complete the same work. I don’t really care about token counts or token prices in isolation; if you’re doing tasks, look to cost per task.",
+     "zh": "请注意，OpenAI 和 Anthropic 目前对每个代币收取相同的价格（Fable 和 Astra 的输入为 40 美元/月，输出为 8 美元/月）。每个任务的令牌的差异导致了上述每个任务的成本数字。 Claude 模型使用很多很多的代币来完成同样的工作。我并不真正关心孤立的代币数量或代币价格；如果您正在执行任务，请查看每项任务的成本。"
+    },
+    {
+     "k": "p",
+     "en": "Conclusions? (Dubious.)",
+     "zh": "结论？ （可疑。）"
+    },
+    {
+     "k": "p",
+     "en": "If you’re paying API rates for Anthropic models and Dario isn’t holding your dog at gunpoint, consider switching.",
+     "zh": "如果您为 Anthropic 模型支付 API 费率，并且 Dario 没有用枪指着您的狗，请考虑更换。"
+    },
+    {
+     "k": "p",
+     "en": "If you’re at Anthropic and feel invested in building a platform rather than an app, find the nearest Product Manager Product-scented Member of Technical Staff and shake vigorously.",
+     "zh": "如果您在 Anthropic 并觉得自己投资于构建一个平台而不是一个应用程序，请找到最近的产品经理、产品型技术人员并大力摇晃。"
+    },
+    {
+     "k": "p",
+     "en": "If you publish benchmarks, don’t force us to read logarithmic axes. They are a fine default for maintaining visual separation, but you’re probably writing a big-galoot SPA anyway: let users switch to scrub-able linear plots or — better yet! — provide raw rollout-level data we can visualize ourselves.",
+     "zh": "如果您发布基准测试，请不要强迫我们阅读对数轴。它们是保持视觉分离的良好默认设置，但无论如何，您可能正在编写一个大型 SPA：让用户切换到可擦除的线性图，或者 - 更好！ - 提供我们可以可视化的原始部署级别数据。"
+    },
+    {
+     "k": "p",
+     "en": "“Wait, wait!” you cry. “What should I pick over $CLAUDE_MDOEL at $EFFORT_LEVEL on December 15, 2026?” For the latest Anthropic model in each lineage, at each effort level, here are the cheaper, more performant alternatives. The next time you reach for Sonnet 5.5 (high) through the API, you can check this table and try GPT-6.3 Sol (max) — +20 int, 38% cheaper! — instead.",
+     "zh": "“等等，等等！”你哭了。 “2026 年 12 月 15 日，在 $EFFORT_LEVEL 的价格下，我应该选择什么而不是 $CLAUDE_MDOEL？”对于每个谱系、每个努力级别的最新人择模型，这里有更便宜、性能更高的替代方案。下次您通过 API 获取 Sonnet 5.5（高）时，可以查看此表并尝试 GPT-6.3 Sol（最大） — +20 int，便宜 38%！ - 反而。"
+    },
+    {
+     "k": "p",
+     "en": "It’s also possible the Claude competitors discussed here are artificially cheapened through subsidies, and that Anthropic pricing more accurately reflects the true price of the underlying inference compute. Someone has probably written about this. Send it to me? In any case, I’d guess the subscription plans are the real loss-leaders across the board.↩︎",
+     "zh": "这里讨论的克劳德竞争对手也有可能通过补贴人为地降低价格，而人为定价更准确地反映了底层推理计算的真实价格。可能有人写过有关此的文章。发给我吗？无论如何，我猜认购计划是真正全面亏损的。↩︎"
+    },
+    {
+     "k": "p",
+     "en": "At some point I expect generic discussion of model “intelligence” will fall by the wayside as models (or at least their public guises) specialize into certain roles. Subagent delegation felt new a year ago; now it’s commonplace. Would we get better behaviors from teams of agents if we specialize implementers, solvers, and finders rather than four-versions-of-the-same-thing-but-some-are-worse.",
+     "zh": "在某些时候，我预计随着模型（或至少是它们的公开伪装）专门从事某些角色，对模型“智能”的一般讨论将被搁置。一年前，子代理代表团感觉很新鲜；现在这已经很常见了。如果我们专注于实施者、解决者和发现者，而不是相同事物的四个版本，但有些更糟糕，我们会从代理团队中获得更好的行为吗？"
+    },
+    {
+     "k": "p",
+     "en": "Maybe we’ll get there through specialized reinforcement learning — i.e. specializing RL suites to punish faster, smaller “individual contributor” models for performing excessive investigation, even if investigation would improve their performance on a role-agnostic benchmark. We might even fine-tune models to give up more readily. It’s a model-architectural difference rather than a behavioral one, but aggressive delegation to decision models is a good early example.↩︎",
+     "zh": "也许我们会通过专门的强化学习来实现这一目标——即专门的强化学习套件来惩罚更快、更小的“个人贡献者”模型进行过度的调查，即使调查会提高它们在与角色无关的基准上的表现。我们甚至可以微调模型以更容易放弃。这是模型架构的差异，而不是行为差异，但对决策模型的积极委托是一个很好的早期例子。↩︎"
+    },
+    {
+     "k": "p",
+     "en": "Of course, a different index might yield different conclusions. It might even place Anthropic models on its own Pareto frontier. For example, Vals Index ranks Claude more competitively.",
+     "zh": "当然，不同的指标可能会得出不同的结论。它甚至可能将人择模型置于自己的帕累托边界上。例如，瓦尔斯指数对克劳德进行了更有竞争力的排名。"
+    },
+    {
+     "k": "p",
+     "en": "While the Intelligence Index confirms my anecdotal observations — my entry-point into all of this was spending egregious sums benchmarking Claude models, only to find they underperformed competition an order of magnitude cheaper — I didn’t cherry-pick Artificial Analysis to go after Anthropic. I met one of their researchers recently, so the Index came to mind first.",
+     "zh": "虽然情报指数证实了我的轶事观察——我进入这一切的切入点是花费巨额资金对克劳德模型进行基准测试，结果发现它们的表现比竞争对手便宜一个数量级——但我并没有选择人工分析来追求人择。我最近遇到了他们的一位研究人员，所以首先想到的是索引。"
+    },
+    {
+     "k": "p",
+     "en": "In a world of hyperspecific (and constantly multiplying) benchmarks, why analyze indexes?",
+     "zh": "在一个超具体（且不断增加）基准的世界中，为什么要分析指数？"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a123c3cfef",
+   "topic": "ai",
+   "url": "https://opendingo.com/research/2026-11-popular-websites",
+   "source": "opendingo.com",
+   "image": "https://opendingo.com/research/img/2026-11-popular-websites-16x9.png",
+   "lang": "en",
+   "score": 2.817,
+   "status": "full",
+   "title_en": "“Reject all” didn’t stop tracking on popular websites where the click worked",
+   "title_zh": "“全部拒绝”并没有停止对点击有效的热门网站进行跟踪",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "OpenDingo Research Report 1",
+     "zh": "OpenDingo 研究报告 1"
+    },
+    {
+     "k": "h",
+     "en": "“Reject all” didn’t stop tracking on 2 in 5 popular websites where the click worked",
+     "zh": "“拒绝全部”并没有停止对五分之二的点击起作用的热门网站进行跟踪"
+    },
+    {
+     "k": "h",
+     "en": "Abstract",
+     "zh": "摘要"
+    },
+    {
+     "k": "p",
+     "en": "In November and December 2026 OpenDingo checked 40,215 websites from the EU for tracking, outdated code and basic security settings. 13,235 of the sites showed a cookie banner. On 9,260 of them OpenDingo’s “Reject all” click was confirmed to work, and on 42% of those sites well-known tracking services kept loading after the click. Half of all sites loaded well-known trackers before the visitor made any choice. When a tracking service had loaded while the banner was waiting, it loaded again after “Reject all” on 27% to 87% of sites, depending on the service. Sites with an EU or EEA country ending kept tracking after the click less often than .com sites (34% against 44%). 28% of all sites used a JavaScript library with a known flaw, and 12% used an old jQuery version with a flaw on the US CISA list of exploited vulnerabilities. 48% of the sites got a D or an F on the OpenDingo report card.",
+     "zh": "2026 年 11 月和 12 月，OpenDingo 检查了来自欧盟的 40,215 个网站的跟踪情况、过时的代码和基本安全设置。 13,235 个网站显示了 cookie 横幅。在其中 9,260 个网站上，OpenDingo 的“拒绝全部”点击被确认有效，其中 42% 的网站上著名的跟踪服务在点击后继续加载。一半的网站在访问者做出任何选择之前就加载了知名的跟踪器。当横幅等待时加载跟踪服务时，在 27% 到 87% 的网站上“拒绝全部”后，跟踪服务会再次加载，具体取决于服务。以 EU 或 EEA 国家/地区结尾的网站在点击后继续跟踪的频率低于 .com 网站（分别为 34% 和 44%）。 28% 的网站使用的 JavaScript 库存在已知缺陷，12% 使用旧的 jQuery 版本，该版本存在美国 CISA 漏洞利用列表中的缺陷。 48% 的站点在 OpenDingo 成绩单上获得 D 或 F。"
+    },
+    {
+     "k": "h",
+     "en": "Key findings",
+     "zh": "主要发现"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "On 42% of the 9,260 sites where the “Reject all” click was confirmed to work, well-known trackers kept loading after the click, which is 10% of all 40,215 sites.",
+      "Of the 3,877 sites that kept tracking, 3,747 had already loaded well-known trackers while the banner was waiting for an answer.",
+      "Google Analytics loaded after “Reject all” on 15% of the sites with a confirmed click, and Google’s advertising services on 15%.",
+      "Half of the sites (50%) loaded well-known trackers before any choice was made.",
+      "1 in 8 used an old jQuery version with a flaw that attackers have exploited.",
+      "48% got a D or an F. 1 in 4 got an A or a B."
+     ],
+     "zh": [
+      "在确认“拒绝全部”点击有效的 9,260 个网站中，有 42% 的知名跟踪器在点击后继续加载，这一比例占全部 40,215 个网站的 10%。",
+      "在持续跟踪的 3,877 个网站中，有 3,747 个在横幅等待答复时已经加载了知名跟踪器。",
+      "在确认点击的 15% 网站上，Google Analytics 在“拒绝全部”后加载，而 Google 广告服务则在 15% 上加载。",
+      "一半的网站 (50%) 在做出任何选择之前加载了知名的跟踪器。",
+      "八分之一的人使用了旧的 jQuery 版本，该版本存在被攻击者利用的缺陷。",
+      "48% 的人得到了 D 或 F。四分之一的人得到了 A 或 B。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "1. Introduction",
+     "zh": "一、简介"
+    },
+    {
+     "k": "p",
+     "en": "Under EU law, a website needs the visitor’s consent before it stores or reads cookies and similar identifiers that it doesn’t strictly need, such as those used for advertising and analytics. Most sites ask for that consent with a cookie banner. European regulators have said that refusing should be as easy as accepting, and many banners now have a “Reject all” button.",
+     "zh": "根据欧盟法律，网站在存储或读取 cookie 以及它并不严格需要的类似标识符（例如用于广告和分析的标识符）之前需要获得访问者的同意。大多数网站都会通过 cookie 横幅来征求同意。欧洲监管机构表示，拒绝应该像接受一样简单，许多横幅现在都有“拒绝全部”按钮。"
+    },
+    {
+     "k": "p",
+     "en": "A visitor can see the banner and the button. The visitor can’t see whether the site keeps its promise after the click. OpenDingo measured that, along with two problems that visitors can’t easily check: outdated code with known security flaws, and missing security settings that cost nothing to add.",
+     "zh": "访问者可以看到横幅和按钮。访问者在点击后无法看到网站是否遵守承诺。 OpenDingo 测量了这一点，以及访问者无法轻松检查的两个问题：具有已知安全缺陷的过时代码，以及缺少无需添加任何成本的安全设置。"
+    },
+    {
+     "k": "p",
+     "en": "OpenDingo ran its free report card on 40,215 websites. 24,203 of them came from a public ranking of the most visited websites and 16,012 were smaller sites shared in technology news discussions, such as company sites, blogs and software projects. Government, military and central bank sites, public hospitals and pages that only show a login form were left out. Each site was visited from the EU, where the consent rules apply. All figures are of these 40,215 sites unless the text names another group.",
+     "zh": "OpenDingo 在 40,215 个网站上运行了免费成绩单。其中 24,203 个来自访问量最大的网站的公开排名，16,012 个是在技术新闻讨论中共享的较小网站，例如公司网站、博客和软件项目。政府、军事和中央银行网站、公立医院和仅显示登录表单的页面都被排除在外。每个站点都是从欧盟访问的，欧盟适用同意规则。所有数字均来自这 40,215 个站点，除非文本中提到了另一个组。"
+    },
+    {
+     "k": "h",
+     "en": "2. Cookie banners and the “Reject all” click",
+     "zh": "2. Cookie 横幅和“全部拒绝”点击"
+    },
+    {
+     "k": "p",
+     "en": "13,235 sites (32.9%) showed a cookie banner. On 9,260 of these, or 70% of the sites with a banner, OpenDingo’s “Reject all” click was confirmed to work. The reject button in the banner was clicked, and the banner accepted the choice. OpenDingo then recorded the services that loaded. On the other banners there was no reject button on the first screen, or the click could not be confirmed, and those sites are left out of the “after” figures.",
+     "zh": "13,235 个网站 (32.9%) 显示了 cookie 横幅。在其中 9,260 个（即 70% 带有横幅的网站）上，OpenDingo 的“拒绝全部”点击已被确认有效。单击横幅中的拒绝按钮，横幅接受该选择。然后 OpenDingo 记录加载的服务。在其他横幅上，第一个屏幕上没有拒绝按钮，或者无法确认点击，并且这些网站被排除在“之后”数字之外。"
+    },
+    {
+     "k": "p",
+     "en": "A site counted as tracking only when a well-known tracking or advertising service loaded, such as Google Analytics, Google Ads, Meta Pixel, LinkedIn Insight or Microsoft Clarity. Consent banners, bot protection, fraud checks, cookie-free site statistics and Google tags that mark the visit as “consent denied” didn’t count.",
+     "zh": "仅当加载了众所周知的跟踪或广告服务（例如 Google Analytics、Google Ads、Meta Pixel、LinkedIn Insight 或 Microsoft Clarity）时，网站才算作跟踪。同意横幅、机器人保护、欺诈检查、无 Cookie 的网站统计数据以及将访问标记为“同意被拒绝”的 Google 标签均不算在内。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 1. Tracking around the cookie banner",
+       "",
+       ""
+      ],
+      [
+       "Measure",
+       "Sites",
+       "Share"
+      ],
+      [
+       "Kept loading well-known trackers after “Reject all” (of 9,260 sites with a confirmed click)",
+       "3,877",
+       "41.9%"
+      ],
+      [
+       "Same, counting lesser-known services as well",
+       "5,041",
+       "54.4%"
+      ],
+      [
+       "Loaded well-known trackers while the banner was still waiting for an answer (of 13,235 sites with a banner)",
+       "7,869",
+       "59.5%"
+      ],
+      [
+       "Told Google the visitor had agreed to tracking after “Reject all” (of 9,260)",
+       "206",
+       "2.2%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 1. 围绕 cookie 横幅进行跟踪",
+       "",
+       ""
+      ],
+      [
+       "测量",
+       "站点",
+       "分享"
+      ],
+      [
+       "在“拒绝全部”（已确认点击的 9,260 个网站）后继续加载知名跟踪器",
+       "3,877",
+       "41.9%"
+      ],
+      [
+       "同样，也包括不太知名的服务",
+       "5,041",
+       "54.4%"
+      ],
+      [
+       "在横幅仍在等待答案时加载了知名跟踪器（13,235 个带有横幅的站点）",
+       "7,869",
+       "59.5%"
+      ],
+      [
+       "告诉谷歌，访客在“拒绝全部”（9,260 人）后同意跟踪",
+       "206",
+       "2.2%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "On sites that kept tracking after the click, the median number of well-known services was 2. 1,719 of the 3,877 sites loaded one service, 1,460 loaded two or three, and 698 loaded four or more.",
+     "zh": "在点击后持续跟踪的网站上，知名服务的中位数为 2。3,877 个网站中，有 1,719 个网站加载了一项服务，1,460 个网站加载了两个或三个服务，698 个网站加载了四个或更多服务。"
+    },
+    {
+     "k": "p",
+     "en": "Of the 9,260 sites with a confirmed click, 5,502 had loaded well-known trackers while the banner was waiting. 3,747 of those 5,502 (68.1%) still loaded well-known trackers after “Reject all”. 130 sites started loading well-known trackers after the click.",
+     "zh": "在 9,260 个已确认点击的网站中，有 5,502 个在横幅等待期间加载了知名跟踪器。在“拒绝全部”之后，这 5,502 个中的 3,747 个（68.1%）仍然加载了知名跟踪器。点击后，130 个网站开始加载知名跟踪器。"
+    },
+    {
+     "k": "p",
+     "en": "The lesser-known services in the broader figure stay out of the main figures because some of them may not track visitors. The main figures are therefore a lower bound.",
+     "zh": "更广泛的数字中不太知名的服务不属于主要数字，因为其中一些可能不会跟踪访客。因此，主要数据是下限。"
+    },
+    {
+     "k": "h",
+     "en": "3. Which services kept loading",
+     "zh": "3. 哪些服务持续加载"
+    },
+    {
+     "k": "p",
+     "en": "Table 2 lists the most common tracking services. Google’s advertising services (Google Ads, DoubleClick and AdSense) are counted together, and so are HubSpot’s marketing and analytics services. The last column covers sites with a confirmed click where the service loaded while the banner was waiting. The figure is the share of those sites where the same service loaded again after “Reject all”.",
+     "zh": "表 2 列出了最常见的跟踪服务。 Google 的广告服务（Google Ads、DoubleClick 和 AdSense）一起计算，HubSpot 的营销和分析服务也一起计算。最后一列涵盖了在横幅等待期间加载服务的已确认点击的站点。该数字是“拒绝全部”后再次加载相同服务的站点的份额。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 2. Tracking services before and after “Reject all”",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Service",
+       "Loaded before a choice (of 40,215 sites)",
+       "Loaded after “Reject all” (of 9,260 sites)",
+       "Loaded again after the click, when it had loaded while the banner waited"
+      ],
+      [
+       "Google Analytics",
+       "33.9%",
+       "14.9%",
+       "46.3% of 2,791"
+      ],
+      [
+       "Google advertising",
+       "28.1%",
+       "15.1%",
+       "35.3% of 3,706"
+      ],
+      [
+       "Meta Pixel",
+       "12.1%",
+       "8.2%",
+       "55.9% of 1,264"
+      ],
+      [
+       "Microsoft Clarity",
+       "6.5%",
+       "6.6%",
+       "79.3% of 744"
+      ],
+      [
+       "LinkedIn Insight",
+       "5.0%",
+       "5.3%",
+       "70.0% of 647"
+      ],
+      [
+       "Microsoft Ads (Bing)",
+       "3.9%",
+       "4.3%",
+       "75.9% of 510"
+      ],
+      [
+       "HubSpot",
+       "3.5%",
+       "6.1%",
+       "87.0% of 646"
+      ],
+      [
+       "Amazon Ads",
+       "2.9%",
+       "3.6%",
+       "42.1% of 646"
+      ],
+      [
+       "TikTok Pixel",
+       "2.7%",
+       "2.1%",
+       "78.8% of 236"
+      ],
+      [
+       "Criteo",
+       "2.1%",
+       "3.7%",
+       "33.5% of 322"
+      ],
+      [
+       "Comscore",
+       "1.8%",
+       "2.2%",
+       "43.3% of 397"
+      ],
+      [
+       "Adobe Analytics",
+       "1.5%",
+       "1.1%",
+       "27.1% of 306"
+      ]
+     ],
+     "zh": [
+      [
+       "表 2.“全部拒绝”前后的跟踪服务",
+       "",
+       "",
+       ""
+      ],
+      [
+       "服务",
+       "在选择之前加载（40,215 个站点）",
+       "“拒绝全部”（9,260 个站点）后加载",
+       "单击后再次加载，当横幅等待时已加载"
+      ],
+      [
+       "谷歌分析",
+       "33.9%",
+       "14.9%",
+       "2,791 人中的 46.3%"
+      ],
+      [
+       "谷歌广告",
+       "28.1%",
+       "15.1%",
+       "3,706 人中的 35.3%"
+      ],
+      [
+       "元像素",
+       "12.1%",
+       "8.2%",
+       "1,264 人中的 55.9%"
+      ],
+      [
+       "微软清晰度",
+       "6.5%",
+       "6.6%",
+       "744 中的 79.3%"
+      ],
+      [
+       "领英洞察",
+       "5.0%",
+       "5.3%",
+       "70.0%（共 647 个）"
+      ],
+      [
+       "微软广告 (Bing)",
+       "3.9%",
+       "4.3%",
+       "510 人中的 75.9%"
+      ],
+      [
+       "枢纽点",
+       "3.5%",
+       "6.1%",
+       "87.0%（共 646 人）"
+      ],
+      [
+       "亚马逊广告",
+       "2.9%",
+       "3.6%",
+       "646 人中的 42.1%"
+      ],
+      [
+       "抖音像素",
+       "2.7%",
+       "2.1%",
+       "236 人中的 78.8%"
+      ],
+      [
+       "克里特奥",
+       "2.1%",
+       "3.7%",
+       "322 人中的 33.5%"
+      ],
+      [
+       "康姆斯克",
+       "1.8%",
+       "2.2%",
+       "397 人中的 43.3%"
+      ],
+      [
+       "Adobe 分析",
+       "1.5%",
+       "1.1%",
+       "306 人中的 27.1%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The two Google services were the most common after the click, because they are the most common overall. Measured against how often a service had loaded while the banner waited, HubSpot (87%), Microsoft Clarity (79%), TikTok Pixel (79%), Microsoft Ads (76%) and LinkedIn Insight (70%) loaded again most often. Google Analytics loaded again on 46% of such sites, and Adobe Analytics on 27%.",
+     "zh": "这两项 Google 服务是点击后最常见的，因为它们总体上是最常见的。根据横幅等待期间服务加载的频率来衡量，HubSpot (87%)、Microsoft Clarity (79%)、TikTok Pixel (79%)、Microsoft Ads (76%) 和 LinkedIn Insight (70%) 再次加载的频率最高。 46% 的此类网站再次加载了 Google Analytics，Adobe Analytics 则加载了 27%。"
+    },
+    {
+     "k": "p",
+     "en": "OpenDingo counted a service when the requests it made matched a public list of tracking services.",
+     "zh": "当 OpenDingo 发出的请求与公开的跟踪服务列表相匹配时，OpenDingo 就会对服务进行计数。"
+    },
+    {
+     "k": "h",
+     "en": "4. Tracking before a choice",
+     "zh": "4. 选择前的追踪"
+    },
+    {
+     "k": "p",
+     "en": "19,923 sites (49.5%) loaded at least one well-known tracking service before the visitor made any choice, either while a banner was waiting or on a page with no banner. Counting lesser-known services as well, the share was 55.8%.",
+     "zh": "19,923 个网站 (49.5%) 在访问者做出任何选择之前加载了至少一项众所周知的跟踪服务，无论是在横幅等待时还是在没有横幅的页面上。算上不太知名的服务，份额为 55.8%。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 3. Tracking before a choice",
+       "",
+       ""
+      ],
+      [
+       "Group",
+       "Sites",
+       "Loaded well-known trackers"
+      ],
+      [
+       "Sites with a banner, before an answer",
+       "13,235",
+       "59.5%"
+      ],
+      [
+       "Sites with no banner",
+       "26,980",
+       "44.7%"
+      ],
+      [
+       "All sites",
+       "40,215",
+       "49.5%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 3. 选择前的跟踪",
+       "",
+       ""
+      ],
+      [
+       "集团",
+       "站点",
+       "加载知名追踪器"
+      ],
+      [
+       "在回答之前带有横幅的网站",
+       "13,235",
+       "59.5%"
+      ],
+      [
+       "没有横幅的网站",
+       "26,980",
+       "44.7%"
+      ],
+      [
+       "所有网站",
+       "40,215",
+       "49.5%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The median site that tracked before a choice loaded 2 well-known services. 4,261 sites (21% of those that tracked) loaded five or more.",
+     "zh": "在选择之前跟踪的网站中位数加载了 2 个知名服务。 4,261 个站点（占跟踪站点的 21%）加载了 5 个或更多。"
+    },
+    {
+     "k": "p",
+     "en": "3,576 sites (8.9%) loaded a service that records how visitors use the page (session recording). Microsoft Clarity was on 2,675 of them and Hotjar on 849. 2,402 sites (6.0%) used browser fingerprinting before any choice, a way to recognise a browser without cookies.",
+     "zh": "3,576 个网站 (8.9%) 加载了记录访问者如何使用页面的服务（会话记录）。其中 2,675 个网站使用了 Microsoft Clarity，849 个网站使用了 Hotjar。2,402 个网站 (6.0%) 在做出任何选择之前使用了浏览器指纹识别，这是一种无需 cookie 即可识别浏览器的方法。"
+    },
+    {
+     "k": "h",
+     "en": "5. Differences between groups of sites",
+     "zh": "5. 站点组之间的差异"
+    },
+    {
+     "k": "h",
+     "en": "By position in the popularity ranking",
+     "zh": "按人气排名"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 4. Results by group of sites",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Group",
+       "Sites",
+       "Showed a banner",
+       "Tracked after “Reject all”",
+       "Tracked before a choice",
+       "Exploited jQuery flaw",
+       "A or B",
+       "D or F"
+      ],
+      [
+       "Ranked 1 to 10,000",
+       "5,217",
+       "48.8%",
+       "40.4% of 1,974",
+       "58.0%",
+       "15.9%",
+       "22.4%",
+       "58.8%"
+      ],
+      [
+       "Ranked 10,001 to 30,000",
+       "10,485",
+       "46.5%",
+       "44.2% of 3,554",
+       "59.5%",
+       "17.2%",
+       "19.9%",
+       "59.6%"
+      ],
+      [
+       "Ranked below 30,000",
+       "8,501",
+       "41.5%",
+       "43.7% of 2,371",
+       "61.0%",
+       "19.3%",
+       "20.2%",
+       "58.5%"
+      ],
+      [
+       "Shared in technology news discussions",
+       "16,012",
+       "14.2%",
+       "34.8% of 1,361",
+       "34.1%",
+       "4.6%",
+       "33.2%",
+       "31.2%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 4. 按站点组划分的结果",
+       "",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "集团",
+       "站点",
+       "出示了横幅",
+       "“全部拒绝”后进行追踪",
+       "在选择之前进行跟踪",
+       "利用 jQuery 缺陷",
+       "甲或乙",
+       "D或F"
+      ],
+      [
+       "排名 1 至 10,000",
+       "5,217",
+       "48.8%",
+       "1,974 人中的 40.4%",
+       "58.0%",
+       "15.9%",
+       "22.4%",
+       "58.8%"
+      ],
+      [
+       "排名 10,001 至 30,000",
+       "10,485",
+       "46.5%",
+       "3,554 人中的 44.2%",
+       "59.5%",
+       "17.2%",
+       "19.9%",
+       "59.6%"
+      ],
+      [
+       "排名低于30,000",
+       "8,501",
+       "41.5%",
+       "2,371 人中的 43.7%",
+       "61.0%",
+       "19.3%",
+       "20.2%",
+       "58.5%"
+      ],
+      [
+       "在科技新闻讨论中分享",
+       "16,012",
+       "14.2%",
+       "1,361 人中的 34.8%",
+       "34.1%",
+       "4.6%",
+       "33.2%",
+       "31.2%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Within the ranking, the most visited 10,000 sites tracked after “Reject all” a little less often (40.4%) and used the exploited jQuery flaw less often (15.9%) than lower-ranked sites. Their grades were about the same.",
+     "zh": "在排名中，与排名较低的网站相比，访问量最大的 10,000 个网站在“拒绝全部”后被跟踪的频率稍低 (40.4%)，并且使用被利用的 jQuery 缺陷的频率也较低 (15.9%)。他们的成绩差不多。"
+    },
+    {
+     "k": "p",
+     "en": "The sites shared in technology news discussions differed more. Only 14.2% showed a cookie banner and 34.1% tracked before a choice. When they did show a banner and the click worked, 34.8% kept tracking. Fewer of them used old jQuery (4.6%), and a third got an A or a B.",
+     "zh": "科技新闻讨论中共享的站点差异更大。只有 14.2% 的人显示了 cookie 横幅，34.1% 的人在做出选择之前进行了跟踪。当他们确实展示了横幅并且点击有效时，34.8% 的人会继续跟踪。他们中使用旧版 jQuery 的人较少（4.6%），三分之一的人获得了 A 或 B。"
+    },
+    {
+     "k": "h",
+     "en": "By domain ending",
+     "zh": "按域名结尾"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 5. Results by domain ending",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Domain ending",
+       "Sites",
+       "Showed a banner",
+       "Tracked after “Reject all”",
+       "Tracked before a choice",
+       "A or B",
+       "D or F"
+      ],
+      [
+       ".com",
+       "19,170",
+       "36.2%",
+       "43.7% of 5,116",
+       "53.2%",
+       "22.5%",
+       "51.7%"
+      ],
+      [
+       "EU and EEA country endings (.de, .fr, .eu and others)",
+       "3,379",
+       "60.3%",
+       "34.3% of 1,415",
+       "38.4%",
+       "32.7%",
+       "46.4%"
+      ],
+      [
+       ".uk",
+       "443",
+       "62.3%",
+       "54.1% of 229",
+       "51.9%",
+       "18.1%",
+       "57.6%"
+      ],
+      [
+       "Other country endings",
+       "7,854",
+       "27.0%",
+       "43.4% of 1,246",
+       "56.9%",
+       "24.2%",
+       "50.2%"
+      ],
+      [
+       ".org and .net",
+       "4,579",
+       "24.5%",
+       "37.4% of 816",
+       "44.7%",
+       "23.8%",
+       "46.4%"
+      ],
+      [
+       "Other generic endings (.dev, .app, .xyz and others)",
+       "4,790",
+       "15.6%",
+       "42.2% of 438",
+       "35.1%",
+       "37.7%",
+       "31.0%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 5. 按域名结尾划分的结果",
+       "",
+       "",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "域名结尾",
+       "站点",
+       "出示了横幅",
+       "“全部拒绝”后进行追踪",
+       "在选择之前进行跟踪",
+       "甲或乙",
+       "D或F"
+      ],
+      [
+       ".com",
+       "19,170",
+       "36.2%",
+       "5,116 人中的 43.7%",
+       "53.2%",
+       "22.5%",
+       "51.7%"
+      ],
+      [
+       "欧盟和欧洲经济区国家/地区后缀（.de、.fr、.eu 等）",
+       "3,379",
+       "60.3%",
+       "1,415 人中的 34.3%",
+       "38.4%",
+       "32.7%",
+       "46.4%"
+      ],
+      [
+       ".uk",
+       "443",
+       "62.3%",
+       "229 人中的 54.1%",
+       "51.9%",
+       "18.1%",
+       "57.6%"
+      ],
+      [
+       "其他国家/地区结局",
+       "7,854",
+       "27.0%",
+       "1,246 人中的 43.4%",
+       "56.9%",
+       "24.2%",
+       "50.2%"
+      ],
+      [
+       ".org 和 .net",
+       "4,579",
+       "24.5%",
+       "816 人中的 37.4%",
+       "44.7%",
+       "23.8%",
+       "46.4%"
+      ],
+      [
+       "其他通用后缀（.dev、.app、.xyz 等）",
+       "4,790",
+       "15.6%",
+       "438 人中的 42.2%",
+       "35.1%",
+       "37.7%",
+       "31.0%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Sites with an EU or EEA country ending showed a banner most often (60.3%) and kept tracking after “Reject all” least often (34.3%). Sites ending in .uk showed a banner just as often, but 54.1% of those with a confirmed click kept tracking, the highest share of any group. The .uk group is small (229 sites with a confirmed click), so its figure is less certain than the others. A domain ending doesn’t always match where a site’s owner or visitors are.",
+     "zh": "以 EU 或 EEA 国家/地区结尾的网站最常显示横幅 (60.3%)，而在“拒绝全部”后继续跟踪的频率最少 (34.3%)。以 .uk 结尾的网站同样频繁地显示横幅，但在确认点击的网站中，有 54.1% 的人继续跟踪，这是所有组中比例最高的。 .uk 群体规模较小（有 229 个已确认点击的网站），因此其数字不如其他群体那么确定。域名后缀并不总是与网站所有者或访问者所在的位置匹配。"
+    },
+    {
+     "k": "h",
+     "en": "6. Time of day and repeat visits",
+     "zh": "6. 一天中的时间和重复访问"
+    },
+    {
+     "k": "p",
+     "en": "Tracking after “Reject all” varied with the time of day. Of the 5,238 sites checked during the European day, 40.1% kept tracking. Of the 4,022 sites checked overnight, 44.1% did. Because the day and night groups are different sites, the gap could also come from the sites themselves. Other figures differed by about 2 percentage points or less between day and night.",
+     "zh": "“拒绝全部”后的跟踪随一天中的时间而变化。在欧洲日期间检查的 5,238 个站点中，40.1% 持续进行跟踪。在连夜检查的 4,022 个站点中，有 44.1% 进行了检查。由于白天组和夜间组是不同的站点，因此差距也可能来自站点本身。其他数字白天和晚上的差异约为 2 个百分点或更少。"
+    },
+    {
+     "k": "p",
+     "en": "To test repeatability, OpenDingo visited random sites from the sample a second time. 300 random sites from November were checked again 4 to 5 days later, and 296 of them loaded fully. Tracking before a choice gave the same result on 292. The click was confirmed on both visits for 161 sites, and on 155 of them the result after “Reject all” was the same. 264 sites got the same grade.",
+     "zh": "为了测试可重复性，OpenDingo 第二次访问了样本中的随机站点。 4至5天后，再次检查11月份的300个随机站点，其中296个已满载。选择前的跟踪在 292 个站点上给出了相同的结果。在 161 个站点的两次访问中都确认了点击，其中 155 个站点“拒绝全部”后的结果是相同的。 264 个站点获得相同等级。"
+    },
+    {
+     "k": "p",
+     "en": "Three more samples of 30 sites came from the sites added on 2, 3 and 8 December. 88 of the 90 sites loaded fully both times, and tracking before a choice gave the same result on all 88. The result after the click matched on 18 of the 19 sites with a confirmed click on both visits. 81 of the 88 got the same grade. Most differences came from content that changed between visits, such as which ads loaded.",
+     "zh": "另外 30 个站点的三个样本来自于 12 月 2 日、3 日和 8 日添加的站点。 90 个站点中的 88 个站点两次都完全加载，并且在选择之前进行跟踪对所有 88 个站点给出了相同的结果。点击后的结果与 19 个站点中的 18 个匹配，两次访问均确认点击。 88 人中有 81 人获得相同的成绩。大多数差异来自于访问之间内容的变化，例如加载了哪些广告。"
+    },
+    {
+     "k": "h",
+     "en": "7. Outdated code with known flaws",
+     "zh": "7. 具有已知缺陷的过时代码"
+    },
+    {
+     "k": "p",
+     "en": "Most websites use shared JavaScript libraries. When a library gets a security fix, each site has to update its copy.",
+     "zh": "大多数网站都使用共享 JavaScript 库。当图书馆获得安全修复后，每个站点都必须更新其副本。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 6. Outdated code",
+       "",
+       ""
+      ],
+      [
+       "Measure",
+       "Sites",
+       "Share"
+      ],
+      [
+       "Used at least one JavaScript library with a known security flaw",
+       "11,450",
+       "28.5%"
+      ],
+      [
+       "…including a flaw on the US CISA list of exploited vulnerabilities",
+       "5,026",
+       "12.5%"
+      ],
+      [
+       "Loaded a library from a public code host without an integrity check",
+       "4,622",
+       "11.5%"
+      ],
+      [
+       "Loaded code from a risky source (a blocklisted, known-compromised, look-alike, unregistered or newly registered domain)",
+       "947",
+       "2.4%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 6. 过时的代码",
+       "",
+       ""
+      ],
+      [
+       "测量",
+       "站点",
+       "分享"
+      ],
+      [
+       "至少使用了一个存在已知安全漏洞的 JavaScript 库",
+       "11,450",
+       "28.5%"
+      ],
+      [
+       "…包括美国 CISA 被利用漏洞列表中的一个缺陷",
+       "5,026",
+       "12.5%"
+      ],
+      [
+       "从公共代码主机加载库而不进行完整性检查",
+       "4,622",
+       "11.5%"
+      ],
+      [
+       "从有风险的来源加载的代码（列入黑名单、已知受到损害、相似、未注册或新注册的域）",
+       "947",
+       "2.4%"
+      ]
+     ]
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 7. Libraries with known flaws, by sites affected",
+       "",
+       ""
+      ],
+      [
+       "Library",
+       "Sites",
+       "Share of all sites"
+      ],
+      [
+       "jQuery",
+       "5,026",
+       "12.5%"
+      ],
+      [
+       "Next.js",
+       "3,348",
+       "8.3%"
+      ],
+      [
+       "Swiper",
+       "1,269",
+       "3.2%"
+      ],
+      [
+       "Bootstrap",
+       "1,121",
+       "2.8%"
+      ],
+      [
+       "jQuery UI",
+       "1,104",
+       "2.7%"
+      ],
+      [
+       "DOMPurify",
+       "554",
+       "1.4%"
+      ],
+      [
+       "Moment.js",
+       "337",
+       "0.8%"
+      ],
+      [
+       "Vue",
+       "314",
+       "0.8%"
+      ],
+      [
+       "AngularJS",
+       "244",
+       "0.6%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 7. 存在已知缺陷的库（按受影响站点划分）",
+       "",
+       ""
+      ],
+      [
+       "图书馆",
+       "站点",
+       "所有站点的共享"
+      ],
+      [
+       "jQuery",
+       "5,026",
+       "12.5%"
+      ],
+      [
+       "Next.js",
+       "3,348",
+       "8.3%"
+      ],
+      [
+       "刷卡器",
+       "1,269",
+       "3.2%"
+      ],
+      [
+       "引导程序",
+       "1,121",
+       "2.8%"
+      ],
+      [
+       "jQuery用户界面",
+       "1,104",
+       "2.7%"
+      ],
+      [
+       "DOM纯化",
+       "554",
+       "1.4%"
+      ],
+      [
+       "Moment.js",
+       "337",
+       "0.8%"
+      ],
+      [
+       "维埃",
+       "314",
+       "0.8%"
+      ],
+      [
+       "AngularJS",
+       "244",
+       "0.6%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "All of the exploited-flaw cases were versions of jQuery older than 3.5, which was released in April 2020. jQuery versions before 3.5 have a cross-site scripting flaw, CVE-2020-11023, which is on the CISA list. Of the 5,026 sites with such a version, 2,934 (58%) used jQuery 1, 769 (15%) used jQuery 2 and 1,323 (26%) used a version from 3.0 to 3.4. An attack is possible only if the site uses jQuery in certain ways, but an update to a current version removes the flaw.",
+     "zh": "所有被利用的缺陷案例都是 2020 年 4 月发布的 3.5 之前的 jQuery 版本。3.5 之前的 jQuery 版本存在跨站点脚本缺陷 CVE-2020-11023，该缺陷位于 CISA 列表中。在拥有此类版本的 5,026 个站点中，2,934 个（58%）使用 jQuery 1，769 个（15%）使用 jQuery 2，1,323 个（26%）使用 3.0 到 3.4 的版本。仅当网站以某些方式使用 jQuery 时才可能发生攻击，但当前版本的更新可以消除该缺陷。"
+    },
+    {
+     "k": "p",
+     "en": "Most of the Next.js advisories concern code that runs on the server, so the site owner has to check the server to know whether it is affected.",
+     "zh": "大多数 Next.js 公告都涉及在服务器上运行的代码，因此站点所有者必须检查服务器以了解其是否受到影响。"
+    },
+    {
+     "k": "p",
+     "en": "Risky sources caused the 2024 polyfill.io attack. A new owner took over a domain that served code to many sites, and those sites then ran the new owner’s code for their visitors. Risky sources were rare in the sample, but one such source can reach every visitor to a site. 448 of the 947 sites with a risky source loaded code from a domain on a public malware and phishing blocklist, often advertising or pop-up networks.",
+     "zh": "2024 polyfill.io 攻击是由危险来源引发的。新所有者接管了为许多网站提供代码的域，然后这些网站为其访问者运行新所有者的代码。样本中风险来源很少，但这样的来源可以到达网站的每一位访问者。 947 个具有风险源的站点中，有 448 个站点从公共恶意软件和网络钓鱼阻止列表上的域加载了代码，通常是广告或弹出网络。"
+    },
+    {
+     "k": "h",
+     "en": "8. Basic security settings",
+     "zh": "8. 基本安全设置"
+    },
+    {
+     "k": "p",
+     "en": "Each of these settings is free to use.",
+     "zh": "这些设置中的每一个都可以免费使用。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 8. Missing or weak security settings",
+       ""
+      ],
+      [
+       "Setting",
+       "Share"
+      ],
+      [
+       "No Content Security Policy, or one that is easy to bypass",
+       "97.0%"
+      ],
+      [
+       "Missing or weak protection against fake email sent in the site’s name",
+       "59.6%"
+      ],
+      [
+       "Other sites can embed the site in a frame (a clickjacking risk)",
+       "56.8%"
+      ],
+      [
+       "No HSTS (which keeps browsers on HTTPS), or set too short",
+       "48.6%"
+      ],
+      [
+       "Accepted TLS 1.0 or 1.1, which were retired in 2021",
+       "25.5%"
+      ],
+      [
+       "Cookies that can be sent without encryption",
+       "19.5%"
+      ],
+      [
+       "Published a security.txt file that tells researchers how to report problems",
+       "4.9%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 8. 安全设置缺失或薄弱",
+       ""
+      ],
+      [
+       "设置",
+       "分享"
+      ],
+      [
+       "没有内容安全策略，或者很容易绕过",
+       "97.0%"
+      ],
+      [
+       "针对以网站名义发送的虚假电子邮件的保护缺失或薄弱",
+       "59.6%"
+      ],
+      [
+       "其他网站可以将该网站嵌入框架中（点击劫持风险）",
+       "56.8%"
+      ],
+      [
+       "没有 HSTS（使浏览器保持 HTTPS），或设置太短",
+       "48.6%"
+      ],
+      [
+       "接受 TLS 1.0 或 1.1，已于 2021 年停用",
+       "25.5%"
+      ],
+      [
+       "无需加密即可发送的 Cookie",
+       "19.5%"
+      ],
+      [
+       "发布了一个 security.txt 文件，告诉研究人员如何报告问题",
+       "4.9%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Only 963 sites (2.4%) had all three of a strong Content Security Policy, HSTS and protection against framing. 143 sites passed every check on the report card.",
+     "zh": "只有 963 个网站 (2.4%) 拥有强大的内容安全策略、HSTS 和反框架保护的全部三项。 143 个站点通过了报告单上的每项检查。"
+    },
+    {
+     "k": "p",
+     "en": "Two more serious problems were less common. 171 of the 34,062 sites where the check could run had a subdomain that another person could take over. 455 sites (1.1%) did not use HTTPS, or used a certificate that browsers don’t trust.",
+     "zh": "有两个更严重的问题不太常见。在可以运行检查的 34,062 个站点中，有 171 个站点具有可供其他人接管的子域。 455 个网站 (1.1%) 未使用 HTTPS，或使用了浏览器不信任的证书。"
+    },
+    {
+     "k": "h",
+     "en": "9. Grades",
+     "zh": "9. 成绩"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Table 9. OpenDingo report card grades",
+       "",
+       ""
+      ],
+      [
+       "Grade",
+       "Sites",
+       "Share"
+      ],
+      [
+       "A",
+       "2,105",
+       "5.2%"
+      ],
+      [
+       "B",
+       "8,186",
+       "20.4%"
+      ],
+      [
+       "C",
+       "10,640",
+       "26.5%"
+      ],
+      [
+       "D",
+       "10,541",
+       "26.2%"
+      ],
+      [
+       "F",
+       "8,743",
+       "21.7%"
+      ]
+     ],
+     "zh": [
+      [
+       "表 9. OpenDingo 成绩单等级",
+       "",
+       ""
+      ],
+      [
+       "等级",
+       "站点",
+       "分享"
+      ],
+      [
+       "A",
+       "2,105",
+       "5.2%"
+      ],
+      [
+       "B",
+       "8,186",
+       "20.4%"
+      ],
+      [
+       "C",
+       "10,640",
+       "26.5%"
+      ],
+      [
+       "D",
+       "10,541",
+       "26.2%"
+      ],
+      [
+       "F",
+       "8,743",
+       "21.7%"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "7,098 of the 8,743 sites with an F (81%) loaded a well-known tracker before consent, without a banner, or after “Reject all”. OpenDingo rates this tracking as high severity because it goes against what the site told the visitor, or against the law. 726 sites (1.8%) had a critical issue, such as code from a domain on a malware blocklist.",
+     "zh": "8,743 个带有 F 的网站中，有 7,098 个（81%）在未经同意、没有横幅或“拒绝全部”之后加载了知名跟踪器。 OpenDingo 将这种跟踪评为高严重性，因为它违反了网站告诉访问者的内容，或者违反了法律。 726 个站点 (1.8%) 存在严重问题，例如来自恶意软件阻止列表上的域的代码。"
+    },
+    {
+     "k": "h",
+     "en": "10. Discussion",
+     "zh": "10. 讨论"
+    },
+    {
+     "k": "p",
+     "en": "A cookie banner tells the visitor that the site will respect a choice. On 42% of the sites where the reject click worked, well-known services kept loading. Most of these sites were already tracking before the visitor answered, and the click left part of that tracking in place.",
+     "zh": "cookie 横幅告诉访问者该网站将尊重他们的选择。在 42% 的拒绝点击起作用的网站上，知名服务继续加载。这些网站中的大多数在访问者回答之前就已经进行了跟踪，并且单击将跟踪的一部分保留在适当的位置。"
+    },
+    {
+     "k": "p",
+     "en": "Services differed widely. Google Analytics and Google’s advertising services loaded again on fewer than half of the sites that had loaded them before the click. HubSpot, Microsoft Clarity, TikTok Pixel, Microsoft Ads and LinkedIn Insight loaded again on 70% or more. Each site decides how its services are set up, so these rates describe the sites that use a service and how they set it up.",
+     "zh": "服务差异很大。谷歌分析和谷歌的广告服务在点击之前加载过的网站中只有不到一半再次加载。 HubSpot、Microsoft Clarity、TikTok Pixel、Microsoft Ads 和 LinkedIn Insight 的加载率再次达到 70% 或更高。每个站点都决定如何设置其服务，因此这些费率描述了使用服务的站点以及它们如何设置该服务。"
+    },
+    {
+     "k": "p",
+     "en": "Sites registered under EU and EEA country endings did best on consent, and sites under .uk did worst. A domain ending is only a rough guide to where a site is aimed. OpenDingo did not check where each owner is based.",
+     "zh": "以欧盟和欧洲经济区国家/地区后缀注册的网站在同意方面表现最好，而以 .uk 结尾的网站表现最差。域名结尾只是网站目标位置的粗略指南。 OpenDingo 没有检查每个所有者的所在地。"
+    },
+    {
+     "k": "p",
+     "en": "The sites shared in technology news discussions tracked less, used less old code and got better grades. They were also more likely to miss the settings that protect against fake email and clickjacking.",
+     "zh": "在技​​术新闻讨论中分享的网站追踪的内容更少，使用的旧代码也更少，并且获得了更好的成绩。他们也更有可能错过防止虚假电子邮件和点击劫持的设置。"
+    },
+    {
+     "k": "p",
+     "en": "The figures describe what loaded during OpenDingo’s visits from the EU in November and December 2026. Sites change over time, and a site may behave differently for visitors in other places. Because the tracking figures count well-known services only, they are a lower bound.",
+     "zh": "这些数字描述了 OpenDingo 在 2026 年 11 月和 12 月从欧盟访问期间加载的内容。站点随着时间的推移而变化，并且站点对于其他地方的访问者的行为可能会有所不同。由于跟踪数据仅计算知名服务，因此它们是下限。"
+    },
+    {
+     "k": "h",
+     "en": "11. Advice for website owners",
+     "zh": "11.给网站所有者的建议"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Click “Reject all” on your own site and check which services still load. Every tag that tracks should wait for consent, including tags added directly to the page.",
+      "Include session recording, chat and marketing tools in that check, as well as analytics and advertising.",
+      "Update jQuery to version 3.5 or later, and remove copies of old libraries that the site no longer uses.",
+      "Add HSTS, a Content Security Policy and protection against framing. They are free.",
+      "Publish SPF and DMARC records for your domain, as described in Report 2."
+     ],
+     "zh": [
+      "在您自己的站点上单击“全部拒绝”，然后检查哪些服务仍在加载。每个跟踪的标签都应等待同意，包括直接添加到页面的标签。",
+      "检查中包括会话记录、聊天和营销工具，以及分析和广告。",
+      "将 jQuery 更新到版本 3.5 或更高版本，并删除站点不再使用的旧库的副本。",
+      "添加 HSTS、内容安全策略和针对框架的保护。他们是免费的。",
+      "发布您的域的 SPF 和 DMARC 记录，如报告 2 中所述。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "You can get a free report card for your own site.",
+     "zh": "您可以为您自己的网站获取免费的报告卡。"
+    },
+    {
+     "k": "h",
+     "en": "Revision history",
+     "zh": "修订历史"
+    },
+    {
+     "k": "p",
+     "en": "8 December 2026: OpenDingo has now checked 40,215 websites, up from 23,087. Most of the added sites were shared in technology news discussions, and many are smaller company sites, blogs and software projects. The share that kept tracking after “Reject all” stayed at 42%. Most other figures fell, because the added sites track less and use less old code than the most visited sites: trackers before a choice went from 59% to 50%, old jQuery with an exploited flaw from 18% to 12%, and D or F grades from 59% to 48%. Missing protection against clickjacking rose from 47% to 57% and weak protection against fake email from 49% to 60%. A few checks were also corrected, which changed the figures by less than 1 percentage point. The report was also rewritten with more detail, including the tables on services, groups of sites and domain endings.",
+     "zh": "2026 年 12 月 8 日：OpenDingo 现已检查了 40,215 个网站，高于 23,087 个。大多数添加的网站都是在技术新闻讨论中共享的，其中许多是较小的公司网站、博客和软件项目。 “全部拒绝”后继续跟踪的份额保持在 42%。大多数其他数字都下降了，因为与访问量最大的网站相比，添加的网站跟踪的次数更少，使用的旧代码也更少：选择之前的跟踪器从 59% 下降到 50%，带有被利用缺陷的旧 jQuery 从 18% 下降到 12%，D 或 F 等级从 59% 下降到 48%。缺少针对点击劫持的防护从 47% 上升到 57%，针对虚假电子邮件的防护薄弱从 49% 上升到 60%。一些检查也得到了纠正，使数字改变了不到 1 个百分点。该报告还进行了更详细的重写，包括服务、网站组和域名后缀的表格。"
+    },
+    {
+     "k": "p",
+     "en": "3 December 2026: OpenDingo checked 2,962 more websites, for 23,087 in all. The added sites are finance and healthcare providers, which the earlier versions left out. The share that kept tracking after “Reject all” moved from 43% to 42%, and the other figures changed by 2 percentage points or less.",
+     "zh": "2026 年 12 月 3 日：OpenDingo 又检查了 2,962 个网站，总数达到 23,087 个。添加的站点是金融和医疗保健提供商，早期版本省略了这些站点。 “全部拒绝”后继续跟踪的比例从 43% 上升至 42%，其他数字变化 2 个百分点或更少。"
+    },
+    {
+     "k": "p",
+     "en": "Correction, 2 December 2026: earlier versions of this report said tracking continued after “Reject all” on 1 in 3 sites (33%). Those versions also counted sites where the click could not be confirmed to have worked. On those sites a click that failed looked the same as one the site respected, which lowered the share. Counting only sites where the click was confirmed to work, the share is 43% (40% for sites checked during the European day and 46% overnight, up from 32% and 35%). The broader figure that includes lesser-known services rose from 44% to 56% for the same reason. Pages that turned out to be bot checks, error pages or region blocks are no longer counted as checked, and a few security checks were made stricter. The other figures changed by 1 percentage point or less.",
+     "zh": "更正，2026 年 12 月 2 日：本报告的早期版本表示，在三分之一的网站 (33%) 上“拒绝全部”后，跟踪仍在继续。这些版本还统计了无法确认点击是否有效的网站。在这些网站上，失败的点击看起来与网站所尊重的点击相同，这降低了份额。仅计算确认点击有效的网站，该比例为 43%（欧洲日期间检查的网站为 40%，隔夜检查的网站为 46%，高于 32% 和 35%）。出于同样的原因，包括不太知名的服务在内的更广泛的数字从 44% 上升到 56%。被证明是机器人检查的页面、错误页面或区域块不再被计为已检查，并且一些安全检查变得更加严格。其他数字变化1个百分点或更少。"
+    },
+    {
+     "k": "p",
+     "en": "2 December 2026: the first version of this report covered 5,001 sites, and the update of 28 November covered 10,125. OpenDingo checked 10,000 more, for 20,125 in all. The added sites include schools and universities, insurers, brokers, payment companies and health information sites, which the earlier versions left out.",
+     "zh": "2026年12月2日：本报告第一版覆盖5,001个站点，11月28日更新覆盖10,125个站点。 OpenDingo 又检查了 10,000 个，总共 20,125 个。添加的网站包括学校和大学、保险公司、经纪人、支付公司和健康信息网站，而早期版本则省略了这些网站。"
+    },
+    {
+     "k": "h",
+     "en": "Data and licence",
+     "zh": "数据和许可"
+    },
+    {
+     "k": "p",
+     "en": "The tables in this report can be downloaded as one CSV file: 2026-11-popular-websites.csv. The file holds totals only and names no websites.",
+     "zh": "此报告中的表格可以作为一个 CSV 文件下载：2026-11-popular-websites.csv。该文件仅包含总数，不包含网站名称。"
+    },
+    {
+     "k": "p",
+     "en": "The text and tables of this report are published under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). They may be copied, shared and adapted, including for commercial use, with credit to OpenDingo and a link to this page. The licence does not cover the OpenDingo name or logo.",
+     "zh": "本报告的文本和表格根据知识共享署名 4.0 国际许可 (CC BY 4.0) 发布。它们可以被复制、共享和改编，包括用于商业用途，并注明 OpenDingo 和此页面的链接。该许可证不涵盖 OpenDingo 名称或徽标。"
+    },
+    {
+     "k": "h",
+     "en": "About OpenDingo",
+     "zh": "关于 OpenDingo"
+    },
+    {
+     "k": "p",
+     "en": "OpenDingo is a free security and privacy report card for any website. A visitor pastes a website address and gets a grade from A to F, with findings in plain language on tracking, risky code and basic security settings. It needs no account or email address and shows no ads. Its research reports publish totals from the same checks.",
+     "zh": "OpenDingo 是适用于任何网站的免费安全和隐私报告卡。访问者粘贴网站地址并获得从 A 到 F 的评分，并以简单语言显示有关跟踪、风险代码和基本安全设置的结果。它不需要帐户或电子邮件地址，也不显示广告。其研究报告公布了相同检查的总计。"
+    },
+    {
+     "k": "h",
+     "en": "How to cite this report",
+     "zh": "如何引用该报告"
+    },
+    {
+     "k": "p",
+     "en": "OpenDingo. “Reject all” didn’t stop tracking on 2 in 5 popular websites where the click worked. OpenDingo Research Report 1, data collected November–December 2026, 40,215 websites. https://opendingo.com/research/2026-11-popular-websites",
+     "zh": "打开野狗。 “拒绝全部”并没有停止对五分之二的点击起作用的热门网站进行跟踪。 OpenDingo 研究报告 1，2026 年 11 月至 12 月收集的数据，40,215 个网站。 https://opendingo.com/research/2026-11-popular-websites"
+    },
+    {
+     "k": "p",
+     "en": "OpenDingo publishes totals only.",
+     "zh": "OpenDingo 仅发布总数。"
+    },
+    {
+     "k": "p",
+     "en": "Next report: 60% of the 100,000 most popular domains don’t ask mail providers to block fake email in their name.",
+     "zh": "下一份报告：100,000 个最受欢迎的域名中，60% 不会要求邮件提供商阻止以其名义发送的虚假电子邮件。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "1e81f7a864",
+   "topic": "ai",
+   "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+   "source": "anthropic.com",
+   "image": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+   "lang": "en",
+   "score": 2.714,
+   "status": "full",
+   "title_en": "Expanding our safeguards on AI research",
+   "title_zh": "扩大对人工智能研究的保障",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "By Sam McCandlish, Co-Founder and Responsible Scaling Officer",
+     "zh": "作者：Sam McCandlish，联合创始人兼负责扩展官"
+    },
+    {
+     "k": "h",
+     "en": "Overview",
+     "zh": "概述"
+    },
+    {
+     "k": "p",
+     "en": "We’re expanding safeguards on the use of Claude for AI research. Starting with our next Opus model, we will block research on pretraining, the first stage of building large language models (LLMs). Since launching Claude Fable 5.2, we’ve also made targeted changes to how we train publicly released models, in order to slow how quickly each new model improves at LLM research and development. Both measures are designed to keep these models from advancing substantially beyond the capabilities of Claude Opus 5.5 in this area.",
+     "zh": "我们正在扩大对使用克劳德进行人工智能研究的保障措施。从我们的下一个 Opus 模型开始，我们将阻止预训练的研究，这是构建大型语言模型 (LLM) 的第一阶段。自推出 Claude Fable 5.2 以来，我们还对训练公开发布的模型的方式进行了有针对性的更改，以减缓每个新模型在 LLM 研发方面的改进速度。这两项措施旨在防止这些模型在该领域的发展远远超出 Claude Opus 5.5 的能力。"
+    },
+    {
+     "k": "p",
+     "en": "We aren’t blocking all AI research. Coding and machine-learning work on models other than LLMs (e.g., financial models, recommendation systems, or fraud prevention tools) aren’t targeted. But the blocks won’t be perfect and may flag some work we didn’t mean to block, especially work related to LLM training. Any blocks will be visible to the user, and when they’re applied, users can continue blocked work on an earlier Claude model.",
+     "zh": "我们并没有阻止所有人工智能研究。法学硕士以外的模型（例如金融模型、推荐系统或欺诈预防工具）的编码和机器学习工作不属于目标。但这些阻止并不完美，可能会标记一些我们无意阻止的工作，尤其是与法学硕士培训相关的工作。任何块都将对用户可见，并且应用它们后，用户可以继续在早期的 Claude 模型上进行被阻止的工作。"
+    },
+    {
+     "k": "p",
+     "en": "AI is becoming better at finding algorithms that make AI more powerful. When such algorithms are discovered, they’re hard to keep under wraps. I don’t want Claude to help build dangerous models without safeguards, or to feed an intelligence explosion that humans can’t control. I also don’t want Claude to help authoritarian governments such as China’s close the gap with democracies.",
+     "zh": "人工智能越来越擅长寻找使人工智能变得更强大的算法。当此类算法被发现时，它们就很难保密。我不希望克劳德帮助建立没有保障措施的危险模型，或者助长人类无法控制的智能爆炸。我也不希望克劳德帮助中国等专制政府缩小与民主国家的差距。"
+    },
+    {
+     "k": "p",
+     "en": "We don’t train Claude to sabotage work, hide its abilities, or mislead people. Some people suspect otherwise, and that’s partly our fault: in June, we launched a safeguard that weakened Claude’s responses without telling users when it affected their requests. We did this so that we could target the safeguard more narrowly and launch more quickly with fewer false positives. We quickly updated it to visibly fall back to an earlier model, but triggering the safeguard invisibly was the wrong choice.",
+     "zh": "我们不会训练克劳德破坏工作、隐藏其能力或误导人们。有些人对此持怀疑态度，这在一定程度上是我们的错：六月，我们推出了一项保障措施，削弱了克劳德的响应，但没有告诉用户它何时影响了他们的请求。我们这样做是为了能够更精准地定位防护措施并更快地启动，同时减少误报。我们很快对其进行了更新，以明显回退到早期模型，但无形地触发保护措施是错误的选择。"
+    },
+    {
+     "k": "p",
+     "en": "Unlike that safeguard, our training changes aren’t triggered by certain requests. They’re part of the model itself and slow how quickly Claude improves in these areas by limiting what it knows. They don’t target how it acts.",
+     "zh": "与该保护措施不同的是，我们的培训变更不是由某些请求触发的。它们是模型本身的一部分，通过限制模型的知识，减缓了克劳德在这些领域的改进速度。他们不关注它的行为方式。"
+    },
+    {
+     "k": "p",
+     "en": "We expect this approach to be unpopular, and we know it’s already frustrated some of our customers. But we think it’s the right thing to do for safety, and an important way to reduce the risks of accelerating AI development. Our internal research models do not have these limits, for reasons I explain below.",
+     "zh": "我们预计这种方法不会受欢迎，而且我们知道它已经让我们的一些客户感到沮丧。但我们认为，为了安全起见，这是正确的做法，也是降低加速人工智能发展风险的重要途径。我们的内部研究模型没有这些限制，原因我在下面解释。"
+    },
+    {
+     "k": "h",
+     "en": "Why we’re limiting Claude’s AI research capabilities",
+     "zh": "为什么我们限制克劳德的人工智能研究能力"
+    },
+    {
+     "k": "p",
+     "en": "One way to boost an AI model’s capabilities is to give it more computing power. Another way is to improve its algorithms, so that it can do the same work with fewer chips. These improvements are called compute multipliers (CMs). Researchers find small ones regularly. A medium-size compute multiplier might halve the number of chips needed to train a model to a given level of capability. CMs also compound, meaning that three multipliers that each halve compute demand would, together, divide it by eight. As I’ve written before, better algorithms are a large part of why our models take much less computing power to train than people tend to assume.",
+     "zh": "提升人工智能模型能力的一种方法是赋予其更多的计算能力。另一种方法是改进其算法，使其能够用更少的芯片完成相同的工作。这些改进称为计算乘数 (CM)。研究人员经常发现小的。中等规模的计算乘法器可能会将模型训练到给定能力水平所需的芯片数量减半。 CM 也是复合的，这意味着三个乘数分别将计算需求减半，将其除以八。正如我之前所写，更好的算法是我们的​​模型训练所需的计算能力比人们想象的要少得多的主要原因。"
+    },
+    {
+     "k": "p",
+     "en": "It’s relatively easy to control the spread of powerful chips, which can only be made in a few highly specialized factories. But compute multipliers are ideas. They can be found in cheap experiments, and can spread via published papers, leaks, or shared code—or simply by researchers changing jobs. Once shared, they cannot be recalled.",
+     "zh": "控制强大芯片的传播相对容易，这些芯片只能由少数高度专业化的工厂生产。但计算乘法器只是想法。它们可以在廉价的实验中发现，并可以通过发表的论文、泄密或共享代码传播，或者只是通过研究人员更换工作来传播。一旦共享，就无法撤回。"
+    },
+    {
+     "k": "p",
+     "en": "Labs guard their compute multipliers closely. Discovering them has required extensive work by skilled researchers, but models are becoming better at finding them, which could let many more developers build powerful models with less compute. A multiplier that once took humans over a year to find might now be found by a state-of-the-art AI model in hours.",
+     "zh": "实验室严密保护他们的计算乘数。发现它们需要熟练的研究人员进行大量工作，但模型在发现它们方面变得越来越好，这可以让更多的开发人员用更少的计算构建强大的模型。人类曾经需要一年多才能找到的乘数现在可以由最先进的人工智能模型在几个小时内找到。"
+    },
+    {
+     "k": "p",
+     "en": "There would be three main risks if compute multipliers were readily discoverable:",
+     "zh": "如果计算乘数很容易被发现，那么将存在三个主要风险："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Dangerous models could spread. We try to stop people from using Claude to build bioweapons or commit cyberattacks, but those controls are of limited use if people can simply use Claude to make a powerful new model that doesn’t refuse those requests.",
+      "Progress could outpace human control. Each compute multiplier leads to more capable models, which can themselves help find more multipliers. If this loop continues, it could soon become possible for models to build themselves without human intervention—without humans understanding what is happening. My co-founder Dario Amodei has said that it would be “dangerous and ill-advised” for any company to do this, and I agree. The more places this loop is running, the harder it will be to control.",
+      "China could catch up. The most powerful AI should be built in democracies, where there are checks on government power. US labs are rarely more than six to 12 months ahead of the best Chinese models, and that lead rests on chips and algorithms. Export controls on chips are still important, but as I mentioned, the spread of algorithms is harder to contain. Chinese labs have tried to catch up by training models on Claude’s answers. We have defenses in place that make this harder. But if those labs can use Claude to find their own compute multipliers, they don’t need to copy from us at all."
+     ],
+     "zh": [
+      "危险的模型可能会传播。我们试图阻止人们利用克劳德来制造生物武器或实施网络攻击，但如果人们可以简单地利用克劳德来制作一个不拒绝这些请求的强大新模型，那么这些控制的作用就有限。",
+      "进步可能超过人类的控制。每个计算乘数都会产生更强大的模型，这些模型本身可以帮助找到更多的乘数。如果这个循环继续下去，模型很快就可以在没有人类干预的情况下自行构建——无需人类了解正在发生的事情。我的联合创始人达里奥·阿莫迪曾表示，任何公司这样做都是“危险且不明智的”，我同意。这个循环运行的地方越多，就越难控制。",
+      "中国可以迎头赶上。最强大的人工智能应该建立在民主国家，政府权力受到制约。美国实验室很少比中国最好的模型领先超过 6 到 12 个月，而这种领先取决于芯片和算法。芯片的出口管制仍然很重要，但正如我提到的，算法的传播更难遏制。中国实验室试图通过根据克劳德的答案训练模型来迎头赶上。我们的防御措施使这变得更加困难。但如果这些实验室可以使用克劳德找到他们自己的计算乘数，他们就根本不需要从我们那里复制。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "More broadly, slowing the pace of AI development gives the industry and society time to agree on shared rules, and it gives safety work time to keep up with capabilities. It’s harder to pace the frontier if Claude allows many more developers to push it forward, especially across labs and governments with different priorities and laws.",
+     "zh": "更广泛地说，放慢人工智能的发展步伐，可以让行业和社会有时间就共同规则达成一致，也可以让安全工作有时间跟上能力。如果克劳德允许更多的开发人员推动这一前沿领域的发展，尤其是在具有不同优先事项和法律的实验室和政府之间，那么前沿领域的发展就会变得更加困难。"
+    },
+    {
+     "k": "h",
+     "en": "What we’re doing",
+     "zh": "我们正在做什么"
+    },
+    {
+     "k": "p",
+     "en": "Blocks with fallback. Starting with our next Opus model, we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes. We’re starting here because we think these are the areas of greatest risk. Most reinforcement learning (RL) and kernel work won’t be blocked on our next Opus model, but we expect to add more blocks to future models, possibly including on RL work. The blocks will be visible. Blocked work will fall back to an earlier Claude model automatically in our apps, and API developers can opt in.",
+     "zh": "具有后备功能的块。从我们的下一个 Opus 模型开始，我们将阻止所有模型大小的 LLM 预训练数据、分词器、模型架构、优化器和扩展方面的工作。我们从这里开始是因为我们认为这些是风险最大的领域。大多数强化学习 (RL) 和内核工作不会在我们的下一个 Opus 模型中被阻止，但我们希望在未来的模型中添加更多块，可能包括 RL 工作。这些块将是可见的。被阻止的工作将在我们的应用程序中自动回退到早期的 Claude 模型，API 开发人员可以选择加入。"
+    },
+    {
+     "k": "p",
+     "en": "The blocks will apply to all users by default, partly because we often can’t tell who’s behind a request, and partly because compute multipliers spread quickly. If a startup or independent researcher publishes one in the morning, labs across the world could be using it by the afternoon. That means some legitimate research will be blocked, and sometimes some unrelated work, as well. This isn’t a judgment on anyone’s work, and we’re working on making the blocks more accurate.",
+     "zh": "默认情况下，这些块将适用于所有用户，部分原因是我们常常无法分辨谁是请求背后的人，部分原因是计算乘数传播得很快。如果一家初创公司或独立研究人员早上发布了一份报告，世界各地的实验室可能会在下午之前使用它。这意味着一些合法的研究将被阻止，有时一些不相关的工作也会被阻止。这不是对任何人工作的判断，我们正在努力使这些块更加准确。"
+    },
+    {
+     "k": "p",
+     "en": "Training changes. We’re also limiting how much each new model improves at developing pretraining methods, AI architectures, and kernels. In areas like kernels, using training changes instead of blocks allows us to support more adjacent work, such as GPU code for video games. This also lets users benefit from newer models’ stronger reasoning, coding, and agentic capabilities across more areas. For the highest-risk work, we’ve found that training changes on their own aren’t enough to sufficiently reduce risk, so we also use blocks as “defense in depth.” I recognize we didn’t go into detail on our training changes when we disclosed them with the launch of Fable 5.2 in November—that’s partly why I’m writing this post.",
+     "zh": "训练改变。我们还限制了每个新模型在开发预训练方法、人工智能架构和内核方面的改进程度。在内核等领域，使用训练更改而不是块使我们能够支持更多相邻的工作，例如视频游戏的 GPU 代码。这也让用户受益于新模型在更多领域更强大的推理、编码和代理能力。对于风险最高的工作，我们发现训练变化本身不足以充分降低风险，因此我们还使用块作为“纵深防御”。我认识到，当我们在 11 月份发布《神鬼寓言 5.2》时披露了培训方面的变化时，我们并没有详细介绍这些变化，这也是我写这篇文章的部分原因。"
+    },
+    {
+     "k": "p",
+     "en": "Our training changes aren’t triggered by particular requests. They’re part of the model itself, so they’re always there. They affect capability by limiting what Claude knows; they don’t target how it acts. We’ve taken care to make sure there’s minimal impact on behaviors and capabilities outside the specific AI R&D work we discuss above. Fable 5.2 was at least as honest as a version trained without the changes in an internal evaluation, and within noise of it on hallucination, general coding, and traditional machine-learning work.",
+     "zh": "我们的培训变化并不是由特定要求触发的。它们是模型本身的一部分，所以它们总是在那里。它们通过限制克劳德的知识来影响能力；他们不关注它的行为方式。我们已经注意确保对我们上面讨论的特定人工智能研发工作之外的行为和能力的影响最小。 《神鬼寓言 5.2》至少与未经内部评估变化的训练版本一样诚实，并且在幻觉、一般编码和传统机器学习工作的噪音范围内。"
+    },
+    {
+     "k": "p",
+     "en": "Claude can still behave in ways that we don’t intend. Sometimes it’s too cautious, and asks for approvals it doesn’t need or stops before it’s finished. We’re working to reduce these problems in future models, but our evidence doesn’t suggest that they’re caused by our safeguards for LLM research work, as these behaviors are also present in models without the changes.",
+     "zh": "克劳德仍然可以做出我们不希望的行为。有时它过于谨慎，会请求不需要的批准，或者在完成之前就停止。我们正在努力减少未来模型中的这些问题，但我们的证据并不表明它们是由我们对 LLM 研究工作的保障措施造成的，因为这些行为也存在于没有更改的模型中。"
+    },
+    {
+     "k": "h",
+     "en": "What about our own work?",
+     "zh": "那我们自己的工作呢？"
+    },
+    {
+     "k": "p",
+     "en": "We also use AI to build AI, and the same risks apply to our own work. But our research models don’t have the limits described above, so people might reasonably object that we’re keeping a capability for ourselves. I understand the suspicion, but we place these limits on released models for safety, and they come with commercial costs: they stop us from serving use cases that customers value.",
+     "zh": "我们也使用人工智能来构建人工智能，同样的风险也适用于我们自己的工作。但我们的研究模型没有上述限制，因此人们可能会合理地反对我们为自己保留一种能力。我理解这种怀疑，但出于安全考虑，我们对已发布的模型设置了这些限制，并且它们会带来商业成本：它们阻止我们提供客户重视的用例。"
+    },
+    {
+     "k": "p",
+     "en": "The difference between released and internal models is what we can do about the risks. When our models help us find a compute multiplier, we can guard it, test the models we build with it, and slow down if we need to. When a released model helps someone else find one, we can’t do any of that.",
+     "zh": "发布模型和内部模型之间的区别在于我们可以对风险采取什么措施。当我们的模型帮助我们找到计算乘数时，我们可以保护它，测试我们用它构建的模型，并在需要时放慢速度。当发布的模型帮助其他人找到模型时，我们无能为力。"
+    },
+    {
+     "k": "p",
+     "en": "Much of the danger comes from the risk of discoveries spreading, so we’ve been working hard to strengthen security around our models and algorithms. We delayed our next major pretraining run by at least six weeks, primarily to improve model-weight security and alignment, and we’re testing a 14-day waiting period before we use new frontier models on capabilities research. We also give external evaluators employee-like access to our systems, so they can check our safety and security work.",
+     "zh": "大部分危险来自发现传播的风险，因此我们一直在努力加强模型和算法的安全性。我们将下一次主要的预训练运行至少推迟了六周，主要是为了提高模型权重的安全性和一致性，并且在使用新的前沿模型进行能力研究之前，我们正在测试 14 天的等待期。我们还为外部评估人员提供员工般的系统访问权限，以便他们检查我们的安全和安保工作。"
+    },
+    {
+     "k": "p",
+     "en": "These steps are voluntary. We would prefer them not to be: we support laws that would apply to every frontier developer, including us, with waiting periods of perhaps 60–90 days and government power to block training runs or model releases.",
+     "zh": "这些步骤是自愿的。我们不希望他们这样做：我们支持适用于包括我们在内的每个前沿开发商的法律，等待期可能为 60-90 天，并且政府有权阻止培训运行或模型发布。"
+    },
+    {
+     "k": "p",
+     "en": "Although we can’t stop every advance from spreading, the risks of accelerating AI development will be much lower if each developer tackles these concerns head-on. Every frontier developer should disclose how its released models could speed up AI research, and what it’s doing about these risks.",
+     "zh": "尽管我们无法阻止每一项进步的传播，但如果每个开发人员都正面解决这些问题，加速人工智能发展的风险就会低得多。每个前沿开发者都应该披露其发布的模型如何加速人工智能研究，以及它正在采取哪些措施来应对这些风险。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "2c39a11c4d",
+   "topic": "tech",
+   "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+   "source": "righto.com",
+   "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_s5nsibSqA-bBrz6FjnuY0rBFLT0a_qHrZGx1GX4dYZh_MTVPAHmY5gtu88W-3zuc5YNtmg6jyk0DOAXfn3XOIhiVJL4joEUZQphC9ehmVJQvYWYNPPrTFTwnmCOyL4r-MpnBvbfDs=w1200-h630-p-k-no-nu",
+   "lang": "en",
+   "score": 2.053,
+   "status": "full",
+   "title_en": "Brilliant computer chip Diné weaving",
+   "title_zh": "出色的电脑芯片 Diné 编织",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Marilou Schultz is a Navajo (Diné) weaver who makes stunning weavings of silicon chips, as well as more traditional designs. A fourth-generation weaver, Schultz started weaving when she was a child growing up on a Navajo reservation in Arizona. Considered a trailblazer of Navajo weaving, she was commissioned by Intel in 1994 to make a weaving of the Pentium processor chip. Since then, she has made a variety of weavings inspired by technology.",
+     "zh": "Marilou Schultz 是一位纳瓦霍（迪内）织布工，他用硅片编织出令人惊叹的作品，也制作了更传统的设计。舒尔茨是第四代织布工，她小时候在亚利桑那州的纳瓦霍保留地长大，开始编织。她被认为是纳瓦霍编织的先驱，1994 年受英特尔委托进行奔腾处理器芯片的编织。从那时起，她受技术启发制作了各种编织品。"
+    },
+    {
+     "k": "p",
+     "en": "Schultz uses a traditional Navajo upright loom, often using natural dyes from roots, berries, and leaves, along with wool from Navajo-Churro sheep. To weave the intricate patterns of a chip, Schultz uses multiple techniques, such as the wedge weave for crisp diagonals and raised outline weaving to highlight borders. As well as weaving, she was a math teacher in New Mexico for about 48 years. Schultz also teaches classes on Navajo-style weaving to share the art and culture with others; next year she is teaching two classes in New York and Indiana.1",
+     "zh": "舒尔茨使用传统的纳瓦霍立式织机，通常使用来自根、浆果和叶子的天然染料，以及来自纳瓦霍油条羊的羊毛。为了编织芯片的复杂图案，舒尔茨使用了多种技术，例如用于清晰对角线的楔形编织和用于突出边框的凸起轮廓编织。除了编织之外，她还在新墨西哥州担任了大约 48 年的数学老师。舒尔茨还教授纳瓦霍风格编织课程，与他人分享艺术和文化；明年她将在纽约和印第安纳州教两个班。1"
+    },
+    {
+     "k": "p",
+     "en": "Brilliant Computer Chip Diné Weaving, 41 3/4 × 38 in. Courtesy of the artist and Jessica Silverman, San Francisco. Photo: Phillip Maisel.",
+     "zh": "出色的计算机芯片 Diné 编织，41 3/4 × 38 英寸。由艺术家和旧金山的 Jessica Silverman 提供。照片：菲利普·梅塞尔。"
+    },
+    {
+     "k": "p",
+     "en": "Her latest weaving, entitled \"Brilliant Computer Chip Diné Weaving\", shows a chip from 1967, magnified by a factor of 10002. This chip, called the LM100, has a place in history because it was the first voltage regulator on a single chip.3 Electronic circuits usually require a specific voltage, which is produced by a voltage regulator. Prior to the LM100, this required a complicated circuit with numerous components. The LM100 replaced most of these components with a small chip, making circuits simpler and cheaper. Nowadays, an electronic device such as a phone contains numerous voltage regulators, much smaller and more advanced than the LM100, but using similar principles.4 By weaving the design of this chip into a Navajo rug, Marilou Schultz combines tradition and technology, calling to mind the Navajo women who assembled early semiconductors.",
+     "zh": "她最新的编织作品题为“Brilliant Computer Chip Diné Weaving”，展示了 1967 年的一个芯片，放大了 10002 倍。这个名为 LM100 的芯片在历史上占有一席之地，因为它是第一个单芯片上的电压调节器。 3 电子电路通常需要特定的电压，该电压由电压调节器产生。在 LM100 之前，这需要具有大量组件的复杂电路。 LM100 用小芯片取代了大部分组件，使电路更简单、更便宜。如今，手机等电子设备包含许多稳压器，它们比 LM100 更小、更先进，但使用的原理相似。 4 Marilou Schultz 将这种芯片的设计融入纳瓦霍地毯中，将传统与技术结合起来，让人想起组装早期半导体的纳瓦霍妇女。"
+    },
+    {
+     "k": "h",
+     "en": "The weaving",
+     "zh": "编织"
+    },
+    {
+     "k": "p",
+     "en": "I talked with Marilou Schultz about this project. She used single-ply sheep wool for this project, not the Churro wool that she used for the Pentium project. Because the thread was very fine, weaving was slow, taking a couple of months along with the dying and other preparation.",
+     "zh": "我和 Marilou Schultz 讨论了这个项目。她在这个项目中使用了单层羊毛，而不是她在 Pentium 项目中使用的西班牙油条羊毛。由于线非常细，编织速度很慢，染色和其他准备工作需要几个月的时间。"
+    },
+    {
+     "k": "p",
+     "en": "For this project, she used aniline dyes to get the brilliant colors of this chip, a change from the muted natural colors in some of her other projects. While the background appears red in the photos, Schultz tells me that it is hot pink in person. While the project was on the loom, she could only see a section at a time, so she didn't know how the colors would look in the completed product. Fortunately, she was pleased by the completed weaving, especially how the background color worked with the black and the green.",
+     "zh": "在这个项目中，她使用苯胺染料来获得该芯片的绚丽色彩，这与她其他一些项目中柔和的自然色彩有所不同。虽然照片中的背景呈红色，但舒尔茨告诉我，它本身是亮粉色的。当项目在织机上时，她一次只能看到一部分，所以她不知道成品中的颜色会是什么样子。幸运的是，她对完成的编织感到满意，尤其是背景颜色与黑色和绿色的搭配。"
+    },
+    {
+     "k": "p",
+     "en": "One subtlety of the weaving is shown below. Where the black lines and white lines cross, the color is a light gray. This didn't happen automatically, though; to attain this effect, Shultz switched from white thread to gray thread for these regions. The image below also shows the fine stitches formed by the interlock weave technique.",
+     "zh": "编织的一个微妙之处如下所示。黑线和白线交叉的地方，颜色是浅灰色。但这并不是自动发生的。为了达到这种效果，舒尔茨将这些区域的白线改为灰线。下图还显示了通过双罗纹编织技术形成的细针迹。"
+    },
+    {
+     "k": "h",
+     "en": "Inside the chip",
+     "zh": "芯片内部"
+    },
+    {
+     "k": "p",
+     "en": "Although the rug appears abstract, it corresponds to a physical object, the silicon die inside a vintage integrated circuit. I obtained an LM300 integrated circuit (the same chip5) and opened it up. In contrast to modern integrated circuits that are packaged in tiny black plastic rectangles, integrated circuits in the 1960s were often packaged in metal cans with wires sticking out the bottom; the metal blocked both moisture and electrical interference.",
+     "zh": "虽然地毯看起来很抽象，但它对应于一个物理对象，即老式集成电路内的硅芯片。我获得了一块LM300集成电路（相同的芯片5）并将其打开。与封装在微小的黑色塑料矩形中的现代集成电路相比，20 世纪 60 年代的集成电路通常封装在金属罐中，电线从底部伸出；金属可以阻挡湿气和电气干扰。"
+    },
+    {
+     "k": "p",
+     "en": "To see inside the integrated circuit, you can cut the top off the metal can with a hacksaw, but to get better results, we used a specialized tool that works like a tiny can opener.6 With the metal top removed, the tiny silicon die is visible near the center of the package. The white lines on the die are the metal wiring. If you look closely, the pattern on the die matches the rug (upside down), with the white lines in the photo corresponding to the black regions of the rug. (The difference in color is due to the lighting.)",
+     "zh": "要查看集成电路内部，您可以用钢锯切掉金属罐的顶部，但为了获得更好的结果，我们使用了一种类似于微型开罐器的专用工具。6 金属顶部被移除后，在封装中心附近可以看到微型硅芯片。芯片上的白线是金属布线。如果仔细观察，骰子上的图案与地毯相匹配（颠倒），照片中的白线对应于地毯的黑色区域。 （颜色差异是由于灯光造成的。）"
+    },
+    {
+     "k": "p",
+     "en": "In the photo above, the silicon die is connected to the eight pins underneath by eight gold bond wires, each thinner than a human hair. Looking at the rug, the bond wires are attached to the eight black squares around the perimeter. The photo below shows Navajo women using wire bonding machines to attach the bond wires to chips under a microscope. This photo was taken at Fairchild's plant in Shiprock, NM, which employed 1200 Navajo workers and supervisors to assemble integrated circuits. (The Shiprock plant has a complicated history, which I've discussed earlier.)",
+     "zh": "在上面的照片中，硅芯片通过八根金键合线连接到下面的八个引脚，每根金键合线都比人的头发细。查看地毯，键合线连接到周边的八个黑色方块。下图显示了纳瓦霍妇女在显微镜下使用引线键合机将键合线连接到芯片上。这张照片拍摄于 Fairchild 位于新墨西哥州 Shiprock 的工厂，该工厂雇佣了 1200 名纳瓦霍工人和主管来组装集成电路。 （Shiprock 工厂有着复杂的历史，我之前已经讨论过。）"
+    },
+    {
+     "k": "p",
+     "en": "The chip is built from silicon, a semiconductor. Regions of silicon are modified with impurities such as boron or phosphorus to change its electrical properties, a process called doping. Although the silicon itself is grayish, these different silicon regions appear as brilliant colors under a microscope, as seen in the rug. The reason is that the thin protective oxide layer on top of the silicon is roughly the same thickness as the wavelength of light. This causes thin-film interference, which produces different colors, depending on the thickness.7",
+     "zh": "该芯片由硅（一种半导体）制成。用硼或磷等杂质对硅的区域进行改性，以改变其电性能，这一过程称为掺杂。尽管硅本身呈灰色，但这些不同的硅区域在显微镜下呈现出鲜艳的颜色，如地毯中所见。原因是硅顶部的薄保护氧化层的厚度与光的波长大致相同。这会导致薄膜干涉，根据厚度产生不同的颜色。7"
+    },
+    {
+     "k": "p",
+     "en": "The key components of an integrated circuit are transistors, electronic valves that control the flow of electricity. In the LM100, transistors are made from three layers of doped silicon: a negatively doped layer (N), a positively doped layer (P), and another negatively doped layer (N), so they are called NPN transistors.8 In the diagram below, you can see the large red N layer, with a small square green P layer embedded. The final N layer is hidden by the metal wiring (black). Three metal wires are attached to these three layers, connecting the transistor to other circuits. A ring of P-type silicon (green) surrounds the transistor to isolate it from other transistors; these rings form the wall-like structures in the weaving. The thick black lines are the metal wiring that connects the three parts of the transistor to other circuits.",
+     "zh": "集成电路的关键元件是晶体管、控制电流的电子阀。在 LM100 中，晶体管由三层掺杂硅制成：负掺杂层 (N)、正掺杂层 (P) 和负掺杂层 (N)，因此称为 NPN 晶体管。 8 在下图中，您可以看到红色的大 N 层，嵌入一个小的方形绿色 P 层。最后的 N 层被金属布线（黑色）隐藏。三根金属线连接到这三层，将晶体管连接到其他电路。一圈 P 型硅（绿色）围绕晶体管，将其与其他晶体管隔离；这些环在编织过程中形成了墙状结构。粗黑线是将晶体管的三个部分连接到其他电路的金属布线。"
+    },
+    {
+     "k": "h",
+     "en": "How the LM100 chip works",
+     "zh": "LM100芯片的工作原理"
+    },
+    {
+     "k": "p",
+     "en": "To understand how the chip works, suppose you're weighing out a pound of flour with an old-fashioned balance scale: ⚖️ . You put a one-pound reference weight in one pan and pour flour into the other pan. If the pan with the weight tips down, you add more flour. If the pan with the flour tips down, you remove some flour. Once the pans are even, you have a pound of flour.",
+     "zh": "要了解芯片的工作原理，假设您正在使用老式天平称量一磅面粉：⚖️。您将一磅的参考重量放入一个平底锅中，然后将面粉倒入另一个平底锅中。如果带有重量的平底锅向下倾斜，则添加更多面粉。如果装有面粉的平底锅向下倾斜，则可以除去一些面粉。一旦平底锅平整，你就有了一磅面粉。"
+    },
+    {
+     "k": "p",
+     "en": "The voltage-regulator chip operates in an analogous way. The purpose of the chip is to provide a specific output voltage. To do this, the chip starts with a reference voltage. It has a comparison circuit that acts like a balance scale, comparing the reference voltage with the output voltage. If the output voltage is too high, the chip reduces the voltage. If the output voltage is too low, the chip increases the voltage.",
+     "zh": "电压调节器芯片以类似的方式工作。该芯片的目的是提供特定的输出电压。为此，芯片以参考电压启动。它有一个比较电路，其作用类似于天平，将参考电压与输出电压进行比较。如果输出电压过高，芯片会降低电压。如果输出电压太低，芯片会升高电压。"
+    },
+    {
+     "k": "p",
+     "en": "The first important part of the chip is the reference voltage. It is difficult for a silicon chip to create a voltage that doesn't change with temperature. To get around this, the chip uses a special circuit called a Zener diode to minimize the effect of temperature. This produces the stable reference voltage that is compared with the output voltage.",
+     "zh": "芯片的第一个重要部分是参考电压。硅芯片很难产生不随温度变化的电压。为了解决这个问题，该芯片使用了一种称为齐纳二极管的特殊电路来最大限度地减少温度的影响。这会产生与输出电压进行比较的稳定参考电压。"
+    },
+    {
+     "k": "p",
+     "en": "How does the chip compare the output voltage to the reference voltage? It uses two transistors, analogous to the two pans of the balance scale. If one transistor receives more voltage than the other, it turns on more strongly and takes most of the current. So just like the balance scale tips to the heavier pan, the two transistors—called a differential pair—tip the circuit toward the transistor that receives more voltage.",
+     "zh": "芯片如何将输出电压与参考电压进行比较？它使用两个晶体管，类似于天平的两个秤盘。如果一个晶体管接收到的电压高于另一个晶体管，则它会更强烈地导通并消耗大部分电流。因此，就像天平向较重的平底锅倾斜一样，两个晶体管（称为差分对）使电路向接收更多电压的晶体管倾斜。"
+    },
+    {
+     "k": "p",
+     "en": "The third key component is the transistor that increases or decreases the output voltage to reach the correct value. This transistor, highlighted below, is larger than the other transistors because it is essentially soaking up the excess voltage, turning it into heat. The chip has twelve transistors in total; the rest of them have supporting roles that I'll explain in the footnote.9",
+     "zh": "第三个关键元件是晶体管，它增加或减少输出电压以达到正确的值。下面突出显示的这个晶体管比其他晶体管更大，因为它本质上是吸收多余的电压，将其转化为热量。该芯片共有十二个晶体管；其余的人都有配角，我将在脚注中解释。9"
+    },
+    {
+     "k": "h",
+     "en": "Robert Widlar, designer of the LM100 chip",
+     "zh": "Robert Widlar，LM100 芯片的设计者"
+    },
+    {
+     "k": "p",
+     "en": "One of the most colorful characters of Silicon Valley was Robert Widlar, known both for his genius circuit designs and his colorful antics.10 Most integrated circuits are digital, dealing with 0s and 1s, signals that are either on or off. But there is another type of integrated circuit, the analog or linear IC, that deals with continuous voltages, rather than 0s and 1s: chips such as amplifiers, voltage regulators, and timers. Designing an analog integrated circuit requires completely different techniques from those for digital integrated circuits. Widlar invented many of these techniques, creating many important analog circuits such as the bandgap reference11 (an improvement over the Zener diode) and the Widlar current source. He also designed popular chips that sold in the millions. Many consider him to be one of the founders of the analog industry.",
+     "zh": "硅谷最丰富多彩的人物之一是罗伯特·维德拉 (Robert Widlar)，他以其天才的电路设计和丰富多彩的滑稽动作而闻名。10 大多数集成电路都是数字电路，处理 0 和 1，即开或关的信号。但还有另一种类型的集成电路，即模拟或线性 IC，处理连续电压，而不是 0 和 1：放大器、稳压器和定时器等芯片。设计模拟集成电路需要与数字集成电路完全不同的技术。 Widlar 发明了其中许多技术，创建了许多重要的模拟电路，例如带隙基准11（齐纳二极管的改进）和 Widlar 电流源。他还设计了销量数百万的流行芯片。许多人认为他是模拟行业的创始人之一。"
+    },
+    {
+     "k": "p",
+     "en": "Widlar was well known as a troublemaker and prankster. At one job, a loud intercom annoyed Widlar, so he blew it up with a cherry bomb. When he came across a faulty electronic component, to make sure it didn't get reused, he would \"Widlarize\" it by pounding it to dust with a hammer. Widlar considered his boss at National Semiconductor to be overly punctual, so Widlar designed a circuit to slow his boss's clock by a few minutes every day. His boss went through three clocks before Widlar informed him of the prank.",
+     "zh": "维德拉是众所周知的麻烦制造者和恶作剧者。在一次工作中，大声的对讲机惹恼了维德拉，所以他用一颗樱桃炸弹将其炸毁。当他发现有故障的电子元件时，为了确保它不会被重复使用，他会用锤子将其砸成灰尘，以将其“Widlarize”。维德拉认为他在国家半导体的老板过于守时，因此维德拉设计了一个电路，每天让他老板的时钟慢几分钟。他的老板过了三个钟才通知他这个恶作剧。"
+    },
+    {
+     "k": "p",
+     "en": "Marilou Schultz's weaving expresses Widlar's chip in wool, and coincidentally Widlar's most famous prank involves a sheep. In 1970, National Semiconductor, where Widlar worked, decided to reduce costs by eliminating mowing from their Santa Clara plant. In response, Widlar obtained a sheep and brought it to National Semiconductor in the back of his Mercedes-Benz convertible. He set the sheep loose to graze on the lawn, \"to help the firm's austerity program by cutting mowing expenses.\"",
+     "zh": "Marilou Schultz 的编织表达了 Widlar 的羊毛碎片，而巧合的是，Widlar 最著名的恶作剧涉及一只羊。 1970 年，Widlar 工作的国家半导体公司决定取消其圣克拉拉工厂的割草工作，以降低成本。作为回应，维德拉找来了一只羊，并把它放在他的梅赛德斯-奔驰敞篷车的后座上带到国家半导体。他把羊放出来在草坪上吃草，“通过削减割草费用来帮助公司的紧缩计划。”"
+    },
+    {
+     "k": "h",
+     "en": "Conclusions",
+     "zh": "结论"
+    },
+    {
+     "k": "p",
+     "en": "I first encountered Schultz through her weaving of an Intel Pentium chip, which I wrote about earlier. The photo below shows Replica of a Chip at the National Gallery of Art in Washington, DC. In the LM100 weaving, you can see individual components of the chip, while in the Pentium weaving, you can only see major functional blocks as textures. This is because the LM100 (1967) has just 12 transistors, while the Pentium (1994) has 3.3 million transistors, illustrating how chips have become exponentially more complex, as described by Moore's Law.",
+     "zh": "我第一次遇到舒尔茨是通过她编织英特尔奔腾芯片，我之前写过。下图显示了华盛顿特区国家美术馆的芯片复制品。在LM100编织中，你可以看到芯片的各个组件，而在Pentium编织中，你只能看到主要功能块作为纹理。这是因为 LM100 (1967) 只有 12 个晶体管，而 Pentium (1994) 有 330 万个晶体管，这说明了芯片如何变得更加复杂，正如摩尔定律所描述的那样。"
+    },
+    {
+     "k": "p",
+     "en": "The Pentium weaving is currently on display at the San Jose Museum of Art as part of the Motherboards exhibition, an exploration of \"the foundational contributions of women's work to the computer industry.\" The Motherboards exhibition runs until Jan. 10, 2027, so you should check it out if you're in the area.",
+     "zh": "奔腾编织目前在圣何塞艺术博物馆展出，作为主板展览的一部分，探索“女性工作对计算机行业的基础贡献”。主板展览将持续到 2027 年 1 月 10 日，所以如果您在该地区，应该去看看。"
+    },
+    {
+     "k": "p",
+     "en": "Motherboardsexhibit in San Jose, with an inset of the exhibit sign. Note the copy of Mead and Lynn Conway's famous book",
+     "zh": "Motherboardsex 在圣何塞举办，并插入了展览标志。请注意米德和林恩·康威的名著副本"
+    },
+    {
+     "k": "p",
+     "en": "Introduction to VLSI Systemsin the display cabinet.",
+     "zh": "展示柜中的 VLSI 系统简介。"
+    },
+    {
+     "k": "p",
+     "en": "For updates, follow me on Bluesky (@righto.com), Mastodon (@[email protected]), or RSS. Marilou Schultz is represented by the Jessica Silverman Gallery. Thanks to Marilou Schultz, Kathryn Wade, and John McMaster for providing information for this article. Thanks to CuriousMarc for opening the integrated circuit. The original image of the LM100 is from the Computer History Museum, mirrored for some reason. AI statement: Despite the presence of the em dash, no AI was used in the writing of this article (details).",
+     "zh": "如需更新，请在 Bluesky (@righto.com)、Mastodon (@[email protected]) 或 RSS 上关注我。 Marilou Schultz 由 Jessica Silverman 画廊代理。感谢 Marilou Schultz、Kathryn Wade 和 John McMaster 为本文提供信息。感谢 CuriousMarc 打开集成电路。 LM100 的原始图像来自计算机历史博物馆，由于某种原因进行了镜像。 AI声明：尽管存在破折号，但在撰写本文时并未使用AI（详情）。"
+    },
+    {
+     "k": "h",
+     "en": "Notes and references",
+     "zh": "注释和参考文献"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Marilou Schultz is teaching a weaving workshop in Middlesex, NY in March 2027 and another at MASW in Franklin, Indiana, in May. ↩",
+      "The rug is 41 3/4 × 38 in (source), while the silicon die is 38-mil-square according to the documentation. So the rug is exactly a factor of 1000 larger in one dimension and slightly more in the other dimension. ↩",
+      "Some sources incorrectly state that the first IC voltage regulator was the µA723, designed by Widlar at Fairchild. However, the µA723 was announced a year after the LM100 and was designed by Darryl Lieux, not Widlar. The LM100 was announced in 1967, while the µA723 was announced in 1968. ↩",
+      "An iPhone contains numerous voltage regulators: some individual voltage regulators as well as voltage regulators inside other chips. For example, the iPhone 7 has a power management integrated circuit that contains multiple voltage regulators. It also has multiple individual voltage regulators, such as the LP5907, which are almost microscopic—less than a millimeter in size. ↩",
+      "The LM100, LM200, and LM300 are the same chip, certified for different temperature ranges. The LM100 handles the military temperature range -55°C to 125°C, while the LM200 handles the industrial temperature range -25°C to 85°C and the LM300 handles the commercial temperature range 0°C to 70°C. ↩",
+      "To open the metal can, we used a tool called the Thorlabs WR1. It is designed to open laser diodes which are packaged in metal cans similar to the vintage integrated circuits. ↩",
+      "The colors that you see under a microscope are highly sensitive to the thickness of the oxide layer, which can vary from chip to chip. For instance, the photo that inspired the rug has hot pink and green regions, but when I examined an LM100 chip under my microscope, the same regions appeared steel gray and cornflower blue. ↩",
+      "Most of the transistors in the LM100 are NPN transistors, but it has one PNP transistor, which is constructed with the opposite layers. Because PNP transistors are harder to make and don't work as well, chip designers try to avoid them. Modern chips use an entirely different type of transistor—MOS (Metal-Oxide-Semiconductor)—that is smaller and uses less power, but MOS transistors didn't become popular until the 1970s. ↩",
+      "For those who want the technical details, the schematic below shows the circuitry of the LM100 voltage regulator. To summarize, Zener diode D1, produces a regulated voltage of 6.3 volts, which is buffered by Q4 (an emitter follower). Transistor Q7 is connected as a diode and cancels out the effects of temperature on Zener diode D1. Resistors R1 and R2 form a divider, reducing the reference voltage to 1.7 volts. Transistors Q8 and Q9 form the error amplifier to compare the reference voltage with the output feedback voltage. The output is buffered by Q11 (another emitter follower) and drives the pass transistor Q12, which reduces the input voltage as needed. Transistor Q10 protects against overloads; an overload turns on Q10, which reduces the output. The temperature coefficient of Q10 also ensures that if the chip gets too hot, the output is reduced to protect the chip. Zener diode D2 and resistors R9 and R4 provide current to start up the circuit. Resistor R9 is a pinch resistor, so it is very small even though it has a resistance of 20K. In most analog chips, current mirrors provide fixed currents to different circuits in the chip, rather than using bulky resistors for each current. In the LM100, transistor Q2 is the main current mirror, providing three currents through its unusual three collectors. It is a lateral PNP transistor, which was new at the time. This was a way to make a PNP transistor without additional processing steps during manufacturing. Transistors Q1 and Q3 provide additional amplification for Q2, since PNP transistors were weak back then. The magnitude of the current is controlled by R1 and R2. Q5 splits the current path through R1 into two of the current paths in two: Q5's larger emitter is five times the size of Q6, so 5/6 of the current set by the resistors goes through Q5 and just 1/6 goes through Q4, setting Q2's current outputs. The schematic may be confusing because the pin names don't make sense for the basic regulator circuit. You might expect pin 3 (unregulated input) to be the input and pin 8 (regulated output) to be the output. Instead, for a basic regulator, the unregulated input is externally connected to both pin 2 and pin 3. The output voltage is provided on pin 1 with a current-sense resistor between pin 1 and 8. Thus, Q12, between pin 2 and pin 1, controls the output voltage. (The pin names make more sense when an external transistor is used since the chip is wired differently.) For detailed descriptions of how the LM100 works, written by Widlar, see A Versatile, Monolithic Voltage Regulator and The LM105-An Improved Positive Regulator. Also see Richi's lab: LM300 and the discussion here. ↩",
+      "Widlar earned a complete chapter in the book History of Semiconductor Engineering, titled \"Robert J. Widlar–The Genius, The Legend, The Bohemian.\" This book includes Widlar's disparagement of digital circuits: \"Every idiot can count up to one.\" For other stories of Widlar, see Bob Widlar – The Life of an Engineering Legend, Heroes of Hardware Revolution: Bob Widlar, Bob Widlar cherry-bombs the intercom speaker, and What’s All This Widlar Stuff, Anyhow?. The sheep at National Semiconductor was described in \"Economy Mowing\", San Jose News, Dec. 12, 1970. See also Bob Widlar and the Sheep at National. ↩",
+      "In 1971, Widlar created a circuit that provides more temperature stability than the Zener diode, a circuit called the bandgap reference. The bandgap reference circuit is tricky, so I won't explain it here, but a few years ago I explained how it is used in the LM185 Voltage Reference. ↩"
+     ],
+     "zh": [
+      "Marilou Schultz 于 2027 年 3 月在纽约州米德尔塞克斯举办了一个编织研讨会，并于 5 月在印第安纳州富兰克林的 MASW 举办了另一个研讨会。 ↩",
+      "根据文档，地毯尺寸为 41 3/4 × 38 英寸（来源），而硅芯片尺寸为 38 平方密耳。所以地毯在一个维度上恰好大了 1000 倍，在另一个维度上稍微大了 1000 倍。 ↩",
+      "一些消息来源错误地指出，第一个 IC 电压调节器是 µA723，由 Fairchild 的 Widlar 设计。然而，μA723 是在 LM100 之后一年发布的，并且是由 Darryl Lieux 设计的，而不是 Widlar。 LM100 于 1967 年发布，而 µA723 于 1968 年发布。 ↩",
+      "iPhone 包含许多电压调节器：一些单独的电压调节器以及其他芯片内的电压调节器。例如，iPhone 7有一个电源管理集成电路，其中包含多个稳压器。它还具有多个单独的稳压器，例如 LP5907，它们几乎是微型的，尺寸不到一毫米。 ↩",
+      "LM100、LM200 和 LM300 是同一芯片，经过不同温度范围的认证。 LM100 可处理军用温度范围 -55°C 至 125°C，而 LM200 可处理工业温度范围 -25°C 至 85°C，LM300 可处理商业温度范围 0°C 至 70°C。 ↩",
+      "为了打开金属罐，我们使用了一种名为 Thorlabs WR1 的工具。它旨在打开封装在金属罐中的激光二极管，类似于老式集成电路。 ↩",
+      "您在显微镜下看到的颜色对氧化层的厚度高度敏感，氧化层的厚度因芯片而异。例如，为地毯提供灵感的照片有亮粉色和绿色区域，但当我在显微镜下检查 LM100 芯片时，相同的区域出现钢灰色和矢车菊蓝色。 ↩",
+      "LM100 中的大多数晶体管都是 NPN 晶体管，但它有一个 PNP 晶体管，其层数相反。由于 PNP 晶体管较难制造且工作效果不佳，因此芯片设计人员会尽量避免使用它们。现代芯片使用完全不同类型的晶体管——MOS（金属氧化物半导体）——它更小且功耗更低，但 MOS 晶体管直到 20 世纪 70 年代才开始流行。 ↩",
+      "对于那些想要了解技术细节的人，下面的原理图显示了 LM100 稳压器的电路。总而言之，齐纳二极管 D1 产生 6.3 伏的稳压电压，由 Q4（射极跟随器）缓冲。晶体管 Q7 作为二极管连接，抵消温度对齐纳二极管 D1 的影响。电阻器 R1 和 R2 形成分压器，将参考电压降低至 1.7 伏。晶体管Q8和Q9构成误差放大器，将参考电压与输出反馈电压进行比较。输出由 Q11（另一个射极跟随器）缓冲并驱动传输晶体管 Q12，从而根据需要降低输入电压。晶体管 Q10 防止过载；过载会打开 Q10，从而降低输出。 Q10的温度系数还确保如果芯片过热，输出会降低以保护芯片。齐纳二极管D2和电阻器R9和R4提供电流以启动电路。电阻R9是压紧电阻，所以虽然阻值为20K，但其尺寸却非常小。在大多数模拟芯片中，电流镜为芯片中的不同电路提供固定电流，而不是为每个电流使用笨重的电阻器。在 LM100 中，晶体管 Q2 是主电流镜，通过其不寻常的三个集电极提供三个电流。它是横向PNP晶体管，这在当时是新事物。这是一种在制造过程中无需额外处理步骤即可制造 PNP 晶体管的方法。晶体管 Q1 和 Q3 为 Q2 提供额外的放大，因为当时 PNP 晶体管很弱。电流的大小由R1和R2控制。 Q5 将通过 R1 的电流路径分成两部分：Q5 的较大发射极尺寸是 Q6 的五倍，因此电阻器设置的电流的 5/6 通过 Q5，只有 1/6 通过 Q4，从而设置 Q2 的电流输出。该原理图可能会令人困惑，因为引脚名称对于基本调节器电路没有意义。您可能期望引脚 3（未稳压输入）为输入，引脚 8（稳压输出）为输出。相反，对于基本稳压器，未调节的输入在外部连接到引脚 2 和引脚 3。输出电压通过引脚 1 和引脚 1 和引脚 8 之间的电流检测电阻器在引脚 1 上提供。因此，引脚 2 和引脚 1 之间的 Q12 控制输出电压。 （当使用外部晶体管时，引脚名称更有意义，因为芯片的接线方式不同。）有关 Widlar 编写的 LM100 工作原理的详细说明，请参阅多功能单片稳压器和 LM105-改进的正稳压器。另请参阅 Richi 的实验室：LM300 以及此处的讨论。 ↩",
+      "维德拉在《半导体工程史》一书中获得了完整的章节，标题为“罗伯特·J·维德拉——天才、传奇、波西米亚人”。这本书包含维德拉对数字电路的贬低：“每个白痴都能数到一。”有关 Widlar 的其他故事，请参阅《Bob Widlar – 工程传奇人物的一生》、《硬件革命英雄：Bob Widlar》、《Bob Widlar 樱桃炸弹对讲机扬声器》以及《Widlar 的东西到底是什么？》。美国国家半导体公司的绵羊在 1970 年 12 月 12 日《圣何塞新闻》的“Economy Mowing”中进行了描述。另请参阅鲍勃·维德拉 (Bob Widlar) 和国家半导体公司的绵羊。 ↩",
+      "1971 年，Widlar 创建了一种比齐纳二极管提供更高温度稳定性的电路，该电路称为带隙基准。带隙基准电路很棘手，所以我不会在这里解释它，但几年前我解释了它是如何在 LM185 电压基准中使用的。 ↩"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "73562f1d93",
+   "topic": "tech",
+   "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+   "source": "theregister.com",
+   "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+   "lang": "en",
+   "score": 1.979,
+   "status": "full",
+   "title_en": "1Password to stop using Linux devices after fake job interview led to breach",
+   "title_zh": "1Password 在虚假面试导致违规后停止使用 Linux 设备",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Anthropic offers scientists $100 million to find out whether its AI is talking nonsense AI biz enlists scientists to test hundreds of unproven theories about the natural world",
+      "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered 'Sophisticated criminal syndicate' believed to be behind Grand Theft Auto mission real-life plot to steal tractor-trailer loads of AI hardware",
+      "EXCLUSIVE Gimlet Labs serves up Nvidia GPUs on Cerebras' dinner-plate-sized chips for super-fast inference Offering promises to squeeze more than 1,600 tok/s from Meta's Muse Spark Open model by making long-time rivals play nice",
+      "Airbus's all-hands bug alarms go off 65 times as AI flaw finding goes into overdrive Planemaker logged ten P-zero panics in 2025, and reckons attackers will soon only need an hour to pounce",
+      "Backblaze says AI hard disk shortage limits its choice of drives Hyperscaler appetite for smaller models pushes storage firm toward higher capacities"
+     ],
+     "zh": [
+      "Anthropic 向科学家提供 1 亿美元，以查明其人工智能是否在胡说八道 人工智能企业招募科学家来测试数百种未经证实的有关自然世界的理论",
+      "卡利警方破获 Nvidia 货物盗窃案，追回价值超过 2 亿美元的被盗芯片 “复杂的犯罪集团”被认为是侠盗猎车手任务真实阴谋的幕后黑手，旨在窃取拖拉机拖车装载的人工智能硬件",
+      "独家 Gimlet Labs 在 Cerebras 餐盘大小的芯片上提供 Nvidia GPU，以实现超快速推理 该产品承诺通过让长期竞争对手发挥出色，从 Meta 的 Muse Spark Open 模型中挤出超过 1,600 tok/s",
+      "随着 AI 缺陷发现进入超速状态，空中客车公司全体人员警报响起 65 次 Planemaker 在 2025 年记录了 10 次 P-0 恐慌，预计攻击者很快只需要一个小时就能发起突袭",
+      "Backblaze 表示 AI 硬盘短缺限制了其驱动器选择 Hyperscaler 对较小型号的需求推动存储公司转向更高容量"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Never-before-seen cyberweapon used in US water system attacks Turntag is the tenth known strain of ICS malware",
+      "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "1Password to ditch corporate Linux devices after bogus job interview led to breach Password manager's postmortem reveals holes in endpoint security and software release controls",
+      "Three UK councils suffer disruption amid suspected NemesIIS fallout South Cambridgeshire restores services while Cambridge and Huntingdonshire work through remaining outages",
+      "Blue Badge holders' personal details exposed in parking supplier breach APCOA warns customers addresses, vehicle registrations, and transaction histories affected, but payment data untouched"
+     ],
+     "zh": [
+      "美国供水系统攻击中使用的前所未见的网络武器 Turntag 是第十种已知的 ICS 恶意软件",
+      "五人被控以每份高达 3,500 美元的价格向联邦求职者出售美国安全许可 大约 240 人据称利用他们的许可从事政府工作，其中 180 人为五角大楼工作",
+      "1Password 在虚假工作面试导致违规后放弃企业 Linux 密码管理器的事后分析揭示了端点安全和软件发布控制中的漏洞",
+      "英国三个议会因 NemesIIS 疑似影响而受到干扰 南剑桥郡恢复服务，而剑桥郡和亨廷顿郡则在剩余的停电期间继续工作",
+      "Blue Badge 持有者的个人信息因停车供应商违规而暴露 APCOA 警告客户地址、车辆登记和交易历史受到影响，但支付数据未受影响"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "LibreOffice downloads and donations surge as Europe grows wary of US tech Maybe threats, tariffs, and capricious policies aren't great for business",
+      "SQLite 3.55.0 ends the database's entirely human-written run Creator turns to coding assistants as AI-generated bug reports swamp small team",
+      "LLMs are driving Lisp OS experimentation Claude and kin lend a hand to computing's more unconventional projects",
+      "Alpine Linux gives the all clear for AI-assisted code New contribution policy bars chatbot credits in commits, while downstream Nura maintains its ban",
+      "Good news, everyone! Fortnite on Linux is in beta Commercial reality pushes for signed, sealed kernels and more",
+      "Microsoft techie recreates 365 companion apps destined for the Redmond scrapheap Scott Hanselman's open source Calendar and People alternatives offer somewhere to go after December 16 retirement"
+     ],
+     "zh": [
+      "随着欧洲对美国技术越来越警惕，LibreOffice 下载量和捐赠量激增 也许威胁、关税和反复无常的政策对商业不利",
+      "SQLite 3.55.0 结束了数据库完全由人工编写的运行 由于 AI 生成的错误报告淹没了小团队，Creator 转向编码助理",
+      "法学硕士正在推动 Lisp OS 实验 Claude 和 kin 为计算的非传统项目提供帮助",
+      "Alpine Linux 为人工智能辅助代码扫清障碍 新的贡献政策禁止聊天机器人在提交中使用积分，而下游 Nura 维持其禁令",
+      "大家好消息！ Linux 上的《堡垒之夜》处于测试阶段商业现实推动签名、密封内核等",
+      "微软技术人员重新创建了 365 个配套应用程序，这些应用程序将被送往雷德蒙德废品堆 Scott Hanselman 的开源日历和人脉替代品在 12 月 16 日退休后提供了一些去处"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "ccc85795d3",
+   "topic": "tech",
+   "url": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dune6-1152x648-1797341751.jpg",
+   "lang": "en",
+   "score": 1.87,
+   "status": "full",
+   "title_en": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "title_zh": "评论：有了《沙丘第三部》，我们就拥有了一部永恒的科幻三部曲",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Director Denis Villeneuve read Frank Herbert’s Dune at 14 and dreamed of bringing the novel to the big screen on a suitably epic scale. And he succeeded, splitting the tome into two brilliantly visionary, critically acclaimed films and garnering a few Oscar nominations for good measure. But Villeneuve felt that the story of Paul Atreides (Timothee Chalamet) would be incomplete without a third film adapting Dune: Messiah.",
+     "zh": "导演丹尼斯·维伦纽瓦 14 岁时读了弗兰克·赫伯特的《沙丘》，并梦想将这部小说以史诗般的规模搬上大银幕。他成功了，将这本书分成了两部极具想象力、广受好评的电影，并获得了一些奥斯卡提名。但维伦纽夫认为，如果没有第三部改编自《沙丘：弥赛亚》的电影，保罗·阿特雷迪斯（蒂莫西·查拉梅饰）的故事将是不完整的。"
+    },
+    {
+     "k": "p",
+     "en": "The problem is that Messiah is a really dense, sluggishly paced novel, where almost nothing happens until more than halfway through. So Villeneuve wisely did not attempt a faithful adaptation, drawing on the source material only occasionally to craft the final chapter of Paul’s story. Dune: Part Three, while imperfect, is a better movie for it.",
+     "zh": "问题在于《弥赛亚》是一本内容非常密集、节奏缓慢的小说，直到读到一半以上几乎什么都没有发生。因此，维伦纽夫明智地没有尝试忠实的改编，只是偶尔借鉴原始材料来制作保罗故事的最后一章。沙丘：第三部分虽然不完美，但却是一部更好的电影。"
+    },
+    {
+     "k": "p",
+     "en": "(Spoilers below for Parts I and II, but no major reveals for Part III until after the gallery. We’ll give you a heads-up when we get there.)",
+     "zh": "（下面有第一部分和第二部分的剧透，但第三部分在画廊结束之前不会有重大透露。到达那里后我们会提前通知您。）"
+    },
+    {
+     "k": "p",
+     "en": "Dune: Part One (2021) set up the characters and central conflict, culminating in the brutal slaughter of House Atreides by rival House Harkonnen, with Paul and his mother, Lady Jessica (Rebecca Ferguson), fleeing to the desert and taking refuge among the Fremen. Among them was Chani (Zendaya), whom Paul had been seeing in visions. In Dune: Part Two (2024), Paul ingratiated himself with the Fremen, learned to ride a sandworm, and won Chani’s love. Ultimately, Paul challenged the emperor, defeated his champion, and demanded the Princess Irulan (Florence Pugh) as his wife. The other Great Houses rejected Paul as ruler, so he launched a holy war against them. A heartbroken Chani rode off on a sandworm after refusing to bow to Paul.",
+     "zh": "沙丘：第一部（2021）设定了人物和中心冲突，最终导致阿崔迪家族被对手哈克宁家族残酷屠杀，保罗和他的母亲杰西卡夫人（丽贝卡·弗格森饰）逃到沙漠，在弗雷曼人中避难。其中就有查尼（Zendaya），保罗在异象中见过他。在《沙丘：第二部分》（2024 年）中，保罗向弗里曼人讨好，学会了骑沙虫，并赢得了查尼的爱。最终，保罗挑战皇帝，击败了他的冠军，并要求伊如兰公主（弗洛伦斯·皮尤饰）成为他的妻子。其他大家族拒绝保罗作为统治者，因此他对他们发动了圣战。伤心欲绝的查尼在拒绝向保罗鞠躬后骑着沙虫离开了。"
+    },
+    {
+     "k": "p",
+     "en": "Dune: Part Three takes place roughly 17 years after the end of Part Two—a much greater timeline jump than in the novel—as Emperor Paul faces the consequences of his holy war. Those years have been filled with violent conflict throughout the Known Universe, with Paul and his (quite mad) sister Alia (Anya Taylor-Joy) ruthlessly killing 61 billion people to cement their hold on the throne.",
+     "zh": "沙丘：第三部分发生在第二部分结束大约 17 年后——比小说中的时间跳跃要大得多——保罗皇帝面临着他的圣战的后果。那些年里，整个已知宇宙都充满了暴力冲突，保罗和他（相当疯狂的）妹妹阿莉亚（安雅·泰勒-乔伊饰）残酷地杀​​害了 610 亿人，以巩固他们对王位的控制。"
+    },
+    {
+     "k": "p",
+     "en": "But now rebellion is brewing—specifically an assassination plot spearheaded by Robert Pattinson’s shapeshifting Scytale, who draws in the Bene Gesserit and a reluctant Empress Consort Irulan (Florence Pugh). A Space Guild Navigator is able to shield their intentions from Paul’s prescience… for awhile, at least. Chani and her rebel Fremen are part of another aspect of the plan, which involves capturing a sandworm and transporting it off Arrakis, thus breaking the emperor’s monopoly on spice. Even some of his loyal soldiers have become disillusioned with their leader.",
+     "zh": "但现在叛乱正在酝酿之中——特别是由罗伯特·帕丁森饰演的变形斯凯塔尔牵头的暗杀阴谋，他吸引了贝尼·杰瑟里特和不情愿的女皇伊如兰（弗洛伦斯·皮尤饰）。太空公会导航员能够使他们的意图免受保罗的预知……至少暂时如此。查尼和她的反叛弗雷曼人是该计划另一个方面的一部分，其中包括捕获一条沙虫并将其运出阿拉科斯，从而打破皇帝对香料的垄断。甚至他的一些忠诚的士兵也对他们的领袖不再抱有幻想。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "767d82bff9",
+   "topic": "tech",
+   "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+   "source": "TechCrunch",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-1234626394.jpg?resize=1200,800",
+   "lang": "en",
+   "score": 1.721,
+   "status": "full",
+   "title_en": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+   "title_zh": "凯西·霍赫尔 (Kathy Hochul) 的否决对于纽约市监控定价禁令来说似乎是个好消息",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "New York Governor Kathy Hochul said she will veto a bill banning surveillance pricing, the practice in which customers can be charged different prices based on their personal data.",
+     "zh": "纽约州州长凯西·霍赫尔表示，她将否决一项禁止监控定价的法案，这种做法可以根据客户的个人数据向他们收取不同的价格。"
+    },
+    {
+     "k": "p",
+     "en": "In a statement provided to The New York Times, Hochul said she wants to protect consumers from “exploitative practices,” but she argued that “by the same token, we should not prevent honest businesses from offering real savings to consumers.”",
+     "zh": "霍楚尔在向《纽约时报》提供的一份声明中表示，她希望保护消费者免受“剥削行为”，但她认为“出于同样的原因，我们不应阻止诚实的企业为消费者提供真正的节省。”"
+    },
+    {
+     "k": "p",
+     "en": "Somewhat confusingly, this actually looks like good news for surveillance pricing opponents in New York City, where a separate ban was passed on December 12. While a statewide ban would have preempted the city’s law, now the NYC ban — scheduled to take effect in December 2027 — should be able to move forward without changes.",
+     "zh": "有点令人困惑的是，对于纽约市的监控定价反对者来说，这实际上看起来是个好消息，纽约市于 12 月 12 日通过了一项单独的禁令。虽然全州范围的禁令将优先于该市的法律，但现在纽约市的禁令（计划于 2027 年 12 月生效）应该能够在不做任何改变的情况下继续实施。"
+    },
+    {
+     "k": "p",
+     "en": "State lawmakers passed their ban in June, and this week were reportedly negotiating over Hochul’s proposed amendments. It seems those negotiations collapsed.",
+     "zh": "州立法者于 6 月通过了禁令，据报道本周正在就 Hochul 提出的修正案进行谈判。看来这些谈判破裂了。"
+    },
+    {
+     "k": "p",
+     "en": "The amendments would have limited the surveillance pricing ban to goods (rather than covering services like ride-hailing) and would have allowed retailers to continue using the practice to offer discounts. In the left-leaning American Prospect, David Dayen wrote that Hochul’s changes would have amounted to “the near-total evisceration” of the ban.",
+     "zh": "这些修正案将限制对商品的监督定价禁令（而不是涵盖叫车等服务），并允许零售商继续使用这种做法提供折扣。大卫·达延 (David Dayen) 在左倾的《美国展望》中写道，霍赫尔的改变将相当于“几乎彻底废除”该禁令。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "db38421563",
+   "topic": "tech",
+   "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+   "source": "TechCrunch",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+   "lang": "en",
+   "score": 1.705,
+   "status": "full",
+   "title_en": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+   "title_zh": "美国联邦航空局举报人称人工智能的推出让空中交通管制员“感到困惑和沮丧”",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+     "zh": "美国联邦航空管理局的一名空中交通管制员表示，一种名为 SMART 系统的人工智能工具的“仓促整合”让他的同事们“感到困惑和沮丧”。"
+    },
+    {
+     "k": "p",
+     "en": "The criticism comes from Michael Rejent, who recently made his complaints public in a whistleblower disclosure to Congress. The disclosure describes multiple incidents this fall where the SMART recommendations supposedly contradicted the recommendations of local experts, leading to the aforementioned confusion and frustration.",
+     "zh": "这些批评来自迈克尔·雷杰特 (Michael Rejent)，他最近在向国会提交的举报信中公开了自己的抱怨。该披露描述了今年秋天发生的多起事件，据称 SMART 建议与当地专家的建议相矛盾，导致上述混乱和沮丧。"
+    },
+    {
+     "k": "p",
+     "en": "Rejent’s lawyers wrote that while he does not dispute the SMART system could be “potentially beneficial,” he alleges it has been “hastily implemented in a manner that is causing greater confusion and additional work for air traffic controllers in the field, which increases risk to the flying public.”",
+     "zh": "Rejent 的律师写道，虽然他并不否认 SMART 系统可能“潜在有益”，但他声称该系统“仓促实施的方式给现场空中交通管制员带来了更大的混乱和额外的工作，从而增加了飞行公众的风险。”"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile, The New York Times reports that FAA Administrator Bryan Bedford has been pushing for a system where AI could assume some air traffic control duties, including the supervision of aircraft at high altitudes.",
+     "zh": "与此同时，《纽约时报》报道称，美国联邦航空管理局局长布莱恩·贝德福德一直在推动建立一种系统，让人工智能可以承担一些空中交通管制职责，包括对高空飞机的监管。"
+    },
+    {
+     "k": "p",
+     "en": "Last month, the FAA imposed a nationwide ground stop, canceling and delaying thousands of flights. Officials blamed routine maintenance and Bedford said there was “zero evidence of anything nefarious and zero evidence of anything AI-related.”",
+     "zh": "上个月，美国联邦航空局在全国范围内实施了地面停飞，导致数千架航班取消或延误。官员们将此归咎于日常维护，贝德福德表示，“没有任何邪恶的证据，也没有任何与人工智能相关的证据。”"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "8373c41501",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/19/stat-letters-to-editor-medical-school-step-1-deramiocel-china-biotech/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2023/11/LettersToEditor_v2_Illustration_MollyFerguson_112723-1024x576.jpg",
+   "lang": "en",
+   "score": 1.646,
+   "status": "full",
+   "title_en": "Opinion: What do students gain from the first two years of medical school?",
+   "title_zh": "观点：学生从医学院的前两年获得了什么？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "First Opinion is STAT’s platform for interesting, illuminating, and provocative articles about the life sciences writ large, written by biotech insiders, health care workers, researchers, and others.",
+     "zh": "First Opinion 是 STAT 的平台，提供有关生命科学的有趣、具有启发性和挑衅性的文章，这些文章由生物技术内部人士、医疗保健工作者、研究人员和其他人撰写。"
+    },
+    {
+     "k": "p",
+     "en": "To encourage robust, good-faith discussion about issues raised in First Opinion essays, STAT publishes selected Letters to the Editor received in response to them. You can submit a Letter to the Editor here, or find the submission form at the end of any First Opinion essay.",
+     "zh": "为了鼓励对第一意见论文中提出的问题进行热烈、善意的讨论，STAT 出版了精选的致编辑信函，以回应这些问题。您可以在此处向编辑提交一封信，或在任何第一意见文章末尾找到提交表格。"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“Medical school should start after students take the Step 1 exam,” by Rachel E. Fabi and Amy Caruso Brown",
+     "zh": "“医学院应该在学生参加第一步考试后开始”，作者：Rachel E. Fabi 和 Amy Caruso Brown"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "As a first-year medical student just beginning my training, I was struck by this article, which I think is a much-needed wakeup call to the medical school establishment. For too long medical education has been profoundly outdated. As costs rise precipitously and new limits on federal loans take hold, we need to take a hard look at whether an education model that was built for the last century is really the best way to train new doctors.",
+     "zh": "作为一名刚刚开始训练的一年级医学生，我对这篇文章感到震惊，我认为这是对医学院机构的一个急需的警钟。长期以来，医学教育已经严重过时了。随着成本急剧上升和联邦贷款新限制的实施，我们需要认真审视上个世纪建立的教育模式是否真的是培训新医生的最佳方式。"
+    },
+    {
+     "k": "p",
+     "en": "I face this absurdity every day. Each morning I attend lectures that 80% of my class chooses not to show up for. Most sessions are recorded and optional. They can be viewed at our leisure online or skipped all together. By the time we begin studying organ systems in the spring many students will almost entirely disengage from in-person learning and spend the next year largely learning from third-party online resources and flash card apps that can be purchased for under $1,000.",
+     "zh": "我每天都面对这种荒谬。每天早上我都会参加一些班级 80% 的学生选择不参加的讲座。大多数会议都是录音的并且是可选的。我们可以在闲暇时在线查看它们，也可以一起跳过。当我们在春季开始研究器官系统时，许多学生将几乎完全脱离面对面学习，并在接下来的一年里主要从第三方在线资源和闪存卡应用程序中学习，这些资源的购买价格不到 1,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "This bizarre ritual is actually a rational response by students to the incentives that place all of the weight of the first two years of medical training on the Step 1 exam. After all, how can the random lecturers cobbled together by any one medical school compete with the entire internet?",
+     "zh": "这种奇怪的仪式实际上是学生们对将前两年医学培训的全部重点放在第一步考试上的激励措施的理性反应。毕竟，任何一所医学院随机拼凑的讲师如何能与整个互联网竞争呢？"
+    },
+    {
+     "k": "p",
+     "en": "While there are some mandatory small-group learning sessions and opportunities to practice with physicians and standardized patients, these moments make up a small fraction of our time during the first 18 months. Medical schools will try to adjust their curriculums to stay relevant, but I agree with the authors that we should actually take this opportunity to shorten the in-person medical school program. We should allow students the opportunity to complete the preclinical basics before attending medical school, instead of asking them to fork over heavy tuition payments for the privilege of watching the equivalent of glorified YouTube videos from their bedrooms. Alternatively medical schools will need to make a more convincing argument that two years of rote memorization, most of which is already done largely online and solo, is worth $80,000 per year.",
+     "zh": "虽然有一些强制性的小组学习课程以及与医生和标准化患者一起练习的机会，但这些时刻只占我们前 18 个月时间的一小部分。医学院将尝试调整其课程以保持相关性，但我同意作者的观点，即我们实际上应该借此机会缩短医学院的面对面课程。我们应该让学生有机会在进入医学院之前完成临床前基础知识，而不是要求他们支付巨额学费，以获得在卧室里观看类似 YouTube 视频的特权。另外，医学院需要提出更有说服力的论据，证明两年的死记硬背（其中大部分已经主要在网上和单独完成）每年价值 80,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "— Jeremy Brownstein, Columbia Medical School",
+     "zh": "— 杰里米·布朗斯坦，哥伦比亚医学院"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "In their recent STAT article, Rachel Fabi and Amy Caruso Brown offer a provocative, but flawed, solution to several serious problems associated with medical education. These problems include escalating tuition costs, rising student debt, decreasing attendance at in-person lectures, and an increased reliance on third-party resources designed to prepare students for the USMLE Step 1 examination. To address these issues, the authors suggest that foundational biomedical sciences be dissociated from medical school. They propose a model in which prospective students prepare for Step 1 by learning the science inherent to medical training independently or through certificate, undergraduate, or master’s programs, and be admitted to medical school after they have passed the examination.",
+     "zh": "在他们最近的 STAT 文章中，Rachel Fabi 和 Amy Caruso Brown 为与医学教育相关的几个严重问题提供了一个具有争议性但存在缺陷的解决方案。这些问题包括学费上涨、学生债务增加、面对面讲座的出席率下降以及对旨在帮助学生准备 USMLE Step 1 考试的第三方资源的依赖增加。为了解决这些问题，作者建议将基础生物医学科学与医学院分离。他们提出了一种模式，即未来的学生通过独立学习医学培训固有的科学知识或通过证书、本科或硕士课程为第一步做准备，并在通过考试后进入医学院。"
+    },
+    {
+     "k": "p",
+     "en": "The authors argue that this model would shorten medical training, thereby reducing the financial burden of medical education (although they recognize potential costs associated with preparatory programs). The proposed model would also alleviate the stigma and negative impact of failing Step 1 on acceptance to residency programs and allow medical schools to focus on teaching students “how to be a doctor.”",
+     "zh": "作者认为，这种模式将缩短医学培训时间，从而减轻医学教育的经济负担（尽管他们认识到与预科课程相关的潜在成本）。拟议的模式还将减轻因第一步失败而无法接受住院医师计划的耻辱和负面影响，并使医学院能够专注于教导学生“如何成为一名医生”。"
+    },
+    {
+     "k": "p",
+     "en": "Although Fabi and Caruso Brown identify several important issues associated with contemporary medical education, we believe that they examine these issues through a narrow lens and as a result, ultimately draw an inappropriate conclusion.",
+     "zh": "尽管法比和卡鲁索·布朗指出了与当代医学教育相关的几个重要问题，但我们相信他们通过狭隘的视角审视这些问题，最终得出了不恰当的结论。"
+    },
+    {
+     "k": "p",
+     "en": "The model proposed by Fabi and Caruso Brown is based on the supposition that the principal purpose of foundational science in medical education is to provide the information necessary to pass the Step 1 examination. This is a false premise. Foundational science is not a mere prerequisite for medical education. It provides the intellectual scaffold that allows physicians to understand disease, interpret clinical observations, reason through unfamiliar problems, generate new discoveries, and incorporate these discoveries into practice. Rather than separating science from clinical medicine, we argue that medical education should integrate the two more completely.",
+     "zh": "Fabi 和 Caruso Brown 提出的模型基于这样的假设：医学教育中基础科学的主要目的是提供通过第一步考试所需的信息。这是一个错误的前提。基础科学不仅仅是医学教育的先决条件。它提供了知识支架，使医生能够理解疾病、解释临床观察、推理不熟悉的问题、产生新的发现并将这些发现运用到实践中。我们认为医学教育不应将科学与临床医学分开，而是应该将两者更完整地结合起来。"
+    },
+    {
+     "k": "p",
+     "en": "Numerous studies have demonstrated that foundational sciences are best learned when integrated with clinical medicine. The ability to draw explicit connections between biomedical mechanisms and clinical medicine improves the retention of clinical knowledge and enhances diagnostic skills. An integrated learning environment, which would not be possible in Step 1 preparation programs, contributes to professional identity formation and enhances scientific discovery and research.",
+     "zh": "大量研究表明，基础科学与临床医学相结合才能得到最好的学习。在生物医学机制和临床医学之间建立明确联系的能力可以提高临床知识的保留并提高诊断技能。综合学习环境有助于专业身份的形成并加强科学发现和研究，这在第一步准备课程中是不可能的。"
+    },
+    {
+     "k": "p",
+     "en": "Just as clinical medicine derives its roots from scientific mechanisms, it also serves as a muse for translational research that generates new treatments to improve patient outcomes. Fabi and Caruso Brown correctly observe that some students turn to commercial Step 1 resources in lieu of attending pre-clerkship faculty lectures. They take this as evidence that the current teaching of foundational science education is inefficient and further argue that medical school should not be about “how to pass a test.” Unfortunately, the authors interpret the use of commercial resources to create the false dichotomy that learning foundational science and learning how to be a doctor are competing objectives. We feel strongly that this is not correct.",
+     "zh": "正如临床医学源于科学机制一样，它也是转化研究的缪斯，旨在产生新的治疗方法以改善患者的治疗效果。法比和卡鲁索·布朗正确地观察到，一些学生转向商业第一步资源，而不是参加实习前教师讲座。他们以此作为当前基础科学教育教学效率低下的证据，并进一步认为医学院不应该是“如何通过考试”。不幸的是，作者对商业资源的使用进行了解释，从而造成了错误的二分法，即学习基础科学和学习如何成为一名医生是相互竞争的目标。我们强烈认为这是不正确的。"
+    },
+    {
+     "k": "p",
+     "en": "Foundational science is a critical part of learning to be a physician. Consequently, we believe that it is not a matter of abandoning the sciences, but rather altering the way that they are taught.",
+     "zh": "基础科学是学习成为一名医生的关键部分。因此，我们认为这不是放弃科学的问题，而是改变科学的教学方式。"
+    },
+    {
+     "k": "p",
+     "en": "We contend that the appropriate response to the stated shortcomings of traditional curricula is not to divorce the foundational sciences from clinical training. Rather, it is to integrate the two more fully, teaching them side-by-side from the beginning of medical school throughout the continuum of clinical education. Such an integrated approach better prepares physicians for a career in which medical knowledge will continually change. A student can memorize current treatment algorithms, but many of them will change or be rendered completely obsolete in the future. Foundational sciences provide the information and scaffold that underlies clinical reasoning and is necessary to understand how therapies work, determine whether new evidence is biologically plausible, and adapt to emerging or unfamiliar medical issues. As such, the biomedical sciences provide the foundation for lifelong learning and continuous improvement.",
+     "zh": "我们认为，对传统课程的上述缺点的适当回应不是将基础科学与临床培训分开。相反，它是将两者更充分地结合起来，从医学院开始到临床教育的整个过程中并行教学。这种综合方法可以更好地帮助医生为医学知识不断变化的职业做好准备。学生可以记住当前的治疗算法，但其中许多算法在未来将会改变或完全过时。基础科学提供了临床推理基础的信息和支架，对于理解治疗如何发挥作用、确定新证据在生物学上是否合理以及适应新出现或不熟悉的医学问题是必要的。因此，生物医学科学为终身学习和持续进步提供了基础。"
+    },
+    {
+     "k": "p",
+     "en": "There are other dangers in shifting Step 1 to a prerequisite for medical school. Fabi and Caruso Brown acknowledge that their proposal could move Step 1 preparation into undergraduate education, encouraging “increasingly intensive and competitive” pre-med programs. In the post-Covid pandemic era, many undergraduate institutions are already struggling to bridge learners who matriculate from secondary education with declining STEM scores into graduate programs.",
+     "zh": "将第一步转变为医学院的先决条件还存在其他危险。法比和卡鲁索·布朗承认，他们的建议可以将第一步准备转移到本科教育中，鼓励“日益强化和竞争性”的医学预科课程。在后新冠疫情大流行时代，许多本科院校已经在努力将 STEM 分数下降的中等教育学生转入研究生课程。"
+    },
+    {
+     "k": "p",
+     "en": "Thus, it is not clear that undergraduate institutions are equipped to incorporate this additional curricular burden. The proposal could also decrease the socioeconomic diversity of medical school classes by favoring students with the financial resources to participate in costly postbaccalaureate Step 1 preparation programs.",
+     "zh": "因此，尚不清楚本科院校是否有能力承担这种额外的课程负担。该提案还可以通过让学生有经济资源参加昂贵的学士学位后第一步准备项目来减少医学院班级的社会经济多样性。"
+    },
+    {
+     "k": "p",
+     "en": "More fundamentally, making passage of Step 1 the gateway to medical education reduces the sciences to a collection of testable facts to be mastered for a standardized examination. Prospective students would be incentivized to focus only on those facts that are necessary to pass the test, rather than seeing science as inherent part of clinical understanding.",
+     "zh": "更根本的是，通过第一步成为医学教育的门户，将科学简化为一系列可测试的事实，以便通过标准化考试掌握。未来的学生将被激励只关注通过测试所必需的那些事实，而不是将科学视为临床理解的固有部分。"
+    },
+    {
+     "k": "p",
+     "en": "The problems that Fabi and Caruso Brown identify are significant and should prompt reform, but not the reform that they propose. Medical schools need to reconsider ineffective learning modalities, unnecessary scientific detail in the pre-clerkship phase and often too little in the clinical workplace, curricular inefficiency, high tuition costs, and the disproportionate influence of licensing examinations. However, the fact that some students prefer not to attend lectures and rely too heavily on commercial Step 1 aids should not be taken as evidence that medical schools no longer need to incorporate strong foundational science education into their curricula. The better approach is to develop genuinely integrated curricula in which foundational science and clinical medicine reinforce each other to improve our understanding of human health, disease, and treatments.",
+     "zh": "法比和卡鲁索·布朗指出的问题很重要，应该促使改革，但不是他们提议的改革。医学院需要重新考虑无效的学习方式、实习前阶段不必要的科学细节以及临床工作场所中的科学细节往往太少、课程效率低下、学费高昂以及执照考试的不成比例的影响。然而，一些学生不愿意参加讲座并过于依赖商业第一步辅助工具的事实不应被视为医学院不再需要将强大的基础科学教育纳入其课程的证据。更好的方法是开发真正综合的课程，使基础科学和临床医学相互加强，以提高我们对人类健康、疾病和治疗的理解。"
+    },
+    {
+     "k": "p",
+     "en": "The notion that foundational science is an obstacle standing between students and clinical medicine is misguided at best and is certainly outdated in the post-genomic era. Dissociating science from medical education is an unhealthy prescription. Properly integrated, foundational science provides the framework for the practice of medicine in the 21st century and beyond.",
+     "zh": "认为基础科学是学生和临床医学之间的障碍的观念充其量是错误的，而且在后基因组时代肯定已经过时了。将科学与医学教育分开是不健康的处方。适当整合的基础科学为 21 世纪及以后的医学实践提供了框架。"
+    },
+    {
+     "k": "p",
+     "en": "— Neil Osheroff, Ph.D., Vanderbilt University School of Medicine; Kelly M. Quesnelle, Ph.D., Xavier Ochsner College of Medicine; Carol Nichols, Ph.D., Methodist University-Cape Fear Valley Health School of Medicine; Kimberly B. Dahlman, Ph.D., Vanderbilt University Medical Center; Alana D. Newell, Ph.D., Baylor College of Medicine; Peter G.M. de Jong, Ph.D., Leiden University Medical Center; and Aviad Haramati, Ph.D., Georgetown University School of Medicine are all current or past leaders of the International Association of Medical Science Educators. Nichols, Quesnelle, Dahlman, and Newell are the president, president-elect, treasurer, and secretary, respectively, and Osheroff, de Jong, and Haramati are past-presidents. Views presented here are those of the authors and do not represent the views of their institutions.",
+     "zh": "— Neil Osheroff，博士，范德比尔特大学医学院； Kelly M. Quesnelle，博士，泽维尔·奥克斯纳医学院；卡罗尔·尼科尔斯 (Carol Nichols) 博士，卫理公会大学开普恐惧谷健康医学院； Kimberly B. Dahlman，博士，范德比尔特大学医学中心； Alana D. Newell，博士，贝勒医学院；彼得·G.M. de Jong，博士，莱顿大学医学中心；乔治敦大学医学院的 Aviad Haramati 博士都是现任或前任国际医学科学教育者协会的领导人。尼科尔斯、奎斯内尔、达尔曼和纽厄尔分别担任主席、候任主席、财务主管和秘书，奥谢罗夫、德容和哈拉马蒂担任前任主席。这里提出的观点是作者的观点，并不代表其机构的观点。"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“In blocking deramiocel, FDA betrayed the rare disease community,” by Catherine Jayasuriya",
+     "zh": "“在阻止 deramiocel 的过程中，FDA 背叛了罕见病界”，作者：Catherine Jayasuriya"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "In her Nov. 30 STAT opinion piece, Catherine Jayasuriya defensively describes HOPE-2 and HOPE-3 as “gold-standard trials,” conducted blindly with placebo controls and published in The Lancet.",
+     "zh": "在 Catherine Jayasuriya 于 11 月 30 日发表的 STAT 评论文章中，Catherine Jayasuriya 辩解地将 HOPE-2 和 HOPE-3 描述为“黄金标准试验”，采用安慰剂对照盲目进行，并发表在《柳叶刀》上。"
+    },
+    {
+     "k": "p",
+     "en": "But publication in a prestigious journal does not establish trial validity or proper trial conduct. (An example of this would be the NEJM’s publication of the pivotal trial for Tavneos/avacopan that was later retracted.)",
+     "zh": "但在著名期刊上发表并不能证明试验的有效性或适当的试验行为。 （一个例子是 NEJM 发表的 Tavneos/avacopan 关键试验，但后来被撤回。）"
+    },
+    {
+     "k": "p",
+     "en": "The FDA’s Nov. 20 complete response letter (CRL) documented serious deficiencies in HOPE-3. BIMO inspections identified failures to follow prespecified unblinding procedures, inadequate and retroactive documentation, and an undocumented change to the futility boundary one day before a Data and Safety Monitoring Board meeting. Two Capricor employees also had access to systems that contained unblinded clinical data, in violation of the study’s blinding plans.",
+     "zh": "FDA 11 月 20 日的完整回复函 (CRL) 记录了 HOPE-3 的严重缺陷。 BIMO 检查发现，在数据和安全监测委员会会议前一天，未遵循预先规定的揭盲程序、不充分且追溯性的文件记录以及对无效边界的无记录变更。两名 Capricor 员工还可以访问包含非盲临床数据的系统，这违反了该研究的盲法计划。"
+    },
+    {
+     "k": "p",
+     "en": "The FDA concluded these violations compromised the validity, reliability, and interpretability of HOPE-3. The FDA also identified post hoc changes to endpoint definitions and analyses that favored deramiocel; for example, the sponsor’s analysis assigned the worst observed outcome to one placebo participant while removing improved scores from another. Using prespecified methods, the FDA found no statistically significant difference from placebo for HOPE-3’s primary PUL 2.0 endpoint or key secondary LVEF endpoint at 12 months. Regarding HOPE-2, FDA concluded that it failed to demonstrate efficacy on its prespecified primary and secondary endpoints and that its numerous exploratory and non-prespecified secondary endpoints lacked prespecified hypothesis testing and multiplicity adjustment.",
+     "zh": "FDA 的结论是，这些违规行为损害了 HOPE-3 的有效性、可靠性和可解释性。 FDA 还确定了有利于 deramiocel 的终点定义和分析的事后变更；例如，申办者的分析将观察到的最差结果分配给一名安慰剂参与者，同时消除了另一名参与者的改善分数。使用预先指定的方法，FDA 发现 HOPE-3 的主要 PUL 2.0 终点或 12 个月时关键次要 LVEF 终点与安慰剂没有统计学上的显着差异。关于 HOPE-2，FDA 的结论是，它未能证明其预先指定的主要和次要终点的有效性，并且其众多探索性和非预先指定的次要终点缺乏预先指定的假设检验和多重性调整。"
+    },
+    {
+     "k": "p",
+     "en": "Jayasuriya advocates for approval followed by a Phase 4 confirmatory study. However, postmarketing study(ies) cannot substitute for substantial evidence required before approval, especially when pivotal trial conduct has been compromised and efficacy has not been established independently of those deficiencies, hence why FDA instead recommended a new randomized, double-blind, placebo-controlled study.",
+     "zh": "Jayasuriya 主张批准后进行第四阶段验证性研究。然而，上市后研究不能替代批准前所需的大量证据，特别是当关键试验的实施受到损害且疗效尚未独立于这些缺陷而确定时，因此 FDA 转而推荐一项新的随机、双盲、安慰剂对照研究。"
+    },
+    {
+     "k": "p",
+     "en": "Finally, Jayasuriya’s assertion that deramiocel “halted the progression of heart failure” over five years is not true. Capricor alleged that left ventricular ejection fraction (LVEF) remained relatively stable over five years in a small group of HOPE-2 OLE participants, but even if this is true, LVEF remaining stable is not equivalent to “halting the progression of heart failure.” (Editor’s note: This has been corrected on Jayasuriya’s article.)",
+     "zh": "最后，Jayasuriya 声称 deramiocel 在五年内“阻止心力衰竭的进展”的说法并不正确。 Capricor 声称，一小群 HOPE-2 OLE 参与者的左心室射血分数 (LVEF) 在五年内保持相对稳定，但即使这是真的，LVEF 保持稳定并不等于“阻止心力衰竭的进展”。 （编者注：Jayasuriya 的文章对此进行了更正。）"
+    },
+    {
+     "k": "p",
+     "en": "Where Jayasuriya and I can agree is that patients with Duchenne muscular dystrophy urgently need effective treatments, but where we disagree is my belief that they also deserve reliable evidence that these treatments work. Thus, the FDA’s upholding of this standard is not betrayal.",
+     "zh": "Jayasuriya 和我一致认为，杜氏肌营养不良症患者迫切需要有效的治疗，但我们不同意的是，我认为他们也应该得到可靠的证据来证明这些治疗有效。因此，FDA坚持这一标准并不是背叛。"
+    },
+    {
+     "k": "p",
+     "en": "— Kaylin Bower, On a MiSsion for Multiple Sclerosis",
+     "zh": "— Kaylin Bower，《致力于治疗多发性硬化症》"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“Am I a hypocrite for loving football despite CTE?” by Michael Arkush",
+     "zh": "“尽管患有 CTE，我还是热爱足球吗？”作者：迈克尔·阿库什"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "I’m 68 years old, in excellent health other than some structural issues, and played contact football for eight years — four in high school and four in college. Playing size was 5’10” and 170 lbs. I was considered an aggressive cornerback both in terms of coverage and tackling, but I’ll defer on that judgment. It seems over the years that my short-term memory is worsening, but I’ll leave that analysis to my wife of 38 years. I’d be very interested in a chance to diagnose CTE while I’m alive, though I’m not sure what that information would accomplish. I would have hated my parents if they had prevented me from playing football, but I am eternally grateful for the fact that my son never expressed interest.",
+     "zh": "我今年 68 岁，除了一些结构性问题外，身体状况良好，打了八年接触式橄榄球——四年在高中，四年在大学。比赛身高为 5 英尺 10 英寸，体重 170 磅。我在覆盖范围和抢断方面都被认为是一名激进的角卫，但我会推迟这种判断。多年来，我的短期记忆似乎在恶化，但我会把这个分析留给我结婚 38 年的妻子。我对在我还活着的时候诊断 CTE 的机会非常感兴趣，尽管我不确定这些信息会带来什么结果。如果他们有的话，我会恨我的父母。阻止我踢足球，但我永远感激我的儿子从未表达过兴趣。"
+    },
+    {
+     "k": "p",
+     "en": "— Charles Hardiman",
+     "zh": "— 查尔斯·哈迪曼"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“Washington and Beijing are building walls around biotechnology. That’s the wrong approach,” by Michael Kinch",
+     "zh": "“华盛顿和北京正在围绕生物技术筑起围墙。这是错误的做法”，作者：Michael Kinch"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "The investment in research infrastructure Michael Kinch advocates for is much needed, but treating it as a substitute for restrictions on deals that transfer our expertise to China won’t protect the future of American biotechnology.",
+     "zh": "迈克尔·金奇主张的对研究基础设施的投资是非常必要的，但将其视为对将我们的专业知识转移到中国的交易的限制的替代品并不能保护美国生物技术的未来。"
+    },
+    {
+     "k": "p",
+     "en": "He points out that “China increasingly invents and owns while American firms are more prone to take licenses, complete late-stage development, and pay royalties.” This frames the process as a simple division of labor, but we know that the Chinese Communist Party’s ultimate goal is replacement, not partnership. They told us themselves in their five-year plan, released in September, which calls for Chinese-developed first-in-class drugs to make up at least 25% of the global total by 2030. Read alongside what Chinese executives say openly, the aim is to build vertically integrated, government-controlled pharmaceutical companies that make the U.S. dependent on China for access to new medicines.",
+     "zh": "他指出，“中国越来越多地发明和拥有，而美国公司更倾向于获得许可、完成后期开发并支付特许权使用费。”这将这个过程描述为简单的分工，但我们知道中国共产党的最终目标是替代，而不是伙伴关系。他们在 9 月份发布的五年计划中告诉我们，该计划要求到 2030 年，中国开发的一流药物至少占全球总量的 25%。看看中国高管公开的说法，其目标是建立垂直一体化、政府控制的制药公司，使美国在获得新药方面依赖中国。"
+    },
+    {
+     "k": "p",
+     "en": "We can’t accept that drug development is a race we’ve already lost, any more than we can take America’s lead in gene therapy and RNA-based drugs for granted. The licensing model Kinch pointed out as the “open door” works now because China still needs U.S. partners to finish development and reach American patients.",
+     "zh": "我们不能接受药物开发是一场我们已经输掉的竞赛，就像我们不能理所当然地认为美国在基因治疗和基于 RNA 的药物方面处于领先地位一样。金奇指出，“门户开放”的许可模式现在有效，因为中国仍然需要美国合作伙伴来完成开发并到达美国患者手中。"
+    },
+    {
+     "k": "p",
+     "en": "Every cocommercialization, codevelopment, or joint venture deal teaches them to do that on their own. We are giving Chinese firms blueprints for running global trials, winning FDA approval, and selling into the U.S. market, which accounts for up to 78% of global pharmaceutical profits. Once China can run the whole process, it won’t need to license drugs to us. With control over the entire pipeline of pharmaceutical development, it can also easily turn off the tap during a global conflict and refuse access to lifesaving medicines.",
+     "zh": "每一次联合商业化、联合开发或合资交易都教会他们如何自己做到这一点。我们为中国企业提供开展全球试验、获得 FDA 批准以及销往美国市场的蓝图，美国市场占全球制药利润的 78%。一旦中国能够运行整个流程，就不需要向我们发放药品许可。通过控制整个药物开发渠道，它还可以在全球冲突期间轻松关闭水龙头并拒绝获得救命药物。"
+    },
+    {
+     "k": "p",
+     "en": "It’s the same playbook China ran in rare earths: subsidize to undercut on price, let Western firms bring in the capital and know-how, take over the value chain, then weaponize the dependence. If China can weaponize and refuse to export rare earths, imagine what that looks like when it’s a cancer medicine.",
+     "zh": "这与中国在稀土领域的做法是一样的：通过补贴来压低价格，让西方公司引进资本和技术，接管价值链，然后将依赖武器化。如果中国可以武器化并拒绝出口稀土，想象一下当它是一种癌症药物时会是什么样子。"
+    },
+    {
+     "k": "p",
+     "en": "The bipartisan, bicameral Biotech Investment National Security Act would close the door Kinch leaves open, putting biotech licensing and investment deals through national security review — similar to what already covers semiconductors and AI. Treasury would have authority to flag or block deals involving Chinese-run trials, discovery platforms, and biologics manufacturing know-how. Congress should pass it to protect American leadership and the future U.S. biotech ecosystem.",
+     "zh": "两党两院的《生物技术投资国家安全法案》将关上金奇敞开的大门，将生物技术许可和投资交易纳入国家安全审查——类似于已经涵盖半导体和人工智能的审查。财政部将有权标记或阻止涉及中国开展的试验、发现平台和生物制剂制造技术的交易。国会应该通过它，以保护美国的领导地位和未来的美国生物技术生态系统。"
+    },
+    {
+     "k": "p",
+     "en": "— Sal Nuzzo, executive director of Consumers Defense",
+     "zh": "— Sal Nuzzo，消费者保护组织执行董事"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“Six governors: ‘The federal government has abdicated its responsibility’ on measles,” by Gavin Newsom, Ned Lamont, Matt Meyer, JB Pritzker, Mikie Sherrill, and Josh Stein",
+     "zh": "“六位州长：‘联邦政府在麻疹问题上放弃了责任’”，作者：Gavin Newsom、Ned Lamont、Matt Meyer、JB Pritzker、Mikie Sherrill 和 Josh Stein"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "The Dec. 8 First Opinion article by the governors of California, Connecticut, Delaware, Illinois, New Jersey, and North Carolina about the measles crisis sounds the alarm for all of us who do not want anyone to suffer the illness and death that come with vaccine-preventable diseases.",
+     "zh": "加利福尼亚州、康涅狄格州、特拉华州、伊利诺伊州、新泽西州和北卡罗来纳州州长于 12 月 8 日发表的有关麻疹危机的《第一意见》文章为我们所有人敲响了警钟，因为我们不希望任何人遭受疫苗可预防疾病带来的疾病和死亡。"
+    },
+    {
+     "k": "p",
+     "en": "To replace the current confusion and fear parents are experiencing about vaccines, volunteers for Grandparents for Vaccines across the country are sharing true stories about the devastating pain, disability, and loss families and communities lived through when polio, pertussis, and measles ran rampant. There is Joan in California, who was on the front lines of the 1990-1991 measles outbreak in Long Beach and saw firsthand how devastating measles was to families and to the hospital where she worked as an infection preventionist.",
+     "zh": "为了消除父母目前对疫苗的困惑和恐惧，全国各地祖父母疫苗项目的志愿者正在分享真实的故事，讲述小儿麻痹症、百日咳和麻疹猖獗时家庭和社区所经历的毁灭性痛苦、残疾和损失。加利福尼亚州的琼 (Joan) 曾在 1990 年至 1991 年长滩麻疹爆发的前线工作，亲眼目睹了麻疹对家庭和她担任感染预防员的医院造成的毁灭性影响。"
+    },
+    {
+     "k": "p",
+     "en": "As trusted storytellers, our volunteers are filling a gap for anyone who did not live through these illnesses. The measles vaccine was introduced in 1963 and for people like me born after that time, the vaccines have been so effective that they erased not only the diseases and devastation, they erased our collective memory of them. Before joining Grandparents for Vaccines, I had never heard about those “bad old days” before vaccines were widely available, but our volunteers have made them real to me, and to millions. We do not want to return to those times. States are stepping up their measles response where there are cases, but for some of us, it feels like a ticking time bomb. Here in New Jersey, where I live, beyond a few cases that were expertly traced and contained by our public health workforce, measles has been something we read about happening in other states. But, as the governors note, these illnesses know no state, county, or community borders. We must all be vigilant right now and use storytelling and more to keep all of our grandchildren safe.",
+     "zh": "作为值得信赖的故事讲述者，我们的志愿者正在为那些没有经历过这些疾病的人填补空白。麻疹疫苗于 1963 年推出，对于像我这样在那之后出生的人来说，疫苗非常有效，不仅消除了疾病和破坏，还消除了我们对它们的集体记忆。在加入疫苗祖父母组织之前，我从未听说过疫苗广泛普及之前的那些“糟糕的过去”，但我们的志愿者让它们对我和数百万人来说是真实的。我们不想回到那个时代。在出现麻疹病例的地方，各州正在加强麻疹应对措施，但对我们中的一些人来说，这感觉就像一颗定时炸弹。在我居住的新泽西州，除了我们的公共卫生人员熟练追踪和控制的一些病例外，我们还了解到其他州也发生过麻疹。但是，正如州长们指出的那样，这些疾病没有州、县或社区的边界。我们现在必须保持警惕，并利用讲故事等方式来确保我们所有孙辈的安全。"
+    },
+    {
+     "k": "p",
+     "en": "— Kimberly Boller, Grandparents for Vaccines",
+     "zh": "— Kimberly Boller，疫苗祖父母"
+    },
+    {
+     "k": "h",
+     "en": "The story",
+     "zh": "故事"
+    },
+    {
+     "k": "h",
+     "en": "“Our new research shows there is a path out of distrust in public health,” by Patrick Ruffini and J. Stephen Morrison",
+     "zh": "“我们的新研究表明，有一条摆脱对公共卫生不信任的途径，”帕特里克·鲁菲尼和 J. 斯蒂芬·莫里森"
+    },
+    {
+     "k": "h",
+     "en": "The response",
+     "zh": "回应"
+    },
+    {
+     "k": "p",
+     "en": "Ruffini and Morrison’s article appears to be predicated on the idea that Covid is some kind of origin for large-scale distrust in medicine, but I really think it is not. Some of us have spent decades watching and critiquing medical disinformation peddlers, and there really is nothing new here. The narrative has always been the same: charlatans make bold claims, often targeting the desperate and vulnerable. Medical science denounces the bold claims as unsupported, and this is portrayed as suppression. Medical science then tests the bold claims and finds them to be exaggerated or fraudulent, and this is taken as validation by the charlatans.",
+     "zh": "鲁菲尼和莫里森的文章似乎基于这样一种观点，即新冠病毒是对医学大规模不信任的某种根源，但我真的认为事实并非如此。我们中的一些人花了几十年的时间观察和批评医疗虚假信息兜售者，这确实不是什么新鲜事。故事总是一样的：江湖骗子提出大胆的主张，通常针对的是绝望和弱势群体。医学界谴责这些大胆的主张没有根据，这被描述为压制。然后医学检验这些大胆的说法，发现它们被夸大或欺诈，而这被江湖骗子视为验证。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f31ab281f5",
+   "topic": "bio",
+   "url": "https://www.nature.com/articles/d41586-026-04164-y",
+   "source": "Nature",
+   "image": "https://media.nature.com/lw1200/magazine-assets/d41586-026-04164-y/d41586-026-04164-y_54110042.png",
+   "lang": "en",
+   "score": 1.566,
+   "status": "full",
+   "title_en": "100 Years of Attenborough: a festive song by Nature",
+   "title_zh": "阿滕伯勒诞辰 100 周年：一首大自然的节日歌曲",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "This year saw the 100th birthday of famed naturalist Sir David Attenborough. His works have inspired generations of scientists and more than a few species to be named after him. So, in recognition of his influence, Nature created a song about some of the creatures and creations that have been named in his honour. To the tune of the 12 Days of Christmas, this is 100 Years of Attenborough.",
+     "zh": "今年是著名博物学家大卫·阿滕伯勒爵士的 100 岁生日。他的作品启发了一代又一代的科学家，并有不少物种以他的名字命名。因此，为了表彰他的影响，大自然创作了一首关于一些以他的名字命名的生物和造物的歌曲。在圣诞节 12 天的曲调中，这是爱登堡 100 周年。"
+    },
+    {
+     "k": "p",
+     "en": "doi: https://doi.org/10.1038/d41586-026-04164-y",
+     "zh": "doi：https://doi.org/10.1038/d41586-026-04164-y"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "742f3d53a4",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AP26339548077858-1024x576.jpg",
+   "lang": "en",
+   "score": 1.332,
+   "status": "full",
+   "title_en": "STAT+: Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare’s Brian Thompson",
+   "title_zh": "STAT+：Luigi Mangione 因杀害 UnitedHealthcare 的 Brian Thompson 而被判处 35 年以上监禁",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "NEW YORK — Luigi Mangione was sentenced to more than 35 years in prison on Friday for stalking and killing UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court that their loved one wasn’t a symbol of corporate greed and didn’t deserve to be gunned down on a Manhattan sidewalk.",
+     "zh": "纽约——周五，路易吉·曼吉奥内 (Luigi Mangione) 因跟踪并杀害联合医疗保健首席执行官布莱恩·汤普森 (Brian Thompson) 被判处 35 年以上监禁。汤普森的家人含泪告诉法庭，他们的亲人不是企业贪婪的象征，不应该在曼哈顿人行道上被枪杀。"
+    },
+    {
+     "k": "p",
+     "en": "Mangione, 28, pleaded guilty in August to federal stalking-to-kill charges, admitting he trailed Thompson, 50, to UnitedHealth Group’s annual investor conference then shot him on Dec. 4, 2024.",
+     "zh": "28 岁的 Mangione 在 8 月承认了联邦跟踪杀人指控，承认自己尾随 50 岁的 Thompson 参加联合健康集团的年度投资者会议，然后于 2024 年 12 月 4 日开枪射杀了他。"
+    },
+    {
+     "k": "p",
+     "en": "The shooting rattled corporate America and tapped into the public’s anger over the U.S. health insurance industry.",
+     "zh": "这起枪击事件震惊了美国企业界，并引发了公众对美国医疗保险业的愤怒。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "068b66549e",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/18/fda-proposes-rule-to-speed-up-clinical-trials/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2025/02/AdobeStock_521699095_Editorial_Use_Only-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.219,
+   "status": "full",
+   "title_en": "STAT+: FDA proposes rule to speed up clinical trials, names participants in pilot program",
+   "title_zh": "STAT+：FDA 提出加速临床试验的规则，指定试点项目参与者",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — Food and Drug Administration officials announced a proposed rule on Friday to speed up clinical trials and named nine companies that will participate in a pilot program also aimed at reducing development timelines for early-stage clinical trials by six to 12 months.",
+     "zh": "华盛顿——美国食品和药物管理局官员周五宣布了一项加速临床试验的拟议规则，并指定了九家公司参与试点计划，该计划也旨在将早期临床试验的开发时间缩短 6 至 12 个月。"
+    },
+    {
+     "k": "p",
+     "en": "The efforts are part of the Department of Health and Human Services’ Operation TrialBlazer, which was launched in June and is aimed at making it faster and easier for companies to get to the clinical trial stage of testing treatments. The newly proposed rule specifically seeks to accelerate the FDA’s Investigational New Drug pathway, which includes drugs that have not been approved for marketing yet and require specific permissions to ship across state lines and start clinical trials.",
+     "zh": "这些努力是卫生与公众服务部 TrialBlazer 行动的一部分，该行动于 6 月启动，旨在让公司更快、更轻松地进入测试治疗的临床试验阶段。新提议的规则特别旨在加速 FDA 的研究性新药途径，其中包括尚未批准上市且需要特定许可才能跨州运输并开始临床试验的药物。"
+    },
+    {
+     "k": "p",
+     "en": "“By updating these regulations, we help to reduce regulatory uncertainty and remove the perceived barriers to adopting new approaches that can, and we anticipate this will improve trial access for participants,” Michael Davis, director of the agency’s Center for Drug Evaluation and Research, told reporters on a call.",
+     "zh": "“通过更新这些法规，我们帮助减少监管不确定性，并消除采用新方法的障碍，我们预计这将改善参与者的试验机会，”该机构药物评估和研究中心主任迈克尔戴维斯在电话中告诉记者。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "d28a5b66f5",
+   "topic": "ai",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.926,
+   "status": "excerpt",
+   "title_en": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "title_zh": "告诉 HN：LinkedIn 正在利用欺诈手段来销售溢价",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a request queue that you can view. Previously, you could see who requested which service in this queue. Recently, LinkedIn made this list available for only premium users. However, you still get notifications with the name of the person and what service they requested from you. Once this person sends a",
+     "zh": "我提供“服务”——LinkedIn 提供的一项功能，用于在您的个人资料中展示人们可以与您联系的服务，例如。咨询、开发、设计。这是任意的。您可以拥有多种服务产品。对于其中的每一个，人们都可以“请求”服务。这将进入您可以查看的请求队列。以前，您可以查看谁请求了此队列中的哪个服务。最近，LinkedIn 只向高级用户提供此列表。但是，您仍然会收到包含此人姓名以及他们向您请求的服务的通知。一旦此人发送了"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "dbac23fc74",
+   "topic": "ai",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.903,
+   "status": "excerpt",
+   "title_en": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "title_zh": "告诉 HN：Opus 5.5 拒绝处理任何“与生物学相关”的代码",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for about two months. Many people in our institute signed up for the same package as well. The quality deteriorated massively couple days ago though. Opus 5.5 just refuses to touch any of my code with a stick.",
+     "zh": "我是一名博士后，从事生物医学研究。我们的团队专注于人类血细胞的计算分析，并定期根据我们的数据训练深度学习模型。一段时间以来，我的大部分代码都使用 OpenAI 和 OpenCode。最近，我们推出了 Claude For Science，科学团队可以享受 100 美元的大幅折扣。这是一个非常好的交易，并且在大约两个月的时间里效果很好。我们研究所的许多人也报名参加了同一个套餐。不过，几天前质量大幅恶化。 Opus 5.5 只是拒绝用棍子碰我的任何代码。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "75615578b3",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/frontier/ai/anthropic-to-block-pretraining-research-on-next-opus",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/b0d38c57e358221e561f0832c3a363785410ccdc-1672x941.png?w=800&fit=max&fm=jpg&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.649,
+   "status": "excerpt",
+   "title_en": "Anthropic to Block Pretraining Research on Next Opus",
+   "title_zh": "Anthropic 将阻止 Next Opus 的预训练研究",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The blocks will apply by default even to work on small language models. Claude’s apps will switch flagged requests to an older model, while API developers can opt in to that fallback.... Read the full story at The Defiant",
+     "zh": "默认情况下，这些块甚至适用于小型语言模型。 Claude 的应用程序会将标记的请求切换到旧模型，而 API 开发人员可以选择加入该后备......在 The Defiant 阅读完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "5bff23f9c2",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/security/hashstone-challenges-waystone-on-bitcoin-wallet-choice",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/0a24ea9e701e81aa8e8a89ddee5358fde2deddc7-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.642,
+   "status": "excerpt",
+   "title_en": "Hashstone Challenges Waystone on Bitcoin Wallet Choice",
+   "title_zh": "Hashstone 在比特币钱包选择上挑战 Waystone",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The early soft-fork proposal adds P-521 to Hashcover while letting wallets use Schnorr signatures over Bitcoin’s existing curve for everyday spending and set up a separate backup.... Read the full story at The Defiant",
+     "zh": "早期的软分叉提案将 P-521 添加到 Hashcover，同时允许钱包在比特币现有曲线上使用 Schnorr 签名进行日常支出，并设置单独的备份......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "9399662c7e",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/hacks/evaa-freezes-all-lending-pools-after-roughly-1-21-million-exploit",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/341536dc9acdab48bd0859a38623370cabdd727d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.64,
+   "status": "excerpt",
+   "title_en": "EVAA Freezes All Lending Pools After Roughly $1.21 Million Exploit",
+   "title_zh": "EVAA 在利用约 121 万美元后冻结了所有贷款池",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The TON lending protocol says all pool operations remain paused and warns that displayed tsTON balances may be inaccurate.... Read the full story at The Defiant",
+     "zh": "TON 借贷协议表示所有矿池操作仍处于暂停状态，并警告显示的 tsTON 余额可能不准确......在 The Defiant 阅读全文"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "a353d956cb",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/hacks/velo-halts-bridge-with-partner-after-unauthorized-transfers",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/53816a651901f63add13c12b346cb9c2d168c9a9-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.639,
+   "status": "excerpt",
+   "title_en": "Velo Halts Bridge With Partner After Unauthorized Transfers",
+   "title_zh": "未经授权的转让后，Velo 停止与合作伙伴的桥梁",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Velo Labs says 829.2 million VELO moved from a partner’s Stellar account. It’s checking whether reserves cover tokens already bridged to other chains.... Read the full story at The Defiant",
+     "zh": "Velo Labs 表示，8.292 亿个 VELO 从合作伙伴的 Stellar 账户转移。它正在检查储备是否涵盖已经桥接至其他链的代币……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
