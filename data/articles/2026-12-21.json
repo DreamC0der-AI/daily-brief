@@ -1,0 +1,2815 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T01:26:51+00:00",
+ "items": [
+  {
+   "id": "a0e914825c",
+   "topic": "ai",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "source": "paul.koeck.dev",
+   "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+   "lang": "en",
+   "score": 3.238,
+   "status": "full",
+   "title_en": "I got a live feed of everyone's Gemini chat titles",
+   "title_zh": "我收到了每个人的双子座聊天标题的实时动态",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Say I know the ID of one of your Gemini chats. Can I do anything with it?",
+     "zh": "假设我知道你的一个 Gemini 聊天记录的 ID。我可以用它做点什么吗？"
+    },
+    {
+     "k": "p",
+     "en": "That’s roughly what I was trying to figure out. I was poking around gemini.google.com, Google’s AI chat app, doing some pretty standard IDOR checks.",
+     "zh": "这大致就是我想要弄清楚的。我在浏览gemini.google.com（谷歌的人工智能聊天应用程序），做了一些非常标准的 IDOR 检查。"
+    },
+    {
+     "k": "p",
+     "en": "Turns out I could skip the whole “say I know the ID” bit.",
+     "zh": "结果我可以跳过整个“说我知道 ID”部分。"
+    },
+    {
+     "k": "p",
+     "en": "Gemini would happily send it to me. And it would throw in the title of the chat while the task was still running.",
+     "zh": "双子座很乐意将其发送给我。当任务仍在运行时，它会添加聊天标题。"
+    },
+    {
+     "k": "h",
+     "en": "Why is my user ID in there?",
+     "zh": "为什么我的用户 ID 在那里？"
+    },
+    {
+     "k": "p",
+     "en": "Some things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update.",
+     "zh": "有些事情你要求双子座做需要一段时间。您可以去做其他事情，当任务完成时，浏览器会得到更新。"
+    },
+    {
+     "k": "p",
+     "en": "Google has a service for that called Punctual. The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch.",
+     "zh": "谷歌有一项名为 Punctual 的服务。浏览器告诉它它感兴趣的更改，然后 Punctual 将它们返回。谷歌称这种订阅为手表。"
+    },
+    {
+     "k": "p",
+     "en": "What caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID.",
+     "zh": "引起我注意的是 Gemini 如何描述它想要的更新。每个更改都有一个对象路径，基本上是一个键入值的列表。手表可以匹配该路径的起点。就在那里，在我的浏览器要求的部分，是我自己的用户 ID。"
+    },
+    {
+     "k": "p",
+     "en": "Which got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for?",
+     "zh": "这让我想知道。我是否只看到自己的更新，因为这些是我唯一被允许看到的更新？或者它们只是我的浏览器要求的唯一的？"
+    },
+    {
+     "k": "h",
+     "en": "Well, that worked",
+     "zh": "嗯，这有效"
+    },
+    {
+     "k": "p",
+     "en": "I left out the filter for my account. I figured I’d get an error.",
+     "zh": "我遗漏了我帐户的过滤器。我想我会得到一个错误。"
+    },
+    {
+     "k": "p",
+     "en": "The watch opened just fine. Then updates started coming in for chats that weren’t mine.",
+     "zh": "手表打开得很好。然后，不属于我的聊天内容开始出现更新。"
+    },
+    {
+     "k": "p",
+     "en": "Same feed.",
+     "zh": "相同的饲料。"
+    },
+    {
+     "k": "p",
+     "en": "There were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out.",
+     "zh": "我的概念验证中有四个 HTTP 请求。前两个建立了 Punctual 会话并打开了 WebChannel。我收到了一个会话令牌和一个通道 ID，这听起来比实际情况更令人放心。那时我所确定的是，我在各个请求中都是同一个客户。我仍然处于注销状态。"
+    },
+    {
+     "k": "p",
+     "en": "The interesting bit was the watch registration. That’s where the scope of the subscription changed. The actual chat titles came back on a separate request that read from the channel.",
+     "zh": "有趣的是手表注册。这就是订阅范围发生变化的地方。实际的聊天标题是根据从频道读取的单独请求返回的。"
+    },
+    {
+     "k": "p",
+     "en": "And that distinction ended up being pretty useful when I went back to check the fix.",
+     "zh": "当我回去检查修复时，这种区别非常有用。"
+    },
+    {
+     "k": "h",
+     "en": "So where was the access check?",
+     "zh": "那么访问检查在哪里呢？"
+    },
+    {
+     "k": "p",
+     "en": "It was there. I got to see it work.",
+     "zh": "它就在那里。我必须看到它发挥作用。"
+    },
+    {
+     "k": "p",
+     "en": "Punctual gives each object an owner. When I asked for private objects while signed out, I got exactly what I’d expected earlier.",
+     "zh": "准时给每个物品一个主人。当我在注销时请求私人对象时，我得到了我之前所期望的结果。"
+    },
+    {
+     "k": "code",
+     "en": "[16] UNAUTHENTICATED",
+     "zh": "[16] UNAUTHENTICATED"
+    },
+    {
+     "k": "p",
+     "en": "But Gemini’s per-user notifications had their owner set to is_public. My user ID was part of the path Punctual used to match events. It didn’t make those events private.",
+     "zh": "但 Gemini 的每用户通知的所有者设置为 is_public。我的用户 ID 是 Punctual 用于匹配事件的路径的一部分。它并没有使这些活动变得私密。"
+    },
+    {
+     "k": "p",
+     "en": "I also wanted to rule out the service just echoing something I’d sent it. Here’s how the controls in my report played out.",
+     "zh": "我还想排除该服务只是回应我发送的内容。以下是我的报告中的控制措施的效果。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "What I asked for, signed out",
+       "Watch",
+       "What came back"
+      ],
+      [
+       "Private objects",
+       "Rejected",
+       "No stream"
+      ],
+      [
+       "A topic with a typo in it",
+       "Accepted",
+       "Nothing"
+      ],
+      [
+       "A made-up user ID",
+       "Accepted",
+       "Nothing"
+      ],
+      [
+       "The affected Gemini feed",
+       "Accepted",
+       "Chat titles and IDs across accounts"
+      ]
+     ],
+     "zh": [
+      [
+       "我要求的内容已退出",
+       "手表",
+       "回来了什么"
+      ],
+      [
+       "私有对象",
+       "被拒绝",
+       "无流"
+      ],
+      [
+       "一个有错别字的主题",
+       "已接受",
+       "什么都没有"
+      ],
+      [
+       "虚构的用户 ID",
+       "已接受",
+       "什么都没有"
+      ],
+      [
+       "受影响的 Gemini 饲料",
+       "已接受",
+       "跨帐户的聊天标题和 ID"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I used a script to count incoming events. I didn’t read through anyone else’s titles or open their chats.",
+     "zh": "我使用脚本来计算传入事件。我没有阅读其他人的标题或打开他们的聊天记录。"
+    },
+    {
+     "k": "h",
+     "en": "Wait, the title is in the path?",
+     "zh": "等等，标题在路径中？"
+    },
+    {
+     "k": "p",
+     "en": "I’d expect a task update to tell me which chat changed. Maybe a conversation ID, a turn ID and a new status.",
+     "zh": "我希望任务更新能够告诉我哪条聊天记录发生了变化。也许是对话 ID、回合 ID 和新状态。"
+    },
+    {
+     "k": "p",
+     "en": "Have a look at objectPath.parts[2].string in the example below. That’s the actual text of the chat title Gemini generated from the prompt. It was already there when the task was still marked in_progress.",
+     "zh": "看看下面示例中的 objectPath.parts[2].string 。这是根据提示生成的聊天标题 Gemini 的实际文本。当任务仍标记为 in_progress 时，它就已经在那里了。"
+    },
+    {
+     "k": "p",
+     "en": "Pick a row to see its JSON, or hit Replay. I made up the titles, IDs and timings. The field names, types and order of the path components come from the masked event in my report. The trace is abbreviated, just like it was there.",
+     "zh": "选择一行以查看其 JSON，或点击“重播”。标题、ID 和时间都是我编的。路径组件的字段名称、类型和顺序来自我的报告中的屏蔽事件。痕迹被缩短了，就像原来一样。"
+    },
+    {
+     "k": "p",
+     "en": "Try the two rows about the train. Same conversation ID, same turn ID. One says in_progress, the other says completed. So if you counted every event as a separate chat, you’d already be off.",
+     "zh": "尝试关于火车的两行。相同的对话 ID、相同的回合 ID。一个说进行中，另一个说完成。因此，如果您将每个事件都算作一次单独的聊天，那么您就已经离开了。"
+    },
+    {
+     "k": "p",
+     "en": "There’s quite a bit more in there. changeTimeMicros tells you when the change happened. You get a version, flags for direct delivery and replay, and even timestamps for when Spanner committed a write and a tailer picked it up.",
+     "zh": "里面还有很多东西。 changeTimeMicros 告诉您更改发生的时间。您可以获得一个版本、直接交付和重播的标志，甚至是 Spanner 提交写入和 tailer 接收它的时间戳。"
+    },
+    {
+     "k": "p",
+     "en": "But the field I’d really like you to look at is parts[0].",
+     "zh": "但我真正希望您关注的领域是 parts[0]。"
+    },
+    {
+     "k": "h",
+     "en": "The thing about the train ticket",
+     "zh": "关于火车票的那些事儿"
+    },
+    {
+     "k": "p",
+     "en": "If you saw Vienna to Zurich by Train in someone’s Gemini sidebar, you might ask when they’re going on holiday.",
+     "zh": "如果您在某人的 Gemini 侧边栏中看到乘坐火车从维也纳到苏黎世，您可能会问他们什么时候去度假。"
+    },
+    {
+     "k": "p",
+     "en": "Now scroll back up and click Zurich Salary After Tax. Then Notice Period in Austria. Check the first value in the path each time.",
+     "zh": "现在向后滚动并单击苏黎世税后工资。然后是奥地利的通知期。每次检查路径中的第一个值。"
+    },
+    {
+     "k": "p",
+     "en": "Same user.",
+     "zh": "同一用户。"
+    },
+    {
+     "k": "p",
+     "en": "At this point you might be wondering whether they’re coming back.",
+     "zh": "此时您可能想知道他们是否会回来。"
+    },
+    {
+     "k": "p",
+     "en": "That first value was a stable pseudonymous identifier. It didn’t give me a name, but it did tell me I could leave the basil plant out of the story.",
+     "zh": "第一个值是一个稳定的假名标识符。它没有给我名字，但它确实告诉我可以将罗勒植物从故事中剔除。"
+    },
+    {
+     "k": "p",
+     "en": "And this worked across accounts. Anyone whose chat generated a title-bearing update on that Gemini feed could show up in the same subscription. I didn’t have to pick someone first or get them to click anything.",
+     "zh": "这适用于多个帐户。任何在 Gemini feed 上通过聊天生成带有标题的更新的人都可以出现在同一个订阅中。我不必先选择某人或让他们点击任何内容。"
+    },
+    {
+     "k": "p",
+     "en": "To be clear, the events didn’t contain full prompts or Gemini’s replies. I couldn’t pull up someone’s entire chat history from this feed. But think about why Gemini gives your chats titles in the first place. You’re supposed to be able to tell what you talked about without opening them.",
+     "zh": "需要明确的是，这些事件并不包含完整的提示或双子座的回复。我无法从此提要中提取某人的整个聊天记录。但想想为什么双子座首先给你的聊天标题。你应该能够在不打开它们的情况下说出你谈论的内容。"
+    },
+    {
+     "k": "h",
+     "en": "The watch still worked after the fix",
+     "zh": "修复后手表仍然可以工作"
+    },
+    {
+     "k": "p",
+     "en": "Google marked the bug as fixed on November 19. On November 28, I ran my original test again, still signed out.",
+     "zh": "Google 于 11 月 19 日将该错误标记为已修复。11 月 28 日，我再次运行原始测试，但仍处于退出状态。"
+    },
+    {
+     "k": "p",
+     "en": "Punctual accepted the watch.",
+     "zh": "正点收下了手表。"
+    },
+    {
+     "k": "p",
+     "en": "So far, exactly what I’d seen before the fix. Then I waited. No conversation events came through. The other Gemini topics I’d reported stayed quiet too.",
+     "zh": "到目前为止，这正是我在修复之前所看到的。然后我等着。没有对话事件发生。我报道的其他双子座话题也保持沉默。"
+    },
+    {
+     "k": "p",
+     "en": "I don’t know what Google changed internally. If I were writing the regression test for this, though, I’d want one more browser open. The chat owner’s.",
+     "zh": "我不知道谷歌内部改变了什么。不过，如果我为此编写回归测试，我会希望再打开一个浏览器。聊天所有者的。"
+    },
+    {
+     "k": "p",
+     "en": "Try switching from Offline to Owner only. From the signed-out browser, those look exactly the same. You need to see the owner get the update to know you’ve actually tested the access check.",
+     "zh": "尝试从“离线”切换到“仅限所有者”。从注销的浏览器来看，它们看起来完全一样。您需要看到所有者获得更新才能知道您实际上已经测试了访问检查。"
+    },
+    {
+     "k": "p",
+     "en": "I went into this wondering who could open a Gemini chat. Next time, I’m checking who gets told it changed.",
+     "zh": "我开始想知道谁可以打开双子座聊天室。下次，我会检查谁被告知更改了。"
+    },
+    {
+     "k": "h",
+     "en": "Disclosure timeline",
+     "zh": "披露时间表"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "I reported the leak to Google.",
+      "3 days laterGoogle accepted the report and filed a bug with the product team.",
+      "70 days laterGoogle marked the issue as fixed.",
+      "9 days laterI confirmed the fix with my original test.",
+      "5 days laterGoogle’s Vulnerability Reward Program confirmed the reward.",
+      "9 days laterI let Google know I planned to publish this write-up."
+     ],
+     "zh": [
+      "我向谷歌报告了泄露事件。",
+      "3 天后，Google 接受了报告并向产品团队提交了错误。",
+      "70 天后，Google 将该问题标记为已修复。",
+      "9 天后，我通过原始测试确认了修复。",
+      "5天后，谷歌的漏洞奖励计划确认了奖励。",
+      "9 天后，我让 Google 知道我计划发布这篇文章。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Hey, I’m Paul.",
+     "zh": "嘿，我是保罗。"
+    },
+    {
+     "k": "p",
+     "en": "I’m a security researcher and developer in Vienna. When I’m not looking for bugs in other people’s software, I’m busy putting them in my own.",
+     "zh": "我是维也纳的一名安全研究员和开发人员。当我不寻找其他人软件中的错误时，我会忙着将它们放入自己的软件中。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6d89e8592c",
+   "topic": "ai",
+   "url": "https://colinhacks.com/essays/typescript-content-mappers",
+   "source": "colinhacks.com",
+   "image": "https://colinhacks.com/content-mappers/prism.png",
+   "lang": "en",
+   "score": 2.886,
+   "status": "full",
+   "title_en": "TypeScript's new Content Mapper API is a big deal",
+   "title_zh": "TypeScript 的新 Content Mapper API 意义重大",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "TypeScript 7.1 is quietly including a feature nobody really saw coming: Content Mappers. It's a true, first-party plugin system built directly into the TypeScript compiler. If you build dev tools of any kind, this is a whole new way to integrate external tools straight into TypeScript projects without LSP hacks or magic.",
+     "zh": "TypeScript 7.1 悄然包含了一个没人真正预见到的功能：内容映射器。这是一个真正的第一方插件系统，直接内置于 TypeScript 编译器中。如果您构建任何类型的开发工具，这是一种将外部工具直接集成到 TypeScript 项目中的全新方法，无需 LSP 黑客或魔法。"
+    },
+    {
+     "k": "p",
+     "en": "The code below type-checks using vanilla TypeScript. Yes, you really can import .sql, .toml, and more directly from a .ts. Hover any variable to see its type signature.",
+     "zh": "下面的代码使用普通 TypeScript 进行类型检查。是的，您确实可以直接从 .ts 导入 .sql、.toml 等。将鼠标悬停在任意变量上即可查看其类型签名。"
+    },
+    {
+     "k": "code",
+     "en": "import {  createApp } from \"vue\";\nimport ",
+     "zh": "import {  createApp } from \"vue\";\nimport "
+    },
+    {
+     "k": "p",
+     "en": "When you edit get_author.sql, config.toml, or Counter.vue and save, any .ts file importing it picks up the new types right away without generating .d.ts files on disk or running a background watcher.",
+     "zh": "当您编辑 get_author.sql、config.toml 或 Counter.vue 并保存时，导入它的任何 .ts 文件都会立即选择新类型，而无需在磁盘上生成 .d.ts 文件或运行后台观察程序。"
+    },
+    {
+     "k": "h",
+     "en": "Ten years of workarounds",
+     "zh": "十年的解决办法"
+    },
+    {
+     "k": "p",
+     "en": "For TypeScript's entire life, the compiler has only known .ts, .js, and .json. (Okay fine, plus .tsx, .jsx, .mts, .mjs, .cts, .cjs, .d.ts, .d.mts, .d.cts...you get the idea.)",
+     "zh": "在 TypeScript 的整个生命周期中，编译器只知道 .ts、.js 和 .json。 （好吧，再加上 .tsx、.jsx、.mts、.mjs、.cts、.cjs、.d.ts、.d.mts、.d.cts...您就明白了。）"
+    },
+    {
+     "k": "p",
+     "en": "Most real apps aren't made of those formats alone. They're full of .vue, .svelte, .astro, .mdx, .css, .sql, .graphql, .toml, .yaml, and .env files.",
+     "zh": "大多数真正的应用程序不仅仅由这些格式组成。它们充满了 .vue、.svelte、.astro、.mdx、.css、.sql、.graphql、.toml、.yaml 和 .env 文件。"
+    },
+    {
+     "k": "p",
+     "en": "Since tsc couldn't read any of them, the ecosystem spent a decade building workarounds:",
+     "zh": "由于 tsc 无法读取其中任何一个，生态系统花了十年时间构建解决方法："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Codegen watchers (graphql-codegen, prisma generate, sqlc, typed-css-modules). Run a daemon that spits out .ts or .d.ts files on disk every time you edit a source file, then spend your week dealing with stale outputs, merge conflicts, and CI drift.",
+      "Wrapper compilers (vue-tsc, svelte-check, astro check). Instead of writing generated files to disk, frontend frameworks monkey-patched tsc in memory and shipped a parallel CLI and editor plugin to check .vue or .svelte files directly. When TypeScript 7 moved to Go, JS monkey-patching stopped working anyway.",
+      "Rewriting everything in TypeScript. Tagged templates, query builders, ORM DSLs, and typed .env schemas - we kept dragging non-JS formats into .ts files because leaving TypeScript meant losing type checking."
+     ],
+     "zh": [
+      "Codegen 观察者（graphql-codegen、prismagenerate、sqlc、typed-css-modules）。每次编辑源文件时，运行一个守护程序，在磁盘上生成 .ts 或 .d.ts 文件，然后花一周时间处理过时的输出、合并冲突和 CI 漂移。",
+      "包装编译器（vue-tsc、svelte-check、astro check）。前端框架不是将生成的文件写入磁盘，而是在内存中对 tsc 进行猴子修补，并提供并行 CLI 和编辑器插件来直接检查 .vue 或 .svelte 文件。当 TypeScript 7 迁移到 Go 时，JS 猴子补丁无论如何都停止工作了。",
+      "用 TypeScript 重写一切。标记模板、查询生成器、ORM DSL 和类型化 .env 模式 - 我们不断将非 JS 格式拖到 .ts 文件中，因为离开 TypeScript 意味着失去类型检查。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "None of these are great. You either gave up static types, babysat a codegen watcher, or crammed another language into a TypeScript DSL.",
+     "zh": "这些都不是很好。您要么放弃静态类型，要么照顾代码生成观察者，要么将另一种语言塞进 TypeScript DSL 中。"
+    },
+    {
+     "k": "h",
+     "en": "A real plugin system for tsc",
+     "zh": "真正的 tsc 插件系统"
+    },
+    {
+     "k": "p",
+     "en": "Content Mappers are the real, first-party plugin system for tsc people have been wanting for a decade. (Uh, pay no heed to the fact that a TypeScript plugin API has existed for 9 years...it's for LSPs and no one uses it.)",
+     "zh": "内容映射器是 tsc 人们十年来一直想要的真正的第一方插件系统。 （呃，别介意 TypeScript 插件 API 已经存在了 9 年了……它是为 LSP 服务的，但没有人使用它。）"
+    },
+    {
+     "k": "p",
+     "en": "With Content Mappers, both tsc and your editor talk to an external executable over JSON-RPC on stdio. There's no magic - you register the package in tsconfig.json:",
+     "zh": "使用内容映射器，tsc 和您的编辑器都可以通过 stdio 上的 JSON-RPC 与外部可执行文件进行通信。没有什么神奇的 - 你在 tsconfig.json 中注册包："
+    },
+    {
+     "k": "code",
+     "en": "{\n  \"compilerOptions\": { /* ... */ },\n  \"contentMappers\": [\n    { \"package\": \"reylo\" },\n    { \"package\": \"css-modules-content-mapper\" }\n  ]\n}",
+     "zh": "{\n  \"compilerOptions\": { /* ... */ },\n  \"contentMappers\": [\n    { \"package\": \"reylo\" },\n    { \"package\": \"css-modules-content-mapper\" }\n  ]\n}"
+    },
+    {
+     "k": "p",
+     "en": "The package itself declares a command to launch and default file extensions in package.json:",
+     "zh": "包本身在 package.json 中声明了启动命令和默认文件扩展名："
+    },
+    {
+     "k": "code",
+     "en": "{\n  \"typescript\": {\n    \"contentMapper\": {\n      \"exec\": [\"node\", \"src/mapper.js\"],\n      \"extensions\": [\".sql\", \".reylo.yaml\", \".reylo.yml\"]\n    }\n  }\n}",
+     "zh": "{\n  \"typescript\": {\n    \"contentMapper\": {\n      \"exec\": [\"node\", \"src/mapper.js\"],\n      \"extensions\": [\".sql\", \".reylo.yaml\", \".reylo.yml\"]\n    }\n  }\n}"
+    },
+    {
+     "k": "p",
+     "en": "When tsc sees an import for a registered extension, it sends the file contents to the mapper process and gets back a virtual TypeScript module.",
+     "zh": "当 tsc 看到已注册扩展的导入时，它会将文件内容发送到映射器进程并获取虚拟 TypeScript 模块。"
+    },
+    {
+     "k": "quote",
+     "en": "Note — Content Mappers only handle type checking (tsc and your editor). TypeScript won't emit JS for mapped files, so you still pair them with a bundler plugin (Vite, webpack, Next.js) or a Node --import loader for runtime. In practice, one package ships both on top of the same parser so types and runtime don't drift - see Reylo's installation docs for an example.",
+     "zh": "注意 - 内容映射器仅处理类型检查（tsc 和您的编辑器）。 TypeScript 不会为映射文件发出 JS，因此您仍然将它们与捆绑器插件（Vite、webpack、Next.js）或运行时的 Node --import 加载器配对。实际上，一个包在同一个解析器之上提供，因此类型和运行时不会漂移 - 请参阅 Reylo 的安装文档以获取示例。"
+    },
+    {
+     "k": "p",
+     "en": "A mapper can also return two extra things that make editing feel native.",
+     "zh": "映射器还可以返回两个额外的东西，使编辑感觉很自然。"
+    },
+    {
+     "k": "p",
+     "en": "Diagnostics let a mapper surface syntax or domain errors from the source file - a bad column in .sql, a malformed .csv row - as normal tsc errors at the right line and column.",
+     "zh": "诊断让映射器将源文件中的语法或域错误（.sql 中的错误列、格式错误的 .csv 行）显示为右侧行和列中的正常 tsc 错误。"
+    },
+    {
+     "k": "p",
+     "en": "Span mappings tie ranges in the virtual TypeScript back to positions in the original file, so hover, go-to-definition, and rename work inside non-TS files too. Frameworks like Vue used to maintain a dedicated language server (Volar) and wrapper CLI (vue-tsc) just to pull this off. With span mappings, stock tsc and TypeScript 7's built-in language server handle it directly.",
+     "zh": "Span 映射将虚拟 TypeScript 中的范围与原始文件中的位置联系起来，因此也可以在非 TS 文件内进行悬停、转到定义和重命名工作。像 Vue 这样的框架过去常常维护专用的语言服务器 (Volar) 和包装器 CLI (vue-tsc)，以实现这一目标。通过跨度映射，stock tsc 和 TypeScript 7 的内置语言服务器可以直接处理它。"
+    },
+    {
+     "k": "p",
+     "en": "Because mappers execute external code, CLI runs require --runExternalCode (tsc --noEmit --runExternalCode), and VS Code gates them behind workspace trust. And since the protocol is just JSON-RPC over stdio, a mapper doesn't have to be written in JavaScript - it can shell out to Rust or Go, or talk to a live database.",
+     "zh": "由于映射器执行外部代码，CLI 运行 require --runExternalCode (tsc --noEmit --runExternalCode)，并且 VS Code 将它们置于工作区信任之后。由于协议只是基于 stdio 的 JSON-RPC，映射器不必用 JavaScript 编写 - 它可以使用 Rust 或 Go，或者与实时数据库通信。"
+    },
+    {
+     "k": "h",
+     "en": "Use cases",
+     "zh": "使用案例"
+    },
+    {
+     "k": "p",
+     "en": "The TypeScript team introduced Content Mappers so frontend frameworks like Vue, Svelte, Astro, Ember, and MDX could work with TypeScript 7's Go compiler without parallel *-tsc wrappers. That same mechanism applies to any file format you import into TypeScript.",
+     "zh": "TypeScript 团队引入了内容映射器，因此 Vue、Svelte、Astro、Ember 和 MDX 等前端框架可以与 TypeScript 7 的 Go 编译器一起使用，而无需并行的 *-tsc 包装器。同样的机制适用于导入 TypeScript 的任何文件格式。"
+    },
+    {
+     "k": "h",
+     "en": "Type-safe SQL imports",
+     "zh": "类型安全的 SQL 导入"
+    },
+    {
+     "k": "p",
+     "en": "Reylo is a Content Mapper that lets you import SQL files with full type information. (Disclosure: I built it.) Write a plain .sql file:",
+     "zh": "Reylo 是一个内容映射器，可让您导入包含完整类型信息的 SQL 文件。 （披露：我构建了它。）编写一个普通的 .sql 文件："
+    },
+    {
+     "k": "code",
+     "en": "select u.id, u.name, count(p.id)::int as post_count\nfrom users u\nleft join posts p on p.user_id = u.id\nwhere u.id = :id::int\ngroup by u.id",
+     "zh": "select u.id, u.name, count(p.id)::int as post_count\nfrom users u\nleft join posts p on p.user_id = u.id\nwhere u.id = :id::int\ngroup by u.id"
+    },
+    {
+     "k": "p",
+     "en": "And import it straight into TypeScript with your database client (here, postgres.js):",
+     "zh": "并使用数据库客户端（此处为 postgres.js）将其直接导入到 TypeScript 中："
+    },
+    {
+     "k": "code",
+     "en": "import  function postgres(url: string): postgres.Sqlpostgres from \"postgres\";\nimport  getAuthor from \"./get_author.sql\";\nconst ",
+     "zh": "import  function postgres(url: string): postgres.Sqlpostgres from \"postgres\";\nimport  getAuthor from \"./get_author.sql\";\nconst "
+    },
+    {
+     "k": "quote",
+     "en": "How it works — Reylo's mapper parses your .sql files directly and checks them against your dev database (Postgres, MySQL, SQLite, or DuckDB) with a Rust engine to infer parameter types, column types, nullability, nested JSON shapes, and row cardinality. Rename a column in Postgres or mistype a query in .sql, and tsc flags it immediately. At runtime, the bundler plugin compiles each .sql file to a tiny JS module - there's no Rust engine in production. Read more at reylo.dev.",
+     "zh": "工作原理 — Reylo 的映射器直接解析您的 .sql 文件，并使用 Rust 引擎根据您的开发数据库（Postgres、MySQL、SQLite 或 DuckDB）检查它们，以推断参数类型、列类型、可空性、嵌套 JSON 形状和行基数。在 Postgres 中重命名列或在 .sql 中输入错误的查询，tsc 会立即对其进行标记。在运行时，捆绑器插件将每个 .sql 文件编译为一个微小的 JS 模块 - 生产中没有 Rust 引擎。请访问 reylo.dev 了解更多信息。"
+    },
+    {
+     "k": "h",
+     "en": "Typed CSS Modules",
+     "zh": "类型化 CSS 模块"
+    },
+    {
+     "k": "p",
+     "en": "The css-modules-content-mapper package (by Remco Haszing and Brody McKee) replaces the classic declare module \"*.module.css\" { const s: Record<string, string>; export default s; } hack with real generated types for your class names:",
+     "zh": "css-modules-content-mapper 包（由 Remco Haszing 和 Brody McKee 开发）取代了经典的声明模块 \"*.module.css\" { const s: Record<string, string>;导出默认值；使用真实生成的类名类型进行修改："
+    },
+    {
+     "k": "code",
+     "en": ".button {\n  padding: 8px 16px;\n}\n.primary {\n  background: #ec556a;\n}",
+     "zh": ".button {\n  padding: 8px 16px;\n}\n.primary {\n  background: #ec556a;\n}"
+    },
+    {
+     "k": "p",
+     "en": "Import it in TypeScript:",
+     "zh": "在 TypeScript 中导入它："
+    },
+    {
+     "k": "code",
+     "en": "import  styles from \"./button.module.css\";",
+     "zh": "import  styles from \"./button.module.css\";"
+    },
+    {
+     "k": "p",
+     "en": "You get autocomplete, go-to-definition back to .module.css, and real type errors on typos - without running a typed-css-modules watcher in the background.",
+     "zh": "您可以自动完成、返回到 .module.css 的定义以及拼写错误的实际类型错误 - 无需在后台运行 typed-css-modules 观察器。"
+    },
+    {
+     "k": "h",
+     "en": "Typed GraphQL queries",
+     "zh": "类型化 GraphQL 查询"
+    },
+    {
+     "k": "p",
+     "en": "The @gql.tada/content-mapper package (from gql.tada) lets you write operations in plain .graphql files and import them straight into TypeScript as typed gql.tada documents:",
+     "zh": "@gql.tada/content-mapper 包（来自 gql.tada）允许您在纯 .graphql 文件中编写操作，并将它们作为键入的 gql.tada 文档直接导入到 TypeScript 中："
+    },
+    {
+     "k": "code",
+     "en": "query Pokemons($limit: Int = 10) {\n  pokemons(limit: $limit) {\n    id\n    name\n  }\n}",
+     "zh": "query Pokemons($limit: Int = 10) {\n  pokemons(limit: $limit) {\n    id\n    name\n  }\n}"
+    },
+    {
+     "k": "p",
+     "en": "Import the query directly in TypeScript:",
+     "zh": "直接在 TypeScript 中导入查询："
+    },
+    {
+     "k": "code",
+     "en": "import type {  type ResultOf<T> = T extends TadaDocumentNode<infer R, unknown> ? R : neverResultOf,  type VariablesOf<T> = T extends TadaDocumentNode<unknown, infer V> ? V : neverVariablesOf } from \"gql.tada\";\nimport {  Pokemons } from \"./pokemons.graphql\";\ntype Data = ",
+     "zh": "import type {  type ResultOf<T> = T extends TadaDocumentNode<infer R, unknown> ? R : neverResultOf,  type VariablesOf<T> = T extends TadaDocumentNode<unknown, infer V> ? V : neverVariablesOf } from \"gql.tada\";\nimport {  Pokemons } from \"./pokemons.graphql\";\ntype Data = "
+    },
+    {
+     "k": "p",
+     "en": "Every operation and fragment becomes a named export checked against your GraphQL schema, with GraphQL syntax errors and missing fields reported on the .graphql file itself instead of running a graphql-codegen watcher.",
+     "zh": "每个操作和片段都会成为根据 GraphQL 架构检查的命名导出，并在 .graphql 文件本身上报告 GraphQL 语法错误和缺失字段，而不是运行 graphql-codegen 观察程序。"
+    },
+    {
+     "k": "h",
+     "en": "And a lot more already out there",
+     "zh": "还有更多已经存在的东西"
+    },
+    {
+     "k": "p",
+     "en": "People have already built Content Mappers for all kinds of formats (tracked in awesome-content-mappers):",
+     "zh": "人们已经为各种格式构建了内容映射器（在 Awesome-content-mappers 中跟踪）："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Motherload - TOML, YAML, JSONC, CSV, Markdown with typed frontmatter, and .env files",
+      "@sanity-labs/groq-content-mapper - GROQ queries checked against a Sanity schema",
+      "proto-mapper - Protocol Buffers as gRPC clients, handlers, and messages",
+      "json-schema-content-mapper - JSON Schema files imported as TypeScript types",
+      "interstage - WGSL GPU shaders typed as TypeGPU modules",
+      "ts-polyglot - functions imported from C, C++, and Rust files via Node-API",
+      "Workman - a standalone programming language with its own Content Mapper",
+      "prompt-content-mapper - typed placeholders for Mustache prompt templates",
+      "content-mapper-auto - has Claude implement a module described in plain English"
+     ],
+     "zh": [
+      "Motherload - TOML、YAML、JSONC、CSV、带有类型化 frontmatter 的 Markdown 和 .env 文件",
+      "@sanity-labs/groq-content-mapper - 根据 Sanity 模式检查 GROQ 查询",
+      "proto-mapper - 作为 gRPC 客户端、处理程序和消息的协议缓冲区",
+      "json-schema-content-mapper - 作为 TypeScript 类型导入的 JSON 模式文件",
+      "interstage - WGSL GPU 着色器类型为 TypeGPU 模块",
+      "ts-polyglot - 通过 Node-API 从 C、C++ 和 Rust 文件导入的函数",
+      "Workman - 一种独立的编程语言，具有自己的内容映射器",
+      "提示内容映射器 - Mustache 提示模板的键入占位符",
+      "content-mapper-auto - 克劳德实现了一个用简单英语描述的模块"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Where this goes next",
+     "zh": "接下来会发生什么"
+    },
+    {
+     "k": "p",
+     "en": "With coding agents, people are building entire custom toolchains on a whim:",
+     "zh": "通过编码代理，人们可以随心所欲地构建整个自定义工具链："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Custom programming languages and DSLs",
+      "Component systems and template formats",
+      "Query languages, schemas, and config formats"
+     ],
+     "zh": [
+      "自定义编程语言和 DSL",
+      "组件系统和模板格式",
+      "查询语言、模式和配置格式"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Getting real TypeScript integration used to be the hardest part of shipping any of those. Content Mappers blow the doors open for experimenting with this stuff - you can invent a new file format on a weekend and plug it straight into tsc and VS Code.",
+     "zh": "获得真正的 TypeScript 集成曾经是交付其中任何一个的最困难的部分。内容映射器打开了尝试这些东西的大门 - 您可以在周末发明一种新的文件格式并将其直接插入 tsc 和 VS Code。"
+    },
+    {
+     "k": "p",
+     "en": "TypeScript 7.1 is out now (npm install -D typescript). Grab content-mapper-starter if you want tsc plus runtime loaders wired up out of the box, and go build something weird.",
+     "zh": "TypeScript 7.1 现已发布（npm install -D typescript）。如果您想要开箱即用的 tsc 加上运行时加载器，请获取 content-mapper-starter，然后构建一些奇怪的东西。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "9cd9f5edad",
+   "topic": "ai",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "source": "geohot.github.io",
+   "image": null,
+   "lang": "en",
+   "score": 2.845,
+   "status": "full",
+   "title_en": "It's already too late",
+   "title_zh": "已经太晚了",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”",
+     "zh": "看到最新一轮的人择末日宣传很有趣。未来来得很快，这非常可怕，顺便说一句，我们正在拉起梯子，这样你就不能来了。 “公开传播知识是非常危险的”，但“我们的内部模型没有这个限制”"
+    },
+    {
+     "k": "p",
+     "en": "This strategy is getting a little tired. If the actual goal was just restricting the models, you would just do that quietly and if anyone complains, you’d apologize for the bad classifier (while changing nothing). This is how you act if the goal is the restriction itself while keeping sentiment good, but it’s clear from how this was executed that the goal is the outrage.",
+     "zh": "这个策略有点累了。如果实际目标只是限制模型，那么您只需悄悄地这样做，如果有人抱怨，您会为不好的分类器道歉（同时不做任何更改）。如果目标是限制本身，同时保持良好的情绪，这就是你的行为方式，但从执行方式可以清楚地看出，目标是愤怒。"
+    },
+    {
+     "k": "p",
+     "en": "I know it’s been forever in AI time, but if you remember the Mythos won’t be released to you stuff it was the same strategy then. It’s an amazing strategy for pumping your stock. But in reality when you see past the FUD, the Mythos that everyone was up in arms over is now surpassed by open source models.",
+     "zh": "我知道这在人工智能时代已经是永远的了，但如果你还记得神话不会被发布给你的东西，那是同样的策略。这是一个惊人的提振股票的策略。但实际上，当你看清 FUD 的过去时，每个人都强烈反对的神话现在已经被开源模型超越了。"
+    },
+    {
+     "k": "p",
+     "en": "Have you thought through the implications of AI being smarter than me? This means that everyone can hire software engineers as good as me for 100x less cost, 0 recruiting effort, and no office supplies or HR overhead. And it isn’t just software, AI art is getting really really good, music production, video production, etc… All those jobs…",
+     "zh": "你有没有想过人工智能比我聪明意味着什么？这意味着每个人都可以以 100 倍的成本、0 的招聘工作量、并且没有办公用品或人力资源开销来雇用像我一样优秀的软件工程师。不仅仅是软件，人工智能艺术正在变得非常非常好，音乐制作、视频制作等等......所有这些工作......"
+    },
+    {
+     "k": "p",
+     "en": "I fed my accountant prepared tax return that I always just approved without reading into ChatGPT this year and it found 5 serious mistakes. This was the first year I didn’t just approve it, now that I see the mistakes I have to say something. Next year, do I still hire accountants?",
+     "zh": "我向会计师提供了准备好的纳税申报表，今年我总是在没有阅读 ChatGPT 的情况下就批准了纳税申报表，结果发现了 5 个严重错误。这是我第一年不只是批准它，现在我看到错误我必须说些什么。明年我还聘请会计师吗？"
+    },
+    {
+     "k": "p",
+     "en": "The cost of everything digital is going to zero. Intellectual property is over. Asset light IP heavy businesses are cooked, aka what the US economy has rewarded for the last 40 years. Ironically, this description perfectly fits Anthropic themselves. They built the thing that destroys their business, and they know the restrictions won’t actually work, but at least they can make you feel outraged and terrible and afraid as a consolation prize.",
+     "zh": "所有数字化产品的成本都将趋于零。知识产权已经结束了。轻资产、重知识产权的企业已经熟了，这就是美国经济过去 40 年的回报。讽刺的是，这个描述完全符合 Anthropic 本身。他们制造了摧毁他们生意的东西，他们知道这些限制实际上不会起作用，但至少作为安慰奖，它们可以让你感到愤怒、可怕和害怕。"
+    },
+    {
+     "k": "p",
+     "en": "I won’t lay the analysis out here of what companies will rise and fall, but you can work with a model and feed it my blog. This impacts me too, comma still looks pretty good manufacturing physical things the clankers can’t just conjure, but the software side of tinygrad has to be seriously reconsidered. It’s not just going to fall, it’s going to 0.",
+     "zh": "我不会在这里分析哪些公司会兴衰，但你可以使用一个模型并将其提供给我的博客。这也对我产生了影响，comma 看起来仍然相当不错，能够制造出那些叮叮当当的人无法想象的物理事物，但tinygrad 的软件方面必须认真重新考虑。不仅会下降，还会跌至0。"
+    },
+    {
+     "k": "p",
+     "en": "The US game of build complexity moat be IP heavy economy is over. And despite the screaming of the political class, the artists, what remains of the PMC, and Turbotax, it’s way too late to stop. In a way, it’s everything I ever wanted. Except for the deflation, which is gonna suck balls for everyone including me. Should I stay in China (where they focused on having a real economy and are much more immune to this) even though you own nothing there, or should I come back to the US and try to fight?",
+     "zh": "美国构建复杂性护城河的游戏是知识产权重经济的游戏已经结束。尽管政治阶层、艺术家、PMC 的残余部分和 Turbotax 都在尖叫，但现在停下来已经太晚了。在某种程度上，这就是我想要的一切。除了通货紧缩，这对包括我在内的每个人来说都会很糟糕。我应该留在中国（他们专注于拥有实体经济，并且对此更有免疫力），即使你在那里一无所有，还是我应该回到美国并尝试战斗？"
+    },
+    {
+     "k": "p",
+     "en": "In conclusion, fuck intellectual property. May everyone who pushed for it rot in hell, including the little tantrum Anthropic is throwing now. NO NO THAT’S MY KNOWLEDGE U CANT HAVE IT. lol",
+     "zh": "总之，去他妈的知识产权。愿所有推动它的人都在地狱中腐烂，包括现在正在发脾气的人类。不，不，这是我的知识，你不能拥有它。哈哈"
+    },
+    {
+     "k": "p",
+     "en": "welcome to cybermarxism.",
+     "zh": "欢迎来到网络马克思主义。"
+    },
+    {
+     "k": "p",
+     "en": "come join me in the perpetual underclass.",
+     "zh": "来加入我吧，永远的下层阶级。"
+    },
+    {
+     "k": "p",
+     "en": "you’ll all be here eventually.",
+     "zh": "你们最终都会在这里。"
+    },
+    {
+     "k": "p",
+     "en": "maybe we can make everything not suck on the way?",
+     "zh": "也许我们可以让一切都不再糟糕？"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "63cf05c9cb",
+   "topic": "ai",
+   "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+   "source": "compute.cheap",
+   "image": "https://compute.cheap/og.png?v=2",
+   "lang": "en",
+   "score": 2.738,
+   "status": "full",
+   "title_en": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+   "title_zh": "最便宜/最快的未经审查 DeepSeek v4.1 1214 Flash – 812 令牌/秒",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "All models",
+     "zh": "所有型号"
+    },
+    {
+     "k": "h",
+     "en": "DeepSeek V4.1 Flash",
+     "zh": "DeepSeek V4.1闪存"
+    },
+    {
+     "k": "p",
+     "en": "Uncensored (abliterated) · base model by DeepSeek · latest 1214 release · 1M context · text input",
+     "zh": "未经审查（删节） · DeepSeek 的基础模型 · 最新 1214 版本 · 1M 上下文 · 文本输入"
+    },
+    {
+     "k": "h",
+     "en": "Pricing USD per million tokens",
+     "zh": "每百万代币的定价 美元"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Input",
+      "$0.0938",
+      "Cached input",
+      "$0.003",
+      "Output",
+      "$0.375",
+      "Real cost",
+      "$0.0094"
+     ],
+     "zh": [
+      "输入",
+      "$0.0938",
+      "缓存输入",
+      "0.003 美元",
+      "输出",
+      "0.375 美元",
+      "实际成本",
+      "0.0094 美元"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "List prices are USD per million tokens. Real cost is the blended estimate at this model’s typical traffic mix (95.2% cached input).",
+     "zh": "标价为每百万代币美元。实际成本是该模型典型流量组合（95.2% 缓存输入）的混合估计。"
+    },
+    {
+     "k": "p",
+     "en": "Cached input costs 3.2% of the input price ($0.003 vs $0.0938 per million tokens).",
+     "zh": "缓存输入成本占输入价格的 3.2%（每百万代币 0.003 美元 vs 0.0938 美元）。"
+    },
+    {
+     "k": "h",
+     "en": "How is the real cost calculated?",
+     "zh": "实际成本如何计算？"
+    },
+    {
+     "k": "p",
+     "en": "List prices are billed per token. The real cost estimate uses 4.1% new input, 95.2% cached input and 0.72% output from the base DeepSeek V4.1 Flash model’s typical traffic mix. Your bill depends on your actual usage.",
+     "zh": "标价按代币计费。实际成本估算使用来自基本 DeepSeek V4.1 Flash 模型典型流量组合的 4.1% 新输入、95.2% 缓存输入和 0.72% 输出。您的账单取决于您的实际使用情况。"
+    },
+    {
+     "k": "h",
+     "en": "Compare uncensored (abliterated) providers",
+     "zh": "比较未经审查（废除）的提供商"
+    },
+    {
+     "k": "p",
+     "en": "Selected providers with higher real cost for uncensored (abliterated) DeepSeek V4.1 Flash, closest price first. Public list prices, checked December 14, 2026.",
+     "zh": "精选未经审查（删减的）DeepSeek V4.1 Flash 实际成本较高的提供商，最接近的价格优先。公开标价，检查日期为 2026 年 12 月 14 日。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Abliterated DeepSeek V4.1 Flash: Compute Cheap compared with selected providers",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Provider",
+       "Real cost / M",
+       "Input",
+       "Cached",
+       "Output"
+      ],
+      [
+       "",
+       "$0.0094",
+       "$0.0938",
+       "$0.003",
+       "$0.375"
+      ],
+      [
+       "",
+       "$0.026",
+       "$0.12",
+       "$0.019",
+       "$0.45"
+      ],
+      [
+       "",
+       "$0.028",
+       "$0.24",
+       "$0.012",
+       "$0.96"
+      ],
+      [
+       "",
+       "$0.033",
+       "$0.34485",
+       "$0.009405",
+       "$1.3794"
+      ],
+      [
+       "",
+       "$0.042",
+       "$0.20",
+       "$0.03",
+       "$0.76"
+      ],
+      [
+       "",
+       "$0.047",
+       "$0.24",
+       "$0.032",
+       "$0.90"
+      ]
+     ],
+     "zh": [
+      [
+       "Abliterated DeepSeek V4.1 Flash：与选定的提供商相比，计算成本更低",
+       "",
+       "",
+       "",
+       ""
+      ],
+      [
+       "提供者",
+       "实际成本/米",
+       "输入",
+       "缓存",
+       "输出"
+      ],
+      [
+       "",
+       "$0.0094",
+       "$0.0938",
+       "$0.003",
+       "$0.375"
+      ],
+      [
+       "",
+       "$0.026",
+       "$0.12",
+       "$0.019",
+       "$0.45"
+      ],
+      [
+       "",
+       "$0.028",
+       "$0.24",
+       "$0.012",
+       "$0.96"
+      ],
+      [
+       "",
+       "$0.033",
+       "$0.34485",
+       "$0.009405",
+       "$1.3794"
+      ],
+      [
+       "",
+       "$0.042",
+       "$0.20",
+       "$0.03",
+       "$0.76"
+      ],
+      [
+       "",
+       "$0.047",
+       "$0.24",
+       "$0.032",
+       "$0.90"
+      ]
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "dc955f0de4",
+   "topic": "tech",
+   "url": "https://github.com/deepseek-ai/3fs",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/3777405fbd0e902c37041e93a0ae3d7127c088bbae35da7db0f961054a83d11a/deepseek-ai/3FS",
+   "lang": "en",
+   "score": 2.059,
+   "status": "full",
+   "title_en": "3FS: High Performance Distributed Filesystem",
+   "title_zh": "3FS：高性能分布式文件系统",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Note",
+     "zh": "注意事项"
+    },
+    {
+     "k": "p",
+     "en": "Compared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.",
+     "zh": "与 main 相比，这个 vnext 分支增加了纠删码（EC）支持和专用的 KVCache 客户端。 KVCache 以前存储为常规文件，而新客户端直接通过其块 API 访问存储服务。"
+    },
+    {
+     "k": "p",
+     "en": "The Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:",
+     "zh": "Fire-Flyer 文件系统 (3FS) 是一种高性能分布式文件系统，旨在解决人工智能训练和推理工作负载的挑战。它利用现代 SSD 和 RDMA 网络提供共享存储层，简化分布式应用程序的开发。 3FS 的主要功能和优势包括："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Performance and Usability Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner. Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about. File Interfaces: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API. High-Performance I/O Interfaces: Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount.",
+      "Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.",
+      "Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.",
+      "File Interfaces: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.",
+      "High-Performance I/O Interfaces: Provides FUSE and USRBIO (user-space ring-based I/O) interfaces, as well as native filesystem and blob clients for applications that need direct access without a FUSE mount.",
+      "Diverse Workloads Data Preparation: Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently. Dataloaders: Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes. Checkpointing: Supports high-throughput parallel checkpointing for large-scale training. KVCache for Inference: Provides a cost-effective alternative to DRAM-based caching, offering high throughput and significantly larger capacity.",
+      "Data Preparation: Organizes outputs of data analytics pipelines into hierarchical directory structures and manages a large volume of intermediate outputs efficiently.",
+      "Dataloaders: Eliminates the need for prefetching or shuffling datasets by enabling random access to training samples across compute nodes.",
+      "Checkpointing: Supports high-throughput parallel checkpointing for large-scale training.",
+      "KVCache for Inference: Provides a cost-effective alternative to DRAM-based caching, offering high throughput and significantly larger capacity."
+     ],
+     "zh": [
+      "性能和可用性分解架构：结合了数千个SSD的吞吐量和数百个存储节点的网络带宽，使应用程序能够以不依赖于本地的方式访问存储资源。强一致性：通过分配查询（CRAQ）实现链复制以实现强一致性，使应用程序代码简单且易于推理。文件接口：开发由事务键值存储（例如 FoundationDB）支持的无状态元数据服务。文件接口是众所周知的并且随处使用。无需学习新的存储 API。高性能 I/O 接口：为需要直接访问而无需 FUSE 安装的应用程序提供 FUSE 和 USRBIO（基于用户空间环的 I/O）接口，以及本机文件系统和 blob 客户端。",
+      "分解架构：结合了数千个SSD的吞吐量和数百个存储节点的网络带宽，使应用程序能够以无视局部性的方式访问存储资源。",
+      "强一致性：通过分配查询（CRAQ）实现链复制以实现强一致性，使应用程序代码简单且易于推理。",
+      "文件接口：开发由事务键值存储（例如 FoundationDB）支持的无状态元数据服务。文件接口是众所周知的并且随处使用。无需学习新的存储 API。",
+      "高性能 I/O 接口：为需要直接访问而无需 FUSE 安装的应用程序提供 FUSE 和 USRBIO（基于用户空间环的 I/O）接口，以及本机文件系统和 blob 客户端。",
+      "多样化的工作负载数据准备：将数据分析管道的输出组织成分层目录结构，并有效管理大量中间输出。数据加载器：通过跨计算节点随机访问训练样本，消除预取或混洗数据集的需要。检查点：支持大规模训练的高吞吐量并行检查点。 KVCache for Inference：为基于 DRAM 的缓存提供经济高效的替代方案，提供高吞吐量和更大的容量。",
+      "数据准备：将数据分析管道的输出组织成分层目录结构，并有效管理大量中间输出。",
+      "数据加载器：通过跨计算节点随机访问训练样本，消除预取或混洗数据集的需要。",
+      "检查点：支持大规模训练的高吞吐量并行检查点。",
+      "KVCache for Inference：为基于 DRAM 的缓存提供经济高效的替代方案，提供高吞吐量和更大的容量。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Additional component documentation can be found under src/.",
+     "zh": "其他组件文档可以在 src/ 下找到。"
+    },
+    {
+     "k": "p",
+     "en": "The following figure shows the cluster-wide read and write bandwidth over one day on a 240-node production 3FS cluster while post-training and evaluation jobs run concurrently. Each storage node is equipped with a 96-core CPU, 12×96GB DDR5 6400 MHz RAM, 20×30.72TB PCIe 5.0×4 SSDs, and 2×400Gbps RDMA NICs. Aggregate read bandwidth averages 0.96 TiB/s and peaks at 4.67 TiB/s, while aggregate write bandwidth averages 0.25 TiB/s and peaks at 3.23 TiB/s; every 20 minutes, write bandwidth bursts to around 3 TiB/s for about 6 seconds during checkpoint writes.",
+     "zh": "下图显示了 240 个节点的生产 3FS 集群上一天的集群范围读写带宽，同时训练后和评估作业同时运行。每个存储节点配备96核CPU、12×96GB DDR5 6400 MHz RAM、20×30.72TB PCIe 5.0×4 SSD和2×400Gbps RDMA网卡。聚合读取带宽平均为 0.96 TiB/s，峰值为 4.67 TiB/s，聚合写入带宽平均为 0.25 TiB/s，峰值为 3.23 TiB/s；每 20 分钟，在检查点写入期间，写入带宽会突增至约 3 TiB/s，持续约 6 秒。"
+    },
+    {
+     "k": "p",
+     "en": "To benchmark a 3FS mount with fio, see the USRBIO fio engine.",
+     "zh": "要使用 fio 对 3FS 安装进行基准测试，请参阅 USRBIO fio 引擎。"
+    },
+    {
+     "k": "p",
+     "en": "KVCache is a technique used to optimize the LLM inference process. It avoids redundant computations by caching the key and value vectors of previous tokens in the decoder layers.",
+     "zh": "KVCache 是一种用于优化 LLM 推理过程的技术。它通过在解码器层中缓存先前令牌的键和值向量来避免冗余计算。"
+    },
+    {
+     "k": "p",
+     "en": "In our production LLM serving deployment, a dedicated 300-node 3FS instance stores ~100 PiB of KVCache. Over one day, it sustains an average aggregate read bandwidth of 6.3 TiB/s (peaking at 10.8 TiB/s) and an average write bandwidth of 530 GiB/s (peaking at 858 GiB/s) with a 14.7 ms median read latency per request. The large dedicated capacity maintains high KVCache hit rates (averaging ~95.0% for DeepSeek-V4-Flash and 97.6% for DeepSeek-V4-Pro) and day-level TTLs (at least 2.7 days for API and 7.7 days for chatbot) across a full week.",
+     "zh": "在我们的生产 LLM 服务部署中，专用的 300 个节点 3FS 实例存储约 100 PiB 的 KVCache。在一天内，它的平均聚合读取带宽为 6.3 TiB/s（峰值为 10.8 TiB/s），平均写入带宽为 530 GiB/s（峰值为 858 GiB/s），每个请求的中值读取延迟为 14.7 毫秒。大型专用容量可在一周内保持高 KVCache 命中率（DeepSeek-V4-Flash 平均约为 95.0%，DeepSeek-V4-Pro 平均为 97.6%）和日级 TTL（API 至少 2.7 天，聊天机器人至少 7.7 天）。"
+    },
+    {
+     "k": "p",
+     "en": "After cloning the repository, check out the submodules:",
+     "zh": "克隆存储库后，检查子模块："
+    },
+    {
+     "k": "code",
+     "en": "git submodule update --init --recursive",
+     "zh": "git submodule update --init --recursive"
+    },
+    {
+     "k": "p",
+     "en": "Target hosts require SSE4.2 and AVX2 on x86_64, or ARMv8-A with LSE on ARM64.",
+     "zh": "目标主机在 x86_64 上需要 SSE4.2 和 AVX2，或者在 ARM64 上需要带有 LSE 的 ARMv8-A。"
+    },
+    {
+     "k": "p",
+     "en": "The repository includes a reproducible Ubuntu 24.04 build environment in docker/Dockerfile.build-env. It provides clang-18/lld-18, CMake, Ninja, Meson, Rust 1.100.1, uv, nasm, and the system libraries required by 3FS and its third-party dependencies.",
+     "zh": "该存储库在 docker/Dockerfile.build-env 中包含可重现的 Ubuntu 24.04 构建环境。它提供了clang-18/lld-18、CMake、Ninja、Meson、Rust 1.100.1、uv、nasm以及3FS及其第三方依赖项所需的系统库。"
+    },
+    {
+     "k": "code",
+     "en": "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker\ndocker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash",
+     "zh": "docker build -f docker/Dockerfile.build-env -t 3fs-build-env:dev docker\ndocker run --rm -it -v \"$PWD\":/workspace -w /workspace 3fs-build-env:dev bash"
+    },
+    {
+     "k": "p",
+     "en": "The Dockerfile supports BASE_IMAGE, RUSTUP_INIT_URL, RUSTUP_DIST_SERVER, RUSTUP_UPDATE_ROOT, RUST_VERSION, UV_RELEASE_URL, and UV_VERSION build arguments (for example, to use a different base image or release mirror). Build-tree binaries embed $ORIGIN-relative RUNPATH entries (CMAKE_BUILD_RPATH_USE_ORIGIN) for bundled libfdb_c.so and libjemalloc.so.2, but running container-built binaries directly on the host still requires compatible host glibc and system libraries (matching Ubuntu 24.04); otherwise run them inside the container or build natively.",
+     "zh": "Dockerfile 支持 BASE_IMAGE、RUSTUP_INIT_URL、RUSTUP_DIST_SERVER、RUSTUP_UPDATE_ROOT、RUST_VERSION、UV_RELEASE_URL 和 UV_VE​​RSION 构建参数（例如，使用不同的基础映像或发布镜像）。构建树二进制文件嵌入了捆绑的 libfdb_c.so 和 libjemalloc.so.2 的 $ORIGIN 相对 RUNPATH 条目 (CMAKE_BUILD_RPATH_USE_ORIGIN)，但直接在主机上运行容器构建的二进制文件仍然需要兼容的主机 glibc 和系统库（匹配 Ubuntu 24.04）；否则在容器内运行它们或本地构建。"
+    },
+    {
+     "k": "p",
+     "en": "To build outside Docker, install the packages listed in docker/Dockerfile.build-env (or equivalents for your distribution). Key requirements:",
+     "zh": "要在 Docker 外部构建，请安装 docker/Dockerfile.build-env（或您的发行版的等效项）中列出的软件包。关键要求："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Clang/LLVM 18 (clang-18, clang++-18, lld-18, g++ for libstdc++, plus clang-format-18, clang-tidy-18, libclang-rt-18-dev, and llvm-18 for formatting, sanitizers, and coverage)",
+      "CMake 3.25+, Ninja or Unix Makefiles, Meson, make, autotools (autoconf, automake, libtool, m4), pkg-config, Git, python3-dev, and nasm (on x86_64)",
+      "Rust 1.89+ (the build image uses Rust 1.100.1)",
+      "System libraries from docker/Dockerfile.build-env (Boost, gflags, and glog are built from source by CMake, so their system packages are unnecessary)"
+     ],
+     "zh": [
+      "Clang/LLVM 18（用于 libstdc++ 的 clang-18、clang++-18、lld-18、g++，以及用于格式化、清理和覆盖的 clang-format-18、clang-tidy-18、libclang-rt-18-dev 和 llvm-18）",
+      "CMake 3.25+、Ninja 或 Unix Makefiles、Meson、make、autotools（autoconf、automake、libtool、m4）、pkg-config、Git、python3-dev 和 nasm（在 x86_64 上）",
+      "Rust 1.89+（构建镜像使用 Rust 1.100.1）",
+      "来自 docker/Dockerfile.build-env 的系统库（Boost、gflags 和 glog 是由 CMake 从源代码构建的，因此不需要它们的系统包）"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "During configure, CMake automatically downloads the pinned Boost 1.83.0 archive and FoundationDB client package (plus fdbserver and fdbcli for test builds). For offline or mirrored builds, pass -DHF3FS_BOOST_URL for Boost and -DHF3FS_FDB_ROOT (local prefix) or -DHF3FS_FDB_RELEASE_URL (mirror) for FoundationDB; see cmake/Boost.cmake and cmake/FoundationDB.cmake for details. libfuse, Apache Arrow, and (if needed) libpqxx are also downloaded and compiled during the build.",
+     "zh": "在配置过程中，CMake 会自动下载固定的 Boost 1.83.0 存档和 FoundationDB 客户端包（以及用于测试构建的 fdbserver 和 fdbcli）。对于离线或镜像构建，请为 Boost 传递 -DHF3FS_BOOST_URL，为 FoundationDB 传递 -DHF3FS_FDB_ROOT（本地前缀）或 -DHF3FS_FDB_RELEASE_URL（镜像）；有关详细信息，请参阅 cmake/Boost.cmake 和 cmake/FoundationDB.cmake。 libfuse、Apache Arrow 和（如果需要）libpqxx 也会在构建过程中下载和编译。"
+    },
+    {
+     "k": "p",
+     "en": "For a full RelWithDebInfo build with tests enabled and 8 parallel jobs, plan for roughly 32 GiB of RAM and 60 GiB of free disk space. Check available resources with free -h and df -h .. Reduce jobs if the host or container has less memory. Allow extra disk space for Docker images, caches and additional build presets.",
+     "zh": "对于启用测试和 8 个并行作业的完整 RelWithDebInfo 构建，请规划大约 32 GiB 的 RAM 和 60 GiB 的可用磁盘空间。使用 free -h 和 df -h 检查可用资源。如果主机或容器内存较少，则减少作业。为 Docker 镜像、缓存和其他构建预设留出额外的磁盘空间。"
+    },
+    {
+     "k": "code",
+     "en": "jobs=8\ncmake -S . -B build \\\n      -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 \\\n      -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \\\n      -DHF3FS_DEPENDENCY_BUILD_JOBS=\"$jobs\" \\\n      -DHF3FS_SHUFFLE_METHOD=g++10\ncmake --build build -j \"$jobs\"",
+     "zh": "jobs=8\ncmake -S . -B build \\\n      -DCMAKE_CXX_COMPILER=clang++-18 -DCMAKE_C_COMPILER=clang-18 \\\n      -DCMAKE_BUILD_TYPE=RelWithDebInfo -DCMAKE_EXPORT_COMPILE_COMMANDS=ON \\\n      -DHF3FS_DEPENDENCY_BUILD_JOBS=\"$jobs\" \\\n      -DHF3FS_SHUFFLE_METHOD=g++10\ncmake --build build -j \"$jobs\""
+    },
+    {
+     "k": "p",
+     "en": "The main build and nested dependency builds can run concurrently. If you run out of memory, set jobs=4 and rerun both CMake commands with the same build/ directory to reuse completed work. If you don't need tests, add -DBUILD_TESTING=OFF to the configure command to save disk space.",
+     "zh": "主构建和嵌套依赖项构建可以同时运行。如果内存不足，请设置 jobs=4 并使用相同的 build/ 目录重新运行两个 CMake 命令以重用已完成的工作。如果不需要测试，请在配置命令中添加 -DBUILD_TESTING=OFF 以节省磁盘空间。"
+    },
+    {
+     "k": "p",
+     "en": "C++ component binaries are built under build/bin/ (storage_main, meta_main, mgmtd_main, admin_cli, hf3fs_fuse_main, hf3fs_fuse_ro_main, gc_worker_main, ec_worker_main, meta_cache_directory_main, monitor_collector_main), and Rust binaries (hf3fs-webui, trash_cli, trash_cleaner) under build/cargo-target/<profile>/ (override with -DHF3FS_CARGO_TARGET_DIR=<dir>).",
+     "zh": "C++ 组件二进制文件在 build/bin/ 下构建（storage_main、meta_main、mgmtd_main、admin_cli、hf3fs_fuse_main、hf3fs_fuse_ro_main、gc_worker_main、ec_worker_main、meta_cache_directory_main、monitor_collector_main），Rust 二进制文件（hf3fs-webui、trash_cli、trash_cleaner）在下构建build/cargo-target/<profile>/（使用 -DHF3FS_CARGO_TARGET_DIR=<dir> 覆盖）。"
+    },
+    {
+     "k": "p",
+     "en": "cmake --install build --prefix <dir> installs binaries, bundled libjemalloc.so.2/libfdb_c.so, and default configs into a dedicated prefix such as /opt/hf3fs (default: build/install; avoid /usr or /usr/local so bundled libraries and fusermount3 do not shadow system packages).",
+     "zh": "cmake --install build --prefix <dir> 将二进制文件、捆绑的 libjemalloc.so.2/libfdb_c.so 和默认配置安装到专用前缀中，例如 /opt/hf3fs （默认值：build/install；避免 /usr 或 /usr/local，因此捆绑的库和 fusermount3 不会隐藏系统软件包）。"
+    },
+    {
+     "k": "p",
+     "en": "CMakePresets.json also defines release, dev, asan, and tsan Ninja presets that build under build/<preset> (for example, cmake --preset release -DHF3FS_DEPENDENCY_BUILD_JOBS=8 && cmake --build --preset release -j 8). The release preset sets BUILD_TESTING=OFF (skipping tests and fdbserver/fdbcli downloads). The other presets enable tests by default.",
+     "zh": "CMakePresets.json 还定义了在 build/<preset> 下构建的 release、dev、asan 和 tsan Ninja 预设（例如，cmake --preset release -DHF3FS_DEPENDENCY_BUILD_JOBS=8 && cmake --build --preset release -j 8）。发布预设设置 BUILD_TESTING=OFF（跳过测试和 fdbserver/fdbcli 下载）。其他预设默认启用测试。"
+    },
+    {
+     "k": "p",
+     "en": "cmake/Options.cmake defines all project options (pass as -DNAME=value at configure time). Common options:",
+     "zh": "cmake/Options.cmake 定义所有项目选项（在配置时作为 -DNAME=value 传递）。常用选项："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "BUILD_TESTING=OFF: skip tests and test-only dependencies (enabled by default).",
+      "HF3FS_BUILD_BENCHMARKS=ON / HF3FS_BUILD_TOOLS=OFF: toggle microbenchmarks (benchmarks/) and development tools (tools/).",
+      "HF3FS_DEPENDENCY_BUILD_JOBS=<n>: parallelism for nested dependency builds (defaults to CPU count capped at 48; Arrow also honors HF3FS_ARROW_BUILD_JOBS, Cargo honors CARGO_BUILD_JOBS).",
+      "HF3FS_ENABLE_CLANG_TIDY=ON / HF3FS_ENABLE_COVERAGE=ON / HF3FS_ENABLE_FRAME_POINTER=ON: enable clang-tidy, coverage, or frame pointers (perf record --call-graph fp).",
+      "HF3FS_ENABLE_LTO=ON: enable IPO/ThinLTO for optimized 3FS targets without sanitizers (default OFF).",
+      "HF3FS_ENABLE_ASSERTIONS=AUTO|ON|OFF: control assertions (AUTO enables them for Debug and FastDebug only).",
+      "HF3FS_SANITIZER=OFF|ASAN|MSAN|UBSAN|TSAN: select a sanitizer (default OFF).",
+      "HF3FS_ALLOCATOR_MODE=DEFAULT|OVERRIDE|OVERRIDE_WITH_SIZE: configure the global C++ allocator (keep DEFAULT for the C++ SDKs).",
+      "HF3FS_ROCKSDB_PORTABLE=OFF: let RocksDB use -march=native on x86_64 instead of portable builds.",
+      "-DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache: enable optional ccache caching."
+     ],
+     "zh": [
+      "BUILD_TESTING=OFF：跳过测试和仅测试依赖项（默认启用）。",
+      "HF3FS_BUILD_BENCHMARKS=ON / HF3FS_BUILD_TOOLS=OFF：切换微基准（基准/）和开发工具（工具/）。",
+      "HF3FS_DEPENDENCY_BUILD_JOBS=<n>：嵌套依赖项构建的并行性（默认 CPU 数量上限为 48；Arrow 也遵循 HF3FS_ARROW_BUILD_JOBS，Cargo 遵循 CARGO_BUILD_JOBS）。",
+      "HF3FS_ENABLE_CLANG_TIDY=ON / HF3FS_ENABLE_COVERAGE=ON / HF3FS_ENABLE_FRAME_POINTER=ON：启用 clang-tidy、覆盖或帧指针（perf record --call-graph fp）。",
+      "HF3FS_ENABLE_LTO=ON：为优化的 3FS 目标启用 IPO/ThinLTO，无需消毒剂（默认关闭）。",
+      "HF3FS_ENABLE_ASSERTIONS=AUTO|ON|OFF：控制断言（AUTO 仅启用它们用于调试和快速调试）。",
+      "HF3FS_SANITIZER=OFF|ASAN|MSAN|UBSAN|TSAN：选择消毒剂（默认关闭）。",
+      "HF3FS_ALLOCATOR_MODE=DEFAULT|OVERRIDE|OVERRIDE_WITH_SIZE：配置全局 C++ 分配器（对于 C++ SDK 保留 DEFAULT）。",
+      "HF3FS_ROCKSDB_PORTABLE=OFF：让 RocksDB 在 x86_64 上使用 -march=native 而不是便携式构建。",
+      "-DCMAKE_C_COMPILER_LAUNCHER=ccache -DCMAKE_CXX_COMPILER_LAUNCHER=ccache：启用可选的 ccache 缓存。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Binaries built with different implementations of std::shuffle may be incompatible. Set HF3FS_SHUFFLE_METHOD to g++10 (the default), g++11, or stdshuffle:",
+     "zh": "使用 std::shuffle 的不同实现构建的二进制文件可能不兼容。将 HF3FS_SHUFFLE_METHOD 设置为 g++10（默认值）、g++11 或 stdshuffle："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "For existing clusters, match the shuffle algorithm used at deployment.",
+      "For new clusters, choose g++10 or g++11 and keep that choice for all future builds."
+     ],
+     "zh": [
+      "对于现有集群，匹配部署时使用的 shuffle 算法。",
+      "对于新集群，选择 g++10 或 g++11 并在所有未来版本中保留该选择。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "For preset builds, use build/<preset> (for example, build/release) wherever the commands below use build.",
+     "zh": "对于预设构建，只要下面的命令使用构建，请使用 build/<preset> （例如，构建/发布）。"
+    },
+    {
+     "k": "p",
+     "en": "To build all component runtime images from a native build on a host with Docker installed:",
+     "zh": "要在安装了 Docker 的主机上从本机构建构建所有组件运行时映像："
+    },
+    {
+     "k": "code",
+     "en": "docker/build-components.sh --build-dir build --tag dev",
+     "zh": "docker/build-components.sh --build-dir build --tag dev"
+    },
+    {
+     "k": "p",
+     "en": "Pass component names (see docker/build-components.sh --help) to build a subset, and use --base-image, --registry, and --push to customize the base image and publishing. For example, to build only storage and trash-cli:",
+     "zh": "传递组件名称（请参阅 docker/build-components.sh --help）来构建子集，并使用 --base-image、--registry 和 --push 自定义基础映像和发布。例如，仅构建存储和垃圾-cli："
+    },
+    {
+     "k": "code",
+     "en": "docker/build-components.sh --build-dir build --tag dev storage trash-cli",
+     "zh": "docker/build-components.sh --build-dir build --tag dev storage trash-cli"
+    },
+    {
+     "k": "p",
+     "en": "If you built inside docker/Dockerfile.build-env (which does not include a Docker CLI), collect the runtime files inside the build container first, then build the images on the Docker host (pass the same component names to both commands when building a subset):",
+     "zh": "如果您在 docker/Dockerfile.build-env 内部构建（不包括 Docker CLI），请首先收集构建容器内的运行时文件，然后在 Docker 主机上构建映像（构建子集时将相同的组件名称传递给两个命令）："
+    },
+    {
+     "k": "code",
+     "en": "# Inside the build container\ndocker/collect-runtime.sh --build-dir build --output runtime\n\n# On the Docker host\ndocker/build-components.sh --runtime-dir runtime --tag dev",
+     "zh": "# Inside the build container\ndocker/collect-runtime.sh --build-dir build --output runtime\n\n# On the Docker host\ndocker/build-components.sh --runtime-dir runtime --tag dev"
+    },
+    {
+     "k": "p",
+     "en": "Each directory under docker/components contains one component's Dockerfile. docker/collect-runtime.sh installs the binaries, bundled libraries, and config templates into a runtime directory and strips debug sections from the installed executables and jemalloc (pass --keep-debug to keep them, or set STRIP to select a different strip executable). docker/build-components.sh streams each component's Dockerfile and runtime files into docker build; with --runtime-dir, the build host requires only Bash, GNU tar, and Docker.",
+     "zh": "docker/components 下的每个目录都包含一个组件的 Dockerfile。 docker/collect-runtime.sh 将二进制文件、捆绑的库和配置模板安装到运行时目录中，并从已安装的可执行文件和 jemalloc 中剥离调试部分（通过 --keep-debug 保留它们，或设置 STRIP 以选择不同的剥离可执行文件）。 docker/build-components.sh 将每个组件的 Dockerfile 和运行时文件流式传输到 docker build 中；使用 --runtime-dir 时，构建主机仅需要 Bash、GNU tar 和 Docker。"
+    },
+    {
+     "k": "p",
+     "en": "The component images do not include FoundationDB. For containerized deployments, run the official foundationdb/foundationdb image matching the version pinned in cmake/FoundationDB.cmake (7.1.11 on x86_64, 7.3.68 on ARM64) as a dedicated container sharing the same fdb.cluster file. See docker/README.md for container run flags and the docker/docker-compose.yml template.",
+     "zh": "组件映像不包括 FoundationDB。对于容器化部署，运行与 cmake/FoundationDB.cmake（x86_64 上为 7.1.11，ARM64 上为 7.3.68）中固定版本匹配的官方 Foundationdb/foundationdb 映像，作为共享相同 fdb.cluster 文件的专用容器。有关容器运行标志和 docker/docker-compose.yml 模板，请参阅 docker/README.md。"
+    },
+    {
+     "k": "p",
+     "en": "Tests are built by default (BUILD_TESTING=ON). Integration and end-to-end suites may require RDMA, FoundationDB (FDB_UNITTEST_CLUSTER; see tests/scripts/fdb_loopback.sh), FUSE, libjerasure2/libgf-complete1t64 (test_erasure_coding), or a local PostgreSQL test database hf3fs_test on 127.0.0.1:30432 (test_sql, test_migration).",
+     "zh": "默认情况下会构建测试 (BUILD_TESTING=ON)。集成和端到端套件可能需要 RDMA、FoundationDB（FDB_UNITTEST_CLUSTER；请参阅tests/scripts/fdb_loopback.sh）、FUSE、libjerasure2/libgf-complete1t64（test_erasure_coding）或 127.0.0.1:30432 上的本地 PostgreSQL 测试数据库 hf3fs_test（test_sql、test_migration）。"
+    },
+    {
+     "k": "p",
+     "en": "Storage tests (test_storage_store and other test_storage* suites), TestLibUring (test_common), and integration suites that start storage services also require io_uring (sysctl kernel.io_uring_disabled=0). Docker's default seccomp profile blocks io_uring_setup, io_uring_enter, and io_uring_register; when running these tests in a container, use a custom seccomp profile allowing those syscalls, or pass --security-opt seccomp=unconfined to a disposable test container (see docker/README.md).",
+     "zh": "存储测试（test_storage_store 和其他 test_storage* 套件）、TestLibUring (test_common) 以及启动存储服务的集成套件也需要 io_uring (sysctl kernel.io_uring_disabled=0)。 Docker 的默认 seccomp 配置文件阻止 io_uring_setup、io_uring_enter 和 io_uring_register；在容器中运行这些测试时，使用允许这些系统调用的自定义 seccomp 配置文件，或将 --security-opt seccomp=unconfined 传递到一次性测试容器（请参阅 docker/README.md）。"
+    },
+    {
+     "k": "code",
+     "en": "# Build and run a single lightweight unit test (works inside the build container)\ncmake --build build --target test_monitor_collector -j 8\nctest --test-dir build --output-on-failure -R test_monitor_collector\n\n# Run the full test suite (or use `ctest --preset dev` for a preset build)\nctest --test-dir build --output-on-failure\n\n# Run Rust workspace tests (chunk_engine tests auto-raise soft nofile; pass `-- --test-threads=8` if the hard limit is low)\ncargo test --workspace\n\n# Build and test with AddressSanitizer or ThreadSanitizer presets\ncmake --preset asan -DHF3FS_DEPENDENCY_BUILD_JOBS=4 && cmake --build --preset asan -j 4 && ctest --preset asan\ncmake --preset tsan -DHF3FS_DEPENDENCY_BUILD_JOBS=4 && cmake --build --preset tsan -j 4 && ctest --preset tsan\n\n# Format C++ code / check formatting (requires clang-format-18)\ncmake --build build --target format\ncmake --build build --target check-format\n\n# Run clang-tidy (requires clang-tidy-18)\ncmake --build build --target clang-tidy\n\n# Regenerate default server configs under configs/\ncmake --build build --target dump-config -j 8",
+     "zh": "# Build and run a single lightweight unit test (works inside the build container)\ncmake --build build --target test_monitor_collector -j 8\nctest --test-dir build --output-on-failure -R test_monitor_collector\n\n# Run the full test suite (or use `ctest --preset dev` for a preset build)\nctest --test-dir build --output-on-failure\n\n# Run Rust workspace tests (chunk_engine tests auto-raise soft nofile; pass `-- --test-threads=8` if the hard limit is low)\ncargo test --workspace\n\n# Build and test with AddressSanitizer or ThreadSanitizer presets\ncmake --preset asan -DHF3FS_DEPENDENCY_BUILD_JOBS=4 && cmake --build --preset asan -j 4 && ctest --preset asan\ncmake --preset tsan -DHF3FS_DEPENDENCY_BUILD_JOBS=4 && cmake --build --preset tsan -j 4 && ctest --preset tsan\n\n# Format C++ code / check formatting (requires clang-format-18)\ncmake --build build --target format\ncmake --build build --target check-format\n\n# Run clang-tidy (requires clang-tidy-18)\ncmake --build build --target clang-tidy\n\n# Regenerate default server configs under configs/\ncmake --build build --target dump-config -j 8"
+    },
+    {
+     "k": "p",
+     "en": "Choose a deployment guide or single-host demo:",
+     "zh": "选择部署指南或单主机演示："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Filesystem demo: mount 3FS with FUSE and try two file layouts.",
+      "KVCache demo: write and read values with chain replication and erasure coding.",
+      "Docker and Docker Compose: run component containers and the single-host docker/docker-compose.yml demo.",
+      "systemd deployment: bare-metal deployments managed by systemd.",
+      "Grafana dashboards for monitoring servers and clients with ClickHouse."
+     ],
+     "zh": [
+      "文件系统演示：使用 FUSE 挂载 3FS 并尝试两种文件布局。",
+      "KVCache 演示：使用链复制和纠删码写入和读取值。",
+      "Docker 和 Docker Compose：运行组件容器和单主机 docker/docker-compose.yml 演示。",
+      "systemd 部署：由 systemd 管理的裸机部署。",
+      "Grafana 仪表板，用于使用 ClickHouse 监控服务器和客户端。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The dump-config target regenerates the full defaults in configs/. See Data Placement for multi-host layouts, and initialize ClickHouse metric tables for monitor_collector with deploy/sql/monitor_tables.sql.",
+     "zh": "dump-config 目标重新生成 configs/ 中的完整默认值。请参阅多主机布局的数据放置，并使用deploy/sql/monitor_tables.sql初始化monitor_collector的ClickHouse指标表。"
+    },
+    {
+     "k": "p",
+     "en": "Please use the repository issue tracker to report bugs.",
+     "zh": "请使用存储库问题跟踪器来报告错误。"
+    },
+    {
+     "k": "p",
+     "en": "3FS is released under the MIT License.",
+     "zh": "3FS 是根据 MIT 许可证发布的。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "02253cbd32",
+   "topic": "tech",
+   "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+   "source": "kumc.edu",
+   "image": "https://www.kumc.edu/images/neurology/news/news-blueberries-brain-health.jpeg",
+   "lang": "en",
+   "score": 2.021,
+   "status": "full",
+   "title_en": "Eating blueberries increases blood flow to brain regions linked to cognition",
+   "title_zh": "吃蓝莓会增加流向与认知相关的大脑区域的血流量",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Eating blueberries increases blood flow to brain regions linked to cognition, KU trial shows",
+     "zh": "KU 试验显示，吃蓝莓可以增加与认知相关的大脑区域的血流量"
+    },
+    {
+     "k": "p",
+     "en": "Collaboration among KU Medical Center nutrition, neuroimaging and brain metabolism experts made this study possible.",
+     "zh": "KU 医学中心营养、神经影像和脑代谢专家之间的合作使这项研究成为可能。"
+    },
+    {
+     "k": "p",
+     "en": "Could blueberries — known for their antioxidants, fiber and low glycemic index — help slow or prevent cognitive decline?",
+     "zh": "蓝莓以其抗氧化剂、纤维和低血糖指数而闻名，它能帮助减缓或预防认知能力下降吗？"
+    },
+    {
+     "k": "p",
+     "en": "Newly published study outcomes from a team of University of Kansas Medical Center researchers yielded promising results.",
+     "zh": "堪萨斯大学医学中心研究人员团队最新发表的研究成果取得了有希望的结果。"
+    },
+    {
+     "k": "p",
+     "en": "The trial showed that older adults who ate dried blueberries daily had increased cerebral blood flow, specifically in brain regions important for cognitive function yet prone to age-related decline. Findings may have broader implications in the quest to preserve cognitive abilities and reduce the risk of Alzheimer’s and neurodegenerative diseases.",
+     "zh": "该试验表明，每天吃蓝莓干的老年人脑血流量增加，特别是对认知功能很重要但容易出现与年龄相关的衰退的大脑区域。研究结果可能对保持认知能力和降低阿尔茨海默氏症和神经退行性疾病的风险具有更广泛的影响。"
+    },
+    {
+     "k": "p",
+     "en": "“As we age, some parts of the brain get lower blood flow than in young people — particularly those areas that are vulnerable to Alzheimer’s and other neurodegenerative or neurological disorders,” said principal investigator In-Young Choi, Ph.D., professor of radiology and neurology and director of the Magnetic Resonance Science Program at Hoglund Biomedical Imaging Center at KU Medical Center.",
+     "zh": "“随着年龄的增长，大脑某些部位的血流量会比年轻人低，尤其是那些容易患阿尔茨海默病和其他神经退行性疾病或神经系统疾病的区域，”首席研究员、放射学和神经学教授、堪萨斯大学医学中心霍格伦德生物医学成像中心磁共振科学项目主任 In-Young Choi 博士说。"
+    },
+    {
+     "k": "p",
+     "en": "“We wanted to see whether blueberries do improve blood flow in those areas.”",
+     "zh": "“我们想看看蓝莓是否能改善这些区域的血液流动。”"
+    },
+    {
+     "k": "p",
+     "en": "And they did.",
+     "zh": "他们做到了。"
+    },
+    {
+     "k": "p",
+     "en": "One group of trial participants ate the equivalent of one cup of blueberries, in freeze-dried powder form, every day for three months. The other group consumed a placebo powder. The trial was double-blind, meaning neither participants nor investigators knew which participants received blueberry versus placebo powder until the study was finished and the data were analyzed. Sixty adults ages 65 to 89 completed the trial.",
+     "zh": "一组试验参与者在三个月内每天吃相当于一杯冻干粉的蓝莓。另一组则服用安慰剂粉。该试验是双盲的，这意味着在研究完成并分析数据之前，参与者和研究人员都不知道哪些参与者接受了蓝莓粉，哪些参与者接受了安慰剂粉。 60 名年龄在 65 岁至 89 岁之间的成年人完成了试验。"
+    },
+    {
+     "k": "p",
+     "en": "Investigators used advanced magnetic resonance imaging (MRI) techniques to scan participants’ brains at the beginning and end of the trial.",
+     "zh": "研究人员在试验开始和结束时使用先进的磁共振成像（MRI）技术扫描参与者的大脑。"
+    },
+    {
+     "k": "p",
+     "en": "Choi and her colleagues examined a number of brain regions, focusing particularly on areas relevant to age-related cognitive decline and dementia.",
+     "zh": "崔和她的同事检查了许多大脑区域，特别关注与年龄相关的认知能力下降和痴呆症相关的区域。"
+    },
+    {
+     "k": "p",
+     "en": "The anterior cingulate cortex, a region involved in executive function and cognitive control, showed a significant increase in blood flow in the blueberry group compared with the placebo group, Choi said. In the blueberry group, blood flow also increased in the caudate and putamen, brain regions involved in learning, memory, executive function and motor control.",
+     "zh": "Choi 说，与安慰剂组相比，蓝莓组前扣带皮层（涉及执行功能和认知控制的区域）的血流量显着增加。在蓝莓组中，尾状核和壳核（涉及学习、记忆、执行功能和运动控制的大脑区域）的血流量也增加。"
+    },
+    {
+     "k": "p",
+     "en": "To explain the significance simply from a nutrition standpoint, “what’s good for your heart is good for your brain,” said Debra Sullivan, Ph.D., professor and chair of the Department of Dietetics and Nutrition at KU Medical Center and a senior author on the blueberry study. Just like a diet that improves heart health, a diet that improves blood flow to the brain is a good thing, because blood delivers oxygen and nutrients needed for brain functioning.",
+     "zh": "简单地从营养角度解释其重要性，“对心脏有益的东西对大脑也有好处，”堪萨斯大学医学中心饮食学与营养系教授兼系主任、蓝莓研究的资深作者黛布拉·沙利文博士说。就像改善心脏健康的饮食一样，改善大脑血液流动的饮食也是一件好事，因为血液提供大脑功能所需的氧气和营养。"
+    },
+    {
+     "k": "p",
+     "en": "Future studies could build on these findings by determining whether improved cerebral blood flow translates to changes in brain metabolism and, ultimately, cognitive function.",
+     "zh": "未来的研究可以基于这些发现，确定脑血流量的改善是否会转化为大脑新陈代谢的变化，并最终转化为认知功能的变化。"
+    },
+    {
+     "k": "p",
+     "en": "The American Journal of Clinical Nutrition published the trial online in late October. The study was funded by the U.S. Highbush Blueberry Council, which had no role in any aspect of the study, and was overseen by the United States Department of Agriculture.",
+     "zh": "《美国临床营养学杂志》于 10 月底在网上发表了该试验。该研究由美国高丛蓝莓委员会资助，该委员会在该研究的任何方面都没有参与，并由美国农业部监督。"
+    },
+    {
+     "k": "p",
+     "en": "In addition to age-related cerebral blood flow reduction, declines in the brain’s antioxidant defenses have been linked to cognitive aging and increased risk of Alzheimer’s disease and other dementias.",
+     "zh": "除了与年龄相关的脑血流量减少之外，大脑抗氧化防御能力的下降还与认知衰老以及阿尔茨海默病和其他痴呆症的风险增加有关。"
+    },
+    {
+     "k": "p",
+     "en": "With that in mind, the KU blueberry trial also looked at whether eating blueberries would increase glutathione, a major antioxidant, in the brain. Researchers found that glutathione levels did not change, suggesting that blueberry consumption affects the brain’s blood flow more than antioxidant status.",
+     "zh": "考虑到这一点，KU 蓝莓试验还研究了吃蓝莓是否会增加大脑中的谷胱甘肽（一种主要的抗氧化剂）。研究人员发现谷胱甘肽水平没有变化，这表明食用蓝莓对大脑血流量的影响大于抗氧化状态。"
+    },
+    {
+     "k": "p",
+     "en": "KU Medical Center is among relatively few places with the ability to measure glutathione in the brains of living people, thanks to a noninvasive advanced technology called magnetic resonance spectroscopic imaging.",
+     "zh": "得益于一种称为磁共振波谱成像的无创先进技术，KU 医疗中心是相对少数能够测量活人大脑中谷胱甘肽的地方之一。"
+    },
+    {
+     "k": "p",
+     "en": "Sullivan noted that the blueberry study highlights how KU Medical Center advances science by fostering collaboration by experts from different fields.",
+     "zh": "沙利文指出，蓝莓研究凸显了堪萨斯大学医学中心如何通过促进不同领域专家的合作来推动科学发展。"
+    },
+    {
+     "k": "p",
+     "en": "KU nutrition and brain imaging experts also have teamed up on studies examining the effects of other foods on brain health, including milk, avocados, eggs, the Mediterranean diet and the ketogenic diet.",
+     "zh": "堪萨斯大学营养和脑成像专家还联手开展研究，研究其他食物对大脑健康的影响，包括牛奶、鳄梨、鸡蛋、地中海饮食和生酮饮食。"
+    },
+    {
+     "k": "p",
+     "en": "“There are endless possibilities for the work that we can do together,” Sullivan said.",
+     "zh": "“我们可以一起做的工作有无限的可能性，”沙利文说。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a219fa2fe8",
+   "topic": "tech",
+   "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+   "source": "sebastianraschka.com",
+   "image": "https://sebastianraschka.com/llm-architecture-gallery/images/architectures/mistral-5-flash-preview-422b-a24b.webp",
+   "lang": "en",
+   "score": 1.95,
+   "status": "full",
+   "title_en": "Mistral 5 Architecture Notes",
+   "title_zh": "Mistral 5 架构笔记",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "What a week (again)! Just 3 days after DeepSeek-V4.1-Flash-1214 came out, Mistral released two models in their new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B).",
+     "zh": "多么棒的一周（又是）！ DeepSeek-V4.1-Flash-1214 发布后仅 3 天，Mistral 发布了新 Mistral 5 系列的两款型号：Mistral 5 Flash (422B-A24B) 和较小的 Mistral 5 Nano (95B-A7B)。"
+    },
+    {
+     "k": "p",
+     "en": "I added both models to my LLM Architecture Gallery. Let’s take a look at the larger one first.",
+     "zh": "我将这两个模型添加到了我的法学硕士建筑图库中。我们先看一下更大的。"
+    },
+    {
+     "k": "p",
+     "en": "By the way, why does the model card list 92 sublayers when I only drew 52 decoder blocks? If you look at the middle column in Figure 1, 36 blocks have a mixture-of-experts (MoE) layer, 4 have a dense feed-forward layer, and 12 skip the feed-forward layer altogether. Counting the feed-forward layers separately, we get 52 + 36 + 4 = 92.",
+     "zh": "顺便问一下，为什么我只画了 52 个解码器块，模型卡却列出了 92 个子层？如果您查看图 1 中的中间列，会发现 36 个块具有专家混合 (MoE) 层，4 个块具有密集前馈层，12 个块完全跳过前馈层。单独计算前馈层，我们得到 52 + 36 + 4 = 92。"
+    },
+    {
+     "k": "p",
+     "en": "Overall, the two architectures remind me a lot of Nemotron 3.5 Super VL, which makes sense given that Mistral and NVIDIA’s Nemotron team pretrained the models together. But there are a few interesting tweaks.",
+     "zh": "总的来说，这两种架构让我想起了 Nemotron 3.5 Super VL，考虑到 Mistral 和 NVIDIA 的 Nemotron 团队一起对模型进行了预训练，这是有道理的。但有一些有趣的调整。"
+    },
+    {
+     "k": "quote",
+     "en": "Mistral 5 - the NemoChonks - were created with NVIDIA on the DSX AI Factory Platform as part of the Nemotron Coalition. Specifically, the model was pre-trained in partnership between the Mistral and Nemotron pretraining teams, and post-trained by Mistral. Mistral, Mistral 5. Nano and Flash",
+     "zh": "Mistral 5（NemoChonks）是作为 Nemotron 联盟的一部分，与 NVIDIA 在 DSX AI Factory 平台上共同创建的。具体来说，该模型是由 Mistral 和 Nemotron 预训练团队合作进行预训练，并由 Mistral 进行后训练。米斯特拉尔，米斯特拉尔 5. 纳米和闪存"
+    },
+    {
+     "k": "p",
+     "en": "First, similar to Nemotron 3.5, Mistral 5 uses a hybrid architecture. For example, only 8 of Nano’s 40 decoder blocks use softmax attention. The other 32 use linear attention (more on that below).",
+     "zh": "首先，与 Nemotron 3.5 类似，Mistral 5 采用混合架构。例如，Nano 的 40 个解码器块中只有 8 个使用了 softmax 注意力。其他 32 个使用线性注意力（更多内容见下文）。"
+    },
+    {
+     "k": "p",
+     "en": "For the softmax attention layers, Nemotron uses grouped-query attention (GQA), and Mistral uses multi-query attention (MQA). You can think of MQA as an extreme form of GQA where all query heads share a single key head and a single value head.",
+     "zh": "对于 softmax 注意力层，Nemotron 使用分组查询注意力（GQA），Mistral 使用多查询注意力（MQA）。您可以将 MQA 视为 GQA 的极端形式，其中所有查询头共享单个键头和单个值头。"
+    },
+    {
+     "k": "p",
+     "en": "In addition, they borrowed the “sparse” part from DeepSeek Sparse Attention (DSA). That is, for each new token, an indexer selects up to 2,048 token positions, which are also shared across all query heads.",
+     "zh": "另外，他们借用了 DeepSeek Sparse Attention (DSA) 中的“稀疏”部分。也就是说，对于每个新令牌，索引器最多选择 2,048 个令牌位置，这些位置也在所有查询头之间共享。"
+    },
+    {
+     "k": "p",
+     "en": "So, if we fill up the 1M-token context window, each query head attends to about 0.2% of the tokens. (We still have to keep the other keys and values in the KV cache since we may need them for the next token.)",
+     "zh": "因此，如果我们填满 1M 令牌上下文窗口，则每个查询头将处理大约 0.2% 的令牌。 （我们仍然必须将其他键和值保留在 KV 缓存中，因为我们可能需要它们作为下一个令牌。）"
+    },
+    {
+     "k": "p",
+     "en": "Second, you may remember Gated DeltaNet from Qwen3-Next. In Nano’s other 32 blocks, Mistral uses a variation of Gated DeltaNet called Gated DeltaProduct. (Nemotron 3.5 uses Mamba-2 here.)",
+     "zh": "其次，您可能还记得 Qwen3-Next 中的 Gated DeltaNet。在 Nano 的其他 32 个块中，Mistral 使用门控 DeltaNet 的变体，称为门控 DeltaProduct。 （这里 Nemotron 3.5 使用 Mamba-2。）"
+    },
+    {
+     "k": "p",
+     "en": "In Gated DeltaNet, we apply the delta rule once per token to update a fixed-size memory matrix. In Mistral 5, we update the same matrix 3 times in a row, each time with a different key, value, and update strength. We then read from the matrix once. If we write out the 3 updates as a single equation, we get a product of 3 state transition matrices (hence the name DeltaProduct).",
+     "zh": "在 Gated DeltaNet 中，我们对每个 token 应用一次 delta 规则来更新固定大小的内存矩阵。在 Mistral 5 中，我们连续更新同一矩阵 3 次，每次都使用不同的键、值和更新强度。然后我们从矩阵中读取一次。如果我们将 3 个更新写成一个方程，我们就会得到 3 个状态转换矩阵的乘积（因此称为 DeltaProduct）。"
+    },
+    {
+     "k": "p",
+     "en": "Third, they modify the Latent MoE from Nemotron and add a shortcut connection (hence the name Shortcut Latent MoE). As in Nemotron, the routed experts operate in a lower-dimensional space (1,536 instead of 5,632 dimensions in Mistral 5 Flash).",
+     "zh": "第三，他们修改了 Nemotron 的潜在 MoE 并添加了快捷连接（因此称为“快捷方式潜在 MoE”）。与 Nemotron 一样，路由专家在较低维度的空间中操作（Mistral 5 Flash 中为 1,536 维，而不是 5,632 维）。"
+    },
+    {
+     "k": "p",
+     "en": "The interesting part here is that the router and the routed experts get their input before the attention module (see the orange arrow in Figure 5). So, we can run 10 of the 11 active experts in parallel with the attention module. Only the shared expert has to wait for the attention output.",
+     "zh": "这里有趣的部分是，路由器和路由专家在注意力模块之前获得输入（参见图 5 中的橙色箭头）。因此，我们可以与注意力模块并行运行 11 个活跃专家中的 10 个。只有共享专家必须等待注意力输出。"
+    },
+    {
+     "k": "p",
+     "en": "How do the two Flash models compare?",
+     "zh": "这两种 Flash 型号相比如何？"
+    },
+    {
+     "k": "p",
+     "en": "The Mistral 5 models just came out, so I can’t comment on their real-world performance yet. But we already have the independent benchmark results from Artificial Analysis (AA).",
+     "zh": "Mistral 5 型号刚刚推出，所以我还不能评论它们的实际表现。但我们已经有了人工分析 (AA) 的独立基准结果。"
+    },
+    {
+     "k": "p",
+     "en": "I added both models to the plots from my previous note. As you can see in Figure 6, Mistral 5 Flash and DeepSeek V4.1 Flash 1214 are pretty much tied on the Intelligence Index (40.38 vs. 40.64). The much smaller Mistral 5 Nano scores 35.64.",
+     "zh": "我将这两个模型添加到了之前笔记中的图中。如图 6 所示，Mistral 5 Flash 和 DeepSeek V4.1 Flash 1214 的智能指数非常接近（40.38 vs. 40.64）。较小的 Mistral 5 Nano 得分为 35.64。"
+    },
+    {
+     "k": "p",
+     "en": "However, there’s one caveat here, at least for DeepSeek. As I mentioned in the update to my previous note, AA ran mini-swe-agent without context compaction on Terminal-Bench-Science. DeepSeek ran out of context in about 41% of its attempts, and AA counted those as failures. How many of these tasks would DeepSeek have solved with compaction? We don’t know.",
+     "zh": "然而，这里有一个警告，至少对于 DeepSeek 来说是这样。正如我在上一篇笔记的更新中提到的，AA 在 Terminal-Bench-Science 上运行了没有上下文压缩的 mini-swe-agent。 DeepSeek 大约 41% 的尝试都断章取义，AA 将这些视为失败。 DeepSeek 通过压缩解决了多少这样的任务？我们不知道。"
+    },
+    {
+     "k": "p",
+     "en": "Now, how do the two Flash models compare if we use them in their respective coding harnesses? On AA’s Coding Agent Index, the gap widens to almost 6 points. DeepSeek V4.1 Flash 1214 in DeepSeek Harness scores 48.99 vs. 43.07 for Mistral 5 Flash in Mistral Vibe.",
+     "zh": "现在，如果我们在各自的编码工具中使用这两个 Flash 模型，它们会如何比较？在 AA 的编码剂指数上，差距扩大到近 6 个点。 DeepSeek Harness 中的 DeepSeek V4.1 Flash 1214 得分为 48.99，Mistral Vibe 中的 Mistral 5 Flash 得分为 43.07。"
+    },
+    {
+     "k": "p",
+     "en": "Mistral 5 Nano on my DGX Spark",
+     "zh": "我的 DGX Spark 上的 Mistral 5 Nano"
+    },
+    {
+     "k": "p",
+     "en": "Hardware requirement-wise, Mistral 5 Nano runs comfortably on my DGX Spark. Using llama.cpp and this text-only GGUF version (4-bit MXFP4 expert weights and a BF16 backbone), I’m getting about 22 tokens/sec.",
+     "zh": "从硬件要求来看，Mistral 5 Nano 在我的 DGX Spark 上运行舒适。使用 llama.cpp 和这个纯文本 GGUF 版本（4 位 MXFP4 专家权重和 BF16 主干），我每秒获得大约 22 个令牌。"
+    },
+    {
+     "k": "p",
+     "en": "For comparison, I dug up the numbers from my Qwen4 experiments two weeks ago. I ran the same 4-bit version of Qwen4-35B-A3B (Q4_K_M) with and without its 20B-parameter n-gram table offloaded to the Spark’s SSD. With --lazy-mode on, llama.cpp loads the rows as needed. With --lazy-mode off, it keeps the entire table in RAM.",
+     "zh": "为了进行比较，我从两周前的 Qwen4 实验中找出了数据。我运行了相同的 4 位版本的 Qwen4-35B-A3B (Q4_K_M)，无论是否将其 20B 参数 n-gram 表卸载到 Spark 的 SSD。打开 --lazy-mode 后，llama.cpp 将根据需要加载行。当 --lazy-mode 关闭时，它将整个表保留在 RAM 中。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Model",
+       "Mistral 5 Nano95B‑A7B",
+       "Qwen44-bit, SSD",
+       "Qwen44-bit, RAM"
+      ],
+      [
+       "AA Intelligence Index",
+       "35.64",
+       "24.71",
+       "24.71"
+      ],
+      [
+       "Unified RAM above idle (GiB)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Model loaded",
+       "55.9",
+       "21.2",
+       "32.0"
+      ],
+      [
+       "Peak during inference",
+       "56.2",
+       "21.8",
+       "32.7"
+      ],
+      [
+       "512-token input (tokens/sec)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Prompt processing",
+       "896",
+       "1,814",
+       "1,867"
+      ],
+      [
+       "Generation",
+       "22.2",
+       "54.7",
+       "57.5"
+      ],
+      [
+       "4,096-token input (tokens/sec)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "Prompt processing",
+       "1,034",
+       "2,413",
+       "2,432"
+      ],
+      [
+       "Generation",
+       "21.9",
+       "54.8",
+       "56.8"
+      ]
+     ],
+     "zh": [
+      [
+       "型号",
+       "米斯特拉尔 5 Nano95B-A7B",
+       "Qwen44位，SSD",
+       "Qwen44位，内存"
+      ],
+      [
+       "AA智力指数",
+       "35.64",
+       "24.71",
+       "24.71"
+      ],
+      [
+       "空闲以上的统一 RAM (GiB)",
+       "",
+       "",
+       ""
+      ],
+      [
+       "模型已加载",
+       "55.9",
+       "21.2",
+       "32.0"
+      ],
+      [
+       "推理期间的峰值",
+       "56.2",
+       "21.8",
+       "32.7"
+      ],
+      [
+       "512 个令牌输入（令牌/秒）",
+       "",
+       "",
+       ""
+      ],
+      [
+       "及时处理",
+       "896",
+       "1,814",
+       "1,867"
+      ],
+      [
+       "一代",
+       "22.2",
+       "54.7",
+       "57.5"
+      ],
+      [
+       "4,096 个令牌输入（令牌/秒）",
+       "",
+       "",
+       ""
+      ],
+      [
+       "及时处理",
+       "1,034",
+       "2,413",
+       "2,432"
+      ],
+      [
+       "一代",
+       "21.9",
+       "54.8",
+       "56.8"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "So, even with the n-gram table offloaded to the SSD, Qwen4 generated tokens about 2.5× as fast as Nano and used 34.4 GiB less RAM at peak.",
+     "zh": "因此，即使将 n-gram 表卸载到 SSD，Qwen4 生成令牌的速度大约是 Nano 的 2.5 倍，并且在峰值时使用的 RAM 少了 34.4 GiB。"
+    },
+    {
+     "k": "p",
+     "en": "And how much RAM does Nano use if we set the context length to 1 million tokens? I measured 77.5 GiB with the context window set to 1,048,576 tokens vs. 56.2 GiB at 8,192 tokens.",
+     "zh": "如果我们将上下文长度设置为 100 万个令牌，Nano 会使用多少 RAM？我在上下文窗口设置为 1,048,576 个令牌时测得 77.5 GiB，而在设置为 8,192 个令牌时测得 56.2 GiB。"
+    },
+    {
+     "k": "p",
+     "en": "By the way, I didn’t feed it a million tokens. My longest prompt was 30,720 tokens. I ran that same prompt with a 32k context window, and peak RAM usage dropped to 56.8 GiB. Of the 20.7 GiB I saved, about half came from the smaller KV cache and the other half from smaller compute buffers in llama.cpp.",
+     "zh": "顺便说一句，我没有喂它一百万代币。我最长的提示是 30,720 个代币。我使用 32k 上下文窗口运行相同的提示，峰值 RAM 使用量下降到 56.8 GiB。在我节省的 20.7 GiB 中，大约一半来自较小的 KV 缓存，另一半来自 llama.cpp 中较小的计算缓冲区。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "386da03927",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/20/congress-passes-health-package-confirms-surgeon-general-nicole-saphier/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/GettyImages-2307067333-1024x576.jpg",
+   "lang": "en",
+   "score": 1.824,
+   "status": "full",
+   "title_en": "STAT+: Congress passes major health package, confirms surgeon general and HHS appointees",
+   "title_zh": "STAT+：国会通过重大卫生计划，确认卫生局局长和卫生与公众服务部任命人员",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "WASHINGTON — The Senate had a late burst of accomplishments in the early morning hours on Sunday, passing a large package of health care policies and confirming several of Trump’s health nominees, including the surgeon general and top Department of Health and Human Services officials.",
+     "zh": "华盛顿——周日凌晨，参议院取得了一系列成就，通过了一系列医疗保健政策，并确认了特朗普的几位健康提名人选，其中包括卫生局局长和卫生与公众服务部高级官员。"
+    },
+    {
+     "k": "p",
+     "en": "The health bill includes provisions aimed at controlling drug prices, Medicare pay increases for physicians, and additional funding for community health centers. It now goes to President Trump for his signature.",
+     "zh": "卫生法案包括旨在控制药品价格、增加医生医疗保险工资以及为社区卫生中心提供额外资金的条款。现在该文件已送交特朗普总统签字。"
+    },
+    {
+     "k": "p",
+     "en": "Around 1 a.m, the Senate confirmed Nicole Saphier, a Memorial Sloan Kettering Cancer Center radiologist, as surgeon general as part of a list of more than 100 Trump nominees. Among them were also Chris Klomp, who will be number two at the health department; and Ge Bai, who will be the assistant HHS Secretary. Assistant Secretary for Preparedness and Response Sean Kaufman, Mental Health and Substance Use Assistant Secretary Timothy Westlake, and Assistant Secretary for Aging Mary Lazare were also confirmed.",
+     "zh": "凌晨 1 点左右，参议院确认纪念斯隆凯特琳癌症中心放射科医生 Nicole Saphier 担任卫生局局长，这是 100 多名特朗普提名人名单的一部分。其中包括克里斯·克洛普（Chris Klomp），他将成为卫生部门的二号人物。葛白将担任美国卫生与公众服务部助理部长。负责准备和反应的助理部长肖恩·考夫曼、负责心理健康和药物使用的助理部长蒂莫西·韦斯特莱克和负责老龄化的助理部长玛丽·拉扎尔也得到了证实。"
+    },
+    {
+     "k": "h",
+     "en": "This article is exclusive to STAT+ subscribers",
+     "zh": "本文仅供 STAT+ 订阅者阅读"
+    },
+    {
+     "k": "h",
+     "en": "Unlock this article — plus daily intelligence on Capitol Hill and the life sciences industry — by subscribing to STAT+.",
+     "zh": "订阅 STAT+ 即可解锁本文，以及有关国会山和生命科学行业的每日情报。"
+    },
+    {
+     "k": "p",
+     "en": "Already have an account? Log in",
+     "zh": "已经有帐户？登录"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "b5bc40303c",
+   "topic": "tech",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "source": "TechCrunch",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/astrotalk.jpg?resize=1200,800",
+   "lang": "en",
+   "score": 1.791,
+   "status": "full",
+   "title_en": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "title_zh": "在印度，在人工智能的推动下，占星应用程序已经超越了约会应用程序",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives.",
+     "zh": "随着数字算命成为人工智能进入消费者日常生活的又一途径，占星应用程序在印度迎来了突破性的一年，下载量首次超过约会应用程序。"
+    },
+    {
+     "k": "p",
+     "en": "Between January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch.",
+     "zh": "根据市场情报公司 Sensor Tower 的报告，1 月至 11 月期间，占星应用程序在印度的下载量超过 1.9 亿次，同比增长超过 100%。与此同时，根据 Sensor Tower 与 TechCrunch 分享的额外数据，约会应用下载量下降了 15%，至 1.71 亿，其中占星应用下载量在 6 月份首次领先。"
+    },
+    {
+     "k": "p",
+     "en": "Astrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster.",
+     "zh": "占星学在印度已经存在了很长时间，它可以为人们何时结婚、他们的职业前景如何，或者未来会怎样等问题提供答案。在过去的几年里，包括 Astrotalk 和 AstroSage 在内的公司已经可以通过其应用程序上的聊天和通话来获得此类建议。现在，与其他消费应用程序一样，占星应用程序越来越多地采用人工智能来提供更个性化的读数并更快地提供它们。"
+    },
+    {
+     "k": "p",
+     "en": "Half of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva, alone accounted for more than 50% of the growth in astrology app downloads in India in Q3.",
+     "zh": "Sensor Tower 表示，今年印度下载次数最多的 10 个占星应用程序中有一半是在 2025 年或之后推出的。此外，仅 Astro99 和 Reva 这两款人工智能应用程序就占第三季度印度占星应用程序下载量增长的 50% 以上。"
+    },
+    {
+     "k": "p",
+     "en": "Astro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots.",
+     "zh": "据 Sensor Tower 报道，去年将重点转向 AI 的 Astro99 是印度今年前 11 个月中每月活跃用户数第四大的占星应用程序。印度社交网络 ShareChat 背后的初创公司 Mohalla Tech 今年推出的人工智能占星师 Reva 名列第九。 Astrotalk 和 AstroSage 仍然占据前两名。"
+    },
+    {
+     "k": "p",
+     "en": "The rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi, and InstaAstro collectively saw their monthly active users grow 10% year over year in the first 11 months of this year. Sensor Tower also found that no more than about 11% of users of either Astro99 or Reva also used any one of the four established apps.",
+     "zh": "这些人工智能驱动的应用程序的崛起似乎并没有以牺牲老牌玩家的利益为代价，至少到目前为止是这样。 Sensor Tower 洞察与媒体副总裁 Seema Shah 告诉 TechCrunch，今年前 11 个月，Astrotalk、AstroSage、Astroyogi 和 InstaAstro 的月度活跃用户同比增长了 10%。 Sensor Tower 还发现，Astro99 或 Reva 的用户中只有不到 11% 的人还使用过这四种成熟应用程序中的任何一种。"
+    },
+    {
+     "k": "p",
+     "en": "“AI-powered astrology apps are contributing to broader audience growth in the category, rather than simply redistributing existing active users,” Shah said.",
+     "zh": "沙阿说：“人工智能驱动的占星应用程序正在促进该类别中更广泛的受众增长，而不是简单地重新分配现有的活跃用户。”"
+    },
+    {
+     "k": "p",
+     "en": "India already dominates the global market for astrology apps by downloads, accounting for 67% of the worldwide total in the first 11 months of this year. The crossover with dating apps also appears to be largely an Indian phenomenon, with Shah telling TechCrunch that the firm had not seen a similar trend in other major markets, including the U.S., U.K., Germany, and Japan.",
+     "zh": "按下载量计算，印度已在全球占星应用市场占据主导地位，今年前 11 个月占全球下载量的 67%。与约会应用程序的交叉似乎主要是印度的现象，Shah 告诉 TechCrunch，该公司在其他主要市场（包括美国、英国、德国和日本）没有看到类似的趋势。"
+    },
+    {
+     "k": "p",
+     "en": "Astrology apps, for at least some Indians, are as much about finding reassurance as they are about predicting the future. Users have reportedly turned to these apps to cope with relationship troubles, uncertainty about their careers, and even loneliness.",
+     "zh": "至少对于一些印度人来说，占星应用程序不仅可以预测未来，还可以让人安心。据报道，用户使用这些应用程序来应对人际关系问题、职业生涯的不确定性，甚至孤独感。"
+    },
+    {
+     "k": "p",
+     "en": "However, the business of offering advice on such deeply personal matters has also raised questions about user privacy and content moderation. Last year, Indian outlet Moneycontrol reported that a proposed investment of around $100 million in Astrotalk fell through, citing concerns over sexually explicit content flagged during due diligence as well as differences over valuation. Astrotalk disputed the report. The startup has since reached a $1 billion valuation through an employee stock buyback in August.",
+     "zh": "然而，就此类深度个人事务提供建议的业务也引发了有关用户隐私和内容审核的问题。去年，印度媒体 Moneycontrol 报道称，对 Astrotalk 约 1 亿美元的投资提议失败，理由是对尽职调查期间发现的露骨色情内容的担忧以及估值差异。 Astrotalk对该报告提出异议。通过 8 月份的员工股票回购，这家初创公司的估值已达到 10 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "While astrology apps are finding a growing audience in India, dating apps are looking for new ways to stay relevant in their market. This week, Tinder launched Tinder Events in India in partnership with event discovery platform District to help singles meet in person. The move comes as some users, particularly younger ones, are turning away from mainstream dating apps in favor of niche platforms or meeting people offline.",
+     "zh": "虽然占星应用程序在印度的受众不断增加，但约会应用程序正在寻找新的方法来保持其市场的相关性。本周，Tinder 与活动发现平台 District 合作在印度推出了 Tinder Events，帮助单身人士面对面见面。此举出台之际，一些用户，尤其是年轻用户，正在放弃主流约会应用程序，转而青睐利基平台或线下结识新朋友。"
+    },
+    {
+     "k": "p",
+     "en": "Nonetheless, dating apps are still making more money in India. Their net in-app purchase revenue grew 15% year over year to $40 million in the first 11 months of this year, per Sensor Tower data shared with TechCrunch. Astrology apps, by comparison, saw their net in-app purchase revenue fall from $881,000 to $544,000 over the same period.",
+     "zh": "尽管如此，约会应用程序在印度仍然赚了更多钱。根据 Sensor Tower 与 TechCrunch 分享的数据，今年前 11 个月，他们的应用内购买净收入同比增长 15%，达到 4000 万美元。相比之下，占星应用程序的应用内购买净收入同期从 881,000 美元下降至 544,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "Those figures, however, show only part of the astrology app business in India, as platforms such as Astrotalk and AstroSage primarily charge users for consultations on a per-minute basis and let users add money to their in-app wallets through payment methods including India’s Unified Payments Interface. Sensor Tower’s revenue estimates do not include payments made outside Apple’s App Store and Google Play.",
+     "zh": "然而，这些数字仅显示了印度占星应用业务的一部分，因为 Astrotalk 和 AstroSage 等平台主要按分钟向用户收取咨询费用，并允许用户通过印度统一支付接口等支付方式向应用内钱包充值。 Sensor Tower 的收入预估不包括在 Apple App Store 和 Google Play 之外进行的支付。"
+    },
+    {
+     "k": "p",
+     "en": "Astrology apps are not the only category finding an audience in India for AI-powered personal interactions. Downloads of AI companion apps in the country grew more than 200% year over year to 26 million in the first 11 months of this year, per Sensor Tower. Net in-app purchase revenue of these apps also rose 52% to $282,000, the firm said.",
+     "zh": "占星术应用程序并不是在印度找到人工智能驱动的个人互动受众的唯一类别。根据 Sensor Tower 的数据，今年前 11 个月，中国人工智能配套应用程序的下载量同比增长超过 200%，达到 2600 万次。该公司表示，这些应用程序的应用内购买净收入也增长了 52%，达到 282,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "AI assistants such as OpenAI’s ChatGPT and Anthropic’s Claude, meanwhile, were downloaded 497 million times in India between January and November, up 22% from a year earlier, per Sensor Tower. Their net in-app purchase revenue rose more than 150% to $69 million over the same period.",
+     "zh": "与此同时，据 Sensor Tower 报道，1 月至 11 月期间，OpenAI 的 ChatGPT 和 Anthropic 的 Claude 等人工智能助手在印度的下载量为 4.97 亿次，比去年同期增长了 22%。同期，他们的应用内购买净收入增长了 150% 以上，达到 6900 万美元。"
+    },
+    {
+     "k": "p",
+     "en": "That said, it remains to be seen whether AI-powered astrology apps can sustain their recent growth. About 80% of Android downloads for both Astro99 and Reva between June and November came through paid user acquisition, compared with 50% to 70% for established astrology apps, Sensor Tower’s data show.",
+     "zh": "尽管如此，人工智能驱动的占星应用程序是否能够维持近期的增长还有待观察。 Sensor Tower 的数据显示，6 月至 11 月期间，Astro99 和 Reva 的 Android 下载量约有 80% 来自付费用户获取，而成熟占星应用程序的这一比例为 50% 至 70%。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "bc8a75898d",
+   "topic": "tech",
+   "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+   "source": "blog.yossarian.net",
+   "image": null,
+   "lang": "en",
+   "score": 1.754,
+   "status": "full",
+   "title_en": "A 17 year old macOS bug",
+   "title_zh": "一个 17 年前的 macOS bug",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Dec 20, 2026 Tags: c, programming, reverse-engineering",
+     "zh": "2026 年 12 月 20 日 标签：c、编程、逆向工程"
+    },
+    {
+     "k": "p",
+     "en": "This is a short writeup of a bug that my colleague Konsti hit recently. As far as I can tell, it’s been lurking in macOS since 2009 (or 2001, depending on how you count).",
+     "zh": "这是我的同事 Konsti 最近遇到的一个错误的简短记录。据我所知，它自 2009 年（或 2001 年，取决于你如何计算）以来一直潜伏在 macOS 中。"
+    },
+    {
+     "k": "p",
+     "en": "TL;DR: There’s a 17 year old bug in macOS’s install -C that can make pre-existing HFS-compressed files appear empty when they aren’t. More generally, copying or clearing file flags with APIs like chflags(2) and fchflags(2) can result in transparently compressed files appearing empty.",
+     "zh": "TL;DR：macOS 的 install -C 中存在一个已有 17 年历史的错误，该错误可以使预先存在的 HFS 压缩文件显示为空，而实际上它们并不是空的。更一般而言，使用 chflags(2) 和 fchflags(2) 等 API 复制或清除文件标志可能会导致透明压缩文件显示为空。"
+    },
+    {
+     "k": "p",
+     "en": "To understand how this bug manifested, we first need to go on a bit of a detour. If you don’t care at all about eMudhra or macOS’s unique1 decision to have two separate trust stores, you can skip right to the failure.",
+     "zh": "为了理解这个错误是如何表现的，我们首先需要绕一些弯路。如果您根本不关心 eMudhra 或 macOS 拥有两个独立信任存储的独特决定，您可以直接跳到失败部分。"
+    },
+    {
+     "k": "p",
+     "en": "In my day job I work on uv, along with the rest of Astral’s toolchain. My role includes doing a lot of cross-cutting security work that touches much of our CI/CD and infrastructure.",
+     "zh": "在我的日常工作中，我负责 uv 以及 Astral 工具链的其余部分。我的职责包括做大量跨领域的安全工作，涉及我们的 CI/CD 和基础设施的大部分内容。"
+    },
+    {
+     "k": "p",
+     "en": "Like many people, my job has been exciting recently. One of the more notable sources of excitement has been the eMudhra intermediate CA compromise, which impacted virtually every HTTPS client on the Internet2.",
+     "zh": "和许多人一样，我最近的工作很令人兴奋。最令人兴奋的来源之一是 eMudhra 中间 CA 妥协，它几乎影响了互联网上的每个 HTTPS 客户端2。"
+    },
+    {
+     "k": "p",
+     "en": "These compromised intermediates get trusted via their roots, which are (or were) embedded into all of the major root programs3as well as copied into various bundles derived from the root programs. The most notable examples of the latter category are the projects like certifi and cURL’s cacert, both of which are derived from Mozilla’s root program4.",
+     "zh": "这些受损的中间体通过其根获得信任，这些根被（或曾经）嵌入到所有主要根程序中，并被复制到从根程序派生的各种捆绑包中。后一类最著名的例子是 certifi 和 cURL 的 cacert 等项目，它们都源自 Mozilla 的根程序4。"
+    },
+    {
+     "k": "p",
+     "en": "So, fully mitigating the impact of eMudhra on any given host requires patching both root programs and any embedded CA bundles that might be floating around. The former is typically done through OS updates, while the latter typically requires updating the program that embeds the CA bundle or configuring the program to use a non-embedded root of trust5.",
+     "zh": "因此，要完全减轻 eMudhra 对任何给定主机的影响，需要修补根程序和可能浮动的任何嵌入式 CA 捆绑包。前者通常通过操作系统更新来完成，而后者通常需要更新嵌入 CA 捆绑包的程序或将程序配置为使用非嵌入的信任根5。"
+    },
+    {
+     "k": "p",
+     "en": "In the context of Astral, that meant ensuring that all of our CI/CD runners (which are orchestrated through GitHub Actions) had patched both their root programs and any embedded CA bundles6.",
+     "zh": "在 Astral 的背景下，这意味着确保我们所有的 CI/CD 运行程序（通过 GitHub Actions 协调）都已修补其根程序和任何嵌入式 CA 捆绑包6。"
+    },
+    {
+     "k": "p",
+     "en": "Fortuately, this process was largely handled for us by OS updates, at least on Windows and Linux:",
+     "zh": "幸运的是，这个过程主要是通过操作系统更新来处理的，至少在 Windows 和 Linux 上是这样："
+    },
+    {
+     "k": "p",
+     "en": "Windows receives root program updates, including distrust notices for compromised CAs, through its Certificate Trust List mechanism. Windows performs these in the background without requiring a reboot or any other intervention.",
+     "zh": "Windows 通过其证书信任列表机制接收根程序更新，包括受损 CA 的不信任通知。 Windows 在后台执行这些操作，无需重新启动或任何其他干预。"
+    },
+    {
+     "k": "p",
+     "en": "Linux distributions do not have root programs per se. Instead, they typically rely on a ca-certificates or similar package that contains a copy of Mozilla’s CA bundle. Updates are then typically handled through normal package management, e.g. apt upgrade. GitHub (and other runner providers) can then bake those updates into their runner images, ensuring that the distribution’s own CA bundle is relativelty up-to-date.",
+     "zh": "Linux 发行版本身没有 root 程序。相反，他们通常依赖 ca 证书或包含 Mozilla CA 捆绑包副本的类似包。然后通常通过正常的包管理来处理更新，例如易于升级。然后，GitHub（和其他运行程序提供商）可以将这些更新烘焙到其运行程序映像中，确保发行版自己的 CA 捆绑包相对最新。"
+    },
+    {
+     "k": "p",
+     "en": "Unfortunately, macOS is special. It has not one, but two different trust stores:",
+     "zh": "不幸的是，macOS 很特别。它不是只有一个，而是有两个不同的信任库："
+    },
+    {
+     "k": "p",
+     "en": "There’s the Trust Store, which is seeded with CA certificates through Apple’s root program. This store gets used if you use Apple’s built-in networking or security APIs, e.g. those in Network.framework and Security.framework.",
+     "zh": "Trust Store 是通过 Apple 的根程序植入 CA 证书的。如果您使用 Apple 的内置网络或安全 API，例如，就会使用此商店。 Network.framework 和 Security.framework 中的内容。"
+    },
+    {
+     "k": "p",
+     "en": "Like the CTL mechanism for Windows, macOS has an online update mechanism for the Trust Store.",
+     "zh": "与 Windows 的 CTL 机制一样，macOS 也有信任存储的在线更新机制。"
+    },
+    {
+     "k": "p",
+     "en": "Apple also ships a certificate bundle as /etc/ssl/cert.pem. This store gets used in much of Apple’s command-line userspace, including (inter alia) curl and git. Based on this file’s header, it appears to come from OpenBSD originally7.",
+     "zh": "Apple 还以 /etc/ssl/cert.pem 形式提供证书包。该存储在 Apple 的大部分命令行用户空间中使用，包括（尤其是）curl 和 git。根据该文件的标头，它似乎最初来自 OpenBSD7。"
+    },
+    {
+     "k": "p",
+     "en": "Unlike the Trust Store, Apple appears to have no online update mechanism for this certificate bundle. Or more precisely, Apple appears to have no update mechanism at all for this bundle, except for rolling entire releases of macOS.",
+     "zh": "与信任库不同，Apple 似乎没有针对此证书捆绑包的在线更新机制。或者更准确地说，除了滚动整个 macOS 版本之外，Apple 似乎根本没有针对该捆绑包的更新机制。"
+    },
+    {
+     "k": "p",
+     "en": "This second store is the source of all of our pain: Apple rolled out Trust Store revocations for the eMudhra intermediates relatively quickly, but their /etc/ssl/cert.pem bundle remained outdated (and therefore vulnerable) for well over a month8.",
+     "zh": "这第二个商店是我们所有痛苦的根源：苹果相对较快地推出了 eMudhra 中间体的信任商店撤销，但他们的 /etc/ssl/cert.pem 捆绑包在一个多月的时间里仍然过时（因此容易受到攻击）8。"
+    },
+    {
+     "k": "p",
+     "en": "During that month, except where (partially) mitigated by downstreams like Homebrew, macOS’s command-line userspace was trivially vulnerable to the worst key compromise incident in the Web PKI’s history.",
+     "zh": "在那个月里，除了 Homebrew 等下游（部分）缓解的情况外，macOS 的命令行用户空间很容易受到 Web PKI 历史上最严重的密钥泄露事件的影响。"
+    },
+    {
+     "k": "p",
+     "en": "To mitigate9 this on Astral’s macOS CI/CD, we added our own “deMudhra” GitHub Action, extended from Viktor Szakats’ mitigation for cURL’s CI/CD.",
+     "zh": "为了在 Astral 的 macOS CI/CD 上缓解这一问题，我们添加了自己的“deMudhra”GitHub Action，该操作扩展自 Viktor Szakats 针对 cURL CI/CD 的缓解措施。"
+    },
+    {
+     "k": "p",
+     "en": "The action performs three defensive10 patches:",
+     "zh": "该操作执行三个 Defense10 补丁："
+    },
+    {
+     "k": "code",
+     "en": "ca-certificates",
+     "zh": "ca-certificates"
+    },
+    {
+     "k": "code",
+     "en": "/etc/ssl/cert.pem",
+     "zh": "/etc/ssl/cert.pem"
+    },
+    {
+     "k": "code",
+     "en": "security",
+     "zh": "security"
+    },
+    {
+     "k": "p",
+     "en": "(2) is the source of our bug. Here’s the sum total of it:",
+     "zh": "(2) 是我们错误的根源。这是它的总和："
+    },
+    {
+     "k": "p",
+     "en": "In English: we make a temporary copy of /etc/ssl/cert.pem, and remove any certificates (as PEM blobs) that match our offending root CA list. We then use install -C to copy that patched bundle back to /etc/ssl/cert.pem.",
+     "zh": "用英语：我们制作 /etc/ssl/cert.pem 的临时副本，并删除与我们的违规根 CA 列表匹配的任何证书（作为 PEM blob）。然后，我们使用 install -C 将修补后的包复制回 /etc/ssl/cert.pem。"
+    },
+    {
+     "k": "p",
+     "en": "The action above worked well for several weeks. Then, we began to see errors like this one:",
+     "zh": "上述行动持续了数周，效果良好。然后，我们开始看到这样的错误："
+    },
+    {
+     "k": "p",
+     "en": "That error is coming from Homebrew’s build of Git, which links against the macOS-supplied version of libcurl, which in turn uses the macOS-supplied version of LibreSSL, which in turn uses macOS’s certificate bundle and not the Trust Store.",
+     "zh": "该错误来自 Homebrew 的 Git 版本，该版本链接到 macOS 提供的 libcurl 版本，后者又使用 macOS 提供的 LibreSSL 版本，后者又使用 macOS 的证书包而不是信任存储。"
+    },
+    {
+     "k": "p",
+     "en": "If we look at the source for that version of libcurl, we can see that it’s failing after X509_STORE_load_locations fails and cURL loaded neither a native CA store nor its own vendored CA bundle.",
+     "zh": "如果我们查看该版本的 libcurl 的源代码，我们可以看到它在 X509_STORE_load_locations 失败后失败，并且 cURL 既未加载本机 CA 存储也未加载其自己供应的 CA 捆绑包。"
+    },
+    {
+     "k": "p",
+     "en": "We know that we’re not using the native CA store or the vendored CA bundle, so X509_STORE_load_locations is our failure source. And that function (primarily) fails under two conditions, neither of which makes sense in our context:",
+     "zh": "我们知道我们没有使用本机 CA 存储或供应商的 CA 捆绑包，因此 X509_STORE_load_locations 是我们的失败源。该函数（主要）在两种情况下失败，这两种情况在我们的上下文中都没有意义："
+    },
+    {
+     "k": "code",
+     "en": "ssl_cafile",
+     "zh": "ssl_cafile"
+    },
+    {
+     "k": "code",
+     "en": "X509_STORE_load_locations",
+     "zh": "X509_STORE_load_locations"
+    },
+    {
+     "k": "p",
+     "en": "So, why does X509_STORE_load_locations think that a file that definitely exists and is definitely valid is neither?",
+     "zh": "那么，为什么 X509_STORE_load_locations 认为一个肯定存在并且肯定有效的文件两者都不是呢？"
+    },
+    {
+     "k": "p",
+     "en": "The first (and really only) hint for the root cause was in the timing of the failure.",
+     "zh": "根本原因的第一个（也是唯一的）提示是失败的时间。"
+    },
+    {
+     "k": "p",
+     "en": "In particular: we observed that only some macOS CI runs failed, and those that did fail were on image versions like macos-26-arm64 20261207.0551.1.",
+     "zh": "特别是：我们观察到只有一些 macOS CI 运行失败，而那些失败的镜像版本是 macos-26-arm64 20261207.0551.1。"
+    },
+    {
+     "k": "p",
+     "en": "So, what changed in that image version? The big thing is that GitHub updated the image to macOS 26.7.3, which is the first version to include Apple’s own /etc/ssl/cert.pem patch.",
+     "zh": "那么，该图像版本发生了什么变化？最重要的是，GitHub 将镜像更新到了 macOS 26.7.3，这是第一个包含 Apple 自己的 /etc/ssl/cert.pem 补丁的版本。"
+    },
+    {
+     "k": "p",
+     "en": "But this makes even less sense! A quick check confirms that Apple’s patch is byte-for-byte identical to the patch we would have applied, meaning that install -C should be entirely a no-op12. How can a no-op cause a failure?",
+     "zh": "但这更没有意义！快速检查确认 Apple 的补丁与我们应用的补丁逐字节相同，这意味着 install -C 应该完全是 no-op12。空操作怎么会导致失败呢？"
+    },
+    {
+     "k": "p",
+     "en": "Here’s what the install(1) actually says for install -C:",
+     "zh": "这是 install(1) 对于 install -C 的实际含义："
+    },
+    {
+     "k": "quote",
+     "en": "Copy the file. If the target file already exists and the files are the same, then do not change the modification time of the target. If the target’s file flags and mode need not to be changed, the target’s inode change time is also unchanged.",
+     "zh": "复制文件。如果目标文件已经存在并且文件相同，则不要更改目标的修改时间。如果目标的文件标志和模式不需要更改，则目标的 inode 更改时间也不变。"
+    },
+    {
+     "k": "p",
+     "en": "The mention of “file flags” is suspicious. Maybe we’re wrong about -m 0644 -o root -g wheel being a no-op as well?",
+     "zh": "提及“文件标志”是可疑的。也许我们对 -m 0644 -o root -gwheel 也是无操作的看法是错误的？"
+    },
+    {
+     "k": "p",
+     "en": "…which looks normal, and consistent with a no-op.",
+     "zh": "……这看起来很正常，并且与无操作一致。"
+    },
+    {
+     "k": "p",
+     "en": "But it turns out “file flags” refers to something else: it’s not the mode and user/group ownership, but rather BSD’s file flags, which macOS inherits from the BSD side of its family tree13. To see those, we need the non-POSIX -O option:",
+     "zh": "但事实证明“文件标志”指的是其他东西：它不是模式和用户/组所有权，而是 BSD 的文件标志，macOS 从其家族树的 BSD 一侧继承了它。要查看这些，我们需要非 POSIX -O 选项："
+    },
+    {
+     "k": "p",
+     "en": "…compressed is not a documented flag in macOS’s chflags(1)! Where is it coming from?",
+     "zh": "...compressed 不是 macOS chflags(1) 中记录的标志！它从哪里来？"
+    },
+    {
+     "k": "p",
+     "en": "As an end user of macOS, I always assumed that filesystem compression, if there was any, would be handled entirely transparently by the system. It turns out that’s mostly but not entirely true.",
+     "zh": "作为 macOS 的最终用户，我始终认为文件系统压缩（如果有的话）将由系统完全透明地处理。事实证明这大部分是正确的，但并不完全正确。"
+    },
+    {
+     "k": "p",
+     "en": "Filesystem compression on macOS, sometimes called HFS compression14, appears to have been added to the OS in 2009, with 10.6. For reasons that are not entirely clear to me, Apple chose to implement filesystem compression as follows:",
+     "zh": "macOS 上的文件系统压缩（有时称为 HFS 压缩）似乎已于 2009 年在 10.6 版本中添加到操作系统中。由于我不太清楚的原因，Apple 选择实现文件系统压缩，如下所示："
+    },
+    {
+     "k": "code",
+     "en": "UF_COMPRESSED",
+     "zh": "UF_COMPRESSED"
+    },
+    {
+     "k": "code",
+     "en": "ls -lO",
+     "zh": "ls -lO"
+    },
+    {
+     "k": "code",
+     "en": "compressed",
+     "zh": "compressed"
+    },
+    {
+     "k": "p",
+     "en": "Compressed files have an empty data fork, and instead store their compressed form in one of two ways:",
+     "zh": "压缩文件有一个空的数据分支，而是以以下两种方式之一存储其压缩形式："
+    },
+    {
+     "k": "code",
+     "en": "com.apple.decmpfs",
+     "zh": "com.apple.decmpfs"
+    },
+    {
+     "k": "p",
+     "en": "Annoyingly, macOS goes out of its way to hide these internals from xattr(1). But we can use XATTR_SHOWCOMPRESSION with listxattr(2) and getxattr(2) to inspect compressed files directly:",
+     "zh": "令人烦恼的是，macOS 不遗余力地向 xattr(1) 隐藏这些内部结构。但是我们可以将 XATTR_SHOWCOMPRESSION 与 listxattr(2) 和 getxattr(2) 一起使用来直接检查压缩文件："
+    },
+    {
+     "k": "p",
+     "en": "Then, we get:",
+     "zh": "然后，我们得到："
+    },
+    {
+     "k": "p",
+     "en": "The compression types are not part of any public API but 8 appears to be LZVN, which I have some experience with. Unfortunately, it’s not exactly LZFSE/LZVN: it’s an additional wrapper format with some chunking that’s beyond the scope of this (already too long) blog post.",
+     "zh": "压缩类型不属于任何公共 API，但 8 似乎是 LZVN，我对此有一些经验。不幸的是，它并不完全是 LZFSE/LZVN：它是一种附加的包装格式，带有一些分块，超出了这篇（已经太长）博客文章的范围。"
+    },
+    {
+     "k": "p",
+     "en": "Still, if you want to poke at it yourself, you can use the old ..namedfork trick to get at the raw (compressed) data16:",
+     "zh": "不过，如果您想自己研究一下，您可以使用旧的 ..namedfork 技巧来获取原始（压缩）数据16："
+    },
+    {
+     "k": "p",
+     "en": "What does all of this tell us? It tells us that HFS compression is not fully transparent to macOS’s userspace: system calls that do regular file I/O branch on states like UF_COMPRESSED, and failing to handle (or propagate) those states correctly can result in reading the wrong data for a file.",
+     "zh": "这一切告诉我们什么？它告诉我们，HFS 压缩对于 macOS 用户空间并不完全透明：在 UF_COMPRESSED 等状态上执行常规文件 I/O 分支的系统调用，如果无法正确处理（或传播）这些状态，可能会导致读取文件的错误数据。"
+    },
+    {
+     "k": "code",
+     "en": "install",
+     "zh": "install"
+    },
+    {
+     "k": "p",
+     "en": "To recap:",
+     "zh": "回顾一下："
+    },
+    {
+     "k": "code",
+     "en": "git",
+     "zh": "git"
+    },
+    {
+     "k": "code",
+     "en": "libcurl",
+     "zh": "libcurl"
+    },
+    {
+     "k": "code",
+     "en": "cert.pem",
+     "zh": "cert.pem"
+    },
+    {
+     "k": "code",
+     "en": "install -C",
+     "zh": "install -C"
+    },
+    {
+     "k": "p",
+     "en": "So, how does install -C work here? Thankfully, we can look directly at the code:",
+     "zh": "那么，install -C 在这里如何工作呢？值得庆幸的是，我们可以直接看代码："
+    },
+    {
+     "k": "p",
+     "en": "This is (nearly) the last thing in the install(...) function, and it conspicuously happens regardless of the result of compare(...).",
+     "zh": "这（几乎）是 install(...) 函数中的最后一件事，并且无论compare(...) 的结果如何，它都会明显发生。"
+    },
+    {
+     "k": "p",
+     "en": "In other words: install -C attempts to set the file flags on the destination to match the source, even if the file contents are identical. But that isn’t correct in this case, because only the destination has UF_COMPRESSED, and macOS only knows to read the compressed data when that flag is set.",
+     "zh": "换句话说： install -C 尝试在目标上设置文件标志以匹配源，即使文件内容相同。但在这种情况下这是不正确的，因为只有目标具有 UF_COMPRESSED，并且 macOS 仅知道在设置该标志时读取压缩数据。"
+    },
+    {
+     "k": "p",
+     "en": "I originally found this hard to wrap my head around. So here’s a concrete example outside of /etc/ssl/cert.pem that demonstrates the bug:",
+     "zh": "我最初觉得这很难理解。因此，这里有一个 /etc/ssl/cert.pem 之外的具体示例来演示该错误："
+    },
+    {
+     "k": "p",
+     "en": "If you run that on a macOS host, you’ll see something like this:",
+     "zh": "如果您在 macOS 主机上运行该程序，您将看到如下内容："
+    },
+    {
+     "k": "p",
+     "en": "In English: the uncompressed and compressed files have identical contents, just with different representations. However, install -C looks at whether it needs to copy uncompressed to compressed, it naively copies the former’s file flags onto the latter. This leaves compressed’s actual data in an orphaned state: the file appears empty because it has no UF_COMPRESSED, despite the compressed data still being present on the file’s xattrs.",
+     "zh": "英文：未压缩和压缩的文件具有相同的内容，只是具有不同的表示形式。然而，install -C 会查看是否需要将未压缩的文件复制到压缩的文件，它会天真地将前者的文件标志复制到后者上。这使得压缩的实际数据处于孤立状态：文件显示为空，因为它没有 UF_COMPRESSED，尽管压缩数据仍然存在于文件的 xattrs 上。"
+    },
+    {
+     "k": "p",
+     "en": "Amusingly, this also makes install -C non-idempotent: running install -C uncompressed compressed will produce the expected readable data in compressed since the files no longer compare equally, effectively “fixing” the first install -C by fully copying the uncompressed data over17 while keeping UF_COMPRESSED cleared.",
+     "zh": "有趣的是，这也使得 install -C 非幂等：运行 install -C uncompressedcompressed 将产生压缩中的预期可读数据，因为文件不再同等比较，通过完全复制超过 17 的未压缩数据同时保持 UF_COMPRESSED 清除，有效地“修复”第一个 install-C。"
+    },
+    {
+     "k": "p",
+     "en": "For our “deMudhra” action, we decided to skip install -C entirely when the patched bundle is identical to /etc/ssl/cert.pem. Abbreviated:",
+     "zh": "对于我们的“deMudhra”操作，当修补的包与 /etc/ssl/cert.pem 相同时，我们决定完全跳过 install -C。缩写："
+    },
+    {
+     "k": "p",
+     "en": "Interestingly, we could have also fixed this through chflags(1), since it does accept the compressed flag despite not documenting it:",
+     "zh": "有趣的是，我们也可以通过 chflags(1) 修复这个问题，因为它确实接受压缩标志，尽管没有记录它："
+    },
+    {
+     "k": "p",
+     "en": "However, this would have been risky: that flag appears to be entirely undocumented, and it could also break the file in a bizarre way if Apple ever decided to removeUF_COMPRESSED from /etc/ssl/cert.pem. XNU appears to have a guard for setting UF_COMPRESSED on uncompressed files that lack the proper xattr(s), but it’s not documented at all.",
+     "zh": "然而，这样做是有风险的：该标志似乎完全没有记录，并且如果 Apple 决定从 /etc/ssl/cert.pem 中删除 UF_COMPRESSED，它也可能以奇怪的方式破坏文件。 XNU 似乎有一个保护措施，用于在缺乏正确 xattr 的未压缩文件上设置 UF_COMPRESSED，但根本没有记录。"
+    },
+    {
+     "k": "p",
+     "en": "In summary: HFS compression is strange! It’s mostly transparent to macOS’s userspace, but not always. In particular, the disconnect between the UF_COMPRESSED and xattr states means that it’s easy for tooling, even official macOS tools like install(1) to produce inconsistent file states by accident.",
+     "zh": "总结：HFS 压缩很奇怪！它对于 macOS 用户空间来说基本上是透明的，但并非总是如此。特别是，UF_COMPRESSED 和 xattr 状态之间的脱节意味着工具（甚至像 install(1) 这样的官方 macOS 工具）很容易意外地产生不一致的文件状态。"
+    },
+    {
+     "k": "p",
+     "en": "Depending on how you count, this bug has been lurking in macOS for either 17 years, or since (nearly) the begining of OS X itself:",
+     "zh": "根据您的计算方式，这个错误已经在 macOS 中潜伏了 17 年，或者从（几乎）OS X 本身诞生以来："
+    },
+    {
+     "k": "code",
+     "en": "install(1)",
+     "zh": "install(1)"
+    },
+    {
+     "k": "code",
+     "en": "fchflags",
+     "zh": "fchflags"
+    },
+    {
+     "k": "p",
+     "en": "I think Apple could fix this by having install(1) properly check for the presence of UF_COMPRESSED on the destination before clobbering it with the source’s flags. Alternatively, clearing the UF_COMPRESSED flag on a file should probably cause XNU to decompress it immediately, rather than leaving the file in a “visibly empty but with orphaned compressed data” state. I suspect the latter would be a more systematic fix.",
+     "zh": "我认为苹果可以通过在使用源标志破坏目标之前让 install(1) 正确检查目标上是否存在 UF_COMPRESSED 来解决此问题。或者，清除文件上的 UF_COMPRESSED 标志可能会导致 XNU 立即解压缩它，而不是使文件处于“明显为空但带有孤立压缩数据”的状态。我怀疑后者将是一个更系统的修复。"
+    },
+    {
+     "k": "p",
+     "en": "I came across a lot of interesting stuff while researching this. It turns out quite a few other people have stumbled into Apple’s decmpfs, and have made various inroads into understanding it. Interestingly, none of them appear to have hit this particular install -C bug.",
+     "zh": "我在研究这个问题时发现了很多有趣的东西。事实证明，还有不少人偶然发现了 Apple 的 decmpfs，并在理解它方面取得了各种进展。有趣的是，他们似乎都没有遇到这个特定的 install -C 错误。"
+    },
+    {
+     "k": "p",
+     "en": "In no particular order:",
+     "zh": "排名不分先后："
+    },
+    {
+     "k": "p",
+     "en": "Last Week on My Mac: Compressed Uncompressed Files. This one is interesting because the author found files with the com.apple.decmpfs extended attribute set but withoutUF_COMPRESSED, suggesting that some other part of macOS is capable of producing inconsistent states here.",
+     "zh": "上周在我的 Mac 上：压缩未压缩文件。这一点很有趣，因为作者发现了具有 com.apple.decmpfs 扩展属性集但没有 UF_COMPRESSED 的文件，这表明 macOS 的其他部分能够在此处产生不一致的状态。"
+    },
+    {
+     "k": "p",
+     "en": "The fileXray user manual has some details on the resource fork chunk format that decmpfs uses. As far as I can tell fileXray itself is not on the Internet anymore.",
+     "zh": "fileXray 用户手册提供了有关 decmpfs 使用的资源分叉块格式的一些详细信息。据我所知，fileXray 本身已经不在互联网上了。"
+    },
+    {
+     "k": "p",
+     "en": "XNU’s bsd/sys/decmpfs.h header shows some basic information about the layout of the com.apple.decmpfs extended attribute, but notes that the compression types themselves are hidden in AppleFSCompression.",
+     "zh": "XNU 的 bsd/sys/decmpfs.h 标头显示了有关 com.apple.decmpfs 扩展属性布局的一些基本信息，但请注意，压缩类型本身隐藏在 AppleFSCompression 中。"
+    },
+    {
+     "k": "p",
+     "en": "There’s a Rust implementation of decmpfs under forensicnomicon::decmpfs, although I haven’t looked at it at all.",
+     "zh": "在 forensicnomicon::decmpfs 下有一个 decmpfs 的 Rust 实现，尽管我根本没有看过它。"
+    },
+    {
+     "k": "p",
+     "en": "Other related tools and work include applesauce and afsctool.",
+     "zh": "其他相关工具和工作包括 applesauce 和 afsctool。"
+    },
+    {
+     "k": "p",
+     "en": "Putting it nicely. ↩",
+     "zh": "说得好听点↩"
+    },
+    {
+     "k": "p",
+     "en": "The “how” of the eMudhra CA compromise is not particularly relevant to this post, and is covered in admirable detail elsewhere. Suffice it to say: you should not be able to count a private key on one hand. ↩",
+     "zh": "eMudhra CA 妥协的“方式”与本文并不特别相关，其他地方有令人钦佩的详细介绍。我只想说：你不应该用一只手就能数出私钥。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "A “root program” in the concept of a PKI like the Web PKI is a governance body that manages the root of trust for its larger organization or corporation. Mozilla, Google, Apple, Microsoft, &c. all run their own root programs, with a degree of collaboration through the Common CA Database. ↩",
+     "zh": "像 Web PKI 这样的 PKI 概念中的“根程序”是一个治理机构，负责管理其较大组织或公司的信任根。 Mozilla、谷歌、苹果、微软等。所有这些都运行自己的根程序，并通过通用 CA 数据库进行一定程度的协作。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "This latter group is a source of considerable pain, as developers often embed these bundles directly into their applications. This means that any root or intermediate compromise can’t be addressed by an OS update alone, and is why the eMudhra compromise is going to be troublesome for years to come. ↩",
+     "zh": "后一组是相当痛苦的根源，因为开发人员经常将这些捆绑包直接嵌入到他们的应用程序中。这意味着任何根本或中间的妥协都无法仅通过操作系统更新来解决，这就是为什么 eMudhra 妥协在未来几年将是麻烦的原因。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Meaning either the OS-supplied root program, or an externally managed bundle that’s been patched. The latter is what Homebrew does: the ca-certificates formula provides a CA bundle, and other formulae can depend on it to get an up-to-date set of trusted CAs. ↩",
+     "zh": "意思是操作系统提供的根程序，或者是已修补的外部管理的捆绑包。后者是 Homebrew 所做的：ca-certificates 公式提供 CA 捆绑包，其他公式可以依赖它来获取最新的受信任 CA 集。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Or at least, all CA bundles that we believe are reachable through normal CI/CD activity, like building and running tests. ↩",
+     "zh": "或者至少，我们认为可以通过正常的 CI/CD 活动（例如构建和运行测试）访问的所有 CA 捆绑包。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "On my machine: # $OpenBSD: cert.pem,v 1.22.2.1 2021/09/30 18:28:20 deraadt Exp $. Apple has definitely patched it more recently than 2021. ↩",
+     "zh": "在我的机器上：# $OpenBSD: cert.pem,v 1.22.2.1 2021/09/30 18:28:20 deraadt Exp $。 Apple 肯定比 2021 年更晚才修复该问题。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Why? It’s not entirely clear, but one of the explanations I’ve seen floated is that Apple considers the entire command-line userspace of macOS to be unsupported for end-user purposes and thus has never really prioritized this weird little corner of it. I don’t know whether or not to believe this, given (1) how much of Apple’s business is developer machines, and (2) the fact that the XCode CLT explicitly distributes curl, git, and so forth. It’s clearly an supported part of their userspace to some degree. ↩",
+     "zh": "为什么？目前还不完全清楚，但我看到的解释之一是，苹果认为 macOS 的整个命令行用户空间不支持最终用户目的，因此从未真正优先考虑它的这个奇怪的小角落。我不知道是否相信这一点，因为 (1) Apple 的业务中有多少是开发人员机器，以及 (2) XCode CLT 明确分发了curl、git 等。在某种程度上，这显然是他们的用户空间受支持的一部分。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Ideally, GitHub Actions would have mitigated this for us by patching /etc/ssl/cert.pem directly in their own macOS base images. Unfortunately, this took them a while to do, while also not carrying Homebrew’s own mitigations. ↩",
+     "zh": "理想情况下，GitHub Actions 可以通过直接在自己的 macOS 基础映像中修补 /etc/ssl/cert.pem 来帮助我们缓解这一问题。不幸的是，他们花了一段时间才完成，而且也没有采用 Homebrew 自己的缓解措施。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Defensive in the sense that, on a mostly updated runner, only a subset (or none) of these patches would actually be needed. But Astral relies on both GitHub and third-party runner services to keep the macOS images properly patched, so we want additional guarantees. ↩",
+     "zh": "防御性的意思是，在大多数更新的跑步者上，实际上只需要这些补丁的子集（或不需要）。但 Astral 依赖 GitHub 和第三方运行器服务来保持 macOS 映像正确修补，因此我们需要额外的保证。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Recall that the eMudhra incident involves compromised intermediates, not roots. But when all you have is a trusted CA store without any ability to distrust intermediates, you need to apply the nuclear option of distrusting the parent CA certificates that the intermediates chain to. This does, of course, break real, legitimate chains that would not have required the compromised intermediates. ↩",
+     "zh": "回想一下，eMudhra 事件涉及受损的中间体，而不是根。但是，当您拥有的只是一个受信任的 CA 存储而没有任何不信任中间体的能力时，您需要应用不信任中间体链接到的父 CA 证书的核心选项。当然，这确实破坏了真正的、合法的链条，而这些链条不需要受到损害的中间体。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "The macOS manpages explicitly state that install -C does not modify the target if it’s identical to the source, not even for mtime, if the two are identical. ↩",
+     "zh": "macOS 手册页明确指出，如果目标与源相同，则 install -C 不会修改目标，即使对于 mtime，如果两者相同，也不会修改。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "It’s worth remembering that macOS is really weird under the hood, thanks to Darwin’s unique genealogy. ↩",
+     "zh": "值得记住的是，由于达尔文独特的谱系，macOS 在幕后确实很奇怪。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "Despite its name, HFS compression works on both HFS+ and APFS, but appears to never have worked on the much older HFS. ↩",
+     "zh": "尽管它的名字如此，HFS 压缩在 HFS+ 和 APFS 上都可以工作，但似乎从来没有在更老的 HFS 上工作过。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "To my understanding, resource forks are just a flavor of xattr on modern macOS. So the difference here is less “xattr or not” and more “where the data is actually stored,” with the deciding factor perhaps being that com.apple.decmpfs is typically small and therefore embedded directly in the file’s B-tree record per XATTR_DATA_EMBEDDED. ↩",
+     "zh": "据我了解，资源分叉只是现代 macOS 上 xattr 的一种风格。因此，这里的区别更多的是“数据实际存储的位置”，而更多的是“数据实际存储的位置”，决定因素可能是 com.apple.decmpfs 通常很小，因此根据 XATTR_DATA_EMBEDDED 直接嵌入到文件的 B 树记录中。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "This works fine in this case because cert.pem is large enough that the resource fork contains the compressed data. If it was smaller, the fork’s payload would be empty. ↩",
+     "zh": "在这种情况下效果很好，因为 cert.pem 足够大，资源分支包含压缩数据。如果它更小，货叉的有效负载将是空的。 ↩"
+    },
+    {
+     "k": "p",
+     "en": "I suspect this non-idempotency also results in a leak of the original compressed data, since nothing (?) ever garbage collects the com.apple.decmpfs and com.apple.ResourceFork xattrs. In effect this means the file ends up carrying two copies of its data, one potentially stale. I imagine this could be useful to people doing digital forensics. ↩",
+     "zh": "我怀疑这种非幂等性还会导致原始压缩数据的泄漏，因为没有任何（？）垃圾收集 com.apple.decmpfs 和 com.apple.ResourceFork xattrs。实际上，这意味着该文件最终会携带其数据的两份副本，其中一份可能已过时。我想这对于进行数字取证的人来说可能很有用。 ↩"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "2efcd35dee",
+   "topic": "tech",
+   "url": "https://luxir.org/",
+   "source": "luxir.org",
+   "image": null,
+   "lang": "en",
+   "score": 1.746,
+   "status": "full",
+   "title_en": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+   "title_zh": "Luxir：带有分析引擎的开源、全文、矢量和分面搜索",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Full-spectrum search.Built to be the fastest.",
+     "zh": "全谱搜索。速度最快。"
+    },
+    {
+     "k": "p",
+     "en": "Full-text, vector, and faceted search with analytics, from one open source engine. Start with curl and plain JSON. Native code that gets more from every core and every gigabyte.",
+     "zh": "来自一个开源引擎的全文、矢量和分面搜索及分析。从curl 和纯JSON 开始。本机代码可以从每个核心和每个千兆字节中获得更多收益。"
+    },
+    {
+     "k": "p",
+     "en": "Designed for the most search per core, per gigabyte, and per dollar. In the cloud, you pay for inefficiency forever. Luxir is built to make every core, byte, and cycle count.",
+     "zh": "专为每核心、每千兆字节和每美元的最多搜索而设计。在云中，您将永远为低效率付出代价。 Luxir 旨在使每个核心、字节和周期都计数。"
+    },
+    {
+     "k": "h",
+     "en": "Every core",
+     "zh": "每个核心"
+    },
+    {
+     "k": "p",
+     "en": "A work-stealing scheduler shares indexing, merging, and query execution across all cores. Network IO is asynchronous, so a slow client never holds a core.",
+     "zh": "工作窃取调度程序在所有核心之间共享索引、合并和查询执行。网络 IO 是异步的，因此缓慢的客户端永远不会占据核心。"
+    },
+    {
+     "k": "h",
+     "en": "Every gigabyte",
+     "zh": "每千兆字节"
+    },
+    {
+     "k": "p",
+     "en": "Native code, no garbage collector, no heap ceiling. Segments are immutable and memory-mapped, read straight from the page cache.",
+     "zh": "本机代码，没有垃圾收集器，没有堆上限。段是不可变的并且是内存映射的，直接从页面缓存读取。"
+    },
+    {
+     "k": "h",
+     "en": "Every cycle",
+     "zh": "每个周期"
+    },
+    {
+     "k": "p",
+     "en": "Postings decoding, scoring, and vector distance run on SIMD paths, and top-k requests prune with block-max bounds whenever the request allows it.",
+     "zh": "发布解码、评分和矢量距离在 SIMD 路径上运行，只要请求允许，top-k 请求就会使用块最大边界进行修剪。"
+    },
+    {
+     "k": "h",
+     "en": "Luxir is designed to scale up first",
+     "zh": "Luxir 旨在首先扩大规模"
+    },
+    {
+     "k": "p",
+     "en": "One large cloud instance costs roughly the same per core as several small ones, without the cross-node coordination overhead. Luxir is built to put that whole machine to work. The architecture overview explains how.",
+     "zh": "一个大型云实例的每个核心成本与多个小型云实例的每个核心成本大致相同，并且没有跨节点协调开销。 Luxir 的诞生是为了让整个机器发挥作用。架构概述解释了如何进行。"
+    },
+    {
+     "k": "p",
+     "en": "Three commands from nothing to a working search.",
+     "zh": "从无到有、有效搜索的三个命令。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Start the server",
+      "Index documentsOne JSON document per line, as many as you like. Field types come from the name: title_t is full text, author_name supports word search plus whole-name facets and sorting, year_i is an integer. The collection appears on first write.",
+      "Search"
+     ],
+     "zh": [
+      "启动服务器",
+      "索引文档每行一个 JSON 文档，任意数量。字段类型来自名称：title_t 是全文，author_name 支持单词搜索加全名分面和排序，year_i 是整数。该集合出现在第一次写入时。",
+      "搜索"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Search, facets, and analytics in one request",
+     "zh": "一次请求中的搜索、构面和分析"
+    },
+    {
+     "k": "p",
+     "en": "Hang facets and metrics off any query and they run in the same pass over the same index view. One round trip returns the top documents, the counts for the sidebar, and the number for the header.",
+     "zh": "将构面和指标挂在任何查询之外，并且它们在同一索引视图上的同一遍中运行。一次往返返回顶部文档、侧边栏的计数以及标题的数量。"
+    },
+    {
+     "k": "p",
+     "en": "42resultsaverage price",
+     "zh": "42 个结果平均价格"
+    },
+    {
+     "k": "p",
+     "en": "$11.72",
+     "zh": "11.72 美元"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Dune$9.99",
+      "Dune Messiah$8.49",
+      "Children of Dune$8.99"
+     ],
+     "zh": [
+      "沙丘$9.99",
+      "沙丘弥赛亚$8.49",
+      "沙丘之子$8.99"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Fast top-k, exact counts when asked: leave out get_number and the engine prunes with block-max bounds; ask for it and the total is counted exhaustively. Facet counts are always exact by default. Faceting covers nested facets, ranges, date histograms, and top documents per bucket; Vector and hybrid search shows a fused lexical-plus-vector ranking carrying facets of its own.",
+     "zh": "快速 top-k，在询问时进行精确计数：忽略 get_number ，引擎会根据块最大边界进行修剪；要求它，总数就会被详尽地计算出来。默认情况下，面数始终是准确的。分面涵盖嵌套分面、范围、日期直方图和每个存储桶的顶级文档；向量和混合搜索显示了融合的词汇加向量排名，它具有自己的方面。"
+    },
+    {
+     "k": "p",
+     "en": "Every capability composes with the others: a filter inside a vector search, a facet over a fused ranking, a geo radius under a boolean clause.",
+     "zh": "每个功能都与其他功能组合在一起：矢量搜索中的过滤器、融合排名上的方面、布尔子句下的地理半径。"
+    },
+    {
+     "k": "p",
+     "en": "BM25 ranking with block-max pruning; phrase, fuzzy, and prefix matching; a readable query language for developers and a never-fails syntax for end-user search boxes.",
+     "zh": "采用块最大剪枝的 BM25 排名；短语、模糊和前缀匹配；为开发人员提供可读的查询语言，为最终用户搜索框提供永不失败的语法。"
+    },
+    {
+     "k": "p",
+     "en": "A kNN query is a query like any other. Filters apply inside the vector search rather than after it, and rank fusion combines lexical and vector sources in one request.",
+     "zh": "kNN 查询与其他查询一样。过滤器应用于向量搜索内部而不是之后，并且排名融合将词汇源和向量源合并在一个请求中。"
+    },
+    {
+     "k": "p",
+     "en": "Field, range, and date facets with nested sub-operations and statistics over any result set. Counts are exact, never estimated.",
+     "zh": "具有嵌套子操作的字段、范围和日期方面以及任何结果集的统计信息。计数是准确的，从来没有估计过。"
+    },
+    {
+     "k": "p",
+     "en": "Bounding-box and radius queries over geo points, dateline-aware, composed with everything else in the tree.",
+     "zh": "对地理点的边界框和半径查询，日期线感知，与树中的其他所有内容组成。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "FeaturesThe compact answer to what Luxir does today: schema, analysis, queries, ranking, facets, vectors, and APIs.",
+      "SearchingQuery forms, filters, results, counts, sorting, multiple operations, metrics, and streaming export.",
+      "ArchitectureHow the engine is put together and why: immutable segments, mmap, work stealing, adaptive execution, and native vector integration."
+     ],
+     "zh": [
+      "功能对 Luxir 目前所做工作的紧凑回答：架构、分析、查询、排名、构面、向量和 API。",
+      "SearchingQuery 表单、过滤器、结果、计数、排序、多个操作、指标和流式导出。",
+      "架构 引擎的组合方式及其原因：不可变段、mmap、工作窃取、自适应执行和本机向量集成。"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f9b1ddf124",
+   "topic": "bio",
+   "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+   "source": "GEN",
+   "image": "https://www.genengnews.com/wp-content/uploads/2026/12/10x-Genomics-Atera-__-Screenshot-2026-04-18-at-1.28.47-PM-300x248-1.jpg",
+   "lang": "en",
+   "score": 1.433,
+   "status": "full",
+   "title_en": "10x Genomics Doubles Down on Clinical Collaborations",
+   "title_zh": "10x Genomics 加倍临床合作",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "10x Genomics has doubled down on its expansion into clinical diagnostics—with a significant oncology focus—by launching a multi-year research collaboration with Moores Cancer Center at the University of California, San Diego (UCSD), aimed at identifying biomarkers of treatment response and resistance in advanced pancreatic, kidney, and prostate cancers.",
+     "zh": "10x Genomics 通过与加州大学圣地亚哥分校 (UCSD) 摩尔斯癌症中心 (UCSD) 启动多年研究合作，加大了向临床诊断领域的扩张力度，重点关注肿瘤学，旨在识别晚期胰腺癌、肾癌和前列腺癌的治疗反应和耐药性的生物标志物。"
+    },
+    {
+     "k": "p",
+     "en": "10x said the partners plan to examine archived tumor samples from patients with advanced pancreatic cancer, renal cell carcinoma, and prostate cancer using 10x’s Flex Apex single-cell profiling assay and 10x’s Xenium single-cell in situ spatial biology platforms, with plans to expand to Atera, the high-throughput in situ spatial transcriptomics platform 10x unveiled in April.",
+     "zh": "10x 表示，合作伙伴计划使用 10x 的 Flex Apex 单细胞分析测定和 1​​0x 的 Xenium 单细胞原位空间生物学平台检查晚期胰腺癌、肾细胞癌和前列腺癌患者的存档肿瘤样本，并计划扩展到 10x 于 4 月份推出的高通量原位空间转录组学平台 Atera。"
+    },
+    {
+     "k": "p",
+     "en": "Investors reacted warmly to the news with a buying surge that sent 10x’s shares jumping 17% the day of the UCSD announcement (December 16), from $61.01 to $71.67. But the shares weren’t able to sustain that momentum, dipping 2% to $70.14 the following day on apparent profit-taking, before rebounding 1.7% on December 18 to $71.33 and a 19% five-day gain.",
+     "zh": "投资者对这一消息反应热烈，买入激增，导致 10x 的股价在 UCSD 公告发布当天（12 月 16 日）上涨 17%，从 61.01 美元上涨至 71.67 美元。但该股未能维持这一势头，因明显获利回吐，第二天股价下跌 2% 至 70.14 美元，随后在 12 月 18 日反弹 1.7% 至 71.33 美元，五天涨幅达 19%。"
+    },
+    {
+     "k": "p",
+     "en": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced during 2026.",
+     "zh": "与加州大学圣地亚哥分校（圣地亚哥唯一的国家癌症研究所 (NCI) 指定的综合癌症中心）的合作是 10x 于 2026 年宣布与美国、欧洲或亚洲顶级机构启动的第八项临床研究合作。"
+    },
+    {
+     "k": "p",
+     "en": "“One of the nice things that we have now as a company of our size is that we have a global footprint, and we have really great relationships with customers and institutes all around the world,” Serge Saxonov, PhD, 10x’s co-founder and CEO, told GEN in an interview before the UCSD announcement. “There’s all kinds of both deep expertise, medical and scientific, that exist all around the world, and also really, really valuable and exciting patient cohorts that exist in various places around the world.”",
+     "zh": "10x 联合创始人兼首席执行官 Serge Saxonov 博士在 UCSD 宣布这一消息之前接受 GEN 采访时表示：“作为一家如此规模的公司，我们现在拥有的一件好事是，我们的业务遍及全球，并且与世界各地的客户和机构建立了非常良好的关系。” “世界各地都有各种深厚的医学和科学专业知识，而且世界各地都有非常非常有价值和令人兴奋的患者群体。”"
+    },
+    {
+     "k": "h",
+     "en": "Engaging globally",
+     "zh": "全球参与"
+    },
+    {
+     "k": "p",
+     "en": "“Our first several collaborations have been U.S.-oriented, partially because we’re here; it’s a little bit easier to set those up. But we’re definitely very excited about engaging globally with all the different sorts of parts of the research ecosystem. And what we have found is that there’s really, really very interesting, valuable cohorts that are out there, and top-notch scientists and top-notch physicians who really want to accelerate the arrival of diagnostics with single-cell and spatial technology. So we did want to make it clear that this is very much a global effort.”",
+     "zh": "“我们最初的几次合作都是以美国为导向的，部分原因是我们在这里；建立起来要容易一些。但我们对于在全球范围内参与研究生态系统的各个不同部分绝对感到非常兴奋。我们发现，那里确实有非常非常有趣、有价值的群体，以及真正希望利用单细胞和空间技术加速诊断的顶尖科学家和医生。所以我们确实想明确表示这在很大程度上是一项全球性的努力。”"
+    },
+    {
+     "k": "p",
+     "en": "Two days before the UCSD collaboration was announced, 10x’s tools were recognized when researchers from CLISEQ, a translational diagnostics company spun out of Yeda—the commercial arm of the Weizmann Institute of Science in Rehovot, Israel—presented promising initial data from the multicenter, observational PERIBLOOD study (NCT07081087). PERIBLOOD was designed to investigate the potential of peripheral blood single-cell RNA sequencing (scRNA-seq) to transform how hematological diseases are screened, diagnosed, and monitored.",
+     "zh": "在宣布与 UCSD 合作的两天前，CLISEQ 的研究人员展示了来自多中心观察性 PERIBLOOD 研究 (NCT07081087) 的有希望的初始数据，10x 的工具得到了认可。CLISEQ 是一家从 Yeda（以色列雷霍沃特魏茨曼科学研究所的商业部门）衍生出来的转化诊断公司。 PERIBLOOD 旨在研究外周血单细胞 RNA 测序 (scRNA-seq) 改变血液疾病筛查、诊断和监测方式的潜力。"
+    },
+    {
+     "k": "p",
+     "en": "Researchers used 10x’s Chromium single-cell platform to analyze rare blood-forming stem and progenitor cells circulating in the bloodstream, providing a detailed molecular view of the disease that may not have been seen using conventional bone marrow-based diagnostics. In data presented at the 2026 European LeukemiaNet (ELN) Breakfast Meeting in New Orleans and previously published in Blood Advances, researchers detailed results from their study of 918 patients undergoing bone marrow evaluations for suspected myelodysplastic syndrome (MDS) or other causes of low blood cell counts.",
+     "zh": "研究人员使用 10x 的 Chromium 单细胞平台分析血液中循环的稀有造血干细胞和祖细胞，提供该疾病的详细分子视图，而使用传统的基于骨髓的诊断可能无法看到这种疾病。在新奥尔良举行的 2026 年欧洲白血病网 (ELN) 早餐会议上提交的数据以及先前发表在《血液进展》上的数据中，研究人员详细介绍了他们对 918 名患者进行的研究结果，这些患者接受了疑似骨髓增生异常综合征 (MDS) 或其他低血细胞计数原因的骨髓评估。"
+    },
+    {
+     "k": "p",
+     "en": "“The results are based on an algorithm that takes many single-cell data points into account as opposed to a human being looking at a sample that might not even be representative of the main situation inside the patient’s marrow, which already makes the results much more objective and systematized,” Ophir Herbst, chairman, CLISEQ, told GEN.",
+     "zh": "CLISEQ 董事长 Ophir Herbst 告诉 GEN：“结果基于一种算法，该算法考虑了许多单细胞数据点，而不是人类查看甚至可能无法代表患者骨髓内主要情况的样本，这已经使结果更加客观和系统化。”"
+    },
+    {
+     "k": "p",
+     "en": "“Profiling a large number of cHSPCs [circulating hematopoietic stem and progenitor cells] at single-cell, genome-wide levels serves as a comprehensive solution, where a single test provides rich information beyond what is obtainable from current bone marrow-based tests,” Herbst explained. “Our ongoing trial aims to clinically validate this approach by demonstrating how diagnosis based on these single-cell data corresponds to traditional BM-based diagnostics.”",
+     "zh": "“在单细胞、全基因组水平上对大量 cHSPC（循环造血干细胞和祖细胞）进行分析可以作为一种全面的解决方案，其中一次测试提供的信息超出了当前基于骨髓的测试所能获得的丰富信息，”Herbst 解释道。 “我们正在进行的试验旨在通过展示基于这些单细胞数据的诊断如何与传统的基于 BM 的诊断相对应，从而在临床上验证这种方法。”"
+    },
+    {
+     "k": "h",
+     "en": "Miscoding errors",
+     "zh": "编码错误"
+    },
+    {
+     "k": "p",
+     "en": "The investigators found that approximately one in five MDS diagnoses was incorrect, with some patients receiving treatment not appropriate for their condition. Site miscoding errors accounted for more than half (53%) of the local misdiagnoses, leaving a true misdiagnosis rate of 15% overall, 21% for MDS.",
+     "zh": "研究人员发现，大约五分之一的骨髓增生异常综合征诊断是不正确的，一些患者接受的治疗不适合他们的病情。站点误码错误占局部误诊的一半以上（53%），总体真实误诊率为 15%，MDS 为 21%。"
+    },
+    {
+     "k": "p",
+     "en": "“The new test will not eliminate coding errors, especially human errors. However, it will provide full information in a standardized manner, which will help hematologists make better diagnoses and reduce such manual errors,” Herbst added.",
+     "zh": "“新的测试不会消除编码错误，尤其是人为错误。但是，它将以标准化的方式提供完整的信息，这将帮助血液学家做出更好的诊断并减少此类手动错误，”赫布斯特补充道。"
+    },
+    {
+     "k": "p",
+     "en": "Herbst said investigators are following up and building on PERIBLOOD results with PERIBLOOD-MDS, a large prospective multicenter observational study.",
+     "zh": "Herbst 表示，研究人员正在通过 PERIBLOOD-MDS（一项大型前瞻性多中心观察性研究）来跟踪和建立 PERIBLOOD 结果。"
+    },
+    {
+     "k": "p",
+     "en": "PERIBLOOD-MDS aims to confirm that a single-cell analysis of circulating hematopoietic stem and progenitor cells from a standard blood draw can diagnose MDS accurately, compared with conventional bone marrow evaluation. Researchers have opened 28 centers across three continents and plan to enroll about 1,500 patients with unexplained cytopenias or suspected MDS. Each patient’s blood-based result is compared with the diagnosis from their bone marrow work-up.",
+     "zh": "PERIBLOOD-MDS 旨在确认与传统骨髓评估相比，对标准抽血中的循环造血干细胞和祖细胞进行单细胞分析可以准确诊断 MDS。研究人员已在三大洲开设了 28 个中心，并计划招募约 1,500 名患有不明原因血细胞减少症或疑似 MDS 的患者。将每位患者的血液结果与骨髓检查的诊断结果进行比较。"
+    },
+    {
+     "k": "p",
+     "en": "Herbst said PERIBLOOD-MDS covers the full range of patients hematologists see in practice, including CCUS, ICUS, CMML, and other non-MDS cytopenias, not only clear-cut MDS: “Our goal is to show that a simple blood test can give hematologists a standardized, reproducible diagnostic read-out.”",
+     "zh": "Herbst 表示，PERIBLOOD-MDS 涵盖了血液学家在实践中看到的所有患者，包括 CCUS、ICUS、CMML 和其他非 MDS 血细胞减少症，而不仅仅是明确的 MDS：“我们的目标是表明简单的血液测试可以为血液学家提供标准化、可重复的诊断读数。”"
+    },
+    {
+     "k": "p",
+     "en": "A companion study, PERIBLOOD-MPN, applies the same approach to myeloproliferative neoplasms.",
+     "zh": "一项配套研究 PERIBLOOD-MPN 将相同的方法应用于骨髓增生性肿瘤。"
+    },
+    {
+     "k": "p",
+     "en": "“CLISEQ is tackling an important challenge in hematology by investigating whether a simple blood test could reduce the need for invasive bone marrow procedures,” Ben Hindson, 10x’s co-founder and CSO, said in a statement. “These early findings are a promising step toward that ambition and reflect exactly the kind of customer-led innovation we are committed to enabling.”",
+     "zh": "10x 联合创始人兼 CSO Ben Hindson 在一份声明中表示：“CLISEQ 正在通过研究简单的血液测试是否可以减少侵入性骨髓手术的需求来应对血液学领域的一项重要挑战。” “这些早期发现是朝着这一雄心壮志迈出的有希望的一步，并且准确地反映了我们致力于实现的以客户为主导的创新。”"
+    },
+    {
+     "k": "h",
+     "en": "Autoimmune partnerships",
+     "zh": "自身免疫伙伴关系"
+    },
+    {
+     "k": "p",
+     "en": "While cancer has been a focus of the UCSD and CLISEQ research collaborations, two partnerships launched with overseas institutions in November centered on autoimmune diseases.",
+     "zh": "虽然癌症一直是 UCSD 和 CLISEQ 研究合作的重点，但 11 月与海外机构启动的两项合作伙伴关系重点关注自身免疫性疾病。"
+    },
+    {
+     "k": "p",
+     "en": "10x announced a collaboration with Germany’s Charité – Universitätsmedizin Berlin and German Rheumatology Research Center Berlin (DRFZ) in which the partners plan to conduct a multi-year study involving 750 patients with rheumatoid arthritis, systemic lupus erythematosus, and psoriatic arthritis. Patients will be followed as they begin or adjust biologic or targeted therapies, with blood collected during routine clinical visits.",
+     "zh": "10x 宣布与德国柏林夏里特医学大学和德国柏林风湿病研究中心 (DRFZ) 合作，合作伙伴计划开展一项为期多年的研究，涉及 750 名类风湿性关节炎、系统性红斑狼疮和银屑病关节炎患者。当患者开始或调整生物或靶向治疗时，我们将对其进行跟踪，并在常规临床就诊期间采集血液。"
+    },
+    {
+     "k": "p",
+     "en": "The German researchers are using Flex Apex to profile immune cells in the blood, linking the changes in cellular states and biological pathways they observe with clinical measures of disease activity. The study aims to identify and validate biomarkers that distinguish active from controlled disease and responders from non-responders to standard-of-care therapies.",
+     "zh": "德国研究人员正在使用 Flex Apex 来分析血液中的免疫细胞，将他们观察到的细胞状态和生物途径的变化与疾病活动的临床测量联系起来。该研究旨在识别和验证区分活动性疾病和受控疾病以及对标准护理疗法有反应者和无反应者的生物标志物。"
+    },
+    {
+     "k": "p",
+     "en": "10x’s second autoimmune-focused collaboration is with the Genomic Medicine Institute (GMI) at Seoul National University in South Korea. Researchers from GMI and SCAID will study alopecia areata, building on patient cohorts and biospecimens established through the Single Cell Atlas of Immune Diseases (SCAID) research program, a South Korean-led large-scale single-cell genomics initiative designed to map the cellular and molecular landscape of human autoimmune and immune-mediated diseases. The researchers are using Flex Apex to analyze longitudinal blood samples from patients with moderate-to-severe alopecia areata who received treatment with a JAK inhibitor therapy.",
+     "zh": "10x 的第二个以自身免疫为重点的合作是与韩国首尔国立大学基因组医学研究所 (GMI) 进行的。 GMI 和 SCAID 的研究人员将在通过免疫疾病单细胞图谱 (SCAID) 研究计划建立的患者队列和生物样本的基础上研究斑秃。SCAID 是韩国主导的大规模单细胞基因组学计划，旨在绘制人类自身免疫和免疫介导疾病的细胞和分子图谱。研究人员正在使用 Flex Apex 分析接受 JAK 抑制剂治疗的中重度斑秃患者的纵向血液样本。"
+    },
+    {
+     "k": "p",
+     "en": "By comparing immune profiles before and during treatment with clinical outcomes, the partners reason, they can identify baseline biomarkers that may predict treatment response and early molecular changes that may indicate whether a patient is responding. Researchers will also examine biological differences among patients who respond quickly, respond more slowly, or do not respond to treatment.",
+     "zh": "合作伙伴推断，通过将治疗前和治疗期间的免疫特征与临床结果进行比较，他们可以确定可以预测治疗反应的基线生物标志物，以及可以表明患者是否有反应的早期分子变化。研究人员还将检查反应快速、反应缓慢或对治疗无反应的患者之间的生物学差异。"
+    },
+    {
+     "k": "p",
+     "en": "“We see a lot of different applications across just about every disease area,” Saxonov said. “We have customers who are interested in all kinds of different applications, like kidney disease, for example, and transplant biology and many others. But we’re also interested in helping generate clinical evidence and accelerating particular areas. We can’t do everything, but we determined that in oncology in particular and autoimmune disease in particular, there are huge opportunities and huge need.”",
+     "zh": "“我们在几乎每个疾病领域都看到了许多不同的应用，”萨克索诺夫说。 “我们的客户对各种不同的应用感兴趣，例如肾脏疾病、移植生物学等。但我们也有兴趣帮助生成临床证据并加速特定领域的发展。我们无法包揽一切，但我们确定在肿瘤学，特别是自身免疫性疾病领域，存在巨大的机会和巨大的需求。”"
+    },
+    {
+     "k": "h",
+     "en": "Making spatial routine",
+     "zh": "制定空间常规"
+    },
+    {
+     "k": "p",
+     "en": "The research, he said, can help fulfill the need for spatial biology to become part of routine clinical care.",
+     "zh": "他说，这项研究可以帮助满足空间生物学成为常规临床护理一部分的需求。"
+    },
+    {
+     "k": "p",
+     "en": "“There’s so much valuable information that would affect the course of treatment. The potential is just enormous, and we need to prove it out. We need to generate the evidence, but we need to do it as fast as possible,” Saxonov added. “So, we’re engaging with groups around the world to generate that kind of clinical evidence. We’re also supporting customers that want to generate their own clinical evidence and build their diagnostics, especially if it’s in other countries.”",
+     "zh": "“有太多有价值的信息会影响治疗过程。潜力是巨大的，我们需要证明这一点。我们需要生成证据，但我们需要尽快完成，”萨克索诺夫补充道。 “因此，我们正在与世界各地的团体合作，以生成此类临床证据。我们还支持想要生成自己的临床证据并建立诊断方法的客户，特别是在其他国家/地区。”"
+    },
+    {
+     "k": "p",
+     "en": "That is the case in China, Saxonov said, where Fudan University Shanghai Cancer Center (FUSCC) and Shanghai Precision Diagnostics (SPDx) have deployed Xenium. Their planned 24-month study seeks to identify biomarkers that may predict how patients with breast cancer respond to neoadjuvant therapy, or treatment administered before surgery to shrink tumors. FUSCC and SPDx said they intend to use the findings from the study to inform their development of potential future diagnostic approaches.",
+     "zh": "Saxonov 表示，中国就是这种情况，复旦大学上海肿瘤中心 (FUSCC) 和上海精密诊断公司 (SPDx) 已经部署了 Xenium。他们计划进行的 24 个月研究旨在寻找可以预测乳腺癌患者对新辅助治疗或术前缩小肿瘤治疗的反应的生物标志物。 FUSCC 和 SPDx 表示，他们打算利用该研究的结果来为他们开发未来潜在的诊断方法提供信息。"
+    },
+    {
+     "k": "p",
+     "en": "The Chinese study plans to analyze pretreatment tumor biopsy samples from 500 patients receiving neoadjuvant therapy. Researchers aim to identify cellular features and pathways associated with treatment response and resistance, comparing treatment outcomes to their findings from profiling the gene expression of each tumor using Xenium—with the potential for future expansion to 10x’s recently launched Atera.",
+     "zh": "中国的研究计划分析 500 名接受新辅助治疗的患者的治疗前肿瘤活检样本。研究人员旨在确定与治疗反应和耐药性相关的细胞特征和途径，将治疗结果与使用 Xenium 分析每个肿瘤基因表达的结果进行比较，并有可能在未来扩展到 10 倍最近推出的 Atera。"
+    },
+    {
+     "k": "p",
+     "en": "Atera offers more plex, throughput, and sensitivity than Xenium, enabling whole-transcriptome analysis at scale. Compared to Xenium, Atera has four times the throughput, six times higher plex capacity for targeted assays, 3.6x higher plex, and 2–3x sensitivity for whole-transcriptome assays.",
+     "zh": "Atera 提供比 Xenium 更高的复杂度、通量和灵敏度，可实现大规模全转录组分析。与 Xenium 相比，Atera 的吞吐量是 Xenium 的四倍，靶向分析的 plex 容量高出 6 倍，全转录组分析的 plex 容量高出 3.6 倍，灵敏度高出 2-3 倍。"
+    },
+    {
+     "k": "p",
+     "en": "10x began global commercial shipments of Atera during the third quarter, characterizing early demand for the platform as “extraordinary” and resulting in new discovery, translational, and biopharma research programs: “The interest in Atera has been way, way higher than what we had anticipated. It has just been off the charts,” Saxonov told GEN.",
+     "zh": "10x 在第三季度开始 Atera 的全球商业发货，将该平台的早期需求描述为“非同寻常”，并催生了新的发现、转化和生物制药研究项目：“对 Atera 的兴趣远远高于我们的预期。它刚刚打破了记录，”Saxonov 告诉 GEN。"
+    },
+    {
+     "k": "p",
+     "en": "The company has not quantified how many of the systems have been shipped since it does not share its order or backlog numbers. 10x does say, however, that interest in Atera has come across its ecosystem of customers, from big pharma and biotechs to service providers.",
+     "zh": "由于没有透露订单或积压订单数量，该公司尚未量化已发货的系统数量。然而，10x 确实表示，对 Atera 的兴趣已经遍布其客户生态系统，从大型制药和生物技术公司到服务提供商。"
+    },
+    {
+     "k": "h",
+     "en": "“Broad set of applications”",
+     "zh": "“广泛的应用程序”"
+    },
+    {
+     "k": "p",
+     "en": "“[We have] a very nice broad set of applications from very basic science to applications for training AI models, to a lot of translational research, like really looking at figuring out mechanisms of action, looking for drug targets, looking for biomarkers, seeing response to therapy to be able to predict patient response,” Saxonov told analysts on the company’s quarterly earnings call in November.",
+     "zh": "Saxonov 在 11 月份的公司季度财报电话会议上对分析师表示：“我们拥有非常广泛的应用，从非常基础的科学到训练人工智能模型的应用，再到大量的转化研究，比如真正着眼于找出作用机制、寻找药物靶点、寻找生物标志物、观察治疗反应以预测患者的反应。”"
+    },
+    {
+     "k": "p",
+     "en": "10x said Atera’s strong start was the biggest highlight of its third quarter, helping the spatial and single-cell tools company narrow its year-over-year net loss to $19.425 million vs. its $27.472 million net loss in Q3 2025. Quarterly revenue rose 1.8% year-over-year, to $150.667 million in the third quarter of 2026, from $148.019 million a year earlier.",
+     "zh": "10x 表示，Atera 的强劲开局是其第三季度的最大亮点，帮助这家空间和单细胞工具公司将同比净亏损缩小至 1942.5 万美元，而 2025 年第三季度的净亏损为 2747.2 万美元。季度收入同比增长 1.8%，从 2026 年第三季度的 1.48019 万美元增至 1.50667 万美元。一年前。"
+    },
+    {
+     "k": "p",
+     "en": "“Q3 was always going to be one of those quarters that was going to be particularly challenging, because we announced our new platform Atera earlier in the year to tell customers that it was coming, but we didn’t start shipping it until the very end of the quarter,” Saxonov explained to GEN. “We were anticipating that it was going to be particularly challenging in Q3, given the potential for customers to be waiting for Atera and not using our other products.”",
+     "zh": "“第三季度总是特别具有挑战性的季度之一，因为我们在今年早些时候宣布了我们的新平台 Atera，告诉客户它即将推出，但我们直到本季度末才开始发货，”Saxonov 向 GEN 解释道。 “我们预计第三季度将特别具有挑战性，因为客户可能会等待 Atera 而不会使用我们的其他产品。”"
+    },
+    {
+     "k": "p",
+     "en": "Another complicating factor: Customers have had limited funds to spend on capital expenditures or “capex” for long-term assets like 10x’s platforms. “But relative to those expectations, things worked out really well. Customers continued to buy and use our products on the market,” Saxonov said.",
+     "zh": "另一个复杂的因素是：客户用于资本支出或“资本支出”的资金有限，用于 10x 平台等长期资产。 “但相对于这些期望，事情进展得非常好。客户继续在市场上购买和使用我们的产品，”萨克索诺夫说。"
+    },
+    {
+     "k": "p",
+     "en": "Capex and customer waiting for Atera help explain why during the third quarter, 10x saw its instrument sales fall 43% year-over-year, to $6.858 million from $11.999 million in Q3 2025. In the spatial category where Atera is competing, quarterly instrument sales fell by about half to $3.076 million from $7.072 million a year earlier.",
+     "zh": "资本支出和等待 Atera 的客户有助于解释为什么在第三季度，10x 的仪器销售额同比下降 43%，从 2025 年第三季度的 1199.9 万美元降至 685.8 万美元。在 Atera 竞争的空间类别中，季度仪器销售额从去年同期的 707.2 万美元下降约一半，降至 307.6 万美元。"
+    },
+    {
+     "k": "p",
+     "en": "For Q1–Q3 2026, total instrument sales dropped 27% to $12.092 million from $16.567 million—including a nearly 45% decline in spatial sales to $13.689 million from $24.744 million in January–September 2025.",
+     "zh": "2026 年第一季度至第三季度，仪器总销售额从 1656.7 万美元下降 27% 至 1209.2 万美元，其中空间销售额从 2025 年 1 月至 9 月的 2474.4 万美元下降近 45% 至 1368.9 万美元。"
+    },
+    {
+     "k": "h",
+     "en": "Operational challenge",
+     "zh": "运营挑战"
+    },
+    {
+     "k": "p",
+     "en": "While 10x has seen a lot of demand for Atera, Saxonov added: “The question for us is, how quickly can we scale manufacturing, order delivery, installations, and training, and all those kinds of things? Right now, it’s an operational challenge for us.",
+     "zh": "虽然 10x 看到了对 Atera 的大量需求，但 Saxonov 补充道：“我们面临的问题是，我们能够以多快的速度扩展制造、订单交付、安装和培训以及所有这些事情？目前，这对我们来说是一个运营挑战。"
+    },
+    {
+     "k": "p",
+     "en": "“Demand has vastly outstripped supply at this stage, and the team is working really, really hard to build these instruments and deliver them to customers,” Saxonov asserted. “We do have to be very cognizant of the fact that this is a brand-new platform, and it’s a very sophisticated instrument. So, we want to make sure we’re doing absolutely everything we can for our customers out of the gate, the ones that we’re delivering the instruments to. That’s going to be the constraint this fourth quarter and into next year [2027].”",
+     "zh": "“现阶段需求已远远超过供应，团队正在非常非常努力地制造这些仪器并将其交付给客户，”萨克索诺夫断言。 “我们必须非常清楚地认识到这是一个全新的平台，而且是一个非常复杂的工具。因此，我们希望确保为我们的客户（即我们向其交付仪器的客户）竭尽全力。这将成为第四季度和明年 [2027] 的限制。”"
+    },
+    {
+     "k": "p",
+     "en": "10x’s expectation of strong and growing demand for Atera helps explain why the company raised its investor guidance range for the fourth quarter, from between $610 million and $630 million to between $625 million and $635 million—up 2.5% at the low end and nearly 1% at the high end. However, when non-recurring license and royalty revenue related to patent litigation settlements are subtracted in both 2026 and 2025, 10x says the revenue increase represents 4% to 6% growth in 2026 vs. 2025.",
+     "zh": "10x 对 Atera 需求强劲且不断增长的预期有助于解释为什么该公司将第四季度的投资者指导范围从 6.1 亿至 6.3 亿美元提高到 6.25 亿至 6.35 亿美元，低端增长 2.5%，高端增长近 1%。然而，当 2026 年和 2025 年减去与专利诉讼和解相关的非经常性许可和特许权使用费收入时，10x 表示 2026 年的收入增长较 2025 年增长 4% 至 6%。"
+    },
+    {
+     "k": "p",
+     "en": "“Part of the reason why we raised our guidance is that our instrument revenue is going to increase a lot sequentially from Q2 to Q4,” Saxonov said. “And we’ll keep working hard on scaling up our capacity to build these as we go into 2027 as well.”",
+     "zh": "“我们提高指导的部分原因是我们的仪器收入将从第二季度到第四季度连续大幅增长，”萨克索诺夫说。 “进入 2027 年，我们将继续努力扩大我们的建设能力。”"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "ea9b65c77c",
+   "topic": "ai",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.799,
+   "status": "excerpt",
+   "title_en": "Ask HN: What are your predictions for 2027?",
+   "title_zh": "问 HN：您对 2027 年有何预测？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: 2025: 2024: 2023: 2022: 2021: 2020: 2019: 2018: 2017: none? 2016:",
+     "zh": "- 使用列表而不是长段落。 - 每个列表项一个预测。历史：2026：2025：2024：2023：2022：2021：2020：2019：2018：2017：没有？ 2016年："
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "d8bb5bc319",
+   "topic": "ai",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.645,
+   "status": "excerpt",
+   "title_en": "Show HN: A web browser for going down rabbit holes",
+   "title_zh": "Show HN：一个可以深入兔子洞的网络浏览器",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: Instead of opening tabs, you open webpages on an infinite canvas. Option+click a link and a new page opens next to its source. You can move pages around, resize them, zoom out to see your entire rabbit hole or hit SPACE to enter \"Focus mode\" and browse normally. It's free, still suuuper early and currently only available on",
+     "zh": "嘿，HN！我是 John，Canvas 浏览器的独立开发者。我一直在使用类似画布的 UI 来工作，并且想知道：如果我们可以应用相同的 UX 来浏览互联网会怎么样？经过几个月的研究，我正在分享我的小实验：您无需打开选项卡，而是在无限画布上打开网页。 Option+单击链接，将在其源旁边打开一个新页面。您可以移动页面、调整页面大小、缩小以查看整个兔子洞或按空格键进入“焦点模式”并正常浏览。它是免费的，仍然很早，目前仅在"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "b24ee5fcf2",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/067363d63356aa575fe6a32d836dda733d69573c-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.61,
+   "status": "excerpt",
+   "title_en": "What Galaxy’s 1,211 BTC Estimate Says About Ledger",
+   "title_zh": "Galaxy 的 1,211 BTC 估值说明了 Ledger 的情况",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Galaxy’s screen did not identify which wallets signed. Ledger says affected Taproot users should update their Bitcoin app before moving funds.... Read the full story at The Defiant",
+     "zh": "Galaxy 的屏幕无法识别哪些钱包已签名。 Ledger 表示，受影响的 Taproot 用户应该在转移资金之前更新他们的比特币应用程序……阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "bc26311d2d",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/d3b0b26eaa43e7cefe4bde8eab19a2d6f0528de8-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.603,
+   "status": "excerpt",
+   "title_en": "Zelle’s Solana Demo Previewed Cross-Border Payments",
+   "title_zh": "Zelle 的 Solana 演示预览了跨境支付",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The payments network chose Solana for its cross-border stablecoin and showed how it could keep payment amounts private. It has not announced a launch date for the Solana-based service.... Read the full story at The Defiant",
+     "zh": "该支付网络选择 Solana 作为其跨境稳定币，并展示了如何保持支付金额的私密性。它尚未宣布基于 Solana 的服务的发布日期...阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "a5c819babe",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/security/xrp-ledger-fix-for-pool-token-trades-clears-vote-threshold",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/2495e9ef18cb0c9aa67ef071078d683dba981f3d-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.599,
+   "status": "excerpt",
+   "title_en": "XRP Ledger Fix for Pool-Token Trades Clears Vote Threshold",
+   "title_zh": "针对矿池代币交易的 XRP 账本修复清除了投票门槛",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The upgrade could take effect as early as Dec. 31 if validator support holds. A separate fix to prevent payments from increasing balances in tokens recipients aren’t authorized to hold was moved to a later amendment.... Read the full story at The Defiant",
+     "zh": "如果验证者支持有效，升级最早可能于 12 月 31 日生效。一项单独的修复程序已移至后来的修正案中，以防止付款增加接收者无权持有的代币余额。...阅读完整故事：The Defiant"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "2d7b2ab518",
+   "topic": "crypto",
+   "url": "https://thedefiant.io/news/hacks/blockaid-flags-dexfi-vault-exploit-across-three-chains",
+   "source": "The Defiant",
+   "image": "https://cdn.sanity.io/images/6oftkxoa/production/58612887e4e1523363b001a3285c0125fe98fe4b-2048x1152.webp?w=800&fit=max&fm=jpg&frame=1&q=70&bg=ffffff",
+   "lang": "en",
+   "score": 1.572,
+   "status": "excerpt",
+   "title_en": "Blockaid Flags DexFi Vault Exploit Across Three Chains",
+   "title_zh": "Blockaid 标记了跨三个链的 DexFi Vault 漏洞",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "A Base transaction confirms liquidity was withdrawn to an address flagged by Blockaid, which estimated about $1.2 million or more had been taken across the three networks.... Read the full story at The Defiant",
+     "zh": "一项 Base 交易确认流动性已被提取到 Blockaid 标记的地址，该地址估计三个网络中已被提取了约 120 万美元或更多......阅读 The Defiant 的完整故事"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
