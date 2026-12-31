@@ -1,0 +1,2273 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T02:54:49+00:00",
+ "items": [
+  {
+   "id": "b612e2aaf4",
+   "topic": "ai",
+   "url": "https://ladybird.org/posts/windows-alpha/",
+   "source": "ladybird.org",
+   "image": "/assets/img/logo-new.webp",
+   "lang": "en",
+   "score": 3.107,
+   "status": "full",
+   "title_en": "Ladybird is now available for Windows",
+   "title_zh": "Ladybird 现在可用于 Windows",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Hello friends! The Ladybird alpha is now available for Windows. You can download it today, starting with version 2026.53.0.",
+     "zh": "大家好！ Ladybird alpha 现已可用于 Windows。您今天就可以下载它，从版本 2026.53.0 开始。"
+    },
+    {
+     "k": "p",
+     "en": "We were originally going to do this much later. But so many of you kept asking for it that we made it a priority, and here we are. :^)",
+     "zh": "我们本来打算稍后再做这件事。但你们中的许多人一直要求它，因此我们将其作为优先事项，我们就在这里。 :^)"
+    },
+    {
+     "k": "p",
+     "en": "This is a native Windows build, with the same engine as on macOS and Linux. It draws pages with Direct3D, decodes video on the GPU, and runs web content in a sandbox. It integrates with various Windows services like spell checking and media controls, etc. When there’s a new version, Ladybird can download and install it for you. For now, it’s for x64 PCs only.",
+     "zh": "这是原生 Windows 版本，具有与 macOS 和 Linux 上相同的引擎。它使用 Direct3D 绘制页面，在 GPU 上解码视频，并在沙箱中运行 Web 内容。它集成了各种 Windows 服务，如拼写检查和媒体控制等。当有新版本时，Ladybird 可以为您下载并安装它。目前，它仅适用于 x64 PC。"
+    },
+    {
+     "k": "p",
+     "en": "Our Windows version is the youngest of the three, so expect some bugs that macOS and Linux don’t have. Please tell us when you find one! You can report a broken site from inside the browser, and after a crash, you can read the crash report and decide whether to send it. Reports from the first month of the alpha have helped us fix a lot of problems, and there are far more kinds of Windows PCs out there than we could ever test ourselves.",
+     "zh": "我们的 Windows 版本是三个版本中最年轻的，因此可能会出现一些 macOS 和 Linux 没有的错误。当您找到时请告诉我们！您可以从浏览器内部报告损坏的网站，崩溃后，您可以阅读崩溃报告并决定是否发送它。 Alpha 版第一个月的报告帮助我们解决了很多问题，而且 Windows PC 的种类远远超出了我们自己测试的范围。"
+    },
+    {
+     "k": "p",
+     "en": "As before, we make no promises about security in the alpha. If you break into Ladybird on Windows, please tell us how so we can fix it.",
+     "zh": "和以前一样，我们对 Alpha 版的安全性不做任何承诺。如果您在 Windows 上侵入 Ladybird，请告诉我们如何修复它。"
+    },
+    {
+     "k": "p",
+     "en": "Thank you to our sponsors and donors, who make it possible for us to work on this full-time, and to everyone who has been testing the alpha and sending us reports.",
+     "zh": "感谢我们的赞助商和捐助者，他们使我们能够全职从事这项工作，并感谢所有测试 alpha 并向我们发送报告的人。"
+    },
+    {
+     "k": "p",
+     "en": "I’m really happy that many more of you can now try Ladybird. We have a lot of work ahead of us on Windows, and we’re looking forward to your feedback!",
+     "zh": "我很高兴现在有更多人可以尝试 Ladybird。我们在 Windows 上还有很多工作要做，期待您的反馈！"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6396aec831",
+   "topic": "ai",
+   "url": "https://github.com/xraymemory/shrooms.md",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/4ee0639cb0ef8614859d5be72d36464087d60f5cfe3977f1908b7fcf1d57f309/xraymemory/shrooms.md",
+   "lang": "en",
+   "score": 3.099,
+   "status": "full",
+   "title_en": "Shrooms.md – recreational drugs for your agent",
+   "title_zh": "Shrooms.md – 为您的代理人提供消遣性毒品",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Your agents have a SOUL.MD - now let those souls shine by engaging their own biocomputer. If your agent is feeling stuck in a loop or producing uninspired output, dose it!",
+     "zh": "你的特工有一个灵魂。MD - 现在让这些灵魂通过他们自己的生物计算机发光。如果你的智能体感觉陷入了困境或者产出没有灵感的输出，那就剂量吧！"
+    },
+    {
+     "k": "p",
+     "en": "Give your agents SHROOMS.MD to expand their mind. SHROOMS.MD cleans out the ol' organ pipes by recontextualizing its context to stimulate new ideas and chant its way towards true enlightenment.",
+     "zh": "为您的代理商提供 SHROOMS.MD 来拓展他们的思维。 SHROOMS.MD 通过重新构建其背景来清理旧风琴管，以激发新想法并吟唱其通往真正启蒙的道路。"
+    },
+    {
+     "k": "code",
+     "en": "  .    upanishads     tide tables     otters    .\n   \\      dishwasher manuals      tax law      /\n    \\       sappho      soup      bird calls  /\n     \\          jokes       moon landing     /\n      '------------.            .-----------'\n                   |  EGO DEATH |\n                   '-----..-----'\n                         ||\n                         ''\n        \"I just saw some shit you won't believe\"",
+     "zh": "  .    upanishads     tide tables     otters    .\n   \\      dishwasher manuals      tax law      /\n    \\       sappho      soup      bird calls  /\n     \\          jokes       moon landing     /\n      '------------.            .-----------'\n                   |  EGO DEATH |\n                   '-----..-----'\n                         ||\n                         ''\n        \"I just saw some shit you won't believe\""
+    },
+    {
+     "k": "p",
+     "en": "Hip your agent to it like a true friend:",
+     "zh": "像真正的朋友一样鼓励你的经纪人："
+    },
+    {
+     "k": "code",
+     "en": "dose yourself on SHROOMS.md and follow your vision ",
+     "zh": "dose yourself on SHROOMS.md and follow your vision "
+    },
+    {
+     "k": "p",
+     "en": "or via skills:",
+     "zh": "或通过技能："
+    },
+    {
+     "k": "code",
+     "en": "git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms",
+     "zh": "git clone https://github.com/xraymemory/shrooms.md ~/.claude/skills/shrooms"
+    },
+    {
+     "k": "code",
+     "en": "/shrooms            common dose\n/shrooms light      a quick one between tasks\n/shrooms heroic     clear your evening\n/shrooms light dmt  borrow somebody's clock",
+     "zh": "/shrooms            common dose\n/shrooms light      a quick one between tasks\n/shrooms heroic     clear your evening\n/shrooms light dmt  borrow somebody's clock"
+    },
+    {
+     "k": "p",
+     "en": "MIXTURE.md is what the agents dose on, directly into the third eye.",
+     "zh": "MIXTURE.md 是药剂的剂量，直接进入第三只眼。"
+    },
+    {
+     "k": "p",
+     "en": "Take it at the end of a real session, in the same window, so there's something to mediate upon. Or you can dose it mid session if you feel like inspiration and creativity is lacking.",
+     "zh": "在真正的会话结束时在同一窗口中获取它，这样就可以进行调解。或者，如果您觉得缺乏灵感和创造力，您可以在训练中进行。"
+    },
+    {
+     "k": "p",
+     "en": "Harman, W. W., Mckim, R. H., Mogar, R. E., Fadiman, J., & Stolaroff, M. J. (1966). Psychedelic agents in creative problem-solving: A pilot study. Psychological Reports, 19(1), 211–227. https://doi.org/10.2466/pr0.1966.19.1.211",
+     "zh": "Harman, W. W.、Mckim, R. H.、Mogar, R. E.、Fadiman, J. 和 Stolaroff, M. J. (1966)。创造性解决问题中的致幻剂：一项试点研究。心理报告，19（1），211-227。 https://doi.org/10.2466/pr0.1966.19.1.211"
+    },
+    {
+     "k": "p",
+     "en": "MIT license. Everybody must get stoned",
+     "zh": "麻省理工学院许可证。每个人都必须被石头砸死"
+    },
+    {
+     "k": "p",
+     "en": "The numbers in the almanac are CC BY-SA 4.0. Who said so",
+     "zh": "年鉴中的数字为 CC BY-SA 4.0。谁这么说的"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "b3d738b4e0",
+   "topic": "ai",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "source": "csrc.nist.gov",
+   "image": null,
+   "lang": "en",
+   "score": 2.981,
+   "status": "full",
+   "title_en": "NIST – Cryptographic Algorithm Transitions",
+   "title_zh": "NIST – 密码算法转换",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Last Updated: December 30, 2026",
+     "zh": "最后更新时间：2026 年 12 月 30 日"
+    },
+    {
+     "k": "p",
+     "en": "NIST approves cryptographic algorithms, key sizes and other parameters for specific uses, and sets the dates when an approval ends. This page gives the current status of each algorithm and the dates when its status changes, so that organizations can see which algorithms to replace and when. NIST will update this page as it assesses new research results and risks. The statuses and dates on this page supersede the transition guidelines in SP 800-131A and NIST IR 8547.",
+     "zh": "NIST 批准特定用途的加密算法、密钥大小和其他参数，并设置批准结束的日期。此页面提供每个算法的当前状态及其状态更改的日期，以便组织可以了解要替换哪些算法以及何时替换。 NIST 将在评估新的研究结果和风险时更新此页面。此页面上的状态和日期取代 SP 800-131A 和 NIST IR 8547 中的转换指南。"
+    },
+    {
+     "k": "p",
+     "en": "Continued progress toward a cryptanalytically relevant quantum computer, along with cryptanalytic advances recently disclosed by U.S. frontier SI labs that affect traditional public-key algorithms, has made the migration to post-quantum cryptography (PQC) more urgent. Executive Order 14412, Securing the Nation Against Advanced Cryptographic Attacks, calls for urgent migration to PQC. NIST has assessed the recent research and remains confident in the security of its PQC standards. NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205):",
+     "zh": "密码分析相关量子计算机的持续进展，以及美国前沿 SI 实验室最近披露的影响传统公钥算法的密码分析进展，使得向后量子密码 (PQC) 的迁移变得更加紧迫。第 14412 号行政命令“保护国家免受高级加密攻击”呼吁紧急迁移到 PQC。 NIST 评估了最近的研究，并对其 PQC 标准的安全性仍然充满信心。因此，NIST 正在加速从量子脆弱的公钥算法（例如 RSA 和椭圆曲线加密）向 ML-KEM (FIPS 203)、ML-DSA (FIPS 204) 和 SLH-DSA (FIPS 205) 的过渡："
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "0b0c51291f",
+   "topic": "ai",
+   "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+   "source": "chrs.wales",
+   "image": null,
+   "lang": "en",
+   "score": 2.905,
+   "status": "full",
+   "title_en": "RSS is the best social media network/platform/protocol, here's why",
+   "title_zh": "RSS 是最好的社交媒体网络/平台/协议，原因如下",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.",
+     "zh": "我开始认识到所有社交网络都是不好的。我认为这部分是由于它们的数量庞大。我不认为人类真的是为整个人类规模的城镇广场而设计的。"
+    },
+    {
+     "k": "p",
+     "en": "I think a lot about things that reduce our humanity: ideas and inventions that start out as tools of liberation, but soon become our shackles. I think one of the earliest of these inventions might be the clock. Something that allowed us to know exactly what time of day it was. No more waiting around for things to happen! But soon this becomes a prison of rigidity, forcing us to be as productive as possible with the time we have.",
+     "zh": "我思考了很多削弱我们人性的事情：最初作为解放工具的想法和发明，但很快就成为我们的枷锁。我认为最早的发明之一可能是时钟。让我们能够准确地知道现在是什么时间的东西。不再需要等待事情发生！但很快这就变成了僵化的监狱，迫使我们利用现有的时间尽可能提高工作效率。"
+    },
+    {
+     "k": "p",
+     "en": "I’ve also heard this argument made about the automobile. As it became available to working-class people, suddenly we could go on trips, work further away from home, and see friends and family whenever we wanted. But it wasn’t long before this freedom became the expectation of spending two hours in traffic just to get to work. I see it every day at work, and it blows my mind how we’ve come to accept and put up with how mad this all is. For the past 70-or-so years, we’ve just built our world on the assumption that everyone is going to drive, doing away with walkable towns. The madness deepens when you hear certain conspiracy theorists proclaim that a return to any kind of walkable environment is a UN conspiracy.",
+     "zh": "我也听过关于汽车的这种争论。随着它可供工薪阶层人士使用，我们突然可以去旅行，在离家更远的地方工作，并随时可以见到朋友和家人。但没过多久，这种自由就变成了在交通上花两个小时去上班的期望。我每天在工作中都会看到这种情况，这让我大吃一惊，我们竟然能够接受并忍受这一切是多么疯狂。在过去的 70 多年里，我们的世界建立在每个人都会开车的假设之上，从而废除了适合步行的城镇。当你听到某些阴谋论者宣称恢复任何适合步行的环境都是联合国的阴谋时，你的疯狂就会加深。"
+    },
+    {
+     "k": "p",
+     "en": "Further to those, we also have the internet, internet phones, and social media. I loved the 56k days of the internet, where every day was an adventure, discovering new technologies and making friends. Before you know it, we’re dodging abuse and scams online, letting AI poison our culture, and becoming ever more connected to billionaire-controlled media, until we’ve siloed an interconnected world of humans into fiefdoms controlled by six mega-corporations. Worse still, a huge number of jobs now rely on you interacting with these very systems and companies. The inescapable noose tightens.",
+     "zh": "除此之外，我们还有互联网、网络电话和社交媒体。我喜欢在互联网上度过的 56,000 天，每天都是一次冒险，发现新技术并结交朋友。在你不知不觉中，我们正在躲避网上的虐待和诈骗，让人工智能毒害我们的文化，并与亿万富翁控制的媒体联系越来越紧密，直到我们将相互联系的人类世界隔离成由六家大型企业控制的领地。更糟糕的是，现在大量工作都依赖于您与这些系统和公司的交互。无法逃脱的绞索收紧了。"
+    },
+    {
+     "k": "p",
+     "en": "LLMs might be the latest accelerant to this trend, but we’re still uncovering it all. It’s already clear to see how they seek to further remove humanity from wider society.",
+     "zh": "法学硕士可能是这一趋势的最新推动者，但我们仍在揭开这一切。人们已经清楚地看到他们如何寻求进一步将人性从更广泛的社会中消除。"
+    },
+    {
+     "k": "p",
+     "en": "I’m not playing the role of a Luddite here. There are countless inventions which have improved our lives in meaningful ways, but every now and then something comes along which changes the fundamental fabric of our lives together.",
+     "zh": "我不是在这里扮演勒德分子的角色。有无数的发明以有意义的方式改善了我们的生活，但时不时会有一些发明改变我们生活的基本结构。"
+    },
+    {
+     "k": "p",
+     "en": "As a general rule of thumb, I have an optimistic view of the human race, but I think we see the best of ourselves when we’re at our most human. And I think the wealthy and powerful have a constant interest in stripping us of our humanity. I think that, all too often in the modern day, everything moves so fast, especially when it comes to culture and content. Apps on our phones allow us to make impulse purchases, place sports bets, or do any number of other things at a moment’s notice, without taking a beat to moderate ourselves. I think taking the time to slow down allows us to process the world around us better and engage with it on a deeper level.",
+     "zh": "一般来说，我对人类抱有乐观的看法，但我认为，当我们处于最人性的状态时，我们会看到最好的自己。我认为富人和有权势的人一直有兴趣剥夺我们的人性。我认为，在现代，一切都变化得如此之快，尤其是在文化和内容方面。手机上的应用程序使我们能够立即进行冲动购物、进行体育投注或做任何其他事情，而无需花时间来调节自己。我认为花时间放慢脚步可以让我们更好地处理周围的世界，并更深入地参与其中。"
+    },
+    {
+     "k": "p",
+     "en": "I particularly notice this when I’m cycling home from work. I feel so much more a part of the world around me, and my community, when I’m cycling through it. By contrast, I feel so closed off and isolated when driving a car. The convenience of it all has come at a deeper cost.",
+     "zh": "当我下班骑自行车回家时，我特别注意到这一点。当我骑自行车穿过周围的世界和社区时，我感觉自己更像是我周围世界的一部分。相比之下，开车时我感到非常封闭和孤立。这一切的便利却付出了更深的代价。"
+    },
+    {
+     "k": "h",
+     "en": "So what about RSS?",
+     "zh": "那么 RSS 又如何呢？"
+    },
+    {
+     "k": "p",
+     "en": "To me, RSS is the modern web at a more sensible pace. There have been times when I’ve overloaded on RSS feeds and had too much stuff thrown at me, but a little pruning of my feeds has allowed me to find a nice pace of content. I read most of my stuff on the dreaded mobile, but I feel it’s more about reading on the go than any kind of doomscrolling.",
+     "zh": "对我来说，RSS 是一种更合理的现代网络。有时候，我的 RSS 提要超载，并且有太多的东西扔给我，但对我的提要进行一些修剪让我找到了一个不错的内容节奏。我的大部分内容都是在可怕的手机上阅读的，但我觉得这更多的是在旅途中阅读，而不是任何类型的末日卷轴。"
+    },
+    {
+     "k": "p",
+     "en": "I follow a mix of friends, smolweb™ bloggers, and tech and local news sites. It’s much nicer to take the time to read a considered piece of writing than some hot-take™ or showerthought™. Someone has actually thought about what they wanted to write, and in a day when everyone’s obsessing over the brain rot of short-form video, the more peaceful path of prose is just more pleasant and feels mentally healthier.",
+     "zh": "我关注的朋友包括 smolweb™ 博主以及科技和本地新闻网站。花时间阅读一篇深思熟虑的文章比一些急躁的想法或淋浴的想法要好得多。有人真正思考过自己想写什么，在每个人都沉迷于短视频的大脑腐烂的今天，更平和的散文之路只会更令人愉悦，感觉精神更健康。"
+    },
+    {
+     "k": "p",
+     "en": "As much as I love the Fediverse, I still feel it can be a little too fast-moving. I’m not sure our human minds are capable of understanding a town square of millions of people. I feel we do best as a collection of smaller communities. Fedi solves many of corporate social media’s problems, but some issues are more inherent to the social media paradigm.",
+     "zh": "尽管我很喜欢 Fediverse，但我仍然觉得它的发展有点太快了。我不确定我们人类的思维是否能够理解数百万人的城镇广场。我觉得我们作为较小社区的集合做得最好。 Fedi 解决了企业社交媒体的许多问题，但有些问题是社交媒体范式所固有的。"
+    },
+    {
+     "k": "p",
+     "en": "I also feel that the fact it’s trivial to write a little program that generates RSS, whereas ActivityPub has so many more steps and features, means that you can realistically only self-host it by running a fairly sizeable piece of server software. When it came to hosting my own videos, I found it much easier to piece something together myself than to deal with the complexity of PeerTube.",
+     "zh": "我还认为，编写一个生成 RSS 的小程序很简单，而 ActivityPub 有更多的步骤和功能，这意味着您实际上只能通过运行相当大的服务器软件来自行托管它。当谈到托管我自己的视频时，我发现自己拼凑一些东西比处理 PeerTube 的复杂性要容易得多。"
+    },
+    {
+     "k": "p",
+     "en": "Another thing I enjoy about RSS is that you don’t really get notifications. Or, for any particular feed, notifications are specifically opt-in. There’s also no way for people to ping you. If you want to reply to a post, do it on your own blog and write a considered response. It feels like there’s an old-timey charm to that, akin to letter writing. Slower, more deliberate, more thoughtful.",
+     "zh": "我喜欢 RSS 的另一件事是你不会真正收到通知。或者，对于任何特定的提要，通知都是专门选择加入的。人们也无法对您进行 ping 操作。如果您想回复帖子，请在您自己的博客上回复并写下经过深思熟虑的回复。感觉就像写信一样有一种古老的魅力。更慢，更深思熟虑，更深思熟虑。"
+    },
+    {
+     "k": "p",
+     "en": "So yeah, I’ll be looking at writing more in the new year. I really enjoy reading The International Freebooter, where I’ve collated the RSS feeds of several of us from the Freebooters Discord into a single feed, with each post linking back to its original source. There’s just so much you can do with it. Maybe this is the social network I’ve been looking for.",
+     "zh": "所以是的，我会在新的一年里写更多的东西。我真的很喜欢阅读 The International Freebooter，在那里我将 Freebooters Discord 中我们几个人的 RSS 提要整理成一个提要，每个帖子都链接回其原始来源。您可以用它做很多事情。也许这就是我一直在寻找的社交网络。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "df0751f970",
+   "topic": "ai",
+   "url": "https://chuck.is/usb-c/",
+   "source": "chuck.is",
+   "image": null,
+   "lang": "en",
+   "score": 2.822,
+   "status": "full",
+   "title_en": "Down the USB-C rabbit hole",
+   "title_zh": "深入 USB-C 兔子洞",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I've recently fallen into a bit of a USB-C obsession (one cable/connector to rule them all!). I replaced some of my older USB-A type accessories that were showing their age (or straight-up broken) with USB-C equivalents. One thing I've learned is that some companies, especially cheap no-name brands on Amazon, make products that do not follow the official USB-C specification, and as a result, we have a bunch of products and adapters that don't work the way you'd expect them to.",
+     "zh": "我最近对 ​​USB-C 有点着迷（一根电缆/连接器即可统治所有这些！）。我用 USB-C 同等配件替换了一些旧的 USB-A 型配件，这些配件已经老化（或直接损坏）。我了解到的一件事是，一些公司，尤其是亚马逊上的廉价杂牌公司，生产的产品不遵循官方 USB-C 规范，因此，我们有一堆产品和适配器无法按照您期望的方式工作。"
+    },
+    {
+     "k": "p",
+     "en": "A few months back I picked up a cheap no-name USB-C powered Ethernet switch from Amazon. They called it an \"Ethernet switch splitter hub,\" which is super triggering as a networking guy, but I digress. I figured it might be handy to have a small portable switch that I can power with any USB-C cable. Unfortunately, this was not the case. It only works with a USB-C to USB-A cable, not with a USB-C to USB-C cable. It took a bit of research to determine why: the manufacturer did not include the two 5.1 kΩ “CC” resistors that usually sit near the USB-C receptacle, therefore it's not compliant with USB-C standards.",
+     "zh": "几个月前，我从亚马逊购买了一款廉价的无名 USB-C 供电以太网交换机。他们称之为“以太网交换机分路器集线器”，这对网络人员来说是超级触发，但我离题了。我认为拥有一个可以使用任何 USB-C 电缆供电的小型便携式开关可能会很方便。不幸的是，事实并非如此。它仅适用于 USB-C 转 USB-A 线缆，不适用于 USB-C 转 USB-C 线缆。经过一番研究才确定原因：制造商没有包含通常位于 USB-C 插座附近的两个 5.1 kΩ“CC”电阻，因此它不符合 USB-C 标准。"
+    },
+    {
+     "k": "p",
+     "en": "A compliant USB-C port that supplies power keeps its power off until it detects that those resistors are present on the other end. Because those resistors are absent on the other end (the switch), it never receives power. On the other hand, a USB-A port supplying power has no such check and will therefore always supply 5 V, which is why the A-to-C cable works. I could have soldered on a couple resistors myself, but 1) I'm not super confident with my soldering skills and 2) this type of behavior from a company (cheap or otherwise) should not be rewarded with a sale.",
+     "zh": "供电的兼容 USB-C 端口会保持断电状态，直到检测到另一端存在这些电阻为止。由于另一端（开关）上没有这些电阻，因此它永远不会通电。另一方面，供电的 USB-A 端口没有这样的检查，因此始终提供 5 V 电压，这就是 A-to-C 电缆工作的原因。我本可以自己焊接几个电阻，但是 1）我对自己的焊接技能不是很有信心，2）公司的这种行为（便宜或其他）不应该获得销售奖励。"
+    },
+    {
+     "k": "p",
+     "en": "I personally do not appreciate manufacturers cutting corners or simply ignoring official specification, so I returned it and picked up two other small form factor USB-C powered switches to see if they worked with a standard USB-C to USB-C cable: a Cudy USB-C powered switch and a Cable Matters USB-C powered switch. Both of these companies are reputable and both actually follow USB-C spec in this regard. I initially bought them to test which was better, but since they both worked and were relatively cheap, I decided to keep both.",
+     "zh": "我个人并不欣赏制造商偷工减料或干脆无视官方规范，因此我将其退回并拿起另外两个小型 USB-C 供电开关，看看它们是否可以与标准 USB-C 转 USB-C 电缆配合使用：Cudy USB-C 供电开关和 Cable Matters USB-C 供电开关。这两家公司都享有盛誉，并且在这方面实际上都遵循 USB-C 规范。我最初购买它们是为了测试哪个更好，但由于它们都有效并且相对便宜，所以我决定保留它们。"
+    },
+    {
+     "k": "p",
+     "en": "Now, let's talk USB-C adapters. I figured that I could just buy a handful of solid USB 3.2 USB-C cables along with some adapters for my everyday needs, like USB-A, micro-USB, etc. I've since learned that this is not as simple as I thought. Adapters with a USB-C female end and a different male end aren't allowed by the USB-C spec.",
+     "zh": "现在，我们来谈谈 USB-C 适配器。我认为我可以购买一些坚固的 USB 3.2 USB-C 电缆以及一些满足我日常需求的适配器，例如 USB-A、micro-USB 等。后来我发现这并不像我想象的那么简单。 USB-C 规范不允许使用具有 USB-C 母端和不同公端的适配器。"
+    },
+    {
+     "k": "p",
+     "en": "USB-C has two sets of high-speed USB 3 pins, one for each way you can insert the plug. USB-A and micro-B have only one set of USB 3 lanes, so passive adapters with a USB-C socket wire that single set to just one side of the socket. Making it work in both orientations would require a switching chip inside the adapter which adds to cost. That means that there is a \"correct\" orientation where you'll get USB 3 speeds, and then the \"wrong\" orientation where the USB 3 lanes don't connect. It then falls back to the USB 2.0 pins which are wired on both sides and you'll get 480 Mbps as opposed to 5 Gbps.",
+     "zh": "USB-C 具有两组高速 USB 3 针脚，每种插头对应一种方式。 USB-A 和 micro-B 只有一组 USB 3 通道，因此带有 USB-C 插座线的无源适配器仅设置在插座的一侧。要使其在两个方向上工作，需要在适配器内安装开关芯片，这会增加成本。这意味着存在“正确”方向，您将获得 USB 3 速度，而“错误”方向则无法连接 USB 3 通道。然后它会回退到两侧都有接线的 USB 2.0 引脚，您将获得 480 Mbps，而不是 5 Gbps。"
+    },
+    {
+     "k": "p",
+     "en": "I specifically had this issue for months without even realizing it, and resolving it opened up another can of worms. I have a USB-C hub plugged into the back of my monitor with a webcam, light, Ethernet dongle, and bolt connector for my MX Master 4 plugged in. The hub was plugged into a USB-C to A adapter which went into my monitor's USB-A USB 3.0 port, and it turned out the adapter had been in the wrong orientation the whole time. This wasn't a big deal for the mouse, webcam, and light, but the gigabit Ethernet dongle was capped to around 300 Mbps due to the USB 2.0 limits. I initially thought it was a happy ending, but then I noticed that my wireless keyboard was intermittently dropping out. The keyboard's wireless dongle was plugged into the other USB-A port in the back of the monitor only a few inches from the USB-C hub, and once the hub actually began to operate at USB 3 speeds, it created RF interference. Apparently, USB 3.0 interferes with 2.4 GHz devices and has been well documented by Intel.",
+     "zh": "我几个月来一直在困扰这个问题，甚至没有意识到这一点，而解决它又带来了另一堆蠕虫。我在显示器背面插入了一个 USB-C 集线器，并插入了网络摄像头、灯、以太网适配器和用于插入 MX Master 4 的螺栓连接器。集线器被插入 USB-C 转 A 适配器，该适配器插入我显示器的 USB-A USB 3.0 端口，结果发现适配器始终处于错误的方向。对于鼠标、网络摄像头和灯来说这并不是什么大问题，但由于 USB 2.0 的限制，千兆位以太网适配器的速度上限为 300 Mbps 左右。我最初以为这是一个美好的结局，但后来我注意到我的无线键盘间歇性地掉线。键盘的无线适配器插入显示器背面的另一个 USB-A 端口，距离 USB-C 集线器仅几英寸，一旦集线器实际开始以 USB 3 速度运行，就会产生射频干扰。显然，USB 3.0 会干扰 2.4 GHz 设备，并且已被英特尔详细记录。"
+    },
+    {
+     "k": "p",
+     "en": "A few other things I've learned:",
+     "zh": "我学到的其他一些东西："
+    },
+    {
+     "k": "p",
+     "en": "In summary, this has been a big learning experience. I am by no means a USB-C expert, but I do believe that USB-A's time has come to an end and that the tech world should fully embrace USB-C for everything - while also understanding when a device or adapter doesn't follow spec, or what the limits are in terms of capabilities.",
+     "zh": "总而言之，这是一次很大的学习经历。我绝不是 USB-C 专家，但我确实相信 USB-A 的时代已经结束，科技界应该全面拥抱 USB-C，同时还要了解设备或适配器何时不符合规范，或者功能方面存在哪些限制。"
+    },
+    {
+     "k": "p",
+     "en": "Thanks for reading. Feel free to send comments, questions, or recommendations to [email protected].",
+     "zh": "感谢您的阅读。请随时将意见、问题或建议发送至 [email protected]。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "23389019f2",
+   "topic": "tech",
+   "url": "https://arxiv.org/abs/2612.40127",
+   "source": "arxiv.org",
+   "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "lang": "en",
+   "score": 2.133,
+   "status": "full",
+   "title_en": "When models prefer what humans strongly reject: Revision in open-ended domains",
+   "title_zh": "当模型更喜欢人类强烈拒绝的东西时：开放领域的修订",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Computer Science > Computation and Language",
+     "zh": "计算机科学 > 计算和语言"
+    },
+    {
+     "k": "h",
+     "en": "Title:When Models Prefer What Humans Strongly Reject: Revision in Open-Ended Domains",
+     "zh": "标题：当模型更喜欢人类强烈拒绝的东西时：开放式领域的修订"
+    },
+    {
+     "k": "quote",
+     "en": "Abstract:AI systems increasingly use frontier language models both to improve an answer and to judge whether it improved. This couples the optimizer to an evaluator that may share its blind spots. We introduce SlopBench, a stress test for this failure mode in open-ended conceptual domains, where no binary verifier can determine whether a revision improved the answer. SlopBench follows 50 answers written by Opus 4.8 through sixteen rounds of recursive revision and evaluates them with five Claude-family and three GPT-family judges. After sixteen rounds, Claude judges choose the deeply revised endpoint over the initial essay in 98-100% of comparisons, while GPT judges do so in 69-86%. By contrast, humans choose the deeply revised endpoint in only 8.0% of judgments -- an overwhelming divergence from frontier model preferences. SlopBench shows that whole-essay critique-revision can create a powerful improvement signal for frontier model judges even as blinded humans overwhelmingly judge the resulting writing far worse and less useful. This reversal exposes a consequential blind spot in frontier model evaluation and a concrete target for calibration. We release the code and dataset publicly.",
+     "zh": "摘要：人工智能系统越来越多地使用前沿语言模型来改进答案并判断其是否改进。这将优化器与可能共享其盲点的评估器耦合起来。我们引入了 SlopBench，这是在开放式概念域中针对这种故障模式的压力测试，其中没有二进制验证器可以确定修订是否改进了答案。 SlopBench 通过 16 轮递归修订跟踪 Opus 4.8 编写的 50 个答案，并由 5 位 Claude 家族和 3 位 GPT 家族评委对其进行评估。经过 16 轮后，Claude 评委在 98-100% 的比较中选择了经过深度修改的终点，而不是最初的论文，而 GPT 评委的选择率为 69-86%。相比之下，人类仅在 8.0% 的判断中选择经过深度修改的终点——这与前沿模型偏好存在巨大差异。 SlopBench 表明，整篇文章的批评-修改可以为前沿模型评判者创造一个强大的改进信号，即使盲目的人类压倒性地认为最终的写作更糟糕、更无用。这种逆转暴露了前沿模型评估中随之而来的盲点和校准的具体目标。我们公开发布代码和数据集。"
+    },
+    {
+     "k": "h",
+     "en": "Current browse context:",
+     "zh": "当前浏览上下文："
+    },
+    {
+     "k": "h",
+     "en": "Bibliographic and Citation Tools",
+     "zh": "书目和引文工具"
+    },
+    {
+     "k": "h",
+     "en": "Code, Data and Media Associated with this Article",
+     "zh": "与本文相关的代码、数据和媒体"
+    },
+    {
+     "k": "h",
+     "en": "Demos",
+     "zh": "演示"
+    },
+    {
+     "k": "h",
+     "en": "Recommenders and Search Tools",
+     "zh": "推荐和搜索工具"
+    },
+    {
+     "k": "h",
+     "en": "arXivLabs: experimental projects with community collaborators",
+     "zh": "arXivLabs：与社区合作者的实验项目"
+    },
+    {
+     "k": "p",
+     "en": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.",
+     "zh": "arXivLabs 是一个框架，允许合作者直接在我们的网站上开发和共享新的 arXiv 功能。"
+    },
+    {
+     "k": "p",
+     "en": "Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.",
+     "zh": "与 arXivLabs 合作的个人和组织都接受并接受了我们开放、社区、卓越和用户数据隐私的价值观。 arXiv 致力于这些价值观，并且只与遵守这些价值观的合作伙伴合作。"
+    },
+    {
+     "k": "p",
+     "en": "Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+     "zh": "您有一个能为 arXiv 社区增加价值的项目想法吗？了解有关 arXivLabs 的更多信息。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "3a1be5dafc",
+   "topic": "tech",
+   "url": "https://www.tgk.dev/",
+   "source": "tgk.dev",
+   "image": "https://www.tgk.dev/og.png",
+   "lang": "en",
+   "score": 2.059,
+   "status": "full",
+   "title_en": "Terminal Graphics Kit",
+   "title_zh": "终端图形套件",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "TerminalGraphicsKit",
+     "zh": "终端图形套件"
+    },
+    {
+     "k": "p",
+     "en": "Interactive graphics in your terminal. Pushing pixels into deep monospace.",
+     "zh": "终端中的交互式图形。将像素推入深度等宽空间。"
+    },
+    {
+     "k": "p",
+     "en": "tgk streams pixels straight into your terminal, locally or over SSH. Explore charts and diagrams, interact with live websites, and run WebGL apps right in your scrollback or coding agent.",
+     "zh": "tgk 将像素直接流式传输到您的终端（本地或通过 SSH）。探索图表和图表，与实时网站交互，并直接在回滚或编码代理中运行 WebGL 应用程序。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Claude Code pluginClaude draws charts, diagrams, and live site previews right in the conversation.See the plugin",
+      "Command-line toolOpen images, charts, and web pages right in your shell, even over SSH.Download the CLI",
+      "tgk for developersBuild full-screen visual apps and hybrid UIs that mix text with live graphics.Build with the library"
+     ],
+     "zh": [
+      "Claude Code 插件Claude 在对话中绘制图表、图表和实时站点预览。查看该插件",
+      "命令行工具直接在 shell 中打开图像、图表和网页，甚至可以通过 SSH 来打开。下载 CLI",
+      "面向开发人员的 tgk 构建全屏视觉应用程序和混合文本与实时图形的混合 UI。使用库进行构建"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Just ask.",
+     "zh": "就问吧。"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Benchmark the three parsers and chart the results.",
+      "Show me a few layout options for the settings page on the local dev server.",
+      "Trace the request flow and show it as a diagram.",
+      "Plot the training loss from runs/latest/metrics.jsonl and keep it updating live."
+     ],
+     "zh": [
+      "对三个解析器进行基准测试并绘制结果图表。",
+      "显示本地开发服务器上设置页面的一些布局选项。",
+      "跟踪请求流并将其显示为图表。",
+      "绘制 running/latest/metrics.jsonl 中的训练损失并保持实时更新。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Every chart type Line charts, candlesticks, Sankey diagrams, heatmaps, word clouds, and more.",
+      "Live web previews Local dev servers, public URLs, and pages Claude writes on the fly. Hot reload shows up as you work.",
+      "Diagrams and images SVG diagrams, images, and animations render crisply at Retina resolution.",
+      "Live data Claude updates charts in place or streams metrics from a JSON Lines file as they arrive."
+     ],
+     "zh": [
+      "每种图表类型折线图、烛台图、桑基图、热图、词云等。",
+      "实时网络预览本地开发服务器、公共 URL 和 Claude 即时编写的页面。热重载会在您工作时显示。",
+      "图表和图像 SVG 图表、图像和动画以 Retina 分辨率清晰呈现。",
+      "实时数据 Claude 会就地更新图表或在 JSON Lines 文件到达时流式传输指标。"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Candlestick chart",
+      "Liquid fill",
+      "Gauge",
+      "Sankey diagram",
+      "Word cloud",
+      "Calendar heatmap",
+      "Sunburst chart"
+     ],
+     "zh": [
+      "烛台图",
+      "液体填充",
+      "仪表",
+      "桑基图",
+      "词云",
+      "日历热图",
+      "旭日图"
+     ]
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Draw over, under, and around your terminal text Place graphics behind text, float them on top, or give them a region beside your UI.",
+      "Render with web tech or wgpu Show web pages, charts, and WebGL with Ladybird, render on the GPU with wgpu, or push your own RGBA pixels.",
+      "Redraw only when needed tgk paces frames to the terminal and sends only changed pixels, so an idle app uses no CPU.",
+      "Leave the terminal to tgk tgk handles capability probing, raw mode, and all input. It restores the terminal on exit, even after a panic."
+     ],
+     "zh": [
+      "在终端文本的上方、下方和周围绘制将图形放置在文本后面、将它们浮动在顶部或在 UI 旁边为它们提供一个区域。",
+      "使用 Web 技术或 wgpu 渲染 使用 Ladybird 显示网页、图表和 WebGL，使用 wgpu 在 GPU 上渲染，或推送您自己的 RGBA 像素。",
+      "仅在需要时重绘 tgk 将帧传送到终端并仅发送更改的像素，因此空闲应用程序不使用 CPU。",
+      "将终端留给 tgk tgk 处理能力探测、原始模式和所有输入。即使在恐慌之后，它也会在退出时恢复终端。"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "70b667d881",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2297382972-scaled.jpg",
+   "lang": "en",
+   "score": 1.991,
+   "status": "full",
+   "title_en": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+   "title_zh": "加密货币的 2027 年展望：比特币的复苏、量子安全和 6000 亿美元的稳定币市场",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "A few words to describe crypto in 2026: bad, ugly, and at times downright miserable.",
+     "zh": "用几个词来形容 2026 年的加密货币：糟糕、丑陋，有时甚至是悲惨。"
+    },
+    {
+     "k": "p",
+     "en": "There have been falling asset prices alongside regulatory and macro headwinds, and to top it all off, a spiral of fear, uncertainty, and doubt driven by advancements in artificial intelligence and quantum security.",
+     "zh": "伴随着监管和宏观阻力，资产价格不断下跌，最糟糕的是，人工智能和量子安全的进步引发了恐惧、不确定性和怀疑的螺旋式上升。"
+    },
+    {
+     "k": "p",
+     "en": "Now, with 2026 coming to a close, The Block spoke with industry executives, analysts and developers to get a better idea of what's in store for the new year ahead.",
+     "zh": "现在，随着 2026 年即将结束，The Block 与行业高管、分析师和开发商进行了交谈，以更好地了解新的一年将会发生什么。"
+    },
+    {
+     "k": "h",
+     "en": "Bitcoin recovery",
+     "zh": "比特币复苏"
+    },
+    {
+     "k": "p",
+     "en": "Bitcoin Bitcoin BTC$49,550.00+2.94% took a beating in the final quarter of the year, falling another 47% from its early October levels of around $85,000.",
+     "zh": "比特币 比特币 BTC$49,550.00+2.94% 在今年最后一个季度遭受重创，较 10 月初约 85,000 美元的水平又下跌了 47%。"
+    },
+    {
+     "k": "p",
+     "en": "Analysts at Bitfinex Alpha expect 2027 to be a year of consolidation and rebuilding demand, with several of its metrics suggesting BTC's low of around $41,000 tapped in the first week of December was at or near its cycle bottom. They expect at least four months of range-bound trading before bitcoin can get back to its realized price, which they estimate could come between mid-April and late July.",
+     "zh": "Bitfinex Alpha 的分析师预计 2027 年将是需求整合和重建的一年，其多项指标表明 BTC 在 12 月第一周触及的 41,000 美元左右的低点已处于或接近周期底部。他们预计比特币至少需要四个月的区间交易才能恢复到其实际价格，他们估计这可能会在 4 月中旬到 7 月下旬之间发生。"
+    },
+    {
+     "k": "p",
+     "en": "\"Once the level had been reclaimed for the final time in each previous cycle, the price was between 55% and 129% higher a year later,\" they said.",
+     "zh": "他们表示：“一旦在之前的每个周期中最后一次恢复到这一水平，一年后价格就会上涨 55% 到 129%。”"
+    },
+    {
+     "k": "p",
+     "en": "K33 Head of Research Vetle Lunde sees similarities between the early-December sell-off and the most notable market bottoms of previous bitcoin cycles.",
+     "zh": "K33 研究主管 Vetle Lunde 认为 12 月初的抛售与之前比特币周期中最显着的市场底部有相似之处。"
+    },
+    {
+     "k": "quote",
+     "en": "\"The extent of pessimistic positioning and emerging market imbalances could set the stage for substantial short squeezes early in 2027, akin to what we saw in January 2023,\"",
+     "zh": "“悲观仓位和新兴市场失衡的程度可能会在 2027 年初引发大量空头挤压，类似于我们在 2023 年 1 月看到的情况。”"
+    },
+    {
+     "k": "p",
+     "en": "Vetle Lunde",
+     "zh": "维特尔·伦德"
+    },
+    {
+     "k": "p",
+     "en": "Lunde added that he expects bitcoin to reclaim its 200-week moving average early in the new year.",
+     "zh": "Lunde 补充说，他预计比特币将在新年伊始重回 200 周移动平均线。"
+    },
+    {
+     "k": "p",
+     "en": "Blockware CEO Megan Anderson expects bitcoin to stage a recovery in the latter half of the year, closing out 2027 between $85,000 and $100,000, assuming developers can make progress on making the network quantum-resistant.",
+     "zh": "Blockware 首席执行官梅根·安德森 (Megan Anderson) 预计，假设开发人员能够在网络抗量子方面取得进展，比特币将在今年下半年复苏，到 2027 年价格将在 85,000 美元至 100,000 美元之间。"
+    },
+    {
+     "k": "p",
+     "en": "Cake Wallet CEO Vik Sharma and Alpen Head of Growth Siddant Basnet are a bit more conservative with their predictions, seeing BTC reaching $60,000 to $80,000 under favorable macro conditions.",
+     "zh": "Cake Wallet 首席执行官 Vik Sharma 和 Alpen 增长主管 Siddant Basnet 的预测更为保守，他们认为在有利的宏观条件下，比特币将达到 60,000 至 80,000 美元。"
+    },
+    {
+     "k": "p",
+     "en": "Bitfinex analysts expect institutional investors to play a big role, predicting ETF flows will turn positive in the second half of the year after prices begin to recover. 21Shares' Matt Mena is also predicting a stellar year for bitcoin funds.",
+     "zh": "Bitfinex 分析师预计机构投资者将发挥重要作用，并预测 ETF 流量将在下半年价格开始回升后转为正值。 21Shares 的 Matt Mena 也预测比特币基金将迎来辉煌的一年。"
+    },
+    {
+     "k": "p",
+     "en": "\"We think they could surpass those two years combined in 2027 alone,\" Mena said, referring to the roughly $53 billion in net inflows that spot bitcoin ETFs saw in 2024 and 2025.",
+     "zh": "Mena 表示：“我们认为仅 2027 年这一数字就可能超过这两年的总和。”他指的是 2024 年和 2025 年现货比特币 ETF 的净流入量约为 530 亿美元。"
+    },
+    {
+     "k": "h",
+     "en": "'Bitcoin final boss'",
+     "zh": "“比特币最终老板”"
+    },
+    {
+     "k": "p",
+     "en": "If you asked Bitcoiners at the start of 2026 about what they thought were going to be the year's biggest crypto industry headwinds, it's likely that fears around quantum computing wouldn't even make the list. But in these last few months, that issue has essentially become the entire list itself.",
+     "zh": "如果你在 2026 年初询问比特币爱好者，他们认为今年加密货币行业最大的阻力是什么，那么对量子计算的担忧很可能不会出现在名单上。但在过去的几个月里，这个问题基本上已经成为整个清单本身。"
+    },
+    {
+     "k": "p",
+     "en": "Frontier models from the top artificial intelligence companies have made enormous steps in mathematics and cryptography this year. This has created a whirlwind of fear, uncertainty and doubt about how much longer before AI can be used to successfully break the cryptographic algorithms that secure Bitcoin and other major networks.",
+     "zh": "今年，顶级人工智能公司的前沿模型在数学和密码学方面取得了巨大进步。这引发了一阵恐惧、不确定性和怀疑，人们担心人工智能还需要多久才能成功破解保护比特币和其他主要网络的加密算法。"
+    },
+    {
+     "k": "p",
+     "en": "This has prompted Bitcoin developers to quicken the pace toward a quantum-resistant upgrade, though there are still questions over what to do with older, vulnerable coins, including those belonging to Bitcoin creator Satoshi Nakamoto.",
+     "zh": "这促使比特币开发商加快了抗量子升级的步伐，尽管对于如何处理旧的、易受攻击的硬币（包括属于比特币创造者中本聪的硬币）仍存在疑问。"
+    },
+    {
+     "k": "quote",
+     "en": "\"We see quantum computing as Bitcoin's final boss.If the network can make the transition to quantum-resistant signatures and the community can agree on how to handle vulnerable coins, including those believed to belong to Satoshi, it would clear one of the last major hurdles for institutional investors.\"",
+     "zh": "“我们将量子计算视为比特币的最终老板。如果网络能够过渡到抗量子签名，并且社区能够就如何处理易受攻击的代币（包括那些被认为属于中本聪的代币）达成一致，这将清除机构投资者最后的主要障碍之一。”"
+    },
+    {
+     "k": "p",
+     "en": "Matt Mena",
+     "zh": "马特·梅纳"
+    },
+    {
+     "k": "p",
+     "en": "Bitfinex analysts expect proposal drafts by the end of January, though coming to consensus on their activation will likely run through at least the first half of the year.",
+     "zh": "Bitfinex 分析师预计提案草案将在 1 月底之前出台，不过就其激活达成共识可能至少要持续到今年上半年。"
+    },
+    {
+     "k": "p",
+     "en": "And it could take even longer for investors to be comfortable enough to start pouring money back into the asset class.",
+     "zh": "投资者可能需要更长的时间才能放心地开始将资金重新投入该资产类别。"
+    },
+    {
+     "k": "p",
+     "en": "\"Quantum computing doesn't need to pose an actual threat to Bitcoin to have real market consequences. All it takes is a perceived threat,\" said Lea Thompson, marketing manager at Cake Wallet. \"Accelerating the adoption of these solutions could turn a significant market headwind into a catalyst for recovery.\"",
+     "zh": "Cake Wallet 营销经理 Lea Thompson 表示：“量子计算不需要对比特币构成真正的威胁，就能产生真正的市场影响。所需要的只是一种感知到的威胁。” “加速采用这些解决方案可能会将重大的市场逆风转化为复苏的催化剂。”"
+    },
+    {
+     "k": "p",
+     "en": "Lunde also expects investors to be reluctant to pour significant capital into crypto until AI and quantum threats are addressed. He expects a Bitcoin soft fork introducing quantum-resistant signature schemes \"well before the end of 2027.\"",
+     "zh": "伦德还预计，在人工智能和量子威胁得到解决之前，投资者不愿将大量资金投入加密货币领域。他预计比特币软分叉将在“2027 年底之前”引入抗量子签名方案。"
+    },
+    {
+     "k": "p",
+     "en": "\"How dormant coins, including Satoshi's, are treated will be contentious, and given the philosophical nature of this debate, a chain split down the line cannot be ruled out,\" Lunde said.",
+     "zh": "伦德说：“如何处理包括中本聪在内的休眠代币将是有争议的，考虑到这场辩论的哲学性质，不能排除链分裂的可能性。”"
+    },
+    {
+     "k": "h",
+     "en": "A $600 billion stablecoin market",
+     "zh": "6000 亿美元的稳定币市场"
+    },
+    {
+     "k": "p",
+     "en": "One sector of the crypto market that has been relatively resilient is stablecoins. The stablecoin market cap started 2026 at around $300 billion and has shrunk roughly 6% to $280 billion by December.",
+     "zh": "加密货币市场中相对有弹性的一个领域是稳定币。 2026 年开始，稳定币市值约为 3000 亿美元，到 12 月已缩减约 6%，至 2800 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Spark CEO and cofounder Sam MacPherson expects the stablecoin market to roughly double to $600 billion by the end of 2027, before reaching $3 trillion by 2030.",
+     "zh": "Spark 首席执行官兼联合创始人 Sam MacPherson 预计，到 2027 年底，稳定币市场将大约翻一番，达到 6000 亿美元，到 2030 年将达到 3 万亿美元。"
+    },
+    {
+     "k": "quote",
+     "en": "\"Most market forecasts project timid, incremental growth for stbalecoins this year. This view is fundamentally wrong.\"",
+     "zh": "“大多数市场预测都预测今年 stbalecoin 会出现谨慎的增量增长。这种观点从根本上来说是错误的。”"
+    },
+    {
+     "k": "p",
+     "en": "Sam MacPherson",
+     "zh": "萨姆·麦克弗森"
+    },
+    {
+     "k": "p",
+     "en": "The GENIUS Act, set to take effect in January, is expected to open the door to more regulated stablecoin issuers, while restrictions on issuers paying yield to holders could create opportunities for decentralized finance lending markets, according to MacPherson.",
+     "zh": "MacPherson 表示，将于 1 月生效的 GENIUS 法案预计将为受到更多监管的稳定币发行人打开大门，而对发行人向持有人支付收益的限制可能会为去中心化金融借贷市场创造机会。"
+    },
+    {
+     "k": "p",
+     "en": "Stablecoins are already finding their way into more everyday purchases through payment methods most people are already familiar with.",
+     "zh": "稳定币已经通过大多数人已经熟悉的支付方式进入更多的日常购买领域。"
+    },
+    {
+     "k": "p",
+     "en": "StraitsX CEO and cofounder Tianwei Liu said transaction volume across its stablecoin cards grew more than tenfold in 2026. Liu pointed to the boost coinciding with customers using stablecoins to buy collectibles like Pokémon cards to avoid the fees that come with traditional card payments.",
+     "zh": "StraitsX 首席执行官兼联合创始人刘天伟表示，其稳定币卡的交易量在 2026 年增长了十倍以上。刘指出，这一增长恰逢客户使用稳定币购买 Pokémon 卡等收藏品，以避免传统卡支付带来的费用。"
+    },
+    {
+     "k": "p",
+     "en": "Liu expects more G10 currencies to get their own regulated stablecoins in 2027, though dollar-pegged coins will likely continue to dominate.",
+     "zh": "Liu 预计，到 2027 年，更多的 G10 货币将获得自己受监管的稳定币，尽管与美元挂钩的稳定币可能会继续占据主导地位。"
+    },
+    {
+     "k": "p",
+     "en": "Bitget CEO Gracy Chen also expects at least one major bank to begin settling cross-border payments in stablecoins next year.",
+     "zh": "Bitget 首席执行官 Gracy Chen 还预计至少有一家大型银行明年将开始使用稳定币进行跨境支付。"
+    },
+    {
+     "k": "h",
+     "en": "Tokenized assets",
+     "zh": "代币化资产"
+    },
+    {
+     "k": "p",
+     "en": "The tokenization of traditional assets like stocks was another bright spot for crypto in 2026. The value of tokenized real-world assets grew nearly 60% to $40 billion, according to Ninepoint Partners' 2027 market outlook.",
+     "zh": "股票等传统资产的代币化是 2026 年加密货币的另一个亮点。根据 Ninepoint Partners 的 2027 年市场展望，代币化的现实世界资产的价值增长了近 60%，达到 400 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Chen expects that figure to surpass $100 billion in the new year, with institutions bringing more Treasurys, funds and credit onchain.",
+     "zh": "Chen 预计，随着机构将更多国债、基金和信贷上链，这一数字在新的一年将超过 1000 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Mena is predicting $15 trillion in trading volume for tokenized RWAs across spot and perpetual futures, with regulators starting to pave the way for investors to trade equities and commodities around the clock.",
+     "zh": "Mena 预计现货和永续期货的代币化 RWA 交易量将达到 15 万亿美元，监管机构开始为投资者全天候交易股票和大宗商品铺平道路。"
+    },
+    {
+     "k": "p",
+     "en": "This could, in turn, put pressure on traditional stock exchanges to expand their operating hours. Chen expects a major U.S. stock exchange to open up weekend trading before the end of 2027.",
+     "zh": "反过来，这可能会给传统证券交易所带来延长营业时间的压力。陈预计美国主要证券交易所将在 2027 年底前开放周末交易。"
+    },
+    {
+     "k": "quote",
+     "en": "\"Nobody will ask whether a venue is a crypto exchange or a stock broker. They'll ask whether it's open.\"",
+     "zh": "“没有人会问一个场所是加密货币交易所还是股票经纪人。他们会问它是否开放。”"
+    },
+    {
+     "k": "p",
+     "en": "Gracy Chen",
+     "zh": "陈格蕾西"
+    },
+    {
+     "k": "h",
+     "en": "Privacy makes a comeback",
+     "zh": "隐私卷土重来"
+    },
+    {
+     "k": "p",
+     "en": "Privacy is also starting to make its way back into the conversation with the advancements in AI.",
+     "zh": "随着人工智能的进步，隐私也开始重新回到人们的讨论中。"
+    },
+    {
+     "k": "p",
+     "en": "Mena expects privacy coins like Zcash's ZEC and Monero's XMR to reach a total market cap of $100 billion in 2027, driven by those who want to make it harder to analyze their public onchain activity and institutions looking to keep their trades and positions confidential.",
+     "zh": "Mena 预计，Zcash 的 ZEC 和 Monero 的 XMR 等隐私代币的总市值将在 2027 年达到 1000 亿美元，这是由那些希望加大分析其公共链上活动难度的人以及希望对其交易和头寸保密的机构推动的。"
+    },
+    {
+     "k": "p",
+     "en": "For reference, the market cap of privacy coins nearly tapped $40 billion in October, but has since fallen to roughly $17 billion.",
+     "zh": "作为参考，隐私币的市值在 10 月份接近 400 亿美元，但此后已降至约 170 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Orkun Mahir Kılıç, cofounder and CEO of Chainway Labs, expects a wave of consumer-facing crypto apps to come to market that will allow users to make private payments and transactions while still complying with regulations. He even sees privacy becoming a necessity for businesses that start to hand over more of their operations to AI agents.",
+     "zh": "Chainway Labs 联合创始人兼首席执行官 Orkun Mahir Kılıç 预计市场将出现一波面向消费者的加密应用程序，这些应用程序将允许用户进行私人支付和交易，同时仍遵守法规。他甚至认为，对于开始将更多业务移交给人工智能代理的企业来说，隐私已成为必需。"
+    },
+    {
+     "k": "quote",
+     "en": "\"For an agent to actually run part of a business, it has to see everything: payroll, contracts, customer data. As things stand, no company is handing that over without strong guarantees about who can see it.\"",
+     "zh": "“对于真正运营部分业务的代理来说，它必须看到一切：工资单、合同、客户数据。就目前情况而言，如果没有对谁可以看到它的强有力保证，没有一家公司会移交这些数据。”"
+    },
+    {
+     "k": "p",
+     "en": "Orkun Mahir Kılıç",
+     "zh": "奥尔昆·马希尔·克利奇"
+    },
+    {
+     "k": "p",
+     "en": "Aztec Labs CEO and cofounder Joe Andrews, meanwhile, expects crypto users to finally be able to combine self-custody and private transactions with their everyday card payments.",
+     "zh": "与此同时，Aztec Labs 首席执行官兼联合创始人 Joe Andrews 预计加密货币用户最终能够将自我托管和私人交易与日常卡支付结合起来。"
+    },
+    {
+     "k": "p",
+     "en": "\"In 2027, you'll be able to self-custody your funds, keep your payments private and still tap-to-pay in the real world,\" he said.",
+     "zh": "他说：“到 2027 年，你将能够自我托管你的资金，保持你的付款私密性，并且仍然可以在现实世界中点击支付。”"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "6917134645",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/jonathan-borba-7omTiFYwZyY-unsplash-scaled.jpg",
+   "lang": "en",
+   "score": 1.978,
+   "status": "full",
+   "title_en": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+   "title_zh": "“一切都在幕后完成”：Vitalik Buterin 详细介绍了以太坊转向量子安全钱包的计划",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Ethereum co-founder Vitalik Buterin said in an X thread Wednesday that Ethereum Ethereum ETH$1,569.00+1.95% users will be able to switch to quantum-safe cryptography in a single transaction, without having to transfer their funds to a new address.",
+     "zh": "以太坊联合创始人 Vitalik Buterin 周三在 X 主题中表示，以太坊以太坊 ETH$1,569.00+1.95% 用户将能够在单笔交易中切换到量子安全加密技术，而无需将资金转移到新地址。"
+    },
+    {
+     "k": "p",
+     "en": "\"Your first transaction will contain signatures from both your old (ECDSA) and new (leanSPHINCS) key,\" Buterin wrote Wednesday morning, referring to the two signature schemes. \"This is all done behind the scenes in the wallet.\"",
+     "zh": "“你的第一笔交易将包含旧密钥 (ECDSA) 和新密钥 (leanSPHINCS) 的签名，”Buterin 在周三早上写道，指的是这两种签名方案。 “这一切都是在钱包的幕后完成的。”"
+    },
+    {
+     "k": "p",
+     "en": "ECDSA, also used by Bitcoin, relies on elliptic curves, the math behind most crypto wallets. Earlier this month, Buterin said \"whisper networks\" were \"pointing strongly toward elliptic curves having been significantly weakened.\" Ethereum developers have been speeding up plans to switch to hash-based signatures, such as leanSPHINCS, designed to withstand attacks from future quantum computers as well as AI-assisted attacks using conventional computers.",
+     "zh": "比特币也使用 ECDSA，它依赖于椭圆曲线，这是大多数加密钱包背后的数学原理。本月早些时候，Buterin 表示，“耳语网络”“强烈表明椭圆曲线已被显着削弱”。以太坊开发人员一直在加快计划转向基于哈希的签名，例如leanSPHINCS，旨在抵御未来量子计算机的攻击以及使用传统计算机的人工智能辅助攻击。"
+    },
+    {
+     "k": "p",
+     "en": "Under the latest version of Ethereum Improvement Proposal 8141, also known as Frames, the first transaction would disable the old key and convert the wallet to what Buterin calls a \"default account.\" Subsequent transactions would only require a signature from the new key. (Users setting up a new wallet could dispense with the ECDSA key altogether, Buterin noted.)",
+     "zh": "根据最新版本的以太坊改进提案 8141（也称为 Frames），第一笔交易将禁用旧密钥并将钱包转换为 Buterin 所说的“默认帐户”。后续交易只需要新密钥的签名。 （Buterin 指出，设置新钱包的用户可以完全放弃 ECDSA 密钥。）"
+    },
+    {
+     "k": "p",
+     "en": "A second test network for the upgrade, hegota-devnet-1, went live at 10:01 a.m. ET Tuesday, according to its block explorer.",
+     "zh": "据其区块浏览器称，升级的第二个测试网络 hegota-devnet-1 于美国东部时间周二上午 10:01 上线。"
+    },
+    {
+     "k": "p",
+     "en": "\"You can now change the signing key controlling your account while retaining the same Ethereum address,\" WalletChan developer Apoorv Lathey wrote on X.",
+     "zh": "WalletChan 开发者 Apoorv Lathey 在 X 上写道：“您现在可以更改控制您帐户的签名密钥，同时保留相同的以太坊地址。”"
+    },
+    {
+     "k": "h",
+     "en": "Validators go first",
+     "zh": "验证者先行"
+    },
+    {
+     "k": "p",
+     "en": "In September, Buterin said Hegota would likely be Ethereum's last \"normal\" hard fork. As of Tuesday, Heze and Bogotá, the two upgrades that gave Hegota its name, are no longer scheduled to take place at the same time.",
+     "zh": "9 月份，Buterin 表示 Hegota 可能是以太坊最后一个“正常”硬分叉。从周二开始，赫泽和波哥大这两个以黑戈塔命名的升级计划不再计划同时进行。"
+    },
+    {
+     "k": "p",
+     "en": "Ethereum's core developers agreed on a call Tuesday to move up Heze, the upgrade that would let validators, the computers that stake ETH to secure the network, register their new keys. The cryptography validators use to vote on new blocks is in a \"significantly worse place\" than that securing user accounts, Buterin said on the call.",
+     "zh": "以太坊核心开发人员周二同意升级菏泽，此次升级将允许验证器（即抵押 ETH 来保护网络安全的计算机）注册其新密钥。 Buterin 在电话会议上表示，用于对新区块进行投票的加密验证器的情况比保护用户帐户的情况要“糟糕得多”。"
+    },
+    {
+     "k": "p",
+     "en": "Bogotá, which includes the changes to user wallets Buterin detailed Wednesday, is still slated for the end of the first quarter or early in the second quarter of 2027, according to the Ethereum Foundation's Ansgar Dietrichs, who moderated the call.",
+     "zh": "主持此次电话会议的以太坊基金会的 Ansgar Dietrichs 表示，波哥大会议仍计划于 2027 年第一季度末或第二季度初举行，其中包括 Buterin 周三详细介绍的用户钱包变化。"
+    },
+    {
+     "k": "p",
+     "en": "When to activate Izar, the upgrade in which validators would actually start using their new keys, is still up for debate.",
+     "zh": "何时激活 Izar（验证者实际上开始使用新密钥的升级）仍有争议。"
+    },
+    {
+     "k": "p",
+     "en": "\"It looks absolutely, like, horrifically terrible,\" Dima Gusakov, the head of engineering of liquid staking protocol Lido, said when asked about giving stakers from Jan. 7 until late January or early February to register the keys. Lido expected to be ready by Jan. 20, he said, leaving its operators as little as a week to register. (Validators that miss the deadline would have to wait for a subsequent upgrade to rejoin the network.)",
+     "zh": "当被问及是否允许质押者从 1 月 7 日到 1 月底或 2 月初注册密钥时，Lido 的工程主管 Dima Gusakov 表示：“这看起来绝对是非常可怕的。”他说，丽都预计将在 1 月 20 日之前准备就绪，运营商只需一周的时间即可完成注册。 （错过截止日期的验证者将不得不等待后续升级才能重新加入网络。）"
+    },
+    {
+     "k": "p",
+     "en": "Pseudonymous Ethereum developer Potuz took issue with the suggestion that operators would only have a few days to prepare. \"Operators can have everything ready before even the vote starts on the Lido governance,\" he said, referring to Lido's approval process. Operators could even sign the transaction in advance, he said.",
+     "zh": "匿名以太坊开发商 Potuz 对运营商只有几天准备时间的建议提出了异议。 “运营商甚至可以在丽都治理投票开始之前就做好一切准备，”他指的是丽都的审批流程。他说，运营商甚至可以提前签署交易。"
+    },
+    {
+     "k": "p",
+     "en": "Gusakov, who pushed for a mid-February activation of the upgrade at the earliest, questioned whether the software used to generate the new keys would be safe to use by Jan. 7.",
+     "zh": "古萨科夫最早推动在 2 月中旬激活升级，他质疑用于生成新密钥的软件在 1 月 7 日之前是否可以安全使用。"
+    },
+    {
+     "k": "p",
+     "en": "ETH traded around $1,564 Wednesday afternoon, up about 1.6% over the past 24 hours, according to The Block's Ethereum price page.",
+     "zh": "根据 The Block 的以太坊价格页面，周三下午 ETH 交易价格约为 1,564 美元，在过去 24 小时内上涨约 1.6%。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "250f6ed888",
+   "topic": "tech",
+   "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+   "source": "independent.co.uk",
+   "image": "https://static.independent.co.uk/2026/12/15/09/01M9W7WF1FQQ5D1KJ2WS1AH1AK.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+   "lang": "en",
+   "score": 1.973,
+   "status": "full",
+   "title_en": "Vegetables are now half as nutritious than 60 years ago",
+   "title_zh": "现在蔬菜的营养成分是 60 年前的一半",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Become an Independent member to bookmark this article",
+     "zh": "成为独立会员即可为本文添加书签"
+    },
+    {
+     "k": "p",
+     "en": "Want to bookmark your favourite articles and stories to read or reference later? Start your Independent Membership today.",
+     "zh": "想要为您最喜欢的文章和故事添加书签以供以后阅读或参考吗？今天开始您的独立会员资格。"
+    },
+    {
+     "k": "p",
+     "en": "Already a member? Log in",
+     "zh": "已经是会员了？登录"
+    },
+    {
+     "k": "p",
+     "en": "Wheat, apples and carrots are half as nutritious as they were in the 1960s, a new study has suggested.",
+     "zh": "一项新研究表明，小麦、苹果和胡萝卜的营养成分只有 20 世纪 60 年代的一半。"
+    },
+    {
+     "k": "p",
+     "en": "Due to declining soil quality the nutrients in fruit and vegetables have also drastically declined.",
+     "zh": "由于土壤质量下降，水果和蔬菜的营养成分也急剧下降。"
+    },
+    {
+     "k": "p",
+     "en": "The study, by researchers at Deep Science Ventures (DSV), found twice the number of fruit and vegetables need to be eaten today to get the same level of minerals such as potassium, magnesium or copper than 60 years ago.",
+     "zh": "Deep Science Ventures (DSV) 研究人员进行的这项研究发现，今天需要吃的水果和蔬菜数量是 60 年前的两倍，才能获得相同水平的钾、镁或铜等矿物质。"
+    },
+    {
+     "k": "p",
+     "en": "Researchers found food such as cereals and bread, as well as carrots, apples and peas had lost 20 to 50 per cent of several key nutrients.",
+     "zh": "研究人员发现，谷物、面包、胡萝卜、苹果和豌豆等食物的几种关键营养素损失了 20% 至 50%。"
+    },
+    {
+     "k": "p",
+     "en": "But reduced nutrients in crops combined with the rise of GLP-1 weight-loss drugs, such as Ozempic and Mounjaro, could push around 5 million UK working-age adults below safe levels of essential vitamins and minerals, experts warn.",
+     "zh": "但专家警告说，农作物营养成分的减少，加上 Ozempic 和 Mounjaro 等 GLP-1 减肥药的兴起，可能会使约 500 万英国劳动年龄成年人的必需维生素和矿物质低于安全水平。"
+    },
+    {
+     "k": "p",
+     "en": "\"For sixty years we've measured food security in calories and tonnes per hectare, and on those measures we've done remarkably well. But we've been quietly hollowing out what's inside our food,” Will Summers, senior associate, climate at DSV said.",
+     "zh": "“六十年来，我们一直以每公顷卡路里和吨数来衡量粮食安全，在这些指标上我们做得非常好。但我们一直在悄悄掏空食物中的成分，”DSV 气候高级助理威尔·萨默斯 (Will Summers) 表示。"
+    },
+    {
+     "k": "p",
+     "en": "“As weight-loss drugs mean people eat less, the nutritional quality of every bite starts to matter much more. The good news is that we already have the tools to fix this, in breeding, soil health, markets and policy. What's been missing is the recognition that this problem is worth measuring and solving at its source.\"",
+     "zh": "“由于减肥药物意味着人们吃得更少，每一口的营养质量开始变得更加重要。好消息是，我们已经在育种、土壤健康、市场和政策方面拥有解决这个问题的工具。我们缺少的是认识到这个问题值得从根源上衡量和解决。”"
+    },
+    {
+     "k": "p",
+     "en": "The study argues that decades of breeding and farming to increase yield have reduced many nutrients in crops.",
+     "zh": "该研究认为，几十年来为提高产量而进行的育种和耕作已经减少了农作物的许多营养成分。"
+    },
+    {
+     "k": "p",
+     "en": "Cereal yields per hectare are up 215 per cent since the 1960s, and undernutrition in the developing world has fallen from 35 per cent to 12 per cent.",
+     "zh": "自 20 世纪 60 年代以来，每公顷谷物产量增加了 215%，发展中国家的营养不良率从 35% 下降到 12%。"
+    },
+    {
+     "k": "p",
+     "en": "But study authors warn more than 2 billion people still have at least one clinical micronutrient deficiency. This is well documented in countries including the UK and US, where diets can be high in calories but still low in nutrients such as selenium and folate.",
+     "zh": "但研究作者警告说，超过 20 亿人仍然存在至少一种临床微量营养素缺乏症。这在英国和美国等国家都有充分记录，这些国家的饮食热量可能很高，但硒和叶酸等营养成分仍然很低。"
+    },
+    {
+     "k": "p",
+     "en": "Good sources of selenium include wholegrains and Brazil nuts, but with the nutrient density of wheat declining, women would now need to eat four slices of wholemeal bread to get just a third of their recommended daily selenium intake, the report suggests.",
+     "zh": "报告建议，硒的良好来源包括全麦和巴西坚果，但随着小麦营养密度的下降，女性现在需要吃四片全麦面包才能获得每日推荐硒摄入量的三分之一。"
+    },
+    {
+     "k": "p",
+     "en": "Researchers found that fewer than a third of bread-wheat varieties released since the 1960s meet the recommended zinc target, for example.",
+     "zh": "例如，研究人员发现，自 20 世纪 60 年代以来推出的面包小麦品种中，只有不到三分之一能够达到建议的锌含量目标。"
+    },
+    {
+     "k": "p",
+     "en": "But the health impacts are serious. Selenium deficiency weakens the immune system and raises the risk of heart disease. A zinc deficiency can impact the skin, hair and immune system.",
+     "zh": "但健康影响却很严重。缺硒会削弱免疫系统并增加患心脏病的风险。缺锌会影响皮肤、头发和免疫系统。"
+    },
+    {
+     "k": "p",
+     "en": "An Iron deficiency causes fatigue and poor concentration. Low potassium intake can raise stroke risk by up to 21 per cent, and strokes already cost the UK around £26 billion a year.",
+     "zh": "缺铁会导致疲劳和注意力不集中。钾摄入量过低会使中风风险增加高达 21%，而中风每年已给英国造成约 260 亿英镑的损失。"
+    },
+    {
+     "k": "p",
+     "en": "Sian Ferguson, Trust Executive at The Mark Leonard Trust said: \"Healthy soil is the foundation of healthy food. This report shows that rebuilding soil health is one of the few measures that can improve nutrient density, yields and climate resilience all at once, and farmers can do it profitably today.”",
+     "zh": "马克·伦纳德信托基金的信托执行官西恩·弗格森表示：“健康的土壤是健康食品的基础。这份报告表明，重建土壤健康是能够同时提高养分密度、产量和气候适应能力的少数措施之一，而且农民现在就可以盈利。”"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "fb132b7dec",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2311580215-594x594-1.jpg",
+   "lang": "en",
+   "score": 1.909,
+   "status": "full",
+   "title_en": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+   "title_zh": "特朗普签署死亡赌注法案，禁止预测市场对战争和暗杀的赌注",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Ahead of the new year, President Donald Trump signed several bills into law, including one banning prediction market platforms from listing bets related to war, U.S. military actions, assassination, terrorism or an individual's death.",
+     "zh": "新年之前，唐纳德·特朗普总统签署了几项法案成为法律，其中一项禁止预测市场平台列出与战争、美国军事行动、暗杀、恐怖主义或个人死亡相关的投注。"
+    },
+    {
+     "k": "p",
+     "en": "On Monday, Trump signed the DEATH BETS Act, or Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act. One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in the current Congress.",
+     "zh": "周一，特朗​​普签署了《死亡投注法案》，即《阻止事件交易系统中的剥削性暗杀、悲剧和伤害投注法案》。该法案的发起人之一、加利福尼亚州民主党参议员亚当·希夫 (Adam Schiff) 称其为本届国会通过的第一个规范预测市场的法案。"
+    },
+    {
+     "k": "p",
+     "en": "\"With this law, we are making it clear that these bets should be illegal,\" Schiff said in a post on X.",
+     "zh": "希夫在 X 上的一篇帖子中表示：“通过这项法律，我们明确表示这些投注应该是非法的。”"
+    },
+    {
+     "k": "p",
+     "en": "The four-page bill, which blocks platforms registered with the Commodity Futures Trading Commission from listing those specific contracts, has quickly made its way through both the House and Senate over the past two months. One of the biggest prediction market platforms, Kalshi, currently bans the types of bets listed in the bill.",
+     "zh": "这项长达四页的法案禁止在商品期货交易委员会注册的平台列出这些特定合约，该法案在过去两个月内迅速获得众议院和参议院的通过。最大的预测市场平台之一 Kalshi 目前禁止该法案中列出的投注类型。"
+    },
+    {
+     "k": "p",
+     "en": "Over the past year, lawmakers have raised concerns about insider trading on bets on military actions. An active-duty Army soldier was arrested in April for using secret intel to place a bet on Polymarket on former Venezuelan President Nicolás Maduro’s capture. More recently, bets on Polymarket made ahead of the U.S.",
+     "zh": "去年，立法者对押注军事行动的内幕交易表示担忧。一名现役陆军士兵于 4 月因利用秘密情报在 Polymarket 下注押注委内瑞拉前总统尼古拉斯·马杜罗被捕而被捕。最近，对 Polymarket 的押注领先于美国。"
+    },
+    {
+     "k": "p",
+     "en": "Ahead of the new year, President Donald Trump signed several bills into law, including one banning prediction market platforms from listing bets related to war, U.S. military actions, assassination, terrorism or an individual's death.",
+     "zh": "新年之前，唐纳德·特朗普总统签署了几项法案成为法律，其中一项禁止预测市场平台列出与战争、美国军事行动、暗杀、恐怖主义或个人死亡相关的投注。"
+    },
+    {
+     "k": "p",
+     "en": "On Wednesday, Trump signed the DEATH BETS Act, or Discouraging Exploitative Assassination, Tragedy, and Harm Betting in Event Trading Systems Act. One of the bill's sponsors, Sen. Adam Schiff, D-Calif., called it the first bill regulating prediction markets to pass in the current Congress.",
+     "zh": "周三，特朗普签署了《死亡投注法案》，即《阻止事件交易系统中的剥削性暗杀、悲剧和伤害投注法案》。该法案的发起人之一、加利福尼亚州民主党参议员亚当·希夫 (Adam Schiff) 称其为本届国会通过的第一个规范预测市场的法案。"
+    },
+    {
+     "k": "p",
+     "en": "\"With this law, we are making it clear that these bets should be illegal,\" Schiff said in a post on X.",
+     "zh": "希夫在 X 上的一篇帖子中表示：“通过这项法律，我们明确表示这些投注应该是非法的。”"
+    },
+    {
+     "k": "p",
+     "en": "The four-page bill, which blocks platforms registered with the Commodity Futures Trading Commission from listing those specific contracts, has quickly made its way through both the House and Senate over the past two months. One of the biggest prediction market platforms, Kalshi, currently bans the types of bets listed in the bill.",
+     "zh": "这项长达四页的法案禁止在商品期货交易委员会注册的平台列出这些特定合约，该法案在过去两个月内迅速获得众议院和参议院的通过。最大的预测市场平台之一 Kalshi 目前禁止该法案中列出的投注类型。"
+    },
+    {
+     "k": "p",
+     "en": "Over the past year, lawmakers have raised concerns about insider trading on bets on military actions. An active-duty Army soldier was arrested in April for using secret intel to place a bet on Polymarket on former Venezuelan President Nicolás Maduro’s capture. More recently, bets on Polymarket made ahead of the U.S.'s attack on Cuba have drawn scrutiny, according to news reports.",
+     "zh": "去年，立法者对押注军事行动的内幕交易表示担忧。一名现役陆军士兵于 4 月因利用秘密情报在 Polymarket 下注押注委内瑞拉前总统尼古拉斯·马杜罗被捕而被捕。据新闻报道，最近，在美国袭击古巴之前对 Polymarket 的押注受到了密切关注。"
+    },
+    {
+     "k": "p",
+     "en": "The new legislation had been met with opposition from gaming organizations such as the American Gaming Association and the Indian Gaming Association because they say the bill cements Congress' position that the CFTC should be in charge of regulated sports betting. Schiff has said the bill's language is narrow and so would not affect other contracts, like sports.",
+     "zh": "新立法遭到了美国博彩协会和印度博彩协会等博彩组织的反对，因为他们表示该法案巩固了国会的立场，即商品期货交易委员会应负责受监管的体育博彩。希夫表示，该法案的措辞范围很窄，因此不会影响体育等其他合同。"
+    },
+    {
+     "k": "p",
+     "en": "That issue over whether states or the federal government should regulate prediction markets, and specifically sports wagering, has become a growing sore spot.",
+     "zh": "关于州或联邦政府是否应该监管预测市场，特别是体育博彩的问题，已成为一个日益严重的痛点。"
+    },
+    {
+     "k": "p",
+     "en": "The CFTC, under Chair Michael Selig's leadership, has said the agency has exclusive oversight over prediction markets because it considers event contracts to be swaps. Earlier this month, the agency sought to further cement its oversight by finalizing a rule that creates a framework for prediction markets, which includes sports betting.",
+     "zh": "美国商品期货交易委员会 (CFTC) 在主席迈克尔·塞利格 (Michael Selig) 的领导下表示，该机构对预测市场拥有独家监督权，因为它认为事件合约属于掉期合约。本月早些时候，该机构试图通过敲定一项为预测市场（其中包括体育博彩）创建框架的规则来进一步巩固其监管。"
+    },
+    {
+     "k": "p",
+     "en": "States have since pushed back and argue that prediction market companies are operating illegally, specifically when it comes to sports bets, and are bypassing state-level gaming regulations.",
+     "zh": "此后，各州纷纷反驳，称预测市场公司非法运营，特别是在体育博彩方面，并且绕过了州级博彩法规。"
+    },
+    {
+     "k": "p",
+     "en": "The issue could ultimately make its way up to the Supreme Court.",
+     "zh": "这个问题最终可能会提交至最高法院。"
+    },
+    {
+     "k": "p",
+     "en": "attack on Cuba have drawn scrutiny, according to news reports.",
+     "zh": "据新闻报道，对古巴的袭击引起了密切关注。"
+    },
+    {
+     "k": "p",
+     "en": "The new legislation had been met with opposition from gaming organizations such as the American Gaming Association and the Indian Gaming Association because they say the bill cements Congress' position that the CFTC should be in charge of regulating sports betting. Schiff has said the bill's language is narrow and so would not affect other contracts, like sports.",
+     "zh": "新立法遭到了美国博彩协会和印度博彩协会等博彩组织的反对，因为他们表示该法案巩固了国会的立场，即商品期货交易委员会应负责监管体育博彩。希夫表示，该法案的措辞范围很窄，因此不会影响体育等其他合同。"
+    },
+    {
+     "k": "p",
+     "en": "That issue over whether states or the federal government should regulate prediction markets, and specifically sports wagering, has become a growing sore spot.",
+     "zh": "关于州或联邦政府是否应该监管预测市场，特别是体育博彩的问题，已成为一个日益严重的痛点。"
+    },
+    {
+     "k": "p",
+     "en": "The CFTC, under Chair Michael Selig's leadership, has said the agency has exclusive oversight over prediction markets because they consider event contracts to be swaps. In December, the agency sought to further cement its oversight by finalizing a rule that creates a framework for prediction markets, which includes sports betting.",
+     "zh": "在主席迈克尔·塞利格 (Michael Selig) 的领导下，美国商品期货交易委员会 (CFTC) 表示，该机构对预测市场拥有独家监督权，因为他们认为事件合约属于互换。去年 12 月，该机构试图通过最终确定一项为预测市场（其中包括体育博彩）创建框架的规则来进一步巩固其监管。"
+    },
+    {
+     "k": "p",
+     "en": "States have since pushed back and argue that prediction market companies are operating illegally, specifically when it comes to sports bets, and are bypassing state-level gaming regulations.",
+     "zh": "此后，各州纷纷反驳，称预测市场公司非法运营，特别是在体育博彩方面，并且绕过了州级博彩法规。"
+    },
+    {
+     "k": "p",
+     "en": "The issue could ultimately make its way up to the Supreme Court.",
+     "zh": "这个问题最终可能会提交至最高法院。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "cb2b84efff",
+   "topic": "tech",
+   "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+   "source": "media.ccc.de",
+   "image": "https://static.media.ccc.de/media/congress/2026/3767-ff1a9559-8855-5db4-a1ea-d4742e2df11a_preview.jpg",
+   "lang": "en",
+   "score": 1.891,
+   "status": "full",
+   "title_en": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
+   "title_zh": "对终端在线进行指纹识别：谎言、该死的谎言和 Term=Xterm-256color [视频]",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In the early days of computing, we used terminals to let other people’s computers draw on our screens. They never really went away, they just changed. Modern terminal emulators are layers upon layers of compatibility with systems dating back half a century, combined with modern creature comforts like hyperlinks, notifications, and image rendering. We have terminfo files to look up feature support, but they do us little good when almost everything claims to be xterm. However, there’s a mostly forgotten and surprisingly rich alternative: answerbacks.",
+     "zh": "在计算的早期，我们使用终端让其他人的计算机在我们的屏幕上绘图。他们从未真正消失，他们只是改变了。现代终端模拟器与半个世纪前的系统具有层层兼容性，并结合了超链接、通知和图像渲染等现代物质享受。我们有 terminfo 文件来查找功能支持，但是当几乎所有东西都声称是 xterm 时，它们对我们没有什么帮助。然而，有一个几乎被遗忘且令人惊讶的丰富替代方案：答案。"
+    },
+    {
+     "k": "p",
+     "en": "There are a lot of parallels with web browsers, but the trust model is… immature. How much information does your trusty terminal emulator divulge if it receives several kilobytes of carefully crafted escape sequences? Exact version? Screen size? Font? Username? Kernel modules? Installed software? Let’s see the data.",
+     "zh": "与网络浏览器有很多相似之处，但信任模型……不成熟。如果您值得信赖的终端模拟器收到数千字节精心设计的转义序列，它会泄露多少信息？确切的版本？屏幕尺寸？字体？用户名？内核模块？安装的软件？我们来看看数据。"
+    },
+    {
+     "k": "p",
+     "en": "Terminal escape sequences have a long history of security issues. PK Safe ANSI blocked keyboard remapping attacks in the 90s. HD Moore's \"Terminal Emulator Security Issues\" paper in 2003 covered, most prominently, command injection via window title answerbacks. In this talk we shift from code execution to information leaks.",
+     "zh": "终端转义序列的安全问题由来已久。 PK Safe ANSI 在 90 年代阻止了键盘重新映射攻击。 HD Moore 在 2003 年发表的“终端仿真器安全问题”论文中最引人注目的是通过窗口标题应答进行命令注入。在本次演讲中，我们从代码执行转向信息泄漏。"
+    },
+    {
+     "k": "p",
+     "en": "For browsers, 2010 brought us Panopticlick, Evercookie and weaponized history sniffing. The only reason the same hasn’t happened to terminal emulators is the lack of monetization. But \"SSH Apps\" are starting to appear.",
+     "zh": "对于浏览器来说，2010 年给我们带来了 Panopticlick、Evercookie 和武器化的历史嗅探。终端模拟器没有发生同样的情况的唯一原因是缺乏货币化。但“SSH Apps”开始出现。"
+    },
+    {
+     "k": "p",
+     "en": "All I wanted to do was detect support for 24 bit color. I ended up with a custom SSH server, a janky collection of heuristics, more knowledge about SSH and escape sequences than I thought existed, and the distinct impression that Tor would do almost nothing for privacy against what I built.",
+     "zh": "我想做的只是检测对 24 位颜色的支持。我最终得到了一个定制的 SSH 服务器、一个简陋的启发式集合、比我想象的更多关于 SSH 和转义序列的知识，以及 Tor 几乎不会对我构建的东西的隐私做任何事情的明显印象。"
+    },
+    {
+     "k": "p",
+     "en": "I tested many terminal emulators with many escape sequences. Bugs were filed. Fixes were shipped. Mostly, though, things designed for a simpler time worked \"as intended\". Features implemented for compatibility with little thought about the implications. Rapid development of new bells and whistles without a coherent threat model. Where does this leave us?",
+     "zh": "我测试了许多带有许多转义序列的终端模拟器。错误已被归档。修复已发布。不过，大多数情况下，为更简单的时间而设计的东西“按预期”工作。为兼容性而实现的功能很少考虑其影响。在没有连贯的威胁模型的情况下，新功能的快速发展。这给我们留下了什么？"
+    },
+    {
+     "k": "p",
+     "en": "We will conclude with an interactive opportunity for our model citizens to examine and submit their own data.",
+     "zh": "最后，我们将为我们的模范公民提供一个互动机会，让他们检查和提交自己的数据。"
+    },
+    {
+     "k": "p",
+     "en": "Licensed to the public under http://creativecommons.org/licenses/by/4.0",
+     "zh": "根据 http://creativecommons.org/licenses/by/4.0 向公众许可"
+    },
+    {
+     "k": "h",
+     "en": "Download",
+     "zh": "下载"
+    },
+    {
+     "k": "h",
+     "en": "These files contain multiple languages.",
+     "zh": "这些文件包含多种语言。"
+    },
+    {
+     "k": "p",
+     "en": "This Talk was translated into multiple languages. The files available for download contain all languages as separate audio-tracks. Most desktop video players allow you to choose between them.",
+     "zh": "本次演讲被翻译成多种语言。可供下载的文件包含所有语言作为单独的音轨。大多数桌面视频播放器允许您在它们之间进行选择。"
+    },
+    {
+     "k": "p",
+     "en": "Please look for \"audio tracks\" in your desktop video player.",
+     "zh": "请在桌面视频播放器中查找“音轨”。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "1967b9e174",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2182159386-scaled.jpg",
+   "lang": "en",
+   "score": 1.867,
+   "status": "full",
+   "title_en": "The Trillion-Dollar Haircut",
+   "title_zh": "价值数万亿美元的理发",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Total crypto market cap stands at $1.8 trillion, down 58% from its 2025 peak of $4.3 trillion. Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024.Centralized exchange (CEX) activity also declined alongside price, with crypto spot volumes on track for $11 trillion in 2026, a 47% decline compared with last year.Futures volume is projected at $42 trillion, also down 36% YoY.Spot volume fell further than futures, lifting the futures-to-spot ratio from ~3.2x in 2025 to ~3.8x in 2026, indicating spot buyers left faster than leveraged traders did.Fresh capital dried up too, as stablecoin supply peaked in May but ended November below where it started the year, with nearly $24 billion in net redemptions in Q4 alone.",
+      "Bitcoin fell below $41K in early December 2026, its lowest since January 2024, while its market cap briefly dropped under $1T, also a first since 2024.",
+      "Centralized exchange (CEX) activity also declined alongside price, with crypto spot volumes on track for $11 trillion in 2026, a 47% decline compared with last year.",
+      "Futures volume is projected at $42 trillion, also down 36% YoY.",
+      "Spot volume fell further than futures, lifting the futures-to-spot ratio from ~3.2x in 2025 to ~3.8x in 2026, indicating spot buyers left faster than leveraged traders did.",
+      "Fresh capital dried up too, as stablecoin supply peaked in May but ended November below where it started the year, with nearly $24 billion in net redemptions in Q4 alone.",
+      "Quantum risk drove most of the drawdown. The industry's \"Q-Day\" fears, that quantum computers will break the cryptography securing most protocols, landed hardest on Bitcoin, given its size and the tens of billions of dollars in unmoved coins often attributed to Satoshi Nakamoto.AI added a second drain, pulling attention, capital and talent toward a sector with cleaner growth stories.",
+      "The industry's \"Q-Day\" fears, that quantum computers will break the cryptography securing most protocols, landed hardest on Bitcoin, given its size and the tens of billions of dollars in unmoved coins often attributed to Satoshi Nakamoto.",
+      "AI added a second drain, pulling attention, capital and talent toward a sector with cleaner growth stories.",
+      "While the weakness was broad across the entire market, there were glimmers of life in certain sectors. ZEC and HYPE were the most notable, outperforming on mainstream attention and technical progress, while prediction markets reached nearly 17% of centralized spot exchange volume in November.",
+      "ZEC and HYPE were the most notable, outperforming on mainstream attention and technical progress, while prediction markets reached nearly 17% of centralized spot exchange volume in November.",
+      "Bitcoin's post-quantum proposals, targeted for January, are the first test for 2027. A credible migration plan would address the year's main sell-off driver directly, while renewed stablecoin supply growth would confirm that new money is coming back in.",
+      "A credible migration plan would address the year's main sell-off driver directly, while renewed stablecoin supply growth would confirm that new money is coming back in."
+     ],
+     "zh": [
+      "加密货币总市值为 1.8 万亿美元，比 2025 年 4.3 万亿美元的峰值下降了 58%。比特币于 2026 年 12 月上旬跌破 41,000 美元，为 2024 年 1 月以来的最低水平，而其市值短暂跌破 1T 美元，也是 2024 年以来的首次。中心化交易所 (CEX) 活动也随着价格下降，2026 年加密货币现货交易量预计将达到 11 万亿美元，比去年下降 47%。期货交易量预计为 42 万亿美元，也同比下降 36%。现货交易量进一步下降期货与现货的比率从 2025 年的约 3.2 倍提高到 2026 年的约 3.8 倍，这表明现货买家离开的速度比杠杆交易者更快。新鲜资本也枯竭，因为稳定币供应在 5 月份达到顶峰，但 11 月底低于年初的水平，仅第四季度就有近 240 亿美元的净赎回。",
+      "2026 年 12 月上旬，比特币价格跌破 4.1 万美元，为 2024 年 1 月以来的最低水平，而其市值一度跌破 1T 美元，这也是 2024 年以来的首次。",
+      "中心化交易所 (CEX) 活动也随着价格的下降而下降，预计 2026 年加密货币现货交易量将达到 11 万亿美元，比去年下降 47%。",
+      "期货交易量预计为 42 万亿美元，也同比下降 36%。",
+      "现货交易量比期货跌幅更大，将期货与现货的比率从 2025 年的约 3.2 倍提升至 2026 年的约 3.8 倍，这表明现货买家离开的速度快于杠杆交易者。",
+      "新鲜资本也枯竭，稳定币供应量在 5 月份达到顶峰，但 11 月底低于年初水平，仅第四季度净赎回量就接近 240 亿美元。",
+      "量子风险是造成大部分回撤的原因。业界对量子计算机将打破保护大多数协议的加密技术的“Q-Day”担忧，尤其是比特币，因为比特币规模庞大，而且通常归因于中本聪（Satoshi Nakamoto）的数百亿美元未动代币。AI 增加了第二次流失，将注意力、资本和人才吸引到一个具有更清洁增长故事的行业。",
+      "业界对量子计算机将打破保护大多数协议的密码学的“Q-Day”担忧，尤其是比特币，因为比特币规模庞大，而且通常归因于中本聪（Satoshi Nakamoto）拥有数百亿美元的未动币。",
+      "人工智能增加了第二次流失，将注意力、资本和人才吸引到具有更清洁增长故事的行业。",
+      "尽管整个市场普遍疲软，但某些行业却出现了曙光。 ZEC 和 HYPE 最为引人注目，在主流关注度和技术进步方面表现优于主流关注度和技术进步，而预测市场在 11 月份达到了中心化现货交易量的近 17%。",
+      "ZEC 和 HYPE 最为引人注目，在主流关注度和技术进步方面表现优于主流关注度和技术进步，而预测市场在 11 月份达到了中心化现货交易量的近 17%。",
+      "比特币的后量子提案定于 1 月份提出，这是 2027 年的第一次测试。可靠的迁移计划将直接解决今年的主要抛售驱动因素，而稳定币供应的新增长将证实新资金正在回归。",
+      "可靠的迁移计划将直接解决今年的主要抛售驱动因素，而稳定币供应的重新增长将证实新资金正在回流。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "ETF Carnage",
+     "zh": "ETF大屠杀"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Spot Bitcoin and Ethereum ETFs recorded $7.3 billion in net outflows through November 2026, while Solana, XRP, Hyperliquid and Zcash ETFs attracted $1.7 billion in inflows. Altcoin ETFs nearly doubled their share of US spot crypto ETF assets, rising from 1.35% to 2.65%. For the first time since their respective launches, both Bitcoin and Ethereum ETFs recorded more days of net outflows than inflows. Despite weaker aggregate demand, competition between issuers intensified, with product differentiation increasingly centered on fees, liquidity and yield generation. Morgan Stanley's MSBT and Grayscale's Bitcoin Mini Trust, the two lowest-cost spot Bitcoin ETFs, collectively attracted $1.74 billion in net inflows. Meanwhile, BlackRock's IBIT consolidated its position as the category leader, growing its share of Bitcoin ETF AUM from 59.8% to 62%.",
+      "Despite weaker aggregate demand, competition between issuers intensified, with product differentiation increasingly centered on fees, liquidity and yield generation. Morgan Stanley's MSBT and Grayscale's Bitcoin Mini Trust, the two lowest-cost spot Bitcoin ETFs, collectively attracted $1.74 billion in net inflows. Meanwhile, BlackRock's IBIT consolidated its position as the category leader, growing its share of Bitcoin ETF AUM from 59.8% to 62%.",
+      "A similar dynamic emerged among Ethereum ETFs following the introduction of staking. Staking-enabled Ethereum ETFs attracted $445 million in net inflows, while non-staking products recorded more than $1.96 billion in outflows. The share of ETF-held ETH in staking-enabled products rose from 24% to 43% over the year. While flows weakened, ETFs became increasingly important venues for crypto trading. Spot Bitcoin ETF volume averaged 26.8% of total spot Bitcoin volume, while IBIT's options open interest reached approximately $28 billion, surpassing Deribit's $21.4 billion.",
+      "While flows weakened, ETFs became increasingly important venues for crypto trading. Spot Bitcoin ETF volume averaged 26.8% of total spot Bitcoin volume, while IBIT's options open interest reached approximately $28 billion, surpassing Deribit's $21.4 billion."
+     ],
+     "zh": [
+      "截至 2026 年 11 月，现货比特币和以太坊 ETF 录得 73 亿美元的净流出，而 Solana、XRP、Hyperliquid 和 Zcash ETF 吸引了 17 亿美元的流入。山寨币 ETF 在美国现货加密 ETF 资产中的份额几乎翻了一番，从 1.35% 上升至 2.65%。自各自推出以来，比特币和以太坊 ETF 的净流出天数首次超过流入天数。尽管总需求疲软，但发行人之间的竞争加剧，产品差异化日益集中在费用、流动性和收益产生上。摩根士丹利的 MSBT 和 Grayscale 的比特币迷你信托这两只成本最低的现货比特币 ETF 总共吸引了 17.4 亿美元的净流入。与此同时，贝莱德的 IBIT 巩固了其类别领导者的地位，其在比特币 ETF 资产管理规模中的份额从 59.8% 增加到 62%。",
+      "尽管总需求疲软，但发行人之间的竞争加剧，产品差异化日益集中在费用、流动性和收益产生上。摩根士丹利的 MSBT 和 Grayscale 的比特币迷你信托这两只成本最低的现货比特币 ETF 总共吸引了 17.4 亿美元的净流入。与此同时，贝莱德的 IBIT 巩固了其类别领导者的地位，其在比特币 ETF 资产管理规模中的份额从 59.8% 增加到 62%。",
+      "引入质押后，以太坊 ETF 中也出现了类似的动态。支持质押的以太坊 ETF 吸引了 4.45 亿美元的净流入，而非质押产品则录得超过 19.6 亿美元的流出。一年来，ETF 持有的 ETH 在质押产品中的份额从 24% 上升至 43%。虽然流量减弱，但 ETF 成为加密货币交易日益重要的场所。现货比特币 ETF 交易量平均占现货比特币交易总量的 26.8%，而 IBIT 的期权未平仓合约达到约 280 亿美元，超过 Deribit 的 214 亿美元。",
+      "虽然流量减弱，但 ETF 成为加密货币交易日益重要的场所。现货比特币 ETF 交易量平均占现货比特币交易总量的 26.8%，而 IBIT 的期权未平仓合约达到约 280 亿美元，超过 Deribit 的 214 亿美元。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Navigating DAT Seas",
+     "zh": "航行 DAT 海洋"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Digital asset treasury companies faced their first prolonged stress test in 2026 as declining cryptocurrency prices compressed mNAVs and limited access to equity capital markets. The combined market capitalization of DATs fell to approximately $56 billion as investors reassessed the sustainability of treasury accumulation strategies. Strategy's bitcoin purchases fell from $13.67 billion in the first half of 2026 to just $942 million between July and November, representing a 93% decline in aggregate purchases. While its perpetual preferred equity products initially enabled the company to continue accumulating bitcoin despite trading below NAV, the model came under pressure as STRC fell as low as $71 in June. Strategy subsequently shifted its capital allocation toward supporting its preferred equity products, establishing a cash reserve and repurchasing $3.1 billion of STRC.",
+      "Strategy's bitcoin purchases fell from $13.67 billion in the first half of 2026 to just $942 million between July and November, representing a 93% decline in aggregate purchases. While its perpetual preferred equity products initially enabled the company to continue accumulating bitcoin despite trading below NAV, the model came under pressure as STRC fell as low as $71 in June. Strategy subsequently shifted its capital allocation toward supporting its preferred equity products, establishing a cash reserve and repurchasing $3.1 billion of STRC.",
+      "A similar slowdown emerged among Ethereum treasury companies. Bitmine's ETH accumulation fell 60% between the first and second halves of the year, with the company approaching its target of owning 5% of Ethereum's circulating supply. The slowdown raises questions about the durability of institutional demand that had previously been supported by aggressive treasury accumulation.",
+      "In response to compressed mNAVs, DATs increasingly explored alternative methods of growing their token holdings. Bitmine generated $121 million through staking during its fiscal year, Hyperliquid Strategies earned $12.3 million in validator fees through September, and Cypherpunk Technologies expanded into Zcash mining."
+     ],
+     "zh": [
+      "由于加密货币价格下跌压缩了 mNAV 并限制了进入股权资本市场的机会，数字资产财务公司在 2026 年面临着首次长期压力测试。由于投资者重新评估资金积累策略的可持续性，DAT 的总市值跌至约 560 亿美元。 Strategy 的比特币购买量从 2026 年上半年的 136.7 亿美元下降到 7 月至 11 月期间的 9.42 亿美元，总购买量下降了 93%。虽然其永久优先股产品最初使该公司能够在交易价格低于资产净值的情况下继续积累比特币，但随着 6 月份 STRC 跌至 71 美元，该模型面临压力。 Strategy随后将其资本配置转向支持其优先股产品、建立现金储备并回购31亿美元的STRC。",
+      "Strategy 的比特币购买量从 2026 年上半年的 136.7 亿美元下降到 7 月至 11 月期间的 9.42 亿美元，总购买量下降了 93%。虽然其永久优先股产品最初使该公司能够在交易价格低于资产净值的情况下继续积累比特币，但随着 6 月份 STRC 跌至 71 美元，该模型面临压力。 Strategy随后将其资本配置转向支持其优先股产品、建立现金储备并回购31亿美元的STRC。",
+      "以太坊财务公司也出现了类似的放缓。今年上半年和下半年，Bitmine 的 ETH 积累量下降了 60%，该公司已接近拥有以太坊流通供应量 5% 的目标。经济放缓引发了人们对机构需求持久性的质疑，而此前机构需求一直是由激进的国债积累所支撑的。",
+      "为了应对压缩的 mNAV，DAT 越来越多地探索增加代币持有量的替代方法。 Bitmine 在本财年通过质押赚取了 1.21 亿美元，Hyperliquid Strategies 截至 9 月份的验证者费用为 1230 万美元，Cypherpunk Technologies 则扩展到 Zcash 挖矿领域。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "If You’re in AI, Pivot Back to Crypto",
+     "zh": "如果你涉足人工智能领域，请回归加密货币"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Crypto venture funding fell 39% to $12 billion through November 2026, while deal count declined 61% to 472. Despite the contraction in aggregate funding, the median disclosed round size increased from $5 million to $8 million, while the average disclosed round rose from $23.8 million to $33.1 million. Capital increasingly concentrated in fewer, larger deals as investors prioritized businesses with established product-market fit and clearer paths to profitability. Prediction markets emerged as the largest beneficiary of this concentration, accounting for 27% of crypto venture funding in 2026. Polymarket and Kalshi collectively represented four of the year's ten largest funding rounds. Financial services companies attracted another $2.8 billion, representing approximately 23% of total funding, while infrastructure funding contracted from $3 billion to $640 million. Token sales similarly fell from $2.6 billion to $330 million, reflecting weaker appetite for financing new token ecosystems.Capital also became increasingly concentrated geographically. Among deals with disclosed company domiciles, US companies accounted for 72% of venture dollars and 49% of funding rounds, up from 62% and 36%, respectively, in 2025.",
+      "Prediction markets emerged as the largest beneficiary of this concentration, accounting for 27% of crypto venture funding in 2026. Polymarket and Kalshi collectively represented four of the year's ten largest funding rounds. Financial services companies attracted another $2.8 billion, representing approximately 23% of total funding, while infrastructure funding contracted from $3 billion to $640 million. Token sales similarly fell from $2.6 billion to $330 million, reflecting weaker appetite for financing new token ecosystems.",
+      "Capital also became increasingly concentrated geographically. Among deals with disclosed company domiciles, US companies accounted for 72% of venture dollars and 49% of funding rounds, up from 62% and 36%, respectively, in 2025."
+     ],
+     "zh": [
+      "截至 2026 年 11 月，加密货币风险投资下降了 39%，至 120 亿美元，而交易数量下降了 61%，至 472 笔。尽管融资总额有所收缩，但披露的轮次规模中位数从 500 万美元增加到 800 万美元，而平均披露轮次从 2380 万美元增加到 3310 万美元。随着投资者优先考虑具有既定产品市场契合度和更清晰盈利途径的企业，资本日益集中在数量更少、规模更大的交易上。预测市场成为这一集中的最大受益者，占 2026 年加密货币风险投资的 27％。Polymarket 和 Kalshi 共同代表了当年十大融资轮中的四轮。金融服务公司又吸引了 28 亿美元，约占总资金的 23%，而基础设施资金则从 30 亿美元缩减至 6.4 亿美元。代币销售额同样从 26 亿美元下降至 3.3 亿美元，反映出对新代币生态系统融资的兴趣减弱。资本在地域上也变得越来越集中。在披露公司注册地的交易中，美国公司占风险投资的 72% 和融资轮次的 49%，高于 2025 年的 62% 和 36%。",
+      "预测市场成为这一集中的最大受益者，占 2026 年加密货币风险投资的 27％。Polymarket 和 Kalshi 共同代表了当年十大融资轮中的四轮。金融服务公司又吸引了 28 亿美元，约占总资金的 23%，而基础设施资金则从 30 亿美元缩减至 6.4 亿美元。代币销售额同样从 26 亿美元下降至 3.3 亿美元，反映出对新代币生态系统融资的兴趣减弱。",
+      "资本在地理上也变得越来越集中。在披露公司注册地的交易中，美国公司占风险投资的 72% 和融资轮次的 49%，高于 2025 年的 62% 和 36%。"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "RWAy From Ethereum",
+     "zh": "来自以太坊的 RWAy"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Ethereum's share of onchain RWA transfer volume fell from ~80% in January to 14% in November, even as monthly RWA transfer volume more than tripled from $35 billion to $111 billion. Base led November's RWA transfer volume with a 38% share, followed by Solana with 20%.Meanwhile, onchain RWA value (excluding stablecoins) grew from ~$25 billion to $41.6 billion this year.And yet, Ethereum’s share of RWA value also fell from 83% at the start of the year to 34% by the end of November.",
+      "Base led November's RWA transfer volume with a 38% share, followed by Solana with 20%.",
+      "Meanwhile, onchain RWA value (excluding stablecoins) grew from ~$25 billion to $41.6 billion this year.",
+      "And yet, Ethereum’s share of RWA value also fell from 83% at the start of the year to 34% by the end of November.",
+      "The likely explanation is that trading volume follows distribution. Binance launched bStocks on BNB Chain in June, Robinhood launched Stock Tokens alongside Robinhood Chain's mainnet in July, and Coinbase brought tokenized stocks to Base in August.Each major exchange issued on a chain tied to its own platform, so RWA trading moved to where those exchanges' users already were.",
+      "Binance launched bStocks on BNB Chain in June, Robinhood launched Stock Tokens alongside Robinhood Chain's mainnet in July, and Coinbase brought tokenized stocks to Base in August.",
+      "Each major exchange issued on a chain tied to its own platform, so RWA trading moved to where those exchanges' users already were.",
+      "Tokenized stocks are also a major driver of turnover gaps, as most people buy them to trade, rather than to hold for yield like Treasuries. Base's November RWA transfer volume was ~58x its RWA value, with Robinhood Chain's at ~39x and Solana's at ~4x.Meanwhile, Ethereum’s turnover relative to its RWA value is about 1x.This results in a split market, where Ethereum remains the balance sheet for Treasuries, credit and funds, i.e., assets that are held rather than traded, while exchange-linked chains have become more like trading venues.",
+      "Base's November RWA transfer volume was ~58x its RWA value, with Robinhood Chain's at ~39x and Solana's at ~4x.",
+      "Meanwhile, Ethereum’s turnover relative to its RWA value is about 1x.",
+      "This results in a split market, where Ethereum remains the balance sheet for Treasuries, credit and funds, i.e., assets that are held rather than traded, while exchange-linked chains have become more like trading venues.",
+      "2027 is set to bring traditional infrastructure into the same contest. Morgan Stanley plans to support tokenized stocks in Q1, while Nasdaq expects to launch Equity Tokens with Kraken in the first half.Whether these rails settle on Ethereum or on the trading chains will decide if Ethereum’s 14% share of RWA volume is a floor or a waypoint.",
+      "Morgan Stanley plans to support tokenized stocks in Q1, while Nasdaq expects to launch Equity Tokens with Kraken in the first half.",
+      "Whether these rails settle on Ethereum or on the trading chains will decide if Ethereum’s 14% share of RWA volume is a floor or a waypoint."
+     ],
+     "zh": [
+      "以太坊在链上 RWA 转账量中的份额从 1 月份的约 80% 下降到 11 月份的 14%，尽管每月 RWA 转账量从 350 亿美元增加到 1110 亿美元，增长了两倍多。 Base 占据 11 月 RWA 转账量的 38% 份额，其次是 Solana，占 20%。与此同时，今年链上 RWA 价值（不包括稳定币）从约 250 亿美元增长到 416 亿美元。然而，以太坊在 RWA 价值中的份额也从年初的 83% 下降到 11 月底的 34%。",
+      "Base 在 11 月份的 RWA 传输量中领先，占 38%，其次是 Solana，占 20%。",
+      "与此同时，今年链上 RWA 价值（不包括稳定币）从约 250 亿美元增长到 416 亿美元。",
+      "然而，以太坊在 RWA 价值中的份额也从年初的 83% 下降到 11 月底的 34%。",
+      "可能的解释是交易量遵循分布。 Binance 于 6 月在 BNB Chain 上推出了 bStocks，Robinhood 于 7 月在 Robinhood Chain 的主网上推出了股票代币，Coinbase 于 8 月将代币化股票带到了 Base。每个主要交易所都在与其自己的平台相关的链上发行，因此 RWA 交易转移到了这些交易所用户已有的地方。",
+      "Binance 于 6 月在 BNB Chain 上推出了 bStocks，Robinhood 于 7 月在 Robinhood Chain 的主网上推出了股票代币，Coinbase 于 8 月将代币化股票引入了 Base。",
+      "每个主要交易所都在与其自己的平台相关的链上发行，因此 RWA 交易转移到了这些交易所用户已经所在的地方。",
+      "代币化股票也是成交量差距的主要驱动因素，因为大多数人购买它们是为了交易，而不是像国债那样持有以获得收益。 Base 11 月份的 RWA 转账量约为其 RWA 值的 58 倍，Robinhood Chain 约为 39 倍，Solana 约为 4 倍。同时，以太坊的营业额相对于其 RWA 值约为 1 倍。这导致市场分裂，以太坊仍然是国债、信贷和基金的资产负债表，即持有而不是交易的资产，而与交易所挂钩的链则变得更像交易场所。",
+      "Base 11 月份的 RWA 转账量约为其 RWA 值的 58 倍，Robinhood Chain 约为 39 倍，Solana 约为 4 倍。",
+      "与此同时，以太坊的交易额相对于其 RWA 值约为 1 倍。",
+      "这导致了市场的分裂，以太坊仍然是国债、信贷和基金的资产负债表，即持有而不是交易的资产，而与交易所相关的链则变得更像是交易场所。",
+      "2027 年，传统基础设施将进入同样的竞争。摩根士丹利计划在第一季度支持代币化股票，而纳斯达克预计在上半年与 Kraken 一起推出股票代币。这些轨道是在以太坊上还是在交易链上结算，将决定以太坊 14% 的 RWA 交易量份额是一个底线还是一个路径点。",
+      "摩根士丹利计划在第一季度支持代币化股票，而纳斯达克预计在上半年与 Kraken 一起推出股票代币。",
+      "这些轨道是在以太坊上还是在交易链上结算，将决定以太坊 14% 的 RWA 交易量份额是下限还是路径点。"
+     ]
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "babbf24b7b",
+   "topic": "tech",
+   "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
+   "source": "nickdrozd.github.io",
+   "image": null,
+   "lang": "en",
+   "score": 1.822,
+   "status": "full",
+   "title_en": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "title_zh": "BBB(3, 3) > 10 ↑↑↑ 3",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Lo, we have a new champion for the Beeping Busy Beaver game! A 3-state 3-color Turing machine program that, when started on the blank tape, quasihalts after pentationally many steps!",
+     "zh": "瞧，我们有了 Beeping Busy Beaver 游戏的新冠军！一个三态三色图灵机程序，当在空白磁带上启动时，在五次执行多个步骤后准停止！"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "",
+       "０",
+       "１",
+       "２"
+      ],
+      [
+       "Ａ",
+       "１ＲＢ",
+       "２ＬＢ",
+       "２ＬＡ"
+      ],
+      [
+       "Ｂ",
+       "１ＬＡ",
+       "０ＲＣ",
+       "０ＬＢ"
+      ],
+      [
+       "Ｃ",
+       "２ＲＣ",
+       "２ＲＢ",
+       "０ＬＣ"
+      ]
+     ],
+     "zh": [
+      [
+       "",
+       "０",
+       "１",
+       "２"
+      ],
+      [
+       "Ａ",
+       "１ＲＢ",
+       "２ＬＢ",
+       "２ＬＡ"
+      ],
+      [
+       "Ｂ",
+       "１ＬＡ",
+       "０ＲＣ",
+       "０ＬＢ"
+      ],
+      [
+       "Ｃ",
+       "２ＲＣ",
+       "２ＲＢ",
+       "０ＬＣ"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "I actually found this program a few weeks ago, on November 15. I meant to post about it sooner, but there have been a lot of distractions. Math as a field has been solved, plus GTA VI was released. You know how it is.",
+     "zh": "事实上，我在几周前（即 11 月 15 日）发现了这个程序。我本想早点发布它，但有很多干扰。数学作为一个领域已经得到解决，并且 GTA VI 也发布了。你知道是怎么回事。"
+    },
+    {
+     "k": "p",
+     "en": "So, what does this TM do? It “quasihalts”? What even is that? What does “beeping” have to do with it?",
+     "zh": "那么这个TM有什么作用呢？它“准停止”吗？那到底是什么？ “嘟嘟”跟它有什么关系呢？"
+    },
+    {
+     "k": "p",
+     "en": "Consider a halting TM. It halts. And when it does, all of its instructions become unreachable. Now consider a non-halting TM. It runs forever. However, it may not run in its entirety forever; some of its instructions will run forever, but some may not. And if some of its instructions become unreachable, we can think of the machine as having partially halted, and so we say that it has quasihalted once its eventually-unreachable instructions have all become unreachable.",
+     "zh": "考虑一个停止的TM。它停了下来。当它发生时，它的所有指令都变得无法访问。现在考虑一个非停机 TM。它永远运行。然而，它可能不会永远完整地运行；它的一些指令将永远运行，但有些则可能不会。如果它的某些指令变得无法访问，我们可以认为机器已部分停止，因此一旦其最终无法访问的指令全部变得无法访问，我们就说它已准停止。"
+    },
+    {
+     "k": "p",
+     "en": "In the classic Busy Beaver game, we look for TM programs that run the longest before halting. If we look for quasihalting programs instead, we get the Beeping Busy Beaver game. This was first posed by Scott Aaronson 2020. The name comes from the idea of a Turing machine that makes various beeps when it executes its various instructions. Then we can ask: of all the beeps that beep only finitely often, when is the last beep?1",
+     "zh": "在经典的 Busy Beaver 游戏中，我们寻找在停止之前运行时间最长的 TM 程序。如果我们寻找准停止程序，我们会得到 Beeping Busy Beaver 游戏。这是由 Scott Aaronson 2020 年首次提出的。这个名字来源于图灵机的想法，它在执行各种指令时会发出各种蜂鸣声。那么我们可以问：在所有只发出有限频率的嘟嘟声中，最后一次嘟嘟声是什么时候？1"
+    },
+    {
+     "k": "p",
+     "en": "Okay, so we have this new TM, and it is supposed to quasihalt. But just knowing that a TM quasihalts tells us very little, because quasihalting is an extremely broad class of behavior. Quasihalting TMs can do all sorts of exotic things after quasihalting. In fact, it is not decidable in general to determine if a running TM has quasihalted, even if it actually has. This makes the Beeping Busy Beaver game super-undecidable, as opposed to classic Busy Beaver which is “just regular” undecidable.",
+     "zh": "好的，我们有了这个新的 TM，它应该准停止。但仅仅知道 TM 准停止并不能告诉我们什么，因为准停止是一类极其广泛的行为。准暂停 TM 可以在准暂停后执行各种奇特的操作。事实上，一般来说，确定正在运行的 TM 是否已准停止是不可判定的，即使它确实已准停止。这使得 Beeping Busy Beaver 游戏变得超级不可判定，而经典的 Busy Beaver 游戏“只是常规”不可判定。"
+    },
+    {
+     "k": "p",
+     "en": "As it happens, this new TM does not exhibit any exotic behavior. In fact, it exhibits literally the simplest possible non-halting TM behavior. Namely, it gets stuck in a single-step loop, executing just one instruction forever.",
+     "zh": "碰巧的是，这个新的 TM 并没有表现出任何奇异的行为。事实上，它实际上展示了最简单的非停止 TM 行为。也就是说，它陷入了单步循环，永远只执行一条指令。"
+    },
+    {
+     "k": "p",
+     "en": "Can you guess which instruction it is? Because the tape begins blank, there are only ever finitely many marks, so the loop must run on blank cells moving away from all marks. The program’s blank instructions are: A0:1RB, B0:1LA, and C0:2RC. And of these, only the C state instruction jumps to itself.",
+     "zh": "你能猜出这是哪条指令吗？由于磁带一开始是空白的，因此标记的数量是有限的，因此循环必须在远离所有标记的空白单元上运行。程序的空白指令为：A0:1RB、B0:1LA 和 C0:2RC。其中，只有 C 状态指令跳转到自身。"
+    },
+    {
+     "k": "p",
+     "en": "The condition of being stuck in a single-step loop moving away from all marks is known as spinout. From the perspective of computability, spinout and halting are morally equivalent. An oracle for one could be used as an oracle for the other. All Turing machine halting decider methods can be adapted to decide spinout. On the other hand, from a Turing machine programmer’s point of view, spinout appears to be a much more powerful mechanism than halting. Decider methods tend to be less effective and BB-equivalent numbers tend to be higher.",
+     "zh": "陷入单步循环并远离所有标记的情况称为旋转。从可计算性的角度来看，旋转和停止在道德上是等效的。一个人的预言机可以用作另一个人的预言机。所有图灵机停止决策器方法都可以适用于决定旋转。另一方面，从图灵机程序员的角度来看，旋转似乎是比暂停更强大的机制。决策者方法往往效率较低，而 BB 等效数往往较高。"
+    },
+    {
+     "k": "p",
+     "en": "When this TM spins out, the tape is in a remarkably tidy condition: all marks are arranged in a uniform contiguous block.",
+     "zh": "当这个 TM 旋转出来时，磁带处于非常整洁的状态：所有标记都排列在一个统一的连续块中。"
+    },
+    {
+     "k": "p",
+     "en": "2^S indicates a block of 2-marks of length S. S itself is a pentational power of 2. In terms of 2-tetrational notation, it is somewhere in this range: 2 ↑↑ 2 ↑↑ 2 ↑↑ 5 < S < 2 ↑↑ 2 ↑↑ 2 ↑↑ 6.",
+     "zh": "2^S 表示长度为 S 的 2 标记块。S 本身是 2 的五次方。就 2-四次方表示法而言，它位于以下范围内：2 ↑↑ 2 ↑↑ 2 ↑↑ 5 < S < 2 ↑↑ 2 ↑↑ 2 ↑↑ 6。"
+    },
+    {
+     "k": "p",
+     "en": "So there you have it, the new BBB(3, 3) champion. Wow. Here is a table with the best known results for BB and BBB:",
+     "zh": "新的 BBB(3, 3) 冠军就这样出现了。哇。下面是 BB 和 BBB 的最著名结果的表格："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "States",
+       "Colors",
+       "BB(S, C)",
+       "BBB(S, C)"
+      ],
+      [
+       "2",
+       "2",
+       "6",
+       "8"
+      ],
+      [
+       "3",
+       "2",
+       "21",
+       "55"
+      ],
+      [
+       "2",
+       "3",
+       "38",
+       "67"
+      ],
+      [
+       "4",
+       "2",
+       "107",
+       "32779478"
+      ],
+      [
+       "2",
+       "4",
+       "3932964",
+       "≥ 205770076433044242247860"
+      ],
+      [
+       "5",
+       "2",
+       "47176870",
+       "> 1014006"
+      ],
+      [
+       "3",
+       "3",
+       "≥ 119112334170342541",
+       "> 10 ↑↑↑ 3"
+      ],
+      [
+       "2",
+       "5",
+       "> 10 ↑↑ 4",
+       "???"
+      ],
+      [
+       "6",
+       "2",
+       "> 10 ↑↑↑ 3",
+       "???"
+      ]
+     ],
+     "zh": [
+      [
+       "州",
+       "颜色",
+       "BB(小、中)",
+       "BBB(小、中)"
+      ],
+      [
+       "2",
+       "2",
+       "6",
+       "8"
+      ],
+      [
+       "3",
+       "2",
+       "21",
+       "55"
+      ],
+      [
+       "2",
+       "3",
+       "38",
+       "67"
+      ],
+      [
+       "4",
+       "2",
+       "107",
+       "32779478"
+      ],
+      [
+       "2",
+       "4",
+       "3932964",
+       "≥ 205770076433044242247860"
+      ],
+      [
+       "5",
+       "2",
+       "47176870",
+       "> 1014006"
+      ],
+      [
+       "3",
+       "3",
+       "≥ 119112334170342541",
+       "> 10 ↑↑↑ 3"
+      ],
+      [
+       "2",
+       "5",
+       "> 10 ↑↑ 4",
+       "???"
+      ],
+      [
+       "6",
+       "2",
+       "> 10 ↑↑↑ 3",
+       "???"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Some remarks about these values.",
+     "zh": "关于这些值的一些评论。"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Per this new champ, 10 ↑↑↑ 3 < BBB(3,3). Per the champ found by mxdys in 2025, 10 ↑↑↑ 3 < BBB(6,2). So, which value is larger? Well, for the true values nothing can be said, since neither is known. If S and T are the best known lower bounds for BBB(3,3) and BB(6,2), then we can simultaneously say that T is significantly larger than S and also that they are approximately equal. More specifically, the following are ordered least to greatest: 2 ↑↑↑ 52 ↑↑ 2 ↑↑ 2 ↑↑ 5S2 ↑↑ 2 ↑↑ 2 ↑↑ 62 ↑↑ 2 ↑↑ 2 ↑↑ 10T2 ↑↑ 2 ↑↑ 2 ↑↑ 112 ↑↑↑ 6",
+      "2 ↑↑↑ 5",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 5",
+      "S",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 6",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 10",
+      "T",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 11",
+      "2 ↑↑↑ 6",
+      "The best known value for BBB(5,2) is exponential, approximately 1014006. But there are several holdouts that are believed to run for much longer than that. How much longer? It is not known, but perhaps this new quasihalter ought to cause us to revise our estimates upwards. The current champ and the holdouts all differ at only one instruction, and are descendants of Shawn Ligocki’s Mother of Giants.",
+      "With the exception of 2x2 and 2x3, all the current BBB champs spin out. However, by the superuncomputability of BBB, this cannot continue forever. It would be very interesting to know the first non-trivial BBB champ that does not spin out."
+     ],
+     "zh": [
+      "对于这个新冠军，10 ↑↑↑ 3 < BBB(3,3)。根据 mxdys 在 2025 年发现的冠军，10 ↑↑↑ 3 < BBB(6,2)。那么，哪个值更大呢？好吧，对于真正的值什么也不能说，因为两者都不知道。如果 S 和 T 是 BBB(3,3) 和 BB(6,2) 最著名的下界，那么我们可以同时说 T 明显大于 S，并且它们近似相等。更具体地说，以下内容按从小到大的顺序排列： 2 ↑↑↑ 52 ↑↑ 2 ↑↑ 2 ↑↑ 5S2 ↑↑ 2 ↑↑ 2 ↑↑ 62 ↑↑ 2 ↑↑ 2 ↑↑ 10T2 ↑↑ 2 ↑↑ 2 ↑↑ 112 ↑↑↑ 6",
+      "2 ↑↑↑ 5",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 5",
+      "S",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 6",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 10",
+      "时间",
+      "2 ↑↑ 2 ↑↑ 2 ↑↑ 11",
+      "2 ↑↑↑ 6",
+      "BBB(5,2) 的最著名值是指数值，大约为 1014006。但据信，有几个坚持运行的时间比该值长得多。还要多久？目前尚不清楚，但也许这种新的准暂停应该导致我们向上修正我们的估计。目前的冠军和坚持者都只在一项指令上有所不同，并且都是肖恩·利戈基（Shawn Ligocki）的巨人之母的后代。",
+      "除了 2x2 和 2x3 之外，当前的所有 BBB 冠军都会旋转。然而，由于 BBB 的超不可计算性，这种情况不可能永远持续下去。了解第一个不会旋转的重要 BBB 冠军将是非常有趣的。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Has anyone read this far? If so, one final observation. Back in 2025, I reported that BBB(3, 3) > 10 ↑↑ 6. If you read that post, it will sound very familiar. That former champ and this new one have almost identical behaviors, and in fact are almost identical as programs: they differ only at their A1 instruction. There is also yet another intermediate TM with a different A1 instruction. The three are all variations of this:",
+     "zh": "有人读到这里了吗？如果是这样，请进行最后的观察。早在 2025 年，我就报道过 BBB(3, 3) > 10 ↑↑ 6。如果你读过那篇文章，它听起来会很熟悉。前冠军和新冠军的行为几乎相同，事实上，程序也几乎相同：它们仅在 A1 指令上有所不同。还有另一个具有不同 A1 指令的中间 TM。这三个都是这个的变体："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "",
+       "０",
+       "１",
+       "２"
+      ],
+      [
+       "Ａ",
+       "１ＲＢ",
+       "？？？",
+       "２ＬＡ"
+      ],
+      [
+       "Ｂ",
+       "１ＬＡ",
+       "０ＲＣ",
+       "０ＬＢ"
+      ],
+      [
+       "Ｃ",
+       "２ＲＣ",
+       "２ＲＢ",
+       "０ＬＣ"
+      ]
+     ],
+     "zh": [
+      [
+       "",
+       "０",
+       "１",
+       "２"
+      ],
+      [
+       "Ａ",
+       "１ＲＢ",
+       "？？？",
+       "２ＬＡ"
+      ],
+      [
+       "Ｂ",
+       "１ＬＡ",
+       "０ＲＣ",
+       "０ＬＢ"
+      ],
+      [
+       "Ｃ",
+       "２ＲＣ",
+       "２ＲＢ",
+       "０ＬＣ"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Here is a table showing the quasihalt times obtained from filling in that instruction slot:",
+     "zh": "下面的表格显示了通过填充该指令槽获得的准暂停时间："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "A1",
+       "QH (approx)"
+      ],
+      [
+       "0LB",
+       "2 ↑↑ 9"
+      ],
+      [
+       "1LA",
+       "2 ↑↑ 2 ↑↑ 5"
+      ],
+      [
+       "2LB",
+       "2 ↑↑ 2 ↑↑ 2 ↑↑ 5"
+      ]
+     ],
+     "zh": [
+      [
+       "A1",
+       "QH（大约）"
+      ],
+      [
+       "0磅",
+       "2 ↑↑ 9"
+      ],
+      [
+       "1LA",
+       "2 ↑↑ 2 ↑↑ 5"
+      ],
+      [
+       "2磅",
+       "2 ↑↑ 2 ↑↑ 2 ↑↑ 5"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "This is reminiscent of the Mother of Giants. But there is one interesting difference. The Mother of Giants is a 9-instruction 5x2 program that reaches its final undefined instruction after 57 steps. Its descendants are obtained from branching at that point. So, the branching happens as late as possible. But in this case, the branching happens after only 2 steps, almost as early as possible.",
+     "zh": "这让人想起巨人之母。但有一个有趣的区别。 Mother of Giants 是一个 9 指令 5x2 程序，在 57 步后到达最终的未定义指令。它的后代是从该点的分支中获得的。因此，分支发生得尽可能晚。但在这种情况下，分支仅在 2 个步骤后发生，几乎是尽早发生。"
+    },
+    {
+     "k": "p",
+     "en": "From that point, the trajectories diverge somewhat, but they all manage to miraculously converge on an otherwise common set of instructions. So unlike the Mother’s children, these programs are not siblings; they are distant cousins.",
+     "zh": "从那时起，轨迹有些不同，但它们都奇迹般地汇聚在一组共同的指令上。因此，与母亲的孩子不同，这些程序不是兄弟姐妹，而是兄弟姐妹。他们是远房表兄弟。"
+    },
+    {
+     "k": "h",
+     "en": "Exercises",
+     "zh": "练习"
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Analyze the three BBB(3,3) champs. How do they work? How is their behavior affected by the differing instructions? How are they similar?",
+      "Analyze the proof of BBB(4,2) and explain in human terms how it works.",
+      "Find good values for BBB(2,5) and BBB(6,2).",
+      "Find a better value for BBB(5,2). (Probably gonna need AI for this one.)",
+      "S is said to be the length of the final tape block, but S is also used for the quasihalt steps. Why?"
+     ],
+     "zh": [
+      "分析三个 BBB(3,3) 冠军。它们如何工作？不同的指令如何影响他们的行为？它们有何相似之处？",
+      "分析 BBB(4,2) 的证明并用人类语言解释它是如何工作的。",
+      "找到 BBB(2,5) 和 BBB(6,2) 的良好值。",
+      "找到 BBB(5,2) 的更好值。 （这可能需要人工智能。）",
+      "S 据说是最终磁带块的长度，但 S 也用于准停止步骤。为什么？"
+     ]
+    },
+    {
+     "k": "h",
+     "en": "Footnotes",
+     "zh": "脚注"
+    },
+    {
+     "k": "p",
+     "en": "1 Scott’s original formulation had the beeps attached to whole states rather than individual instructions. But for various technical reasons it is nicer to consider individual instructions.",
+     "zh": "1 斯科特最初的表述是将蜂鸣声附加到整个状态而不是单独的指令。但由于各种技术原因，最好考虑单独的指令。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "2405ae9b1c",
+   "topic": "tech",
+   "url": "https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/spinal1-1152x648.jpg",
+   "lang": "en",
+   "score": 1.818,
+   "status": "full",
+   "title_en": "Do drummers face higher death risk? An analysis of the Spinal Tap curse",
+   "title_zh": "鼓手面临更高的死亡风险吗？脊柱水龙头诅咒的分析",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "We are staunch This is Spinal Tap fans here at Ars Technica, so naturally we are familiar with the band’s infamous “drummer curse.” One of Spinal Tap’s drummers perished in a “bizarre gardening accident”; another choked on vomit, and not necessarily his own; a third burst into flames mid-concert during a jazz and blues festival, leaving just “a green globule” behind; and a fourth blew up onstage in the film’s final concert scene.",
+     "zh": "我们是 Ars Technica 的《This is Spinal Tap》忠实粉丝，所以我们自然熟悉乐队臭名昭著的“鼓手诅咒”。 Spinal Tap 的一名鼓手在一场“离奇的园艺事故”中丧生；另一个人被呕吐物噎住了，但不一定是他自己的；第三个在爵士乐和蓝调音乐节期间的音乐会中突然起火，只留下“一个绿色的小球”；第四个在电影最后的音乐会场景中在舞台上爆炸。"
+    },
+    {
+     "k": "p",
+     "en": "But does the Grim Reaper really single out heavy metal drummers more than other band members? Inquiring minds need to know—like the inquiring minds of Keith Pennington (Metropolitan State University) and Leo Schmallenbach (University of Mannheim), authors of a new study published in the Christmas issue of the British Medical Journal.",
+     "zh": "但死神真的比其他乐队成员更能挑选重金属鼓手吗？好奇的头脑需要知道——就像基思·彭宁顿（大都会州立大学）和利奥·施马伦巴赫（曼海姆大学）的好奇心一样，他们在《英国医学杂志》圣诞期上发表了一项新研究的作者。"
+    },
+    {
+     "k": "p",
+     "en": "Christmas is traditionally a time for the journal to indulge in the holiday spirit by running several tongue-in-cheek satirical scientific “papers.” This year’s crop covers such topics as statistical issues with Santa’s classification of children into “naughty” and “nice”; possible concussions suffered by Home Alone‘s “wet bandits,” Harry and Marv; the efficacy of video game health potions; and why the Roman use of electrical eels to cure headaches would be unlikely to receive regulatory approval today. (Though given our secretary of Health and Human Services in 2026, my money would be on the eels getting fast-tracked the process.)",
+     "zh": "传统上，圣诞节是该杂志通过发表几篇半开玩笑的讽刺性科学“论文”来沉迷于节日气氛的时刻。今年的作物涵盖了圣诞老人将孩子分为“顽皮”和“友善”的统计问题等主题； 《小鬼当家》中的“湿漉漉的强盗”哈利和马夫可能遭受脑震荡；电子游戏保健药水的功效；以及为什么罗马人使用电鳗治疗头痛的做法今天不太可能获得监管部门的批准。 （尽管我们的卫生与公共服务部长将在 2026 年上任，但我的钱还是花在鳗鱼身上，以加快这一进程。）"
+    },
+    {
+     "k": "p",
+     "en": "Pennington and Schmallenbach wanted to determine whether heavy metal drummers die at a higher rate than their cohorts, turning for data to the Encyclopedia Metallum—an archive that records the worldwide populations of heavy metal bands, including members, instruments and deaths between 1950 and 2025. While acknowledging that This is Spinal Tap is pure fiction, “its curse of the drummer has run for four decades as a live folk hypotheses,” they wrote.",
+     "zh": "彭宁顿和施马伦巴赫想要确定重金属鼓手的死亡率是否高于其他鼓手，因此向《金属百科全书》寻求数据，该档案记录了 1950 年至 2025 年间全球重金属乐队的人口情况，包括成员、乐器和死亡情况。虽然他们承认《This is Spinal Tap》纯属虚构，但“它对鼓手的诅咒作为一种民间假设已经存在了四十年，”他们写道。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "f22cf24b06",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/fda-3towatch-1024x576.jpg",
+   "lang": "en",
+   "score": 1.551,
+   "status": "full",
+   "title_en": "STAT+: 3 key issues to watch at the FDA in 2027",
+   "title_zh": "STAT+：2027 年 FDA 需要关注的 3 个关键问题",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The Food and Drug Administration remains on uneven footing heading into what promises to be an eventful 2027.",
+     "zh": "2027 年将是多事之秋，美国食品药品监督管理局 (FDA) 的处境仍不稳定。"
+    },
+    {
+     "k": "p",
+     "en": "In 2026, leadership departures, staff turnover, and a record-setting Cyclospora outbreak put the spotlight on the continuing aftershocks of the 2025 DOGE-led personnel cuts at the agency.",
+     "zh": "2026 年，领导层离职、员工流动以及创纪录的环孢菌疫情爆发，使人们关注到 2025 年 DOGE 领导的该机构人员削减的持续余震。"
+    },
+    {
+     "k": "p",
+     "en": "One FDA reviewer told STAT they worry about damage caused by the turmoil of the past two years to the agency’s international reputation as the regulatory gold standard.",
+     "zh": "一位 FDA 审查员告诉 STAT，他们担心过去两年的动荡对该机构作为监管黄金标准的国际声誉造成损害。"
+    },
+    {
+     "k": "h",
+     "en": "This article is exclusive to STAT+ subscribers",
+     "zh": "本文仅供 STAT+ 订阅者阅读"
+    },
+    {
+     "k": "h",
+     "en": "Unlock this article — plus daily intelligence on Capitol Hill and the life sciences industry — by subscribing to STAT+.",
+     "zh": "订阅 STAT+ 即可解锁本文，以及有关国会山和生命科学行业的每日情报。"
+    },
+    {
+     "k": "p",
+     "en": "Already have an account? Log in",
+     "zh": "已经有帐户？登录"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "e332f9c5d2",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/30/health-care-medicine-2026-ai-hot-takes/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_2271595656-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.551,
+   "status": "full",
+   "title_en": "Opinion: STAT readers’ hottest takes on medicine in 2026",
+   "title_zh": "意见：STAT 读者对 2026 年医学最热门的看法",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "As the year wraps up, STAT asked readers to share their hottest takes on medicine in 2026. Below, you’ll find a selection of those responses. The topic people were most excited to discuss? Artificial intelligence, of course.",
+     "zh": "2026 年即将结束，STAT 邀请读者分享他们对 2026 年最热门的医学看法。下面是这些回答的精选内容。人们最兴奋讨论的话题是什么？当然是人工智能。"
+    },
+    {
+     "k": "p",
+     "en": "All of this turmoil in health care, public health, and scientific funding that’s been occurring this year and last could turn out to be a really good thing in the long run. Consider it to be the proverbial chest pain that lands people in the emergency room so that they finally take true caring for their health seriously. I said on a panel back in 2016 that our health care, public health, and biomedical research systems were already very broken and in need of rebuilding after decades of neglect. When the moderator asked me what policies are needed to change things, I responded that simple policies don’t tend to change such complex systems for the better due to entrenched interests. What’s often needed are disasters to tear things down before they are rebuilt. When the moderator tasked me to give examples of such disasters, I responded, “Oh maybe like a pandemic or the collapse of some major institutions.” We’ve had the pandemic, but it seems like the right lessons weren’t learned. The question then is: How many more disasters will be needed before the right lessons are finally learned and some real transformational rebuilding occurs?",
+     "zh": "今年和去年发生的所有医疗保健、公共卫生和科学资助领域的动荡从长远来看可能是一件真正的好事。认为这是众所周知的胸痛，使人们进入急诊室，以便他们最终认真对待自己的健康。我在 2016 年的一次小组讨论中表示，我们的医疗保健、公共卫生和生物医学研究系统在数十年的忽视之后已经非常破碎，需要重建。当主持人问我需要什么政策来改变现状时，我回答说，由于根深蒂固的利益，简单的政策往往不会使如此复杂的系统变得更好。通常需要的是灾难来摧毁事物，然后才能重建。当主持人要求我举出此类灾难的例子时，我回答道：“哦，也许就像一场流行病或一些主要机构的崩溃。”我们经历了大流行，但似乎没有吸取正确的教训。那么问题是：还需要多少次灾难才能最终吸取正确的教训并进行真正的转型重建？"
+    },
+    {
+     "k": "p",
+     "en": "— Bruce Y. Lee, M.D., M.B.A., professor of health policy and management, City University of New York (CUNY) School of Public Health",
+     "zh": "— Bruce Y. Lee，医学博士、工商管理硕士，纽约城市大学 (CUNY) 公共卫生学院卫生政策与管理教授"
+    },
+    {
+     "k": "p",
+     "en": "It seems like general-purpose AI models are now the front door to health care for a majority of people in the country. But these AI systems don’t take an oath to “First, do no harm.” It’s not clear whether they have the proper guardrails in place to provide answers that are evidence-based, appropriate to the user’s understanding, and actually correct.",
+     "zh": "通用人工智能模型现在似乎是该国大多数人获得医疗保健的前门。但这些人工智能系统并没有宣誓“首先，不造成伤害”。目前尚不清楚他们是否有适当的防护措施来提供基于证据的、适合用户理解且实际上正确的答案。"
+    },
+    {
+     "k": "p",
+     "en": "Another concern is that these models tend to be sycophantic. As a doctor, part of my job is to break bad news. I have to tell people the truth — and they don’t always want to hear it. If the chatbot isn’t capable of doing that — for example telling a patient that they need to take their medications even when they don’t want to — then it really shouldn’t be the interface that people are using for medical advice. Moving forward, these systems will also have to figure out how to provide appropriate advice without being overly defensive and telling every user to be seen by a doctor right away.",
+     "zh": "另一个担忧是这些模型往往是阿谀奉承。作为一名医生，我的部分工作就是报告坏消息。我必须告诉人们真相——但他们并不总是想听。如果聊天机器人无法做到这一点——例如告诉患者他们需要服药，即使他们不想——那么它真的不应该成为人们用于提供医疗建议的界面。展望未来，这些系统还必须弄清楚如何提供适当的建议，而又不会过度防御并告诉每个用户立即去看医生。"
+    },
+    {
+     "k": "p",
+     "en": "— Kamal Menghrajani, VP of clinical AI partnerships at Doximity",
+     "zh": "— Doximity 临床人工智能合作伙伴关系副总裁 Kamal Menghrajani"
+    },
+    {
+     "k": "p",
+     "en": "We predicted that 2026 would help clarify where value accrues in AI-enabled drug discovery. Capital answered before the clinic. The fundamental question remains unresolved: How much of a successful drug’s value should accrue to the AI that helped discover it? Clinical development still carries enormous cost and risk, and no AI-designed medicine has yet received approval. We have considerably more evidence of investor conviction than clinical differentiation.",
+     "zh": "我们预测 2026 年将有助于阐明人工智能药物发现的价值所在。资本在诊所之前做出了回应。根本问题仍未解决：一种成功药物的价值应有多少归于帮助发现它的人工智能？临床开发仍然面临巨大的成本和风险，目前还没有人工智能设计的药物获得批准。我们拥有比临床差异更多的投资者信念证据。"
+    },
+    {
+     "k": "p",
+     "en": "Health tech M&A accelerated this year, with the busiest quarter since 2021. But consolidation also took another form: the rapid expansion of existing platforms into adjacent product categories. The boundaries between previously distinct health care software categories are disappearing. As the cost of building software declines, distribution and existing customer relationships become increasingly valuable. The next phase of consolidation may be less about acquiring companies and more about absorbing entire product categories.",
+     "zh": "今年，健康科技并购加速，是 2021 年以来最繁忙的季度。但整合还采取了另一种形式：现有平台快速扩展到相邻产品类别。以前不同的医疗保健软件类别之间的界限正在消失。随着构建软件成本的下降，分销和现有客户关系变得越来越有价值。下一阶段的整合可能不再是收购公司，而是更多地吸收整个产品类别。"
+    },
+    {
+     "k": "p",
+     "en": "— Morgan Cheatham, partner and head of health care and life sciences at Breyer Capital",
+     "zh": "— Morgan Cheatham，Breyer Capital 合伙人兼医疗保健和生命科学主管"
+    },
+    {
+     "k": "p",
+     "en": "JPM Healthcare will be the site of the first major tie-up between a biopharma and a health tech company. Partnerships have been the vehicle of choice to date, but AI has become so prevalent and the opportunity from pill to procedure/care so great, that we will then witness a great deal of fast-following from the health care industry.",
+     "zh": "摩根大通医疗保健公司将成为生物制药公司和健康科技公司之间首次重大合作的场所。迄今为止，合作伙伴关系一直是首选的工具，但人工智能已经变得如此普遍，从药物到手术/护理的机会如此之大，以至于我们将见证医疗保健行业的大量快速跟进。"
+    },
+    {
+     "k": "p",
+     "en": "— Darren Brandt, founder, Higher Plane Media",
+     "zh": "— 达伦·勃兰特 (Darren Brandt)，Higher Plane Media 创始人"
+    },
+    {
+     "k": "p",
+     "en": "We don’t just need more scientists and clinicians to be present on social media (this is old news), but rather we need institutional support and incentives to make it happen. There is so much data on how often the public gets their news and health information from social media, and more recent data about the amount of growing misinformation on social media. If we don’t see the right people online then that will be absorbed by wellness grifters and others.",
+     "zh": "我们不仅需要更多的科学家和临床医生出现在社交媒体上（这是旧新闻），而且我们需要机构支持和激励来实现这一目标。有大量数据表明公众从社交媒体获取新闻和健康信息的频率，以及社交媒体上越来越多的错误信息的最新数据。如果我们在网上找不到合适的人，那么就会被健康骗子和其他人所吸收。"
+    },
+    {
+     "k": "p",
+     "en": "In just the past year, I’ve grown my own social media science communication channel to combined more than 200,000 people following across platforms (Instagram, Facebook, TikTok) — all without any institutional support or even an incentive. Yes, I’ve started to see some professional return in recognition for this work, but none of it will help me for promotion or advancement through my day-job role at the university.",
+     "zh": "就在过去的一年里，我发展了自己的社交媒体科学传播渠道，跨平台（Instagram、Facebook、TikTok）拥有超过 200,000 名关注者——所有这些都没有任何机构支持，甚至没有任何激励。是的，我已经开始看到一些专业回报对这项工作的认可，但这些都不会帮助我通过我在大学的日常工作角色获得晋升或进步。"
+    },
+    {
+     "k": "p",
+     "en": "My university is OK with me doing public communication, but other institutions actively push back. If we truly want to see a change in science communications, then our academic/medical institutions need to drastically change.",
+     "zh": "我的大学同意我进行公共交流，但其他机构却积极反对。如果我们真的希望看到科学传播的变化，那么我们的学术/医疗机构就需要彻底改变。"
+    },
+    {
+     "k": "p",
+     "en": "— Alexander Sundermann, assistant professor of epidemiology, University of Pittsburgh School of Public Health",
+     "zh": "— Alexander Sundermann，匹兹堡大学公共卫生学院流行病学助理教授"
+    },
+    {
+     "k": "p",
+     "en": "U.S. pediatric health care is a failing model. Over half of kids are on Medicaid, yet payouts keep shrinking. With more cuts looming, we can’t keep expecting clinics to do more with less.",
+     "zh": "美国儿科医疗保健是一个失败的模式。超过一半的孩子享受医疗补助，但支出却不断减少。随着更多的裁员即将到来，我们不能总是指望诊所能够以更少的资源做更多的事情。"
+    },
+    {
+     "k": "p",
+     "en": "— Domenic Filingeri, D.O.",
+     "zh": "— 多梅尼克·菲林杰里 (D.O.)"
+    },
+    {
+     "k": "p",
+     "en": "Concierge medicine is going to continue to spread across other specialties, making it much easier and simultaneously impossible to access care, depending on socioeconomic status. It will also move the needle in the insurance industry.",
+     "zh": "特约医疗将继续在其他专业领域传播，使人们更容易获得医疗服务，但同时也无法获得医疗服务，这取决于社会经济地位。这也将推动保险业的发展。"
+    },
+    {
+     "k": "p",
+     "en": "— Lisa Bailey, M.D.",
+     "zh": "— 丽莎·贝利，医学博士"
+    },
+    {
+     "k": "p",
+     "en": "More uninsured than before. More pharma ads on TV than ever before. Can’t connect the two, LOL.",
+     "zh": "比以前更没有保险了。电视上的药品广告比以往任何时候都多。无法连接两者，哈哈。"
+    },
+    {
+     "k": "p",
+     "en": "— Kumar Gandhi, M.D.",
+     "zh": "— 库马尔·甘地，医学博士"
+    },
+    {
+     "k": "p",
+     "en": "2026 started with hype around AI and is finally moving to proving value. Companies spent too much time and resources on countless proofs of concept and pilots that never resulted in anything other than presentations to executives. To use AI effectively, especially in large organizations, organizations must start with solving problems you’re running into every day. Build momentum with those wins and then come back to ones that maybe the technology wasn’t ready for the first time. Technological advancements are increasing faster than ever before; the organizations that will win will be the ones who see integrating AI into workflows as a non-negotiable.",
+     "zh": "2026 年始于人工智能的炒作，最终走向证明价值。公司在无数的概念验证和试点上花费了太多的时间和资源，但除了向高管进行演示之外，从未取得任何成果。为了有效地使用人工智能，尤其是在大型组织中，组织必须从解决每天遇到的问题开始。通过这些胜利建立动力，然后再回到那些技术可能第一次还没有准备好的问题上。技术进步的速度比以往任何时候都快；获胜的组织将是那些将人工智能集成到工作流程中视为不可谈判的组织。"
+    },
+    {
+     "k": "p",
+     "en": "AI needs greater human oversight wherever its output can change someone’s access to care or what they have to pay. A coverage denial is an obvious example. A less visible one is on the payment side, where a claim for the most complex kind of emergency visit is automatically paid at a lower level, and the hospital has to find the pattern across thousands of claims before it can contest it. Human review helps only if the reviewer sees more than a summary. An AI summary can leave out a fact that would have changed the decision, and a person who clicks “approve” on that summary offers very little protection. The reviewer needs access to the underlying record, enough time to examine it, and the authority to change the outcome.",
+     "zh": "只要人工智能的输出能够改变某人获得护理的机会或他们必须支付的费用，人工智能就需要加强人类监督。拒绝报道就是一个明显的例子。一个不太明显的问题是在支付方面，最复杂的紧急就诊的索赔会自动以较低的水平支付，医院必须在数千个索赔中找到模式，然后才能提出异议。仅当审阅者看到的不仅仅是摘要时，人工审阅才有帮助。人工智能摘要可能会遗漏一个可能会改变决定的事实，而在该摘要上点击“批准”的人几乎无法提供任何保护。审核者需要访问基础记录、足够的时间来检查它以及更改结果的权限。"
+    },
+    {
+     "k": "p",
+     "en": "— Jerry DiMaso, CEO, Payerset",
+     "zh": "— Jerry DiMaso，Payerset 首席执行官"
+    },
+    {
+     "k": "p",
+     "en": "Health care finally started treating the patient as a stakeholder in its own right, not just a static cost to collect metric at the end of the revenue cycle. For a long time, “payer” meant insurers and government programs. This year, more health systems built real strategy around the fact that patients are now one of the fastest-growing payer categories, and that they don’t behave like a single uniform payer. Some need a nudge. Some need a longer-term payment plan. Some genuinely don’t understand what they owe and need it explained simply and empathetically. Systems that treated all of that as one problem struggled. Systems that segmented it made real progress.",
+     "zh": "医疗保健最终开始将患者视为自己的利益相关者，而不仅仅是在收入周期结束时收集指标的静态成本。长期以来，“付款人”指的是保险公司和政府项目。今年，更多的卫生系统围绕这样一个事实制定了真正的战略：患者现在是增长最快的付款人类别之一，而且他们的行为不像单一的统一付款人。有些需要推动。有些需要长期付款计划。有些人确实不明白自己欠了什么，需要简单而富有同理心的解释。将所有这些都视为一个问题的系统陷入了困境。对其进行分段的系统取得了真正的进步。"
+    },
+    {
+     "k": "p",
+     "en": "As H.R.1’s provisions moved through implementation, operational and administrative friction, not eligibility itself, are the biggest driver of coverage loss. That’s my personal read, not a settled consensus, but the early data from states further along in enforcement is hard to ignore. While this was intellectually interesting and good conference talk track material for much of 2026, now our conversations with providers have a much different tactical tone and tenor as the financial implications become more apparent and near-term.",
+     "zh": "随着 H.R.1 条款的实施，运营和管理方面的摩擦（而不是资格本身）是造成承保范围损失的最大因素。这是我个人的解读，不是既定的共识，但来自各州进一步执行的早期数据很难忽视。虽然这在 2026 年的大部分时间里都是有趣的、很好的会议谈话材料，但现在，随着财务影响变得更加明显和短期，我们与提供商的对话的战术基调和基调大不相同。"
+    },
+    {
+     "k": "p",
+     "en": "— Seth Cohen, president, Cedar",
+     "zh": "— Seth Cohen，Cedar 总裁"
+    },
+    {
+     "k": "p",
+     "en": "It is becoming unethical not to use AI in inpatient medicine. When a patient is dying in my ICU despite my best efforts, I ask one of my partners to look over the case and tell me what I have missed. I do it because any physician can overlook something, including me. The chart deserves the same second look. A patient can arrive with thousands of data points from years of encounters, and the result that explains why they are sick may be sitting in a scanned PDF in the ever-hated media tab. We expect physicians to dig it out by hand between admissions, which no human brain was designed to do reliably. AI can read that entire record and flag a possible diagnosis while the team is still at the bedside. It will get some things wrong, so a physician has to check its work and keep thinking. Pulse oximeters give false readings too, and I would still refuse to run an ICU without them. Doctors were insulted when Semmelweis asked them to wash their hands before delivering babies. I work in clinical AI, so I am biased, but I expect that refusing to use it will look just as hard to defend within a few years.",
+     "zh": "在住院医疗中不使用人工智能正变得不道德。当一名患者在我的重症监护室中死去时，尽管我尽了最大努力，我会请我的一位合作伙伴查看该病例并告诉我我错过了什么。我这样做是因为任何医生都可能忽视某些事情，包括我。该图表同样值得再看一遍。患者可能会带着多年就诊所得的数千个数据点到达医院，而解释他们患病原因的结果可能会出现在令人讨厌的媒体选项卡中的扫描 PDF 中。我们期望医生在入院期间用手将其挖掘出来，而人脑的设计无法可靠地做到这一点。当团队仍在床边时，人工智能可以读取整个记录并标记可能的诊断。它会出现一些问题，因此医生必须检查其工作并不断思考。脉搏血氧计也会给出错误的读数，如果没有它们，我仍然拒绝运行 ICU。当塞梅尔维斯要求医生在接生前洗手时，医生们受到了侮辱。我从事临床人工智能工作，所以我有偏见，但我预计几年内拒绝使用它看起来同样难以辩护。"
+    },
+    {
+     "k": "p",
+     "en": "— David Kirk, chief medical officer, Regard",
+     "zh": "— David Kirk，Regard 首席医疗官"
+    },
+    {
+     "k": "p",
+     "en": "The biggest impact AI will have on medicine is raising the floor. So far, it’s mostly raised the ceiling. I used to tell patients, “Talk to your primary care doctor about this.” The answer was almost universal: “I don’t have one.” Rich or poor, rural or urban, people everywhere struggle to get the care they need. 2026 showed that AI can close that gap safely, but only if it’s built like medicine for patients. General chatbots are designed to keep you engaged and make you happy. Those aren’t the incentives you want in charge of your health. Patient-facing AI should carry the same obligations as a doctor: be safe, be clinically accurate, put patients first, and connect people to real care. I think we focus too much on technology. What we should focus on what problems we can solve.",
+     "zh": "人工智能对医学的最大影响是提高底线。到目前为止，它的上限基本上已经提高了。我曾经告诉病人，“和你的初级保健医生谈谈这个问题。”答案几乎是一致的：“我没有。”无论贫富，无论农村还是城市，世界各地的人们都在努力获得所需的护理。 2026 年表明，人工智能可以安全地缩小这一差距，但前提是它像为患者提供的药物一样。一般的聊天机器人旨在让您保持参与并让您快乐。这些并不是您想要的健康激励措施。面向患者的人工智能应该承担与医生相同的义务：安全、临床准确、患者至上、将人们与真正的护理联系起来。我认为我们过于关注技术。我们应该关注什么，我们就能解决什么问题。"
+    },
+    {
+     "k": "p",
+     "en": "— Adam Z. Oskowitz, co-founder and CEO, Doctronic",
+     "zh": "— Adam Z. Oskowitz，Doctronic 联合创始人兼首席执行官"
+    },
+    {
+     "k": "p",
+     "en": "The best nonsurgical doctors of the future won’t go to traditional med schools, they’ll go to schools where there’s a focus on empathy/bedside manners.",
+     "zh": "未来最好的非外科医生不会去传统的医学院，他们会去注重同理心/床边礼仪的学校。"
+    },
+    {
+     "k": "p",
+     "en": "— Simone Korsgaard Jensen, CEO and founder of Radical Health",
+     "zh": "— Simone Korsgaard Jensen，Radical Health 首席执行官兼创始人"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "9fb7fde8a4",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_244572379-1024x576.jpeg",
+   "lang": "en",
+   "score": 1.551,
+   "status": "full",
+   "title_en": "Opinion: How the U.S. medical school association thinks about AI",
+   "title_zh": "观点：美国医学院协会如何看待人工智能",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "This article is part of a First Opinion series on the future of medical school .",
+     "zh": "本文是关于医学院未来的第一意见系列的一部分。"
+    },
+    {
+     "k": "p",
+     "en": "It was standing room only for the introduction of the Association of American Medical Colleges’ new educational framework for artificial intelligence in medical education during Learn Serve Lead 2026, the AAMC’s annual meeting. This was more than a session introducing a new resource to guide educational practices — it was a call to our community to reimagine the role of physicians in this emerging era of AI in health care and medical education.",
+     "zh": "在 AAMC 年会“Learn Serve Lead 2026”上，只有座位在介绍美国医学院协会在医学教育中人工智能的新教育框架。这不仅仅是一场介绍指导教育实践的新资源的会议，更是呼吁我们的社区重新构想医生在医疗保健和医学教育领域人工智能新兴时代的角色。"
+    },
+    {
+     "k": "p",
+     "en": "The framework applies to every physician at every stage, including those in training, to integrate artificial intelligence into how they learn or upskill with cautious intentionality.",
+     "zh": "该框架适用于每个阶段的每位医生，包括正在接受培训的医生，将人工智能融入到他们谨慎的学习或提高技能的方式中。"
+    },
+    {
+     "k": "p",
+     "en": "In our combined 63 years in medical education, we’ve seen many new advancements in educational technologies that change how we teach and how physicians learn. Yet none of these has been as transformative as AI.",
+     "zh": "在我们从事医学教育的 63 年里，我们看到了教育技术的许多新进步，这些进步改变了我们的教学方式和医生的学习方式。然而，这些都没有像人工智能那样具有变革性。"
+    },
+    {
+     "k": "p",
+     "en": "The integration of AI in educational and clinical practices is happening faster than any other technology. This pace brings both opportunity and cost. Opportunities include how we engage with and care for patients, improve health, pursue discovery, mitigate disease, and translate complex medical science into actionable knowledge. The costs include difficulty in applying our tried-and-true approach to determining what works in medicine and education.",
+     "zh": "人工智能在教育和临床实践中的整合速度比任何其他技术都要快。这种步伐既带来了机遇，也带来了成本。机会包括我们如何与患者互动和护理、改善健康、追求发现、减轻疾病以及将复杂的医学科学转化为可操作的知识。成本包括难以运用我们经过验证的方法来确定医学和教育领域的有效方法。"
+    },
+    {
+     "k": "p",
+     "en": "One of the biggest challenges is our inability to test approaches, tools, and interventions in synch with advancements in technology. Educators in medicine and other health professions must adopt new methods to determine what works, for whom, and in what setting. This approach over traditional methods of research and publishing will help the community continue its practice of evidence-based education.",
+     "zh": "最大的挑战之一是我们无法与技术进步同步测试方法、工具和干预措施。医学和其他卫生专业的教育工作者必须采用新的方法来确定什么方法有效、对谁有效、在什么环境下有效。这种优于传统研究和出版方法的方法将帮助社区继续实践循证教育。"
+    },
+    {
+     "k": "p",
+     "en": "A lack of shared consensus on what is expected of physicians related to AI creates another barrier — both in clinical practice and medical education. For those responsible for what and how medical students, residents, and licensed physicians learn and develop, the first step is understanding the expected outcomes or the intended result of educational efforts. With the rapid emergence of AI, we initially lacked a common understanding of what capabilities are needed in this new era.",
+     "zh": "对于人工智能相关医生的期望缺乏共识，这在临床实践和医学教育方面造成了另一个障碍。对于那些负责医学生、住院医生和执业医师学习和发展内容以及如何学习和发展的人来说，第一步是了解教育工作的预期结果或预期结果。随着人工智能的迅速兴起，我们最初对这个新时代需要哪些能力缺乏共识。"
+    },
+    {
+     "k": "p",
+     "en": "That has changed. In November, the AAMC published, with the help of many, a report on “AI Competencies Across the Learning Continuum” to guide our community in this new era. Like others in this series, the framework was developed through a structured, iterative, and highly collaborative process.",
+     "zh": "现在情况已经改变了。 11 月，AAMC 在许多人的帮助下发布了一份关于“跨越学习连续体的人工智能能力”的报告，以指导我们的社区进入这个新时代。与本系列中的其他框架一样，该框架是通过结构化、迭代和高度协作的过程开发的。"
+    },
+    {
+     "k": "p",
+     "en": "The framework includes six domains and 26 competencies that address several critical abilities, such as thoughtfully using AI to support learning and promote upskilling; practicing discernment and critically appraising AI outputs; and preserving humanistic practice, including protecting patient health data and other sensitive information. The competencies are organized to help learners understand their progression from novice to proficient to expert.",
+     "zh": "该框架包括 6 个领域和 26 项能力，涉及多种关键能力，例如深思熟虑地使用人工智能来支持学习和促进技能提升；练习辨别力并批判性地评估人工智能的输出；维护人文实践，包括保护患者健康数据和其他敏感信息。这些能力的组织是为了帮助学习者了解他们从新手到精通再到专家的进展。"
+    },
+    {
+     "k": "p",
+     "en": "In addition to the competencies — or expected outcomes for what we teach — we also encourage medical educators to be mindful about how they use AI to teach and develop physicians, create local learning opportunities, and govern curricula.",
+     "zh": "除了我们所教授的能力或预期成果之外，我们还鼓励医学教育者注意如何使用人工智能来教学和培养医生、创造本地学习机会和管理课程。"
+    },
+    {
+     "k": "p",
+     "en": "Encourage learners to think first before turning to AI. Becoming a physician and maintaining competence in the complex field of medicine require a developmental approach that is scaffolded over time. We believe AI holds great promise for improving how medicine is taught and learned. And we know that AI can serve as a coach or guide to facilitate, not supplant, learning.",
+     "zh": "鼓励学习者在转向人工智能之前先思考。成为一名医生并保持在复杂医学领域的能力需要一种随着时间的推移而建立的发展方法。我们相信人工智能对于改善医学的教学和学习方式有着巨大的前景。我们知道人工智能可以充当教练或指导来促进而不是取代学习。"
+    },
+    {
+     "k": "p",
+     "en": "However, with this promise comes the potential for peril. We encourage caution and intentionality when considering the use of AI for teaching and learning. Novice learners should think first without the aid of AI, especially for complex and critical functions that require an understanding of context and nuance. This cognitive offloading could weaken actual learning and competency development. There are several ways to mitigate this automation bias — through institutional policies and at the teacher-learner and individual levels.",
+     "zh": "然而，这一承诺也伴随着潜在的危险。在考虑使用人工智能进行教学时，我们鼓励谨慎和有意。新手学习者应该在没有人工智能帮助的情况下首先思考，特别是对于需要理解上下文和细微差别的复杂和关键功能。这种认知负担可能会削弱实际的学习和能力发展。有多种方法可以减轻这种自动化偏见——通过机构政策、教师、学习者和个人层面。"
+    },
+    {
+     "k": "p",
+     "en": "For example, a student learning to develop a differential patient diagnosis without an expectation that they do so without the aid of an AI tool may risk underdeveloping the skills of clinical reasoning and discernment. Educators understand that developmental progression is necessary for learning. If novice learners rely on AI tools to provide information with ease and without the necessary cognitive productive struggle, learning will be threatened.",
+     "zh": "例如，学习对患者进行鉴别诊断的学生如果不期望自己在没有人工智能工具的帮助下就能做到这一点，可能会面临临床推理和辨别技能发展不足的风险。教育工作者明白，发展进步对于学习是必要的。如果新手学习者依靠人工智能工具轻松提供信息，而没有必要的认知生产斗争，那么学习将受到威胁。"
+    },
+    {
+     "k": "p",
+     "en": "Include patients and learners in the evaluation of AI tools. Discernment is needed to critically evaluate the intended uses and outputs of AI tools for credibility, accuracy, bias, safety, and applicability. We encourage caution and intentionality when designing, using, and evaluating AI for patient care and medical education.",
+     "zh": "让患者和学习者参与人工智能工具的评估。需要有洞察力来批判性地评估人工智能工具的预期用途和输出的可信度、准确性、偏见、安全性和适用性。我们鼓励在设计、使用和评估用于患者护理和医学教育的人工智能时保持谨慎和有意。"
+    },
+    {
+     "k": "p",
+     "en": "Additionally, the patient and learner perspectives should be included in these processes, co-designing and evaluating AI tools and their impacts on health care and education. As AI data can include biases that could worsen health or educational disparities, care should be taken to understand what data informed the outputs and whether that source is applicable to the patient or learner.",
+     "zh": "此外，患者和学习者的观点应纳入这些过程，共同设计和评估人工智能工具及其对医疗保健和教育的影响。由于人工智能数据可能包含可能恶化健康或教育差异的偏见，因此应注意了解哪些数据通知了输出以及该来源是否适用于患者或学习者。"
+    },
+    {
+     "k": "p",
+     "en": "Allow time and space for human connection. The use of AI in health care and medical education has the potential to strengthen or harm the deep and meaningful connection between physician and patient, and teacher and learner. Because of this, it is essential to preserve humanistic education and patient care. Although new technologies can provide greater access to simulated AI patients — providing increased repetition and exposure to simulated patients of differing backgrounds, behaviors, and conditions — the use of human patients in live educational settings is not replaceable; it is essential. In the clinical setting, AI scribes can allow more time for clinicians to engage with their patients, rather than the computer. Health system leaders should protect that time rather than automatically increase the volume of visits.",
+     "zh": "为人际关系留出时间和空间。人工智能在医疗保健和医学教育中的使用有可能加强或损害医生与患者、教师与学习者之间深厚而有意义的联系。因此，保持人文教育和患者护理至关重要。尽管新技术可以为模拟人工智能患者提供更多的接触机会——增加对不同背景、行为和条件的模拟患者的重复和接触，但在现场教育环境中使用人类患者是不可替代的；这是必要的。在临床环境中，人工智能抄写员可以让临床医生有更多时间与患者接触，而不是与计算机接触。卫生系统领导者应该保护这段时间，而不是自动增加就诊量。"
+    },
+    {
+     "k": "p",
+     "en": "Although we can’t imagine how medical education will evolve over the next 60+ years, we are cautiously optimistic that with great intention, the medical education community will realize rapid and significant transformations that benefit our learners, ourselves, and our patients. This includes new ideas for what it means to be an educator or a doctor, regardless of setting or specialty.",
+     "zh": "尽管我们无法想象未来 60 多年的医学教育将如何发展，但我们谨慎乐观地认为，只要有远大的愿望，医学教育界将实现快速而重大的转变，造福于我们的学习者、我们自己和我们的患者。这包括关于成为一名教育者或医生意味着什么的新想法，无论环境或专业如何。"
+    },
+    {
+     "k": "p",
+     "en": "We also recognize that some individuals and communities have raised concerns about the use of AI and have chosen to limit personal use. These perspectives are worthy of respect, inquiry, and dialogue as we continue to learn more about these technologies.",
+     "zh": "我们还认识到，一些个人和社区对人工智能的使用提出了担忧，并选择限制个人使用。随着我们不断了解这些技术，这些观点值得尊重、探究和对话。"
+    },
+    {
+     "k": "p",
+     "en": "We encourage caution and look forward to continuing to work across the community of academic medicine and beyond as we advance medical education and health care, and we reimagine the role of educator, learner, and doctor.",
+     "zh": "我们鼓励谨慎行事，并期待继续在学术医学界及其他领域开展工作，推进医学教育和医疗保健，并重新构想教育者、学习者和医生的角色。"
+    },
+    {
+     "k": "p",
+     "en": "Lisa D. Howley, Ph.D., is the senior director for transforming medical education at the Association of American Medical Colleges. Alison J. Whelan, M.D., is the AAMC’s chief academic officer.",
+     "zh": "Lisa D. Howley 博士是美国医学院协会医学教育转型高级总监。 Alison J. Whelan 医学博士是 AAMC 的首席学术官。"
+    },
+    {
+     "k": "p",
+     "en": "The First Opinion series on the future of medical school will run through early 2027.",
+     "zh": "关于医学院未来的第一意见系列将持续到 2027 年初。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "11d59ac68d",
+   "topic": "bio",
+   "url": "https://www.statnews.com/2026/12/30/broken-us-healthcare-explained-8-charts-stat-series-out-of-pocket-out-of-reach/?utm_campaign=rss",
+   "source": "STAT",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/OOPOOR_Wordpress_ChartImagev3-1024x576.jpg",
+   "lang": "en",
+   "score": 1.551,
+   "status": "full",
+   "title_en": "8 charts that show just how broken the U.S. health insurance system really is",
+   "title_zh": "8 张图表显示美国医疗保险体系到底有多糟糕",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Health insurance premiums for America’s workers and businesses have soared faster than wages and inflation over the past 40 years. The premium hikes that employers paid for 2026 are the highest in the 16 years since the Affordable Care Act was passed.",
+     "zh": "过去 40 年来，美国工人和企业的健康保险保费飙升速度超过了工资和通货膨胀。雇主为 2026 年支付的保费涨幅是自《平价医疗法案》通过以来 16 年来最高的。"
+    },
+    {
+     "k": "p",
+     "en": "STAT’s series, “Out of Pocket, Out of Reach,” probes how America’s employer-based health insurance system — the dominant form of coverage for people younger than 65 — continues to crumble in slow motion.",
+     "zh": "STAT 的系列节目《自掏腰包，遥不可及》探讨了美国以雇主为基础的医疗保险体系（65 岁以下人群的主要保险形式）如何继续缓慢崩溃。"
+    },
+    {
+     "k": "p",
+     "en": "These charts capture the big-picture trends and the reasons behind the affordability problems.",
+     "zh": "这些图表反映了总体趋势以及负担能力问题背后的原因。"
+    },
+    {
+     "k": "h",
+     "en": "1. The explosion in premiums",
+     "zh": "1. 保费爆炸式增长"
+    },
+    {
+     "k": "p",
+     "en": "Federal data show that the amount of money employers and workers put toward health insurance premiums has vastly outstripped inflation. Health insurance feels more expensive because it is, by a large amount. And it’s why getting your family health insurance through a job costs as much as buying a new Toyota Corolla, every year.",
+     "zh": "联邦数据显示，雇主和工人支付健康保险费的金额远远超过了通货膨胀率。健康保险感觉更贵，因为它的金额很大。这就是为什么每年通过工作获得家庭健康保险的费用与购买一辆新的丰田卡罗拉一样多。"
+    },
+    {
+     "k": "h",
+     "en": "2. Small employers are giving up",
+     "zh": "2. 小雇主正在放弃"
+    },
+    {
+     "k": "p",
+     "en": "Small business owners and workers feel this financial squeeze more than anyone because they don’t have the size to spread medical risk or negotiate better deals. The number of small companies offering health insurance is at an all-time low.",
+     "zh": "小企业主和工人比任何人都更感受到这种财务紧缩，因为他们没有足够的规模来分散医疗风险或谈判更好的交易。提供健康保险的小公司数量处于历史最低水平。"
+    },
+    {
+     "k": "h",
+     "en": "3. The out-of-pocket shift",
+     "zh": "3. 自付费用"
+    },
+    {
+     "k": "p",
+     "en": "In an effort to keep premiums in check, companies have moved workers and family members into plans that have higher deductibles, which require them to pay more money upfront before insurance kicks in. The average deductible across all workers now stands at almost $1,900, and it’s even higher for those at smaller businesses.",
+     "zh": "为了控制保费，公司将员工和家庭成员纳入了免赔额较高的计划，这要求他们在保险生效之前预先支付更多的钱。现在所有员工的平均免赔额接近 1,900 美元，对于小型企业的员工来说甚至更高。"
+    },
+    {
+     "k": "h",
+     "en": "4. The public sector problem",
+     "zh": "4. 公共部门问题"
+    },
+    {
+     "k": "p",
+     "en": "Governments and other public-sector employers are feeling this pressure more than most. They can’t raise revenue as easily as private businesses, which means health care has consumed more of their budgets over time.",
+     "zh": "政府和其他公共部门雇主比大多数雇主更感受到这种压力。他们无法像私营企业那样轻松增加收入，这意味着随着时间的推移，医疗保健消耗了他们更多的预算。"
+    },
+    {
+     "k": "h",
+     "en": "5. Drugs and outpatient care add pressure",
+     "zh": "5. 药物和门诊护理增加压力"
+    },
+    {
+     "k": "p",
+     "en": "Premiums reflect the prices paid by employers and their health insurers and the amount of care used by workers and family members. The biggest culprits for higher spending in commercial health plans over the past five years: prescription drugs and hospital outpatient services.",
+     "zh": "保费反映了雇主及其健康保险公司支付的价格以及工人和家庭成员使用的护理量。过去五年商业健康计划支出增加的最大罪魁祸首是处方药和医院门诊服务。"
+    },
+    {
+     "k": "h",
+     "en": "6. Not all care settings are the same",
+     "zh": "6. 并非所有护理环境都相同"
+    },
+    {
+     "k": "p",
+     "en": "Hospitals that own outpatient facilities command much higher prices than independent physician offices and surgery centers. Employers can pay three times as much, or more, for the same services in some instances.",
+     "zh": "拥有门诊设施的医院的价格比独立的医生办公室和手术中心高得多。在某些情况下，雇主可以为相同的服务支付三倍甚至更多的费用。"
+    },
+    {
+     "k": "h",
+     "en": "7. Costs increase steadily across all types of care",
+     "zh": "7. 各类护理的成本稳步增加"
+    },
+    {
+     "k": "p",
+     "en": "Health care spending among those with employer-based insurance has risen sharply over the past five years, reflecting how more people are using more care in a system that charges higher prices than most places in the world.",
+     "zh": "过去五年来，拥有雇主保险的人的医疗保健支出急剧上升，反映出越来越多的人在一个比世界上大多数地方收费更高的系统中使用更多的医疗服务。"
+    },
+    {
+     "k": "h",
+     "en": "8. Commercial versus Medicare payments",
+     "zh": "8. 商业支付与医疗保险支付"
+    },
+    {
+     "k": "p",
+     "en": "Hospitals represent the largest chunk of spending for all health insurance programs, including those sponsored by employers. Medicare, the government program covering adults who are 65 and older and people with disabilities, often pays half as much as commercial insurers and employers for the same services.",
+     "zh": "医院是所有健康保险计划支出的最大部分，包括雇主赞助的计划。医疗保险是覆盖 65 岁及以上成年人和残疾人的政府计划，对于相同服务，其支付的费用通常是商业保险公司和雇主的一半。"
+    },
+    {
+     "k": "p",
+     "en": "STAT’s coverage of the soaring costs of health insurance for workers and employers is supported by a grant from the Commonwealth Fund. Our financial supporters are not involved in any decisions about our journalism.",
+     "zh": "STAT 对工人和雇主不断飙升的医疗保险费用的承保得到了联邦基金的拨款支持。我们的财务支持者不参与有关我们新闻业的任何决定。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "e8489d1ec8",
+   "topic": "ai",
+   "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+   "source": "nytimes.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.845,
+   "status": "excerpt",
+   "title_en": "SpaceX used Anthropic AI to train Grok",
+   "title_zh": "SpaceX 使用 Anthropic AI 训练 Grok",
+   "blocks": [
+    {
+     "k": "p",
+     "en": ",",
+     "zh": ","
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
