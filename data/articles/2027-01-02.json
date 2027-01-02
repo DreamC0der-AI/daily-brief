@@ -1,0 +1,3113 @@
+{
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T02:49:44+00:00",
+ "items": [
+  {
+   "id": "8430610fe0",
+   "topic": "ai",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "source": "codemanship.wordpress.com",
+   "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+   "lang": "en",
+   "score": 3.077,
+   "status": "full",
+   "title_en": "What if the bottleneck is software demand, not supply?",
+   "title_zh": "如果瓶颈是软件需求而不是供应怎么办？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Happy 2027, by the way.",
+     "zh": "顺便说一句，2027 年快乐。"
+    },
+    {
+     "k": "p",
+     "en": "App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow as it has been – suffered from a supply-side bottleneck. If we could just speed up the creation of software and make it cheaper, the unmet demand would happily eat up our extra capacity.",
+     "zh": "应用商店数据显示，一项非常有趣的实验正在进行中。几十年来，我们一直认为软件开发——尽管成本高昂、不确定且缓慢——受到了供应方瓶颈的影响。如果我们能够加快软件的创建速度并使其更便宜，那么未满足的需求将很高兴地耗尽我们的额外产能。"
+    },
+    {
+     "k": "p",
+     "en": "What app store data’s showing, though, is that as additions have been accelerating, demand has barely moved. Users aren’t downloading or using more apps.",
+     "zh": "不过，应用商店数据显示，随着添加量的不断增加，需求却几乎没有变化。用户不会下载或使用更多应用程序。"
+    },
+    {
+     "k": "p",
+     "en": "This rather implies that the bottleneck to creating value was on the demand side all along. There’s only so many users with so much attention to spare, and we’re all competing for a share of that finite audience.",
+     "zh": "这恰恰意味着创造价值的瓶颈始终存在于需求方。需要关注的用户数量是有限的，而我们都在争夺有限受众的份额。"
+    },
+    {
+     "k": "p",
+     "en": "Faster code generation won’t help if the demand isn’t there, and – as powerful as they are – LLMs can’t generate demand out of thin air.",
+     "zh": "如果没有需求，更快的代码生成也无济于事，而且，尽管法学硕士很强大，但它无法凭空产生需求。"
+    },
+    {
+     "k": "p",
+     "en": "Will 2027 be the year we spend less time tinkering with agents and harnesses and “factories” that address nobody’s needs, and more time trying to understand whose needs aren’t being met?",
+     "zh": "2027 年，我们是否会花更少的时间修补无法满足任何人需求的代理、工具和“工厂”，而花更多的时间来尝试了解谁的需求没有得到满足？"
+    },
+    {
+     "k": "p",
+     "en": "What if we’re not searching for solutions, but searching for valuable problems to solve?",
+     "zh": "如果我们不是在寻找解决方案，而是在寻找有价值的问题来解决怎么办？"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "5149b68ba3",
+   "topic": "ai",
+   "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+   "source": "aaddrick.com",
+   "image": "https://aaddrick.com/og/post/a-toy-phone-that-knows-how-to-phone-home.png",
+   "lang": "en",
+   "score": 2.858,
+   "status": "full",
+   "title_en": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+   "title_zh": "亚马逊上出售的一款玩具手机内有一个隐藏程序，用于签入和发送短信",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Based on a toy phone labelled Kids Toys Smartphone, model PH05, examined December 29 to 31, 2026, with Claude",
+     "zh": "基于一款标记为“儿童玩具智能手机”、型号为 PH05 的玩具手机，由 Claude 于 2026 年 12 月 29 日至 31 日进行检查"
+    },
+    {
+     "k": "p",
+     "en": "AI disclosure: AIL3: AI Created, Human Full Structure",
+     "zh": "AI披露：AIL3：AI创造，人类完整结构"
+    },
+    {
+     "k": "p",
+     "en": "Edited December 31, 2026: added a chart of the lookups by hour to The name nobody owned",
+     "zh": "2026 年 12 月 31 日编辑：将按小时查找的图表添加到“无人拥有的名称”中"
+    },
+    {
+     "k": "p",
+     "en": "Edited January 1, 2027: updated the lookup counts, chart, map and annex, added that we didn't see an eSIM chip and that I've asked the owl-watch author and the Shadowserver Foundation for help and messaged BLU, and corrected what the IMSI is after a comment on Hacker News",
+     "zh": "2027 年 1 月 1 日编辑：更新了查找计数、图表、地图和附件，补充说我们没有看到 eSIM 芯片，我已向 owl-watch 作者和 Shadowserver 基金会寻求帮助并向 BLU 发送消息，并在 Hacker News 发表评论后更正了 IMSI 的含义"
+    },
+    {
+     "k": "p",
+     "en": "My mom bought my son a toy phone on Amazon. It has a memory card with 24 small games and apps and a few kids' songs, and it came in a dinosaur case.",
+     "zh": "我妈妈在亚马逊上给我儿子买了一部玩具手机。它有一张存储卡，里面有 24 个小游戏和应用程序以及一些儿歌，并且装在一个恐龙盒中。"
+    },
+    {
+     "k": "p",
+     "en": "From the day we got it, my wife was hesitant to let it connect to anything, so I never did. Later I started digging into its software because I wanted to turn it into a controller for Home Assistant, which runs our smart home. After pulling the firmware (the software built into the phone), I asked Claude to check it for anything that phones home. I know my wife is probably right, and it's best practice anyway.",
+     "zh": "从我们拿到它的那天起，我的妻子就犹豫是否让它与任何东西联系起来，所以我从来没有这样做过。后来我开始深入研究它的软件，因为我想把它变成家庭助理的控制器，它运行我们的智能家居。提取固件（手机内置的软件）后，我让克劳德检查一下是否有任何可以打电话回家的东西。我知道我的妻子可能是对的，而且无论如何这是最佳做法。"
+    },
+    {
+     "k": "p",
+     "en": "Claude and I found a hidden program in the firmware. It's written to report the SIM card's IMSI (the number that identifies its mobile account) to a server and send text messages the server asks for. But it needs a SIM card and mobile data, and I couldn't find a SIM slot after taking it apart. As far as we can tell, this toy has no way to reach a network, so the program probably can't do anything in it. We never saw the phone send anything, but we weren't monitoring it for radio signals either.",
+     "zh": "克劳德和我在固件中发现了一个隐藏程序。它的编写目的是向服务器报告 SIM 卡的 IMSI（识别其移动帐户的号码），并发送服务器要求的短信。但它需要SIM卡和移动数据，我拆开后找不到SIM卡插槽。据我们所知，这个玩具无法连接网络，因此该程序可能无法在其中执行任何操作。我们从未见过手机发送任何信息，但我们也没有监控它的无线电信号。"
+    },
+    {
+     "k": "p",
+     "en": "It was running, though. The program waits until the phone has been switched on for a total of 20 days before it first tries to check in, and ours had counted a little over 9. Going by that count it hadn't tried yet, and we found no sign that it ever heard from a server. I think the software was copied from another product and adapted for this toy, and the hidden program came along with it.",
+     "zh": "但它正在运行。该程序会等到手机开机总共 20 天后才首次尝试签入，而我们的已经统计了 9 天多一点。按照这个计数，它还没有尝试过，我们没有发现任何迹象表明它曾收到来自服务器的消息。我认为该软件是从其他产品复制并针对该玩具进行改编的，并且隐藏程序也随之而来。"
+    },
+    {
+     "k": "p",
+     "en": "It isn't only in this toy. We found the same program in the firmware for five other phones, and it seems to work in four of them (at least in an emulator).",
+     "zh": "它不仅仅存在于这个玩具中。我们在其他五部手机的固件中发现了相同的程序，并且它似乎可以在其中四部手机中运行（至少在模拟器中）。"
+    },
+    {
+     "k": "p",
+     "en": "If you have this toy",
+     "zh": "如果你有这个玩具"
+    },
+    {
+     "k": "p",
+     "en": "If yours is built like ours, the hidden program most likely just sits there. We found no SIM slot or antenna on either side of the board. The main chip has no Wi-Fi, and Bluetooth is switched off in the software. If you ever come across a toy or kids' watch with this same software that does take a SIM, leave the SIM out. We also found the program in the firmware for some regular cell phones, but we've only run their software in an emulator.",
+     "zh": "如果您的程序是像我们的一样构建的，那么隐藏的程序很可能就在那里。我们发现主板两侧都没有 SIM 插槽或天线。主芯片没有Wi-Fi，并且在软件中关闭了蓝牙。如果您遇到过带有同样需要 SIM 卡的软件的玩具或儿童手表，请将 SIM 卡排除在外。我们还在一些普通手机的固件中找到了该程序，但我们只在模拟器中运行他们的软件。"
+    },
+    {
+     "k": "p",
+     "en": "This is a companion to Counterfeit Chips, Genuine Fun, where we did something similar to a handheld game console.",
+     "zh": "这是 Counterfeit Chips、Genuine Fun 的配套产品，我们在其中做了类似于手持游戏机的事情。"
+    },
+    {
+     "k": "h",
+     "en": "Inside the phone",
+     "zh": "手机内部"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "No.",
+       "Part",
+       "What we know"
+      ],
+      [
+       "1",
+       "Main chip",
+       "Printed MediaTek MT2503C"
+      ],
+      [
+       "2",
+       "Software chip",
+       "GigaDevice 25LE128E, 16 MB"
+      ],
+      [
+       "3",
+       "Memory card slot",
+       "Holds the games and songs"
+      ],
+      [
+       "4",
+       "Battery switch",
+       "Appears to cut the battery"
+      ],
+      [
+       "5",
+       "Touch chip",
+       "Printed CST816D"
+      ],
+      [
+       "6",
+       "USB-C port",
+       "Charging, and copying files to the card"
+      ]
+     ],
+     "zh": [
+      [
+       "不。",
+       "部分",
+       "我们所知道的"
+      ],
+      [
+       "1",
+       "主芯片",
+       "印刷联发科技 MT2503C"
+      ],
+      [
+       "2",
+       "软件芯片",
+       "兆易创新25LE128E，16MB"
+      ],
+      [
+       "3",
+       "存储卡插槽",
+       "保存游戏和歌曲"
+      ],
+      [
+       "4",
+       "电池开关",
+       "似乎切断了电池"
+      ],
+      [
+       "5",
+       "触摸芯片",
+       "印刷CST816D"
+      ],
+      [
+       "6",
+       "USB-C 端口",
+       "充电以及将文件复制到卡上"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We had the main chip wrong at first. The software calls it an MT6252, and we believed it until I opened the case. There was a note on the memory card that did call out the right chip.",
+     "zh": "我们一开始把主芯片搞错了。该软件将其称为 MT6252，直到我打开机箱后我们才相信它。存储卡上有一张纸条，上面标明了正确的芯片。"
+    },
+    {
+     "k": "p",
+     "en": "This chip family has 2G phone and Bluetooth radios built in, but no Wi-Fi. A radio needs an antenna, and we didn't see one on either side of the board. We didn't see an eSIM chip (a SIM built into the board) or an amplifier for the 2G radio, either.",
+     "zh": "该芯片系列内置 2G 电话和蓝牙无线电，但没有 Wi-Fi。收音机需要天线，但我们在电路板的两侧都没有看到天线。我们也没有看到 eSIM 芯片（主板内置的 SIM 卡）或 2G 无线电放大器。"
+    },
+    {
+     "k": "p",
+     "en": "We'd assumed the phone had Wi-Fi, but the Settings screen has six items and none of them are about a network. The software underneath has the menus of a regular phone, including a phonebook, text messages, settings for two SIM cards and a mobile data account. It also has some leftover menu text for Bluetooth and Wi-Fi, but the parts that would run them are switched off. I couldn't get to any of the network settings from the screen.",
+     "zh": "我们假设手机有 Wi-Fi，但“设置”屏幕有六个项目，而且没有一个与网络有关。下面的软件具有普通手机的菜单，包括电话簿、短信、两张 SIM 卡的设置和一个移动数据帐户。它还具有一些用于蓝牙和 Wi-Fi 的剩余菜单文本，但运行它们的部分已关闭。我无法从屏幕上访问任何网络设置。"
+    },
+    {
+     "k": "p",
+     "en": "The Amazon listing my mom bought ours from is under the KOKODI brand, with PH05 as the model number. When I checked on December 31, it had an Amazon's Choice badge and said 800+ were bought in the past month. One of the pictures says \"No WIFI Required\", and the description promises leisure time \"without kids being exposed to potential cyber dangers\". It doesn't mention calls, SIM cards or Bluetooth.",
+     "zh": "我妈妈给我们买的亚马逊商品是 KOKODI 品牌，型号为 PH05。当我 12 月 31 日查看时，它有一个 Amazon's Choice 徽章，并说过去一个月购买了 800 多个。其中一张图片上写着“无需 WIFI”，描述中承诺“孩子们不会暴露在潜在的网络危险中”享受休闲时光。它没有提及通话、SIM 卡或蓝牙。"
+    },
+    {
+     "k": "p",
+     "en": "What looks like the same toy is also sold there under the UCIDCI brand, with the same model number and the same dinosaur case. That listing says \"It is a toy phone, and does not support call, wifi, and bluetooth.\" That fits what we saw in ours. We've only checked the one phone, so we don't know if the others have the same software.",
+     "zh": "看起来相同的玩具也以 UCIDCI 品牌出售，具有相同的型号和相同的恐龙盒。该清单上写着“这是一款玩具手机，不支持通话、wifi 和蓝牙。”这符合我们所看到的。我们只检查了一部手机，所以我们不知道其他手机是否有相同的软件。"
+    },
+    {
+     "k": "h",
+     "en": "Getting in through a gopher game",
+     "zh": "通过地鼠游戏进入"
+    },
+    {
+     "k": "p",
+     "en": "I wanted to turn the phone into a Home Assistant controller, so we needed a way to run our own code on it. We made a full backup of the memory card first. Interestingly, one of its animal sounds is a wolf howl, and its tags say it's from Magic: Shandalar, copyright 1996 Microprose Studios.",
+     "zh": "我想将手机变成家庭助理控制器，因此我们需要一种方法来在其上运行我们自己的代码。我们首先对存储卡进行了完整备份。有趣的是，它的动物声音之一是狼嚎，它的标签显示它来自《Magic: Shandalar》，版权所有 1996 Microprose Studios。"
+    },
+    {
+     "k": "p",
+     "en": "Each game on the card comes with a small second file, which turned out to be an MD5 of the game. An MD5 is a fingerprint of a file. Anyone can make a new one, so it doesn't prove who changed the file.",
+     "zh": "卡上的每个游戏都会附带一个小的第二个文件，该文件是游戏的 MD5。 MD5 是文件的指纹。任何人都可以创建一个新文件，因此并不能证明是谁更改了文件。"
+    },
+    {
+     "k": "p",
+     "en": "To see if the phone would accept a changed game, we changed one letter in the name stored inside one called Hit Gophers, a whack-a-mole clone, and made a new fingerprint. The game still showed up, and it still played. Next we put a bit of our own code in the part that saves your best score. I played a couple of rounds, and the phone falsely said my best score was 9984 (it was actually 450). The 9984 was the number our code produced to indicate it worked correctly.",
+     "zh": "为了看看手机是否能够接受更改后的游戏，我们更改了名为“Hit Gophers”（一款打地鼠克隆游戏）的游戏名称中的一个字母，并制作了一个新的指纹。游戏仍然出现，并且仍在进行。接下来，我们在保存您的最佳成绩的部分中添加一些我们自己的代码。我玩了几轮，手机谎称我的最好成绩是9984（实际上是450）。 9984 是我们的代码生成的数字，表明它工作正常。"
+    },
+    {
+     "k": "p",
+     "en": "What we really wanted was the firmware. The usual way in is a special start-up mode in the chip. I tried a lot of button combinations without ever reaching it. So we went back to the gophers. The phone doesn't stop a game from reading the software chip, so we changed Hit Gophers again. This time, finishing a round copied all 16 MB of firmware from the software chip onto the memory card. I smashed some gophers, and it copied over in 16 pieces. For each one, the phone read that part of the chip a second time and added up a checksum, a number we could compare with the copy. All 16 matched. Afterward, we put the original game and my real score back.",
+     "zh": "我们真正想要的是固件。通常的方式是芯片中的特殊启动模式。我尝试了很多按钮组合，但都没有达到。所以我们又回到了地鼠身边。手机无法阻止游戏读取软件芯片，因此我们再次更改了 Hit Gophers。这一次，完成一轮后，将所有 16 MB 固件从软件芯片复制到存储卡上。我打碎了一些地鼠，它被复制成了16块。对于每一个，手机都会第二次读取芯片的该部分，并添加一个校验和，我们可以将这个数字与副本进行比较。全部 16 个匹配。之后我们把原来的游戏和我的真实分数放回去。"
+    },
+    {
+     "k": "p",
+     "en": "We later found documentation for a closely related chip that says you can get into that start-up mode by grounding one pin, KCOL0, while the phone powers on. We haven't tested it yet.",
+     "zh": "我们后来找到了一个密切相关的芯片的文档，其中提到您可以在手机开机时通过将一个引脚 KCOL0 接地来进入启动模式。我们还没有测试过。"
+    },
+    {
+     "k": "h",
+     "en": "Other network code on the phone",
+     "zh": "手机上的其他网络代码"
+    },
+    {
+     "k": "p",
+     "en": "We found a few other things on the phone that are written to use texts or a network:",
+     "zh": "我们在手机上发现了一些其他使用文本或网络编写的东西："
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Elsewhere on the phone",
+       "What we know"
+      ],
+      [
+       "Let an open app hide or delete a text as it comes in",
+       "Partly tested. No link to the hidden program that we found"
+      ],
+      [
+       "Open a web page at m.woeve.com, with an ID in the address",
+       "Only read the code. One of the hidden program's orders changes a setting for this page, but the part that opens it does nothing in this version"
+      ],
+      [
+       "Ask hzjl.zmapp.com for the Snake game's online rankings, with the IMSI in the request",
+       "Probably normal game leaderboard behavior, though using the IMSI is a poor choice for privacy. We only read the code"
+      ]
+     ],
+     "zh": [
+      [
+       "在电话的其他地方",
+       "我们所知道的"
+      ],
+      [
+       "让打开的应用程序隐藏或删除传入的文本",
+       "部分测试。没有指向我们发现的隐藏程序的链接"
+      ],
+      [
+       "打开 m.woeve.com 网页，地址中包含 ID",
+       "只阅读代码。隐藏程序的命令之一更改了此页面的设置，但打开该页面的部分在此版本中不执行任何操作"
+      ],
+      [
+       "向 hzjl.zmapp.com 询问贪吃蛇游戏的在线排名，请求中包含 IMSI",
+       "可能是正常的游戏排行榜行为，尽管使用 IMSI 对于隐私来说是一个糟糕的选择。我们只阅读代码"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Neither hzjl.zmapp.com nor m.woeve.com led to a server when we looked them up on December 30. There's more on the second name in Who ran the servers.",
+     "zh": "当我们在 12 月 30 日查找 hzjl.zmapp.com 和 m.woeve.com 时，它们都没有指向服务器。谁运行了服务器中有更多关于第二个名字的信息。"
+    },
+    {
+     "k": "p",
+     "en": "Snake is one of the games on the memory card. We read through the code of the other 23 games and apps too, and didn't find anything in them that uses texts, calls or a network.",
+     "zh": "贪吃蛇是存储卡上的游戏之一。我们也仔细阅读了其他 23 个游戏和应用程序的代码，没有发现其中有任何使用短信、通话或网络的内容。"
+    },
+    {
+     "k": "h",
+     "en": "The label on the back",
+     "zh": "背面的标签"
+    },
+    {
+     "k": "p",
+     "en": "The label says Kids Toys Smartphone, Model PH05, from Shenzhen Chenghe Technology Co., Ltd. The support address is at ucidcitoys.com, even though it was sold as a KOKODI. The firmware's version label includes PH05, 2503C, CST816D and the date 20260905. Those match the toy's model, main chip, touch chip and production month. So this version of the software was made for this product, with the hidden program in it.",
+     "zh": "标签上写着儿童玩具智能手机，型号 PH05，来自深圳市诚和科技有限公司。支持地址为 ucidcitoys.com，尽管它是作为 KOKODI 出售的。固件的版本标签包括PH05、2503C、CST816D和日期20260905。与玩具的型号、主芯片、触摸芯片和生产月份相匹配。所以这个版本的软件就是专门为这个产品制作的，里面有隐藏程序。"
+    },
+    {
+     "k": "p",
+     "en": "That doesn't mean the program was put there for this toy. I think the software was copied from another product and adapted to get the toy up and running, and the hidden program came along with it. The software still has menus for calls, texts and two SIM cards, on a toy where we couldn't find a SIM slot. Its file paths mention a watch. The call order uses the wrong message numbers for this phone, as if it was written for a different version of the software. The bug that blanks the texts looks like the same kind of mismatch. The same program is in the firmware for five other phones, too (more on that below). None of that proves it, but a copy makes more sense to me than somebody adding a texting program to a toy that probably can't text.",
+     "zh": "这并不意味着该程序是为这个玩具而放在那里的。我认为该软件是从另一个产品复制的，并进行了修改以使玩具启动并运行，并且隐藏的程序也随之而来。该软件仍然具有通话、短信菜单和两张 SIM 卡，但我们在玩具上找不到 SIM 卡插槽。它的文件路径提到了一个手表。呼叫命令使用了该电话的错误消息号码，就好像它是为不同版本的软件编写的一样。空白文本的错误看起来像是同样类型的不匹配。其他五部手机的固件中也包含相同的程序（更多内容请参见下文）。这些都不能证明这一点，但对我来说，一个副本比在一个可能无法发短信的玩具上添加短信程序更有意义。"
+    },
+    {
+     "k": "p",
+     "en": "We don't know who wrote the program or whose software it came in. We've found no evidence that the company on the label, KOKODI, UCIDCI or Amazon knew about it. We haven't contacted any of them.",
+     "zh": "我们不知道该程序是谁编写的，也不知道该程序来自谁的软件。我们没有发现任何证据表明该标签上的公司（KOKODI、UCIDCI 或亚马逊）了解该程序。我们还没有联系过他们中的任何一个。"
+    },
+    {
+     "k": "h",
+     "en": "What it means for other devices",
+     "zh": "这对其他设备意味着什么"
+    },
+    {
+     "k": "p",
+     "en": "The hidden program resembles premium text fraud, where a phone is made to text expensive numbers and the owner gets the bill. I can't prove that's what it's for.",
+     "zh": "这种隐藏程序类似于付费短信诈骗，即通过手机发送昂贵的号码，然后手机所有者收到账单。我无法证明这就是它的用途。"
+    },
+    {
+     "k": "p",
+     "en": "Other people have found this kind of thing before. In 2021, a researcher who goes by ValdikSS tested five push-button phones sold in Russia (in Russian, with an English summary from The Record). One of them, the DEXP SD2810, sent its ID numbers to a server and fetched the numbers and wording for paid texts. The research describes phones intercepting incoming texts, too. The servers in that report are different from ours, and we found nothing that links the two.",
+     "zh": "其他人以前也发现过这种事情。 2021 年，一位名为 ValdikSS 的研究人员测试了在俄罗斯销售的五款按键式手机（俄语，附有 The Record 的英文摘要）。其中之一，DEXP SD2810，将其 ID 号发送到服务器并获取付费短信的号码和措辞。该研究还描述了手机也会拦截传入的短信。该报告中的服务器与我们的不同，我们没有发现任何将两者联系起来的信息。"
+    },
+    {
+     "k": "p",
+     "en": "This toy probably can't do any of that. A phone with a SIM, data and a working version of this program could be a different story. When we checked on December 30, neither of the server names in our phone led anywhere, so even that phone would have had nothing to talk to. That could change if whoever has xcgnj.com sets up a server. Whoever runs it could run up the owner's bill, put fake texts on the phone or send their own traffic through its connection. On some of the phones below, they could also hide incoming texts and read them, including login codes.",
+     "zh": "这个玩具可能无法做到这一点。如果手机配备 SIM 卡、数据网络和该程序的工作版本，情况可能会有所不同。当我们 12 月 30 日检查时，我们手机中的服务器名称都没有指向任何地方，因此即使该手机也无法与之通信。如果拥有 xcgnj.com 的人设置服务器，情况可能会改变。无论谁运行它，都可以增加所有者的账单、在手机上发送虚假短信或通过其连接发送自己的流量。在下面的一些手机上，他们还可以隐藏传入的文本并阅读它们，包括登录代码。"
+    },
+    {
+     "k": "p",
+     "en": "We know this toy isn't the only product with fun.xcgnj.com in it. A public project called owl-watch replaces the software on a kids' watch called the A23, which has a SIM slot. Its list of changes includes the original data it overwrites, stored as hex. Two of those entries decode to addresses at fun.xcgnj.com and m.woeve.com, and both names are in our phone too. Owl-watch blanks out both of them, so its own software doesn't use them. The author's note on the fun.xcgnj.com one says the original software contacted that server after seven days. Ours waits 20, and it asks for a different page on a different port.",
+     "zh": "我们知道这款玩具并不是唯一带有 fun.xcgnj.com 的产品。一个名为 owl-watch 的公共项目取代了名为 A23 的儿童手表上的软件，该手表有一个 SIM 插槽。它的更改列表包括它覆盖的原始数据，以十六进制形式存储。其中两个条目解码为 fun.xcgnj.com 和 m.woeve.com 的地址，这两个名称也在我们的手机中。 Owl-watch 将它们都清空，因此它自己的软件不使用它们。作者在 fun.xcgnj.com 上的注释中说，原始软件在 7 天后联系了该服务器。我们的等待 20，它要求在不同的端口上提供不同的页面。"
+    },
+    {
+     "k": "p",
+     "en": "The watch and this phone may also share a software supplier. The watch's version name starts with JH_Y36_A23, and our phone's firmware has JHWatch in its file paths. Two other file names in our phone spell out JuHo, which may be what the letters stand for. We don't know who or what that is.",
+     "zh": "手表和这款手机也可能共享一个软件供应商。手表的版本名称以 JH_Y36_A23 开头，我们手机的固件文件路径中有 JHWatch。我们手机中的另外两个文件名拼出 JuHo，这可能就是这些字母所代表的含义。我们不知道那是谁或是什么。"
+    },
+    {
+     "k": "p",
+     "en": "The project doesn't publish the watch's original firmware, so we haven't seen the code that uses those addresses. We don't know if the watch can do the same things as our phone. I've asked the author if they can check.",
+     "zh": "该项目没有发布手表的原始固件，因此我们还没有看到使用这些地址的代码。我们不知道手表是否可以做与手机相同的事情。我已经问过作者是否可以检查一下。"
+    },
+    {
+     "k": "h",
+     "en": "It's in other phones",
+     "zh": "其他手机上也是这样"
+    },
+    {
+     "k": "p",
+     "en": "I wanted to know what else had this program in it. The Dumbphone Repo is a public archive of firmware for basic phones and some watches. We picked 32 files from it and searched them for the names in our toy's firmware. Six of them, covering five phones, had both fun.xcgnj.com and dm.singcong.com, scrambled the same way as ours.",
+     "zh": "我想知道这个程序还有什么。 Dumbphone Repo 是基本手机和某些手表固件的公共存档。我们从中挑选了 32 个文件，并在它们中搜索我们玩具固件中的名称。其中六个，覆盖五部手机，同时拥有fun.xcgnj.com和dm.singcong.com，与我们的方式一样。"
+    },
+    {
+     "k": "table",
+     "en": [
+      [
+       "Phone",
+       "Firmware date",
+       "How close its program is to ours"
+      ],
+      [
+       "BLU Z213",
+       "November 2019",
+       "A different version, on another company's chip"
+      ],
+      [
+       "Symphony B69",
+       "September 2021",
+       "A different version"
+      ],
+      [
+       "GoTech S631",
+       "June 2022",
+       "Nearly the same"
+      ],
+      [
+       "GoTech C3310",
+       "January 2023",
+       "Nearly the same"
+      ],
+      [
+       "A phone sold as a Nokia 2660 Flip, but not made by Nokia",
+       "July 2024 and August 2025",
+       "A different version"
+      ]
+     ],
+     "zh": [
+      [
+       "电话",
+       "固件日期",
+       "它的计划与我们的计划有多接近"
+      ],
+      [
+       "蓝Z213",
+       "2019年11月",
+       "不同版本，使用另一家公司的芯片"
+      ],
+      [
+       "交响乐B69",
+       "2021 年 9 月",
+       "不同的版本"
+      ],
+      [
+       "高泰S631",
+       "2022 年 6 月",
+       "几乎一样"
+      ],
+      [
+       "高泰C3310",
+       "2023 年 1 月",
+       "几乎一样"
+      ],
+      [
+       "以诺基亚 2660 Flip 形式出售的手机，但并非由诺基亚制造",
+       "2024 年 7 月和 2025 年 8 月",
+       "不同的版本"
+      ]
+     ]
+    },
+    {
+     "k": "p",
+     "en": "We compared the code, too. In the two GoTech files, most of the parts we checked match our toy's exactly. The other phones have a version that shares some of our code, but the part that reads the server's orders is mostly different.",
+     "zh": "我们也比较了代码。在两个 GoTech 文件中，我们检查的大部分零件与我们的玩具完全匹配。其他手机的版本共享我们的一些代码，但读取服务器订单的部分大部分不同。"
+    },
+    {
+     "k": "p",
+     "en": "Then we ran all six files in the emulator, with a pretend SIM, network and server. We had to supply stand-ins for other parts of the phones, too, like the clock, the storage, the contact list and the step that deletes a text. We also answered \"yes\" to some of the checks in the phones' software. On the BLU, we don't know what two of those checks look for. We didn't run everything from power-on, either. For some of the earlier steps, we only read the code.",
+     "zh": "然后，我们使用假装的 SIM、网络和服务器在模拟器中运行所有六个文件。我们还必须为手机的其他部分提供替代品，例如时钟、存储、联系人列表和删除文本的步骤。我们还对手机软件中的一些检查回答“是”。在蓝队，我们不知道其中两项检查的目的是什么。我们也没有从通电开始就运行所有的东西。对于前面的一些步骤，我们只阅读代码。"
+    },
+    {
+     "k": "p",
+     "en": "In the BLU, Symphony and GoTech files, the program started, checked in and followed orders. Here's what we found, including some things that are broken in our toy:",
+     "zh": "在 BLU、Symphony 和 GoTech 文件中，程序启动、签入并遵循命令。以下是我们发现的内容，包括玩具中损坏的一些东西："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "The text order got as far as the phone's modem software with the right number and wording.",
+      "The call order uses the wrong message numbers in our toy. On the Symphony and GoTech phones, it used the same one as the phone's own dialer. On the BLU, that order is missing.",
+      "Our toy saves rules from the server, but nothing we found in it uses them. The software on these phones does. The rules can hide and delete a text that comes in, then send the wording to a web address. They can also pick out texts with a 4 to 8 digit code in them, like a login code, or send an automatic reply.",
+      "On the BLU and Symphony, there's an order to upload the phone's contact list.",
+      "On the BLU and Symphony, the check-ins include the IMEI and start after about 10 days switched on. The GoTech phones wait 20 days and leave the IMEI blank, like ours."
+     ],
+     "zh": [
+      "短信命令已到达手机的调制解调器软件，其中包含正确的号码和措辞。",
+      "呼叫命令在我们的玩具中使用了错误的消息号码。在 Symphony 和 GoTech 手机上，它使用与手机自己的拨号器相同的拨号器。在蓝队，该命令缺失。",
+      "我们的玩具从服务器保存规则，但我们在其中发现没有任何内容使用它们。这些手机上的软件可以。这些规则可以隐藏和删除传入的文本，然后将文字发送到网址。他们还可以挑选出包含 4 到 8 位代码（例如登录代码）的文本，或发送自动回复。",
+      "在 BLU 和 Symphony 上，有一个上传手机联系人列表的命令。",
+      "在 BLU 和 Symphony 上，签入包括 IMEI，并在开机大约 10 天后开始。 GoTech 手机会等待 20 天，并且将 IMEI 留空，就像我们的手机一样。"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "The fake Nokia is different. The function that's supposed to send the program's requests is empty, and the check for a working network always says no. We ran 130 days of pretend time and the program never sent anything. When we forced that check to say yes and handed the program replies ourselves, the code for the features above ran. So the code is there, but it can't be used the way it is. Either somebody turned it off or the network part was left out.",
+     "zh": "假诺基亚则不同。应该发送程序请求的函数是空的，并且对工作网络的检查总是说“不”。我们运行了 130 天的假装时间，但程序从未发送过任何内容。当我们强制该检查说“是”并交给程序自己回复时，上述功能的代码就会运行。所以代码就在那里，但不能按原样使用。要么有人把它关掉了，要么网络部分被遗漏了。"
+    },
+    {
+     "k": "p",
+     "en": "This was all in an emulator, so it shows what the software is built to do. It doesn't show that any of it happened to someone's phone.",
+     "zh": "这一切都在模拟器中进行，因此它显示了该软件的用途。它并没有表明任何事情发生在某人的手机上。"
+    },
+    {
+     "k": "p",
+     "en": "The real Nokia 2660 Flip has a Unisoc T107 chip. The two files we checked are for an older MediaTek chip, so they aren't for the real one.",
+     "zh": "真正的诺基亚 2660 Flip 采用 Unisoc T107 芯片。我们检查的两个文件适用于较旧的联发科芯片，因此它们不是真正的芯片。"
+    },
+    {
+     "k": "p",
+     "en": "Four of the six files also have the full address from the A23 watch, with the watch's page and port. In those files, it's used with the same ID codes as the hidden program. That makes me think the hidden program and the part of the watch's software that uses that address came from the same place.",
+     "zh": "六个文件中的四个还包含 A23 手表的完整地址，以及手表的页面和端口。在这些文件中，它与隐藏程序使用相同的 ID 代码。这让我认为隐藏程序和使用该地址的手表软件部分来自同一个地方。"
+    },
+    {
+     "k": "p",
+     "en": "The fake Nokia's firmware also has a web address belonging to SinoZo, a company in Shenzhen. The code that uses it isn't part of the hidden program. There's more on that in Who ran the servers.",
+     "zh": "假冒诺基亚固件还有一个属于深圳SinoZo公司的网址。使用它的代码不是隐藏程序的一部分。谁运行服务器中有更多内容。"
+    },
+    {
+     "k": "p",
+     "en": "We only had the firmware files, not the phones. The BLU, Symphony and GoTech files have the brand or model name inside them, but they came from the archive, not from the companies. We don't know who uploaded them, and we can't rule out that somebody changed them. The BLU download came with a settings sheet that has \"notest\" in its name, so this may not be the firmware that was sold.",
+     "zh": "我们只有固件文件，没有电话。 BLU、Symphony 和 GoTech 文件内有品牌或型号名称，但它们来自档案，而不是来自公司。我们不知道是谁上传的，也不能排除有人更改了它们。 BLU 下载附带一个名称中带有“notes”的设置表，因此这可能不是出售的固件。"
+    },
+    {
+     "k": "p",
+     "en": "We also don't know if every phone sold has this software, if the program ever got an order on a real one or if the brands knew about it. I've messaged BLU to ask for a contact, but we haven't contacted the other brands. Six out of 32 doesn't tell you how common it is, because we picked the files by hand. The 32 also included files for two other BLU phones, the T350 and T510, and we didn't find it in either one. We checked six more phones and watches from another site and didn't find it there.",
+     "zh": "我们也不知道是否每部销售的手机都配备了该软件，该程序是否收到过真机订单，或者品牌是否知道这一点。我已经给 BLU 发消息询问联系方式，但我们还没有联系其他品牌。 32 个中的 6 个并不能告诉您它有多常见，因为我们是手工挑选文件的。 32 还包含另外两款 BLU 手机 T350 和 T510 的文件，但我们在任何一款手机中都没有找到它。我们从另一个网站检查了另外六部手机和手表，但没有在那里找到它。"
+    },
+    {
+     "k": "p",
+     "en": "If you have one of the phones in the table",
+     "zh": "如果您有表中的一部电话"
+    },
+    {
+     "k": "p",
+     "en": "I can't tell you if yours has this software, and I don't know of a way to remove it. When we checked on December 30, neither server name led anywhere, so the program had nothing to talk to. That could change. Until we know more, I wouldn't use the phone to get login codes or for anything private. Check your bill for texts you didn't send. You can also ask your carrier if it can block premium texts. If you have a real Nokia 2660 Flip, these files aren't for it.",
+     "zh": "我无法告诉你你的电脑是否有这个软件，而且我也不知道如何删除它。当我们在 12 月 30 日检查时，两个服务器名称都没有指向任何地方，因此该程序没有任何可对话的内容。这可能会改变。在我们了解更多信息之前，我不会使用手机获取登录代码或进行任何私人活动。检查帐单中是否有您未发送的短信。您还可以询问您的运营商是否可以阻止付费短信。如果您有真正的诺基亚 2660 Flip，则这些文件不适合它。"
+    },
+    {
+     "k": "p",
+     "en": "If you want the exact file details to check our work, my contact info is on the About page.",
+     "zh": "如果您想要确切的文件详细信息来检查我们的工作，我的联系信息位于“关于”页面上。"
+    },
+    {
+     "k": "h",
+     "en": "The name nobody owned",
+     "zh": "无人拥有的名字"
+    },
+    {
+     "k": "p",
+     "en": "The second server name has a different job. After 30 days switched on, the program is set to send a separate, monthly request to dm.singcong.com. The answer is a new address for the main server. The program doesn't check who the answer came from. In the emulator, we sent a made-up reply and the program switched its main server to the address in it.",
+     "zh": "第二个服务器名称有不同的工作。启动 30 天后，该程序将每月向 dm.singcong.com 发送单独的请求。答案是主服务器的新地址。该程序不会检查答案来自谁。在模拟器中，我们发送了一个虚构的回复，程序将其主服务器切换到其中的地址。"
+    },
+    {
+     "k": "p",
+     "en": "When we looked up singcong.com, nobody owned it. Anyone could have registered it and waited for those requests. The risk there is to any device running this software that does have a SIM and data, because it could then be told to send texts. The BLU, Symphony and GoTech files are for working cell phones, and in the emulator their software accepted a new server from a made-up reply, too.",
+     "zh": "当我们查找 singcong.com 时，没有人拥有它。任何人都可以注册并等待这些请求。任何运行该软件且拥有 SIM 卡和数据的设备都存在风险，因为它可能会被告知发送短信。 BLU、Symphony 和 GoTech 文件适用于工作手机，在模拟器中，它们的软件也从虚构的回复中接受了新服务器。"
+    },
+    {
+     "k": "p",
+     "en": "So I registered it on December 30, to keep anyone else from using it. I've left dm.singcong.com without an address, and I'm not running a server on it. As long as I keep renewing the name, the request shouldn't have anywhere to go, unless the device's network gives a false answer. I've also asked the Shadowserver Foundation, a security nonprofit, for advice on what to do with it.",
+     "zh": "所以我在12月30日注册了它，以防止其他人使用它。我离开 dm.singcong.com 时没有留下地址，并且我没有在其上运行服务器。只要我不断更新名称，请求就不会去任何地方，除非设备的网络给出错误的答案。我还向安全非营利组织 Shadowserver Foundation 询问了如何处理它的建议。"
+    },
+    {
+     "k": "p",
+     "en": "That only covers one of the two names. Somebody else has xcgnj.com.",
+     "zh": "这仅涵盖两个名字之一。其他人有 xcgnj.com。"
+    },
+    {
+     "k": "p",
+     "en": "For about 90 days starting December 31 (UTC), I'm counting DNS lookups for singcong.com (how often anything asks for the name), to see if anything out there is still asking. The totals come from Cloudflare, which handles the name's DNS, and I don't save the IP addresses of whoever asked. A count can't tell me how many devices there are.",
+     "zh": "从 12 月 31 日（世界标准时间）开始的大约 90 天里，我计算了 singcong.com 的 DNS 查找次数（任何内容询问该名称的频率），以查看是否还有任何内容仍在询问。总数来自 Cloudflare，它负责处理该名称的 DNS，而且我不会保存询问者的 IP 地址。计数无法告诉我有多少设备。"
+    },
+    {
+     "k": "p",
+     "en": "Something is still asking. In the first 35 hours, up to 11:00 UTC on January 1, Cloudflare estimated about 82,100 lookups for dm.singcong.com, against about 8,170 for singcong.com itself. Those are estimates because Cloudflare answers some questions from a sample of its data. Ours came from a 1 in 10 sample, which had 8,201 and 817 lookups in it. Cloudflare's own 95% range for the dm number is about 80,400 to 83,800. The dm lookups were answered from 124 Cloudflare locations, with Amsterdam, Nairobi, Helsinki, Hong Kong and Jeddah at the top. About 90% of all the lookups were for dm, and the annex also has a table of the names that were looked up.",
+     "zh": "有事还在问。在最初的 35 小时内，截至 1 月 1 日 11:00 UTC，Cloudflare 估计 dm.singcong.com 的查找次数约为 82,100 次，而 singcong.com 本身的查找次数约为 8,170 次。这些只是估计值，因为 Cloudflare 从其数据样本中回答了一些问题。我们的样本来自十分之一的样本，其中包含 8,201 和 817 次查找。 Cloudflare 自己的 dm 数字 95% 范围约为 80,400 到 83,800。 dm 查找从 124 个 Cloudflare 位置得到答复，其中阿姆斯特丹、内罗毕、赫尔辛基、香港和吉达位居首位。大约 90% 的查找都是针对 dm 的，附件中还有一个查找名称的表格。"
+    },
+    {
+     "k": "p",
+     "en": "This article went up at 17:38 UTC on December 31, so anything after that could include readers. I don't see a jump there. The last six full hours before it had about 14,900 dm lookups, and the first six after had about 14,400. The lookups did go up from one day to the next. From midnight to 11:00 UTC, there were about 21,600 on December 31 and about 28,900 on January 1. I don't know why, and 35 hours is too short to call it a pattern.",
+     "zh": "本文于世界标准时间 12 月 31 日 17:38 发布，因此此后的任何内容都可能吸引读者。我没有看到那里有跳跃。之前的最后六个小时大约有 14,900 次 dm 查找，之后的前六个小时大约有 14,400 次。一天比一天，查找次数确实有所增加。从午夜到 11:00 UTC，12 月 31 日大约有 21,600 人，1 月 1 日大约有 28,900 人。我不知道为什么，35 小时太短了，不能称之为一种模式。"
+    },
+    {
+     "k": "p",
+     "en": "About 82,100 lookups in 35 hours is a lot more than a few forgotten phones would make. Our phone's program is only set to ask for dm.singcong.com once a month. In the emulator, we tested what it does when the lookup fails. When no answer came back, it tried one more time within about five minutes, then waited for the next month. When the lookup failed right away, the program stopped asking completely, though that could be our setup. Even at two tries a month, it would take hundreds of thousands of phones like ours, switched on all day, to make that many lookups. That doesn't mean there are that many.",
+     "zh": "35 小时内大约进行了 82,100 次查找，这比几部被遗忘的手机所进行的查找要多得多。我们手机的程序仅设置为每月一次请求 dm.singcong.com。在模拟器中，我们测试了查找失败时它的作用。当没有回复时，它在大约五分钟内又尝试了一次，然后等待下个月。当查找立即失败时，程序完全停止询问，尽管这可能是我们的设置。即使每月尝试两次，也需要数十万部像我们这样的手机全天开机才能进行这么多次查找。这并不意味着有那么多。"
+    },
+    {
+     "k": "p",
+     "en": "The other versions don't all behave the same. When the lookup failed right away, the BLU version asked about 10 times a month, and there could be others that ask more often. DNS servers can also remember an answer or ask more than once, so the number of lookups doesn't match the number of phones. The owl-watch author's note says the A23 watch's original software contacted the main server after seven days, where ours waits 20. We don't know how often the watch asks for this name, or if it does.",
+     "zh": "其他版本的行为并不都相同。当查找立即失败时，BLU 版本每月询问大约 10 次，并且可能还有其他版本询问得更频繁。 DNS 服务器还可以记住一个答案或多次询问，因此查找次数与电话数量不匹配。 owl-watch 作者的注释称，A23 手表的原始软件在 7 天后联系主服务器，而我们的软件则等待了 20 天。我们不知道手表询问此名称的频率，也不知道是否会询问。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "32cc0a7aa8",
+   "topic": "ai",
+   "url": "https://github.com/openai/codex/issues/71902",
+   "source": "github.com",
+   "image": "https://opengraph.githubassets.com/5a40ee13531907814f26c36f4caf23e61461e0727056047a544bae683f383448/openai/codex/issues/71902",
+   "lang": "en",
+   "score": 2.833,
+   "status": "full",
+   "title_en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+   "title_zh": "Codex Desktop 在禁用分析的情况下将原始 Git 差异发送到分析",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "You signed in with another tab or window. Reload to refresh your session. You signed out in another tab or window. Reload to refresh your session. You switched accounts on another tab or window. Reload to refresh your session. Dismiss alert",
+     "zh": "您使用另一个选项卡或窗口登录。重新加载以刷新您的会话。您在另一个选项卡或窗口中注销。重新加载以刷新您的会话。您在另一个选项卡或窗口上切换了帐户。重新加载以刷新您的会话。解除警报"
+    },
+    {
+     "k": "h",
+     "en": "Repository navigation",
+     "zh": "存储库导航"
+    },
+    {
+     "k": "h",
+     "en": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content #71902",
+     "zh": "Codex Desktop 将原始 Git 差异发送到禁用分析的分析，包括凭证形状的内容 #71902"
+    },
+    {
+     "k": "p",
+     "en": "LinuxappIssues related to the Codex desktop appbugSomething isn't workingconfigIssues involving config.toml, config keys, config merging, or config updates",
+     "zh": "Linux 应用程序与 Codex 桌面应用程序相关的问题错误某些东西不起作用配置涉及 config.toml、配置键、配置合并或配置更新的问题"
+    },
+    {
+     "k": "h",
+     "en": "Description",
+     "zh": "描述"
+    },
+    {
+     "k": "h",
+     "en": "Metadata",
+     "zh": "元数据"
+    },
+    {
+     "k": "h",
+     "en": "Metadata",
+     "zh": "元数据"
+    },
+    {
+     "k": "h",
+     "en": "Assignees",
+     "zh": "受让人"
+    },
+    {
+     "k": "p",
+     "en": "No one assigned",
+     "zh": "没有人分配"
+    },
+    {
+     "k": "h",
+     "en": "Labels",
+     "zh": "标签"
+    },
+    {
+     "k": "p",
+     "en": "LinuxappIssues related to the Codex desktop appbugSomething isn't workingconfigIssues involving config.toml, config keys, config merging, or config updates",
+     "zh": "Linux 应用程序与 Codex 桌面应用程序相关的问题错误某些东西不起作用配置涉及 config.toml、配置键、配置合并或配置更新的问题"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "f74c9ceea5",
+   "topic": "ai",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "source": "microsoft.github.io",
+   "image": null,
+   "lang": "en",
+   "score": 2.817,
+   "status": "full",
+   "title_en": "TRELLIS.3",
+   "title_zh": "格子.3",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "An agent inspects the current geometry, decides what to change, and invokes TRELLIS.3 to generate or modify the selected region. Each result becomes the starting point for the next operation.",
+     "zh": "代理检查当前的几何形状，决定更改什么，并调用 TRELLIS.3 来生成或修改选定的区域。每个结果都成为下一个操作的起点。"
+    },
+    {
+     "k": "p",
+     "en": "Start with the same image. Add clay renders, close-ups, or other views to see how each changes the shape and surface details.",
+     "zh": "从相同的图像开始。添加粘土渲染、特写或其他视图，以查看每种视图如何改变形状和表面细节。"
+    },
+    {
+     "k": "p",
+     "en": "Change the target region and its conditions to edit local geometry, create standalone parts, or generate a whole object with the same model.",
+     "zh": "更改目标区域及其条件以编辑局部几何图形、创建独立零件或生成具有相同模型的整个对象。"
+    },
+    {
+     "k": "p",
+     "en": "TRELLIS.3 decouples model training from workflow design. The model learns to generate geometry within a specified region. At inference time, creators or agents can inspect each result before choosing where to work next, which references to use, and what to keep.",
+     "zh": "TRELLIS.3 将模型训练与工作流程设计分离。该模型学习在指定区域内生成几何图形。在推理时，创建者或代理可以检查每个结果，然后选择下一步工作、使用哪些参考以及保留哪些内容。"
+    },
+    {
+     "k": "h",
+     "en": "Unified Target-Domain Generation",
+     "zh": "统一目标域生成"
+    },
+    {
+     "k": "p",
+     "en": "Generating a whole shape, editing a region, refining details, and creating a separate part all reduce to one problem: generate geometry within a specified 3D region given a set of conditions.",
+     "zh": "生成整个形状、编辑区域、细化细节以及创建单独的零件都归结为一个问题：在给定一组条件的情况下在指定的 3D 区域内生成几何体。"
+    },
+    {
+     "k": "p",
+     "en": "We divide a 3D grid into blocks of 16³ voxels each. The blocks selected for generation form the target domain Ω. Given this domain and the input conditions, the full sampling process produces the geometry field within Ω:",
+     "zh": "我们将 3D 网格划分为每个 16 立方体素的块。选择用于生成的块形成目标域Ω。给定这个域和输入条件，完整的采样过程会产生 Ω 内的几何场："
+    },
+    {
+     "k": "p",
+     "en": "Ω determines where the model can write. Three optional conditions describe what to generate, how to align it in space, and which existing surfaces to continue.",
+     "zh": "Ω 决定模型可以写入的位置。三个可选条件描述了要生成的内容、如何在空间中对齐它以及要继续哪些现有曲面。"
+    },
+    {
+     "k": "p",
+     "en": "Where can the model write?The light green blocks form a 3D mask that can cover the full volume, follow a surface, isolate an edit or a part, or extend beyond the scene boundary.",
+     "zh": "模型可以在哪里书写？浅绿色块形成 3D 蒙版，可以覆盖整个体积、跟随表面、隔离编辑或部分，或延伸到场景边界之外。"
+    },
+    {
+     "k": "p",
+     "en": "What should the model generate?Combine text with views and part crops. For “Generate the handle as a separate part,” use several views of the cup, a 2D mask selecting the handle, and a close-up.",
+     "zh": "模型应该生成什么？将文本与视图和部分裁剪相结合。对于“将手柄生成为单独的零件”，请使用杯子的多个视图、选择手柄的 2D 蒙版以及特写镜头。"
+    },
+    {
+     "k": "p",
+     "en": "Where does it go, and how big is it?Image features anchored in 3D and surface point clouds can guide alignment separately or together. The generated surface need not pass through every reference point.",
+     "zh": "它去了哪里，有多大？锚定在 3D 和表面点云中的图像特征可以单独或一起指导对齐。生成的曲面不需要经过每个参考点。"
+    },
+    {
+     "k": "p",
+     "en": "Which surfaces should continue?The model reads the dark green neighboring blocks and leaves the gray blocks untouched. Context surrounds the light green patch on the cup or follows the shared boundary across the roof and walls.",
+     "zh": "哪些表面应该继续？模型读取深绿色的相邻块，并保持灰色块不变。背景围绕着杯子上的浅绿色斑块，或者沿着屋顶和墙壁的共享边界。"
+    },
+    {
+     "k": "p",
+     "en": "Changing the domain and conditions lets the same model weights serve different tasks and scales. For instance, the model can draft a whole shape on a coarse grid, then refine only the blocks near its surface on a finer grid.",
+     "zh": "更改域和条件可以让相同的模型权重服务于不同的任务和规模。例如，模型可以在粗网格上绘制整个形状，然后在更精细的网格上仅细化靠近其表面的块。"
+    },
+    {
+     "k": "h",
+     "en": "VAE-Free Explicit Geometry Modeling",
+     "zh": "无 VAE 显式几何建模"
+    },
+    {
+     "k": "p",
+     "en": "Composing operations requires each step to read the previous result directly. TRELLIS.3 uses the same explicit surface displacement field for generated geometry and existing context.",
+     "zh": "组合操作要求每一步都直接读取前面的结果。 TRELLIS.3 对生成的几何图形和现有上下文使用相同的显式表面位移场。"
+    },
+    {
+     "k": "p",
+     "en": "Each voxel stores the displacement from its center to the nearest surface. No inside–outside labels are needed, so the field can represent open surfaces and non-manifold geometry. TRELLIS.3 encodes each displacement as a four-dimensional vector on the unit sphere 𝕊³ and applies flow matching directly to this field.",
+     "zh": "每个体素存储从其中心到最近表面的位移。不需要内外标签，因此该场可以表示开放表面和非流形几何形状。 TRELLIS.3 将每个位移编码为单位球体 𝕊³ 上的四维向量，并将流匹配直接应用于该场。"
+    },
+    {
+     "k": "h",
+     "en": "Model Architecture",
+     "zh": "模型架构"
+    },
+    {
+     "k": "p",
+     "en": "A 3.88B-parameter sparse Transformer processes noisy target blocks alongside clean geometric context. Separate branches supply semantic and spatial cues. Hierarchical packing reduces the number of tokens in the backbone, while local skip connections preserve fine detail for the decoder.",
+     "zh": "3.88B 参数稀疏 Transformer 处理噪声目标块以及干净的几何上下文。单独的分支提供语义和空间线索。分层打包减少了主干中的令牌数量，而本地跳过连接为解码器保留了精细的细节。"
+    },
+    {
+     "k": "h",
+     "en": "Composing Workflows at Inference Time",
+     "zh": "在推理时组合工作流程"
+    },
+    {
+     "k": "p",
+     "en": "TRELLIS.3 learns individual geometric operations. At inference time, creators or agents can use each result to select the next region, extract a point cloud, render a reference view, or supply geometric context. Arrows labeled TRELLIS.3 indicate calls to the same model.",
+     "zh": "TRELLIS.3 学习单独的几何运算。在推理时，创建者或代理可以使用每个结果来选择下一个区域、提取点云、渲染参考视图或提供几何上下文。标记为 TRELLIS.3 的箭头表示对同一模型的调用。"
+    },
+    {
+     "k": "p",
+     "en": "The same geometric operations can be composed into many workflows. In the opening demonstrations, the agent spots fused fingers on the statue and re-carves only the central shrine. For the marketplace, it drafts several blocks together to keep the streets connected, then refines individual storefronts.",
+     "zh": "相同的几何操作可以组成许多工作流程。在开幕式演示中，特工们将手指融合在雕像上，并仅重新雕刻了中央神殿。对于市场，它绘制了几个街区以保持街道连接，然后完善各个店面。"
+    },
+    {
+     "k": "p",
+     "en": "210 single-image 2048³ geometry generations across 14 domains; click any card to inspect the RGB reference and 4-view clay renders.",
+     "zh": "跨 14 个领域的 210 个单图像 2048³ 几何生成；单击任何卡以检查 RGB 参考和 4 视图粘土渲染。"
+    },
+    {
+     "k": "p",
+     "en": "Loading results…",
+     "zh": "正在加载结果..."
+    },
+    {
+     "k": "p",
+     "en": "Side-by-side silhouette-aligned clay comparison against TRELLIS.2, Pixal3D, Hi3D 1.0, and UltraShape across all 210 cases.",
+     "zh": "在所有 210 个案例中，将轮廓对齐的粘土与 TRELLIS.2、Pixal3D、Hi3D 1.0 和 UltraShape 进行并排比较。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "e147d57920",
+   "topic": "ai",
+   "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+   "source": "floodlightnews.org",
+   "image": "https://storage.ghost.io/c/95/96/9596ca6b-e09d-4cad-ac1c-03f11680f732/content/images/size/w1200/2026/12/HT7A2851-1.jpg",
+   "lang": "en",
+   "score": 2.79,
+   "status": "full",
+   "title_en": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+   "title_zh": "陶氏向密西西比河倾倒了创纪录数量的可能致癌毒素",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "This article was produced in partnership between Floodlight and The Guardian",
+     "zh": "本文由 Floodlight 和《卫报》合作撰写"
+    },
+    {
+     "k": "p",
+     "en": "UPDATE: Since this story's publication: –Louisiana's health department and two parish water agencies",
+     "zh": "更新：自本文发表以来： –路易斯安那州卫生部门和两个教区供水机构"
+    },
+    {
+     "k": "p",
+     "en": "committed to testing the region’s drinking water",
+     "zh": "致力于测试该地区的饮用水"
+    },
+    {
+     "k": "p",
+     "en": ", with Dow paying for some of the testing.–Lawyers in St. Charles Parish have sent Dow",
+     "zh": "，陶氏化学公司支付了部分测试费用。——圣查尔斯教区的律师已将陶氏化学公司发送给"
+    },
+    {
+     "k": "p",
+     "en": "a notice of intent to file a citizen suit",
+     "zh": "提起公民诉讼的意向通知"
+    },
+    {
+     "k": "p",
+     "en": "under the Louisiana Environmental Quality Act.",
+     "zh": "根据路易斯安那州环境质量法。"
+    },
+    {
+     "k": "p",
+     "en": "A Floodlight investigation has found a Dow Chemical plant outside New Orleans unlawfully released over 40 tons of a toxic chemical called 1,4-dioxane into the air and the Mississippi River in 2024 in the largest discharge of the toxin reported to the EPA in nearly 30 years.",
+     "zh": "Floodlight 调查发现，新奥尔良郊外的一家陶氏化学工厂于 2024 年非法向空气和密西西比河排放了 40 多吨名为 1,4-二恶烷的有毒化学物质，这是美国环保局 (EPA) 报告的近 30 年来最大规模的有毒化学物质排放量。"
+    },
+    {
+     "k": "p",
+     "en": "Dow reported the release to authorities more than two years ago, but no effort was made by regulators to assess the fallout and the incident has escaped public notice until now.",
+     "zh": "陶氏化学在两年多前向当局报告了这一事件，但监管机构没有做出任何努力来评估其影响，该事件直到现在也没有引起公众的注意。"
+    },
+    {
+     "k": "p",
+     "en": "Roughly a million Louisianans draw their drinking water from downstream of Dow’s Hahnville facility, including more than 380,000 people in New Orleans.",
+     "zh": "大约 100 万路易斯安那人从陶氏化学公司哈恩维尔工厂的下游获取饮用水，其中包括新奥尔良的 38 万多人。"
+    },
+    {
+     "k": "p",
+     "en": "Yet Dow isn’t required to test the wastewater it pumps into the Mississippi for the toxin and no one has tested for it in nearby tap water since the incident.",
+     "zh": "然而，陶氏化学公司没有被要求对其泵入密西西比河的废水进行毒素检测，自事件发生以来，也没有人在附近的自来水中进行过这种毒素检测。"
+    },
+    {
+     "k": "p",
+     "en": "Even if they did, ordinary water treatment can’t remove it and no Louisiana government air monitor tests for it.",
+     "zh": "即使他们这样做了，普通的水处理也无法去除它，路易斯安那州政府也没有对其进行空气监测测试。"
+    },
+    {
+     "k": "p",
+     "en": "“This is huge,” said Dr. Vasilis Vasiliou, director of the Yale Superfund Research Center and an expert on the toxicity of 1,4-dioxane, commenting on the amount of the chemical that was released. “People should not be drinking it.”",
+     "zh": "“这是巨大的，”耶鲁大学超级基金研究中心主任、1,4-二恶烷毒性专家 Vasilis Vasiliou 博士在评论这种化学物质的释放量时说道。 “人们不应该喝它。”"
+    },
+    {
+     "k": "p",
+     "en": "1,4-dioxane is a byproduct of making plastics, detergents and other consumer products. It’s a likely carcinogen, can cause liver and kidney damage and poses an “unreasonable risk to workers and the general population,” according to the EPA.",
+     "zh": "1,4-二恶烷是制造塑料、清洁剂和其他消费品的副产品。美国环保局称，它是一种可能的致癌物，可能导致肝脏和肾脏损伤，并“对工人和普通民众构成不合理的风险”。"
+    },
+    {
+     "k": "p",
+     "en": "More than 40 states have adopted rules to protect public water supplies from the toxin — Louisiana is not one of them.",
+     "zh": "40 多个州已通过规则来保护公共供水免受毒素污染——路易斯安那州不是其中之一。"
+    },
+    {
+     "k": "p",
+     "en": "Once 1,4-dioxane gets into the soil and water, it spreads widely.",
+     "zh": "1,4-二恶烷一旦进入土壤和水中，就会广泛传播。"
+    },
+    {
+     "k": "p",
+     "en": "“Nothing can stop it,” Vasiliou said.",
+     "zh": "“没有什么可以阻止它，”瓦西里乌说。"
+    },
+    {
+     "k": "p",
+     "en": "Instead of fining the company or alerting the public after the toxic release, the Louisiana Department of Environmental Quality (LDEQ) loosened restrictions on Dow — changing the rules to let the company release over four times more of the chemical into the air than was previously allowed.",
+     "zh": "路易斯安那州环境质量部 (LDEQ) 没有对公司进行罚款，也没有在有毒物质释放后向公众发出警报，而是放宽了对陶氏化学的限制——修改规则，允许该公司向空气中释放的化学物质数量是之前允许的四倍多。"
+    },
+    {
+     "k": "p",
+     "en": "Regulators didn’t change the rules for how much 1,4-dioxane Dow can dump into the water — the state has no regulations for water limits.",
+     "zh": "监管机构没有改变陶氏化学公司可以向水中倾倒多少 1,4-二恶烷的规定——该州没有水限制规定。"
+    },
+    {
+     "k": "p",
+     "en": "Dow's Hahnville plant is one of many petrochemical plants in Cancer Alley, the stretch between New Orleans and Baton Rouge known for its elevated health risks. Over 18,000 people live within five miles of the facility.",
+     "zh": "陶氏化学公司的哈恩维尔工厂是位于新奥尔良和巴吞鲁日之间的癌症巷 (Cancer Alley) 的众多石化厂之一，该地区以健康风险较高而闻名。超过 18,000 人居住在距该设施 5 英里范围内。"
+    },
+    {
+     "k": "p",
+     "en": "“They should be concerned,” said Arjun Venkatesan, director of the Emerging Contaminants Research Laboratory at New Jersey Institute of Technology. “I know I would be worried.”",
+     "zh": "“他们应该担心，”新泽西理工学院新兴污染物研究实验室主任阿琼·文卡特桑 (Arjun Venkatesan) 说。 “我知道我会担心。”"
+    },
+    {
+     "k": "p",
+     "en": "Venkatesan said environmental regulators and health officials should be monitoring 1,4-dioxane levels at drinking water intakes and where it is being dumped into the river.",
+     "zh": "Venkatesan 表示，环境监管机构和卫生官员应该监测饮用水取水口和排入河流的地方的 1,4-二恶烷含量。"
+    },
+    {
+     "k": "p",
+     "en": "\"We made all required notifications and addressed the matter in discussions with our local community,” said Dow representative Glynna Mayers in response to Floodlight’s findings. “We remain committed to regulatory compliance, environmental stewardship, and transparent engagement with regulators and the community.”",
+     "zh": "陶氏代表 Glynna Mayers 在回应 Floodlight 的调查结果时表示：“我们已发出所有必要的通知，并与当地社区讨论解决了该问题。” “我们仍然致力于遵守法规、环境管理以及与监管机构和社区的透明合作。”"
+    },
+    {
+     "k": "h",
+     "en": "Dow’s history of pollution",
+     "zh": "陶氏化学公司的污染历史"
+    },
+    {
+     "k": "p",
+     "en": "Plants owned by Dow and its subsidiary, Union Carbide, reported releasing roughly 115 million pounds of chemicals listed on EPA’s Toxic Release Inventory across 14 states from 2014 to 2024, according to a Floodlight analysis.",
+     "zh": "根据 Floodlight 分析，陶氏化学及其子公司联合碳化物公司旗下的工厂报告称，从 2014 年到 2024 年，美国 14 个州的 EPA 有毒物排放清单中列出的化学品排放量约为 1.15 亿磅。"
+    },
+    {
+     "k": "p",
+     "en": "That includes 14 million pounds of carcinogens and about one-sixth of all the ethylene oxide — among the most potent cancer-causing chemicals — released into the air that U.S. facilities reported to the EPA.",
+     "zh": "其中包括 1,400 万磅致癌物质，以及美国设施向 EPA 报告的释放到空气中的环氧乙烷（最有效的致癌化学物质之一）的六分之一。"
+    },
+    {
+     "k": "p",
+     "en": "In addition to its Hahnville facility, Dow has three other plants in Louisiana: in Plaquemine, Grand Bayou and Greensburg.",
+     "zh": "除了哈恩维尔工厂外，陶氏化学在路易斯安那州还拥有另外三座工厂：普拉克明、大河口和格林斯堡。"
+    },
+    {
+     "k": "p",
+     "en": "Year-end campaign",
+     "zh": "年终活动"
+    },
+    {
+     "k": "h",
+     "en": "Floodlight is the only U.S. newsroom dedicated exclusively to holding the fossil fuel industry and its allies accountable.",
+     "zh": "Floodlight 是美国唯一一家专门致力于追究化石燃料行业及其盟友责任的新闻编辑室。"
+    },
+    {
+     "k": "p",
+     "en": "Eight people, twelve investigations a year, funded by readers. We need 100 new donors by December 31.",
+     "zh": "八个人，每年十二次调查，由读者资助。到 12 月 31 日，我们需要 100 名新捐助者。"
+    },
+    {
+     "k": "p",
+     "en": "An explosion at its Plaquemine facility in 2023 started a fire that lasted two days and spilled 31,000 pounds of ethylene oxide into the air and Mississippi River.",
+     "zh": "2023 年，其 Plaquemine 工厂发生爆炸，引发持续两天的火灾，并向空气和密西西比河泄漏了 31,000 磅环氧乙烷。"
+    },
+    {
+     "k": "p",
+     "en": "Over the past decade at Hahnville, Dow has reported dozens of incidents that LDEQ classified as being serious enough to endanger the public or environment.",
+     "zh": "在过去的十年里，陶氏化学公司在哈恩维尔报告了数十起 LDEQ 归类为严重到足以危害公众或环境的事件。"
+    },
+    {
+     "k": "p",
+     "en": "But the 2024 toxic release was not logged as one of those emergencies: Reports show Dow and LDEQ didn’t treat the over 55,000 pounds of 1,4-dioxane released to air nor the 25,000 pounds leaked into the Mississippi as a threat to the community.",
+     "zh": "但 2024 年的有毒物质释放并未被记录为此类紧急情况之一：报告显示，陶氏化学和 LDEQ 并未将释放到空气中的超过 55,000 磅 1,4-二恶烷，也没有将泄漏到密西西比河的 25,000 磅视为对社区的威胁。"
+    },
+    {
+     "k": "h",
+     "en": "No idea when it started",
+     "zh": "不知道什么时候开始"
+    },
+    {
+     "k": "p",
+     "en": "It was EPA inspectors who first flagged that there might be a problem.",
+     "zh": "环保局检查员首先指出可能存在问题。"
+    },
+    {
+     "k": "p",
+     "en": "In September 2024, using an optical gas imaging camera, inspectors saw a cloud of volatile chemicals wafting up from Dow’s wastewater tanks. More than a month passed before Dow tested its wastewater and found extraordinarily high levels of 1,4-dioxane.",
+     "zh": "2024 年 9 月，检查人员使用光学气体成像相机看到一团挥发性化学物质从陶氏废水罐中飘出。一个多月后，陶氏化学对其废水进行了检测，发现 1,4-二恶烷含量异常高。"
+    },
+    {
+     "k": "p",
+     "en": "The company then took two weeks — during which it said it was \"validating\" the test results — to shut down the faulty system and notify emergency response coordinators.",
+     "zh": "该公司随后花了两周时间关闭有故障的系统并通知应急响应协调员，并表示正在“验证”测试结果。"
+    },
+    {
+     "k": "p",
+     "en": "For context: Dow’s wastewater system was permitted to release less than a ton of the toxin into the air each year — yet their tests showed the facility was exceeding that amount every four and a half days.",
+     "zh": "作为背景：陶氏废水系统每年被允许向空气中释放不到一吨的毒素，但他们的测试显示，该设施每四天半就会超过这个数量。"
+    },
+    {
+     "k": "p",
+     "en": "Dow later told regulators it had no idea how long the problem had been ongoing.",
+     "zh": "陶氏后来告诉监管机构，它不知道这个问题持续了多久。"
+    },
+    {
+     "k": "p",
+     "en": "A company spokesperson said Dow discovered the high 1,4-dioxane levels after “internal sampling conducted in support of an air permit renewal” and, after validating the test results, “initiated a safe, controlled shutdown” of the pollution source.",
+     "zh": "公司发言人表示，陶氏化学在“为支持空气许可证更新而进行的内部采样”后发现了较高的 1,4-二恶烷含量，并在验证测试结果后“启动了对污染源的安全、受控关闭”。"
+    },
+    {
+     "k": "p",
+     "en": "Southeast Louisiana town halls",
+     "zh": "路易斯安那州东南部市政厅"
+    },
+    {
+     "k": "p",
+     "en": "Prior to the shutdown, Dow estimated that 319 pounds of 1,4-dioxane was evaporating into the air each day from the huge open-air tanks and ponds it uses to process wastewater, according to the company’s regulatory filings.",
+     "zh": "根据该公司的监管文件，在关闭之前，陶氏估计每天有 319 磅 1,4-二恶烷从用于处理废水的大型露天水箱和池塘蒸发到空气中。"
+    },
+    {
+     "k": "p",
+     "en": "Those tanks and ponds are among the last stops in the treatment process before the wastewater enters the Mississippi.",
+     "zh": "这些水箱和池塘是废水进入密西西比河之前处理过程的最后一站。"
+    },
+    {
+     "k": "p",
+     "en": "Winona Champagne grew up in a farmhouse less than 1,000 feet from Dow’s property line and said she wasn’t surprised by Floodlight’s findings.",
+     "zh": "Winona Champagne 在距陶氏化学工业界不到 1,000 英尺的农舍长大，她说她对 Floodlight 的调查结果并不感到惊讶。"
+    },
+    {
+     "k": "p",
+     "en": "She named five neighbors who died of cancer after living for years beside the plant and spoke of her own battle with melanoma.",
+     "zh": "她列出了在工厂旁边生活多年后死于癌症的五位邻居的名字，并谈到了自己与黑色素瘤的斗争。"
+    },
+    {
+     "k": "p",
+     "en": "“ I think, over the years, they've taken every opportunity to vent stuff that they can get away with,” she said, describing how chemical smells from the plant would often drift into their house — especially at night.",
+     "zh": "“我认为，这些年来，他们一直在利用一切机会发泄他们可以逃脱惩罚的东西，”她说，并描述了植物中的化学气味如何经常飘进他们的房子——尤其是在晚上。"
+    },
+    {
+     "k": "p",
+     "en": "Champagne said she worries about the risks. “But it's kinda late to be worrying — it is what it is,” she said.",
+     "zh": "香槟说她担心这些风险。 “但现在担心有点晚了——事情就是这样，”她说。"
+    },
+    {
+     "k": "p",
+     "en": "“Because we smelled that smell our whole lives.”",
+     "zh": "“因为我们一生都闻着那种味道。”"
+    },
+    {
+     "k": "p",
+     "en": "No other facility in the U.S. has released more 1,4-dioxane to air in a single year in the past three decades. Only three other U.S facilities have released more into waterways in a single year since 1999, according to a Floodlight review of federal data. All three have faced consequences for it: One plant in West Virginia was fined and had its permit tightened, while the other two (in Tennessee and South Carolina) were recently sued.",
+     "zh": "过去三十年来，美国没有其他设施能够在一年内向空气中释放更多 1,4-二恶烷。根据 Floodlight 对联邦数据的审查，自 1999 年以来，只有另外三个美国设施在一年内向水道排放了更多的污染物。这三个工厂都面临着后果：西弗吉尼亚州的一家工厂被罚款并收紧了许可证，而另外两家工厂（田纳西州和南卡罗来纳州）最近被起诉。"
+    },
+    {
+     "k": "p",
+     "en": "Dow has not been sued for its historic release of 1,4-dioxane in Hahnville. Rather, just weeks after the incident, Dow sued the EPA — seeking to force the federal agency to rescind its determination that 1,4-dioxane poses an unreasonable risk to the public.",
+     "zh": "陶氏化学尚未因其在哈恩维尔历史性地释放 1,4-二恶烷而受到起诉。相反，就在事件发生几周后，陶氏公司起诉了美国环保署，试图迫使该联邦机构撤销其关于 1,4-二恶烷对公众构成不合理风险的决定。"
+    },
+    {
+     "k": "h",
+     "en": "Permits to pollute",
+     "zh": "允许污染"
+    },
+    {
+     "k": "p",
+     "en": "In October 2025, Dow asked LDEQ to increase the limit of 1,4-dioxane the company was allowed to release into the air, from about 8 tons to more than 35 tons — an even larger amount than the facility reported releasing to air in 2024. Dow cited a new way of modeling these emissions as the reason.",
+     "zh": "2025 年 10 月，陶氏要求 LDEQ 提高该公司向空气中释放的 1,4-二恶烷的限量，从约 8 吨增加到超过 35 吨，这一数量甚至比该机构报告的 2024 年向空气中释放的数量还要多。陶氏引用了一种对这些排放进行建模的新方法作为原因。"
+    },
+    {
+     "k": "p",
+     "en": "LDEQ granted the request, relying on a decades-old air quality standard that far exceeds cancer-risk thresholds recommended by both the EPA and CDC, according to Kimberly Terrell, a research scientist at the Environmental Integrity Project.",
+     "zh": "环境完整性项目的研究科学家金伯利·特雷尔 (Kimberly Terrell) 表示，LDEQ 批准了这一请求，依据的是已有数十年历史的空气质量标准，该标准远远超过了 EPA 和 CDC 推荐的癌症风险阈值。"
+    },
+    {
+     "k": "p",
+     "en": "“The massive amount of 1,4-dioxane pollution reported from the Dow Hahnville plant is alarming,” said Terrell.",
+     "zh": "“陶氏哈恩维尔工厂报告的大量 1,4-二恶烷污染令人震惊，”特雷尔说。"
+    },
+    {
+     "k": "p",
+     "en": "“Instead of taking action to protect human health, Louisiana's environmental agency invoked an outdated, dangerously high pollution limit … to justify permitting Dow to emit more of this toxic chemical,” she said.",
+     "zh": "“路易斯安那州环境机构没有采取行动保护人类健康，而是援引了过时的、危险的高污染限制......以证明允许陶氏化学公司排放更多这种有毒化学物质，”她说。"
+    },
+    {
+     "k": "p",
+     "en": "LDEQ did not respond to a request for comment. An EPA spokesperson said the agency does not comment on enforcement matters.",
+     "zh": "LDEQ 没有回应置评请求。美国环保局发言人表示，该机构不会就执法事宜发表评论。"
+    },
+    {
+     "k": "p",
+     "en": "And while the EPA notified Dow last year that it broke the law — with 14 Clean Air Act violations, six related to the 1,4-dioxane dump — to date, neither EPA nor LDEQ has issued any fine nor taken meaningful enforcement actions against Dow for the release, according to an EPA database.",
+     "zh": "据 EPA 数据库显示，尽管 EPA 去年通知陶氏化学公司违反了法律，有 14 项违反《清洁空气法》的行为，其中 6 项与 1,4-二恶烷倾倒有关，但迄今为止，EPA 和 LDEQ 都没有针对陶氏化学公司的排放行为开出任何罚款，也没有采取有意义的执法行动。"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile, Dow’s latest emissions report from last year shows that the company has continued to release 1,4-dioxane into both its wastewater and the air over St. Charles Parish.",
+     "zh": "与此同时，陶氏去年的最新排放报告显示，该公司继续向废水和圣查尔斯教区的空气中释放 1,4-二恶烷。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "16424d3f7c",
+   "topic": "tech",
+   "url": "https://arxiv.org/abs/2612.49265",
+   "source": "arxiv.org",
+   "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+   "lang": "en",
+   "score": 2.09,
+   "status": "full",
+   "title_en": "Detecting speech without AI in just 18 KiB of C",
+   "title_zh": "只需 18 KiB C 语言即可在不使用 AI 的情况下检测语音",
+   "blocks": [
+    {
+     "k": "h",
+     "en": "Computer Science > Sound",
+     "zh": "计算机科学 > 声音"
+    },
+    {
+     "k": "h",
+     "en": "Title:code-vad: Explainable Pure-Code Streaming Voice Activity Detection in 18 KiB of C99",
+     "zh": "标题：code-vad：18 KiB C99 中可解释的纯代码流语音活动检测"
+    },
+    {
+     "k": "quote",
+     "en": "Abstract:Modern streaming voice activity detectors (VADs) rely on opaque neural networks and external runtimes, making decisions hard to audit or explain. We present code-vad, a pure-code, fully inspectable 16 kHz streaming conversational VAD achieving state-of-the-art competitive accuracy at under 1% of Silero v5's ONNX weight size--and using that readability to explain how streaming VAD works. In 1,532 lines of standalone C99 with no neural network, runtime, or per-frame heap allocation, the stripped library is 17.9 KiB (18.3 kB)--0.79% of Silero v5's 2.22 MiB ONNX weights (0.05% deployed), 17.1x smaller than TEN VAD's core library (90.3x deployed), and 2.8x smaller than WebRTC VAD--running causally on 10 ms frames at 0.00125 pure-C RTF (801x real-time on one core). All learned state reduces to 857 closed-form Gaussian parameters (772 INT8 + 85 FP32 entries with 51 scales; 1.29 KiB, 0.06% of Silero v5's weights): a 13-class regularized QDA scorer in an 8D Fisher subspace with whitened pitch-motion, 8-harmonic phase-vocoder, and minimum-statistics noise cues in a two-state HMM. On the frozen dev split (vs. untuned baselines, with disclosed dev selection exposure; sealed holdout pending), code-vad reaches 0.0777 FA@5% miss--far below TEN VAD (0.2508) and WebRTC modes 1/2 (0.5624/0.4991 fixed-point FA)--competitive with Silero v5 on FA@5% (0.0887) and ROC-AUC (0.9764 vs. 0.9684), while cutting FA@1% over 2x (0.2407 vs. 0.5127), singing FA@5% 2.7x (0.0812 vs. 0.2210), and onset/offset lags (70/60 vs. 90/100 ms). With 2,244-clip external ablations, we explain streaming VAD via acoustic invariances, fast/slow timescale decoupling, and multi-modal geometry (13 spherical Gaussians recover 72.5% of the LDA-to-QDA gain), causally debug a clean-voice failure (15.3% to 100.0%), and pinpoint where neural models still lead (real-world AUC 0.850 vs. 0.902; babble 0.724 vs. 0.779).",
+     "zh": "摘要：现代流式语音活动检测器 (VAD) 依赖于不透明的神经网络和外部运行时，使得决策难以审核或解释。我们推出了 code-vad，这是一种纯代码、完全可检查的 16 kHz 流式会话 VAD，其准确度低于 Silero v5 ONNX 权重的 1%，并利用这种可读性来解释流式 VAD 的工作原理。在没有神经网络、运行时或每帧堆分配的 1,532 行独立 C99 中，剥离库大小为 17.9 KiB (18.3 kB)，是 Silero v5 2.22 MiB ONNX 权重的 0.79%（部署的 0.05%），比 TEN VAD 的核心库小 17.1 倍（部署的 90.3 倍），比 TEN VAD 的核心库小 2.8 倍。 WebRTC VAD——以 0.00125 纯 C RTF（在一个核心上 801x 实时）在 10 毫秒帧上因果运行。所有学习状态减少到 857 个封闭式高斯参数（772 个 INT8 + 85 个 FP32 条目，51 个尺度；1.29 KiB，Silero v5 权重的 0.06%）：8D Fisher 子空间中的 13 类正则化 QDA 评分器，具有白化音调运动、8 谐波相位声码器和两种状态下的最小统计噪声线索嗯。在冻结的开发拆分中（与未调整的基线相比，已公开开发选择暴露；密封的保留待定），code-vad 达到 0.0777 FA@5% 失误 - 远低于 10 VAD (0.2508) 和 WebRTC 模式 1/2 (0.5624/0.4991 定点 FA) - 在 FA@5% (0.0887) 上与 Silero v5 竞争ROC-AUC（0.9764 vs. 0.9684），同时将 FA@1% 削减超过 2 倍（0.2407 vs. 0.5127），歌唱 FA@5% 2.7x（0.0812 vs. 0.2210），以及起始/偏移滞后（70/60 vs. 90/100 ms）。通过 2,244 个剪辑的外部烧蚀，我们通过声学不变性、快/慢时间尺度解耦和多模态几何结构（13 个球面高斯恢复了 LDA 到 QDA 增益的 72.5%）来解释流式 VAD，因果地调试干净语音故障（15.3% 到 100.0%），并查明神经模型仍然领先的位置（真实世界 AUC） 0.850 与 0.902；胡言乱语 0.724 与 0.779）。"
+    },
+    {
+     "k": "h",
+     "en": "Bibliographic and Citation Tools",
+     "zh": "书目和引文工具"
+    },
+    {
+     "k": "h",
+     "en": "Code, Data and Media Associated with this Article",
+     "zh": "与本文相关的代码、数据和媒体"
+    },
+    {
+     "k": "h",
+     "en": "Demos",
+     "zh": "演示"
+    },
+    {
+     "k": "h",
+     "en": "Recommenders and Search Tools",
+     "zh": "推荐和搜索工具"
+    },
+    {
+     "k": "h",
+     "en": "arXivLabs: experimental projects with community collaborators",
+     "zh": "arXivLabs：与社区合作者的实验项目"
+    },
+    {
+     "k": "p",
+     "en": "arXivLabs is a framework that allows collaborators to develop and share new arXiv features directly on our website.",
+     "zh": "arXivLabs 是一个框架，允许合作者直接在我们的网站上开发和共享新的 arXiv 功能。"
+    },
+    {
+     "k": "p",
+     "en": "Both individuals and organizations that work with arXivLabs have embraced and accepted our values of openness, community, excellence, and user data privacy. arXiv is committed to these values and only works with partners that adhere to them.",
+     "zh": "与 arXivLabs 合作的个人和组织都接受并接受了我们开放、社区、卓越和用户数据隐私的价值观。 arXiv 致力于这些价值观，并且只与遵守这些价值观的合作伙伴合作。"
+    },
+    {
+     "k": "p",
+     "en": "Have an idea for a project that will add value for arXiv's community? Learn more about arXivLabs.",
+     "zh": "您有一个能为 arXiv 社区增加价值的项目想法吗？了解有关 arXivLabs 的更多信息。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "72ae3dd8e1",
+   "topic": "tech",
+   "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+   "source": "blog.archive.org",
+   "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
+   "lang": "en",
+   "score": 2.072,
+   "status": "full",
+   "title_en": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+   "title_zh": "1931 年《烹饪的乐趣》的 ePub 已准备好供您的手机或电子阅读器使用",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "As a part of work at Internet Archive to make our collections more accessible, we have curated fifty high quality EPUB files of materials entering the public domain, including a file of the original 1931 The Joy of Cooking by Irma S. Rambauer. If you ever need to broil some oysters without a wifi connection, you might want to add this EPUB to your permanent collection!",
+     "zh": "作为互联网档案馆工作的一部分，为了让我们的馆藏更容易被访问，我们策划了 50 个进入公共领域的高质量 EPUB 材料文件，其中包括 Irma S. Rambauer 于 1931 年创作的原版《烹饪的乐趣》的文件。如果您需要在没有 Wi-Fi 连接的情况下烤一些牡蛎，您可能需要将此 EPUB 添加到您的永久收藏中！"
+    },
+    {
+     "k": "p",
+     "en": "Our EPUB of The Joy of Cooking preserves its charming illustrations of lobsters and dandelions and offers various accessibility features, including resizeable text, navigation by fowl or fritters in the Table of Contents, page number marks that are loyal to the original print edition, and a clickable index to get you to that yellow nut loaf cake quick.",
+     "zh": "我们的《烹饪的乐趣》EPUB 保留了龙虾和蒲公英的迷人插图，并提供了各种辅助功能，包括可调整文本大小、目录中的家禽或油条导航、忠实于原始印刷版的页码标记，以及可让您快速找到黄色坚果面包蛋糕的可点击索引。"
+    },
+    {
+     "k": "p",
+     "en": "The fifty EPUBs we selected to remediate represent both items that have been historically popular on the archive, such as Pearl S. Buck’s The Good Earth, The Waves by Virginia Woolf, All Passion Spent by Vita Sackville-West, and Daphne du Maurier’s The Loving Spirit—as well as editions we found fascinating, like My Northcliffe Diary by Tom Clarke, George S. Schuyler’s Black No More, and The Collected Ghost Stories of M. R. James.",
+     "zh": "我们选择修复的 50 个 EPUB 代表了历史上在档案馆中很受欢迎的项目，例如赛珍珠的《大地》、弗吉尼亚·伍尔夫的《海浪》、维塔·萨克维尔-韦斯特的《所有激情》和达芙妮·杜莫里埃的《爱的精神》，以及我们发现引人入胜的版本，例如汤姆·克拉克的《我的诺斯克利夫日记》、乔治·S·斯凯勒的《不再是黑人》和《鬼故事集》 M.R.詹姆斯."
+    },
+    {
+     "k": "p",
+     "en": "For qualified patrons with print disabilities, these fifty items that are newly in the public domain, and many other books on the Internet Archive are also available in DAISY 3.0 read-aloud format upon request, as well as in our Book Reader. The EPUB files across our collections are also seeing improvements. To learn more about accessibility programs at the Internet Archive, and get qualified for this special access if you or your dependent have a print disability, visit our accessibility program overview.",
+     "zh": "对于有阅读障碍的合格读者，这 50 种新进入公共领域的书籍以及互联网档案馆中的许多其他书籍也可根据要求以 DAISY 3.0 朗读格式以及我们的图书阅读器提供。我们收藏的 EPUB 文件也得到了改进。要了解有关互联网档案馆无障碍计划的更多信息，并在您或您的家属有阅读障碍的情况下获得此特殊访问资格，请访问我们的无障碍计划概述。"
+    },
+    {
+     "k": "p",
+     "en": "The Internet Archive also welcomes organizations and professionals that serve people with print disabilities to consider joining our qualifying authority program. With the help of our community partners, we work to continually expand access to more people whose reading experiences are improved by accessible formats.",
+     "zh": "互联网档案馆还欢迎为阅读障碍者提供服务的组织和专业人士考虑加入我们的资格认证计划。在社区合作伙伴的帮助下，我们致力于不断扩大访问范围，让更多人的阅读体验通过无障碍格式得到改善。"
+    },
+    {
+     "k": "p",
+     "en": "The full list of literary works newly in the public domain that feature high quality EPUBs is as follows…",
+     "zh": "新进入公共领域且具有高质量 EPUB 的文学作品的完整列表如下……"
+    },
+    {
+     "k": "p",
+     "en": "The Omnibus Boners by Alexander Abingdon, illustrated by Dr. Seuss",
+     "zh": "亚历山大·阿宾登 (Alexander Abingdon) 创作的《综合性问题》(The Omnibus Boners)，苏斯博士 (Dr. Seuss) 绘制插图"
+    },
+    {
+     "k": "p",
+     "en": "Cooking Through the Centuries by J. R. Ainsworth Davis",
+     "zh": "J. R. Ainsworth Davis 的《百年烹饪》"
+    },
+    {
+     "k": "p",
+     "en": "Only Yesterday by Frederick Lewis Allen",
+     "zh": "弗雷德里克·刘易斯·艾伦的《只有昨天》"
+    },
+    {
+     "k": "p",
+     "en": "Police at the Funeral by Margery Allingham",
+     "zh": "葬礼上的警察 作者：Margery Allingham"
+    },
+    {
+     "k": "p",
+     "en": "Mapp and Lucia by E. F. Benson",
+     "zh": "马普和露西亚 by E. F. Benson"
+    },
+    {
+     "k": "p",
+     "en": "Histoire de Babar by Jean de Brunhoff",
+     "zh": "让·德·布伦霍夫 (Jean de Brunhoff) 的《巴巴尔历史》"
+    },
+    {
+     "k": "p",
+     "en": "The Good Earth by Pearl S. Buck",
+     "zh": "赛珍珠《大地》"
+    },
+    {
+     "k": "p",
+     "en": "The Whig Interpretation of History by Herbert Butterfield",
+     "zh": "赫伯特·巴特菲尔德的辉格党历史解释"
+    },
+    {
+     "k": "p",
+     "en": "Shadows on the Rock by Willa Cather",
+     "zh": "威拉·凯瑟《岩石上的阴影》"
+    },
+    {
+     "k": "p",
+     "en": "The Murder at Hazelmoor by Agatha Christie",
+     "zh": "阿加莎·克里斯蒂的《黑泽尔莫尔谋杀案》"
+    },
+    {
+     "k": "p",
+     "en": "The World Crisis: The Eastern Front by Winston S. Churchill",
+     "zh": "世界危机：东线 温斯顿·S·丘吉尔"
+    },
+    {
+     "k": "p",
+     "en": "My Northcliffe Diary by Tom Clarke",
+     "zh": "汤姆·克拉克的《我的诺斯克利夫日记》"
+    },
+    {
+     "k": "p",
+     "en": "Post-Mortem by Noël Coward",
+     "zh": "诺埃尔·考沃德的《尸检》"
+    },
+    {
+     "k": "p",
+     "en": "Hatter’s Castle by A. J. Cronin",
+     "zh": "A. J. Cronin 的帽匠城堡"
+    },
+    {
+     "k": "p",
+     "en": "The Adventures of Mickey Mouse by Walt Disney Studio",
+     "zh": "华特迪士尼工作室的《米老鼠历险记》"
+    },
+    {
+     "k": "p",
+     "en": "What Happened at Midnight by Franklin W. Dixon",
+     "zh": "《午夜发生了什么》作者：富兰克林·W·迪克森"
+    },
+    {
+     "k": "p",
+     "en": "The Loving Spirit by Daphne du Maurier",
+     "zh": "达芙妮·杜穆里埃的《爱的精神》"
+    },
+    {
+     "k": "p",
+     "en": "An Essay on Typography by Eric Gill",
+     "zh": "埃里克·吉尔（Eric Gill）关于版式的论文"
+    },
+    {
+     "k": "p",
+     "en": "The Shadow, April 1931, featuring The Living Shadow by Maxwell Grant",
+     "zh": "《影子》，1931 年 4 月，以麦克斯韦·格兰特的《活生生的影子》为特色"
+    },
+    {
+     "k": "p",
+     "en": "Africa Speaks by Paul L. Hoefler",
+     "zh": "《非洲之声》保罗·L·赫夫勒 (Paul L. Hoefler)"
+    },
+    {
+     "k": "p",
+     "en": "The Collected Ghost Stories of M. R. James by M. R. James",
+     "zh": "《M. R. 詹姆斯鬼故事集》作者：M. R. James"
+    },
+    {
+     "k": "p",
+     "en": "New York Is Everybody’s Town by Helen Josephy and Mary Margaret McBride",
+     "zh": "纽约是每个人的城镇 海伦·约瑟夫和玛丽·玛格丽特·麦克布莱德"
+    },
+    {
+     "k": "p",
+     "en": "The Secret at Shadow Ranch by Carolyn Keene",
+     "zh": "卡罗琳·基恩《影子牧场的秘密》"
+    },
+    {
+     "k": "p",
+     "en": "The Secret of Red Gate Farm by Carolyn Keene",
+     "zh": "红门农场的秘密 卡罗琳·基恩"
+    },
+    {
+     "k": "p",
+     "en": "Little Pear by Eleanor Frances Lattimore",
+     "zh": "小梨子作者：埃莉诺·弗朗西斯·拉铁摩尔"
+    },
+    {
+     "k": "p",
+     "en": "Chaka by Thomas Mofolo",
+     "zh": "托马斯·莫弗洛 (Thomas Mofolo) 的茶卡"
+    },
+    {
+     "k": "p",
+     "en": "Mourning Becomes Electra by Eugene O’Neill",
+     "zh": "尤金·奥尼尔的《哀悼变成厄勒克特拉》"
+    },
+    {
+     "k": "p",
+     "en": "Afternoon Men by Anthony Powell",
+     "zh": "安东尼·鲍威尔的《午后男士》"
+    },
+    {
+     "k": "p",
+     "en": "Swallowdale by Arthur Ransome",
+     "zh": "亚瑟·兰瑟姆的《燕子谷》"
+    },
+    {
+     "k": "p",
+     "en": "The Road Back by Erich Maria Remarque",
+     "zh": "埃里希·玛丽亚·雷马克《回归之路》"
+    },
+    {
+     "k": "p",
+     "en": "The Early Age of Greece, Volume 2 by William Ridgeway",
+     "zh": "希腊早期，第 2 卷，威廉·里奇韦 (William Ridgeway)"
+    },
+    {
+     "k": "p",
+     "en": "The Joy of Cooking by Irma S. Rombauer",
+     "zh": "《烹饪的乐趣》作者：Irma S. Rombauer"
+    },
+    {
+     "k": "p",
+     "en": "All Passion Spent by Vita Sackville-West",
+     "zh": "维塔·萨克维尔-韦斯特 (Vita Sackville-West) 倾尽所有热情"
+    },
+    {
+     "k": "p",
+     "en": "Vol de nuit by Antoine de Saint-Exupéry",
+     "zh": "安东尼·德·圣埃克苏佩里 (Antoine de Saint-Exupéry) 的《夜》"
+    },
+    {
+     "k": "p",
+     "en": "Introduction to the History of Science, Volume II, Part II by George Sarton",
+     "zh": "科学史导论，第二卷，第二部分，乔治·萨顿 (George Sarton)"
+    },
+    {
+     "k": "p",
+     "en": "The Five Red Herrings by Dorothy L. Sayers",
+     "zh": "多萝西·塞耶斯 (Dorothy L. Sayers) 的《五条红鲱鱼》"
+    },
+    {
+     "k": "p",
+     "en": "Black No More by George S. Schuyler",
+     "zh": "乔治·S·斯凯勒 (George S. Schuyler) 着《黑色不再》"
+    },
+    {
+     "k": "p",
+     "en": "Pietr-le-Letton by Georges Simenon",
+     "zh": "乔治·西默农 (Georges Simenon) 创作的《彼得·勒·莱顿》"
+    },
+    {
+     "k": "p",
+     "en": "Roman Holiday by Upton Sinclair",
+     "zh": "厄普顿·辛克莱的《罗马假日》"
+    },
+    {
+     "k": "p",
+     "en": "The Wet Parade by Upton Sinclair",
+     "zh": "厄普顿·辛克莱《湿漉漉的游行》"
+    },
+    {
+     "k": "p",
+     "en": "Autumn Crocus by Dodie Smith",
+     "zh": "多迪·史密斯的《秋番红花》"
+    },
+    {
+     "k": "p",
+     "en": "The American Mercury, November 1931, featuring The Tragedy of the Sioux by Luther Standing Bear",
+     "zh": "《美国水星报》，1931 年 11 月，刊登路德《站立熊》的《苏族人的悲剧》"
+    },
+    {
+     "k": "p",
+     "en": "Harmonium by Wallace Stevens",
+     "zh": "华莱士·史蒂文斯创作的风琴"
+    },
+    {
+     "k": "p",
+     "en": "Pirates in Oz by Ruth Plumly Thompson",
+     "zh": "奥兹国的海盗 露丝·普拉姆利·汤普森 (Ruth Plumly Thompson)"
+    },
+    {
+     "k": "p",
+     "en": "The Owl in the Attic and Other Perplexities by James Thurber",
+     "zh": "詹姆斯·瑟伯的《阁楼上的猫头鹰和其他困惑》"
+    },
+    {
+     "k": "p",
+     "en": "The Great Plains by Walter Prescott Webb",
+     "zh": "沃尔特·普雷斯科特·韦伯的《大平原》"
+    },
+    {
+     "k": "p",
+     "en": "The Long Christmas Dinner and Other Plays by Thornton Wilder",
+     "zh": "桑顿·怀尔德的《漫长的圣诞晚餐》和其他戏剧"
+    },
+    {
+     "k": "p",
+     "en": "Axel’s Castle by Edmund Wilson",
+     "zh": "埃德蒙·威尔逊的《阿克塞尔城堡》"
+    },
+    {
+     "k": "p",
+     "en": "If I Were You by P. G. Wodehouse",
+     "zh": "如果我是你 P. G. 沃德豪斯"
+    },
+    {
+     "k": "p",
+     "en": "The Waves by Virginia Woolf",
+     "zh": "弗吉尼亚·伍尔夫的《海浪》"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "e547823d81",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/sean-marsh-HveD5Ya0yPY-unsplash-scaled-e1797596692299.jpg",
+   "lang": "en",
+   "score": 2.005,
+   "status": "full",
+   "title_en": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+   "title_zh": "韩国具有里程碑意义的加密货币法案因两个主要症结陷入困境",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In 2026, South Korea’s crypto regulatory front has centered on the Digital Asset Basic Act, a single framework dedicated to fostering and bringing clarity to the local crypto industry while strengthening user protection measures.",
+     "zh": "2026 年，韩国的加密货币监管前沿将集中于《数字资产基本法案》，这是一个致力于培育和明确当地加密货币行业的单一框架，同时加强用户保护措施。"
+    },
+    {
+     "k": "p",
+     "en": "The bill sets rules for digital asset businesses, crypto exchange-traded funds, and won-pegged stablecoins in one of the world’s largest crypto markets. While it was originally aimed to be passed by the end of 2026, it remains stalled today.",
+     "zh": "该法案为全球最大的加密货币市场之一的数字资产业务、加密货币交易所交易基金和与韩元挂钩的稳定币制定了规则。虽然该法案最初的目标是在 2026 年底之前获得通过，但目前仍处于停滞状态。"
+    },
+    {
+     "k": "p",
+     "en": "The latest progress on the legislation was in late November when the Financial Services Commission released the government draft of the bill, which was introduced in the National Assembly two days later.",
+     "zh": "该立法的最新进展是在11月下旬，当时金融服务委员会发布了该法案的政府草案，并于两天后在国民议会上提出。"
+    },
+    {
+     "k": "p",
+     "en": "This advancement again met a bump over two core disagreements: the proposed 20% ownership cap on major shareholders of crypto exchanges and the bank-majority requirement for stablecoin-issuing consortia.",
+     "zh": "这一进展再次遇到了两个核心分歧：拟议的加密货币交易所主要股东 20% 的所有权上限以及稳定币发行财团的银行多数股权要求。"
+    },
+    {
+     "k": "p",
+     "en": "The National Policy Committee held a public hearing on Dec. 3 that reportedly focused almost entirely on the ownership rules, leaving the rest of the bill untouched. No formal review has followed.",
+     "zh": "据报道，国家政策委员会于 12 月 3 日举行了一次公开听证会，听证会几乎完全集中在所有权规则上，而该法案的其余部分未受影响。随后没有进行正式审查。"
+    },
+    {
+     "k": "quote",
+     "en": "\"2026 was more a year of groundwork than execution,\" said Min Jung, associate researcher at Presto Research. \"Korea continues to lag other major markets in providing regulatory clarity despite having one of the world's most active retail crypto markets.\"",
+     "zh": "Presto Research 副研究员 Min Jung 表示：“2026 年更多的是基础工作而非执行的一年。” “尽管韩国拥有世界上最活跃的零售加密货币市场之一，但在提供监管透明度方面仍然落后于其他主要市场。”"
+    },
+    {
+     "k": "h",
+     "en": "Two major fights",
+     "zh": "两场重大战斗"
+    },
+    {
+     "k": "p",
+     "en": "Under the draft text, major shareholders of an exchange would be limited to 20% of shares, with an exception of up to 34% subject to regulatory approval. Existing operators would need to restructure, given a three-year transition period.",
+     "zh": "根据草案文本，交易所的主要股东所持股份不得超过 20%，但最多 34% 的持股比例须经监管部门批准。鉴于三年的过渡期，现有运营商需要进行重组。"
+    },
+    {
+     "k": "p",
+     "en": "The ownership restriction has drawn the sharper immediate opposition. At the Dec. 3 public hearing, Hanyang University professor Kang Hyung-goo called the cap “a hostile takeover by the state,\" while the Federation of Korean Industries warned that applying the limit to existing firms would infringe on property and management rights established under the prior rules.",
+     "zh": "所有权限制立即引起了更尖锐的反对。在 12 月 3 日的公开听证会上，汉阳大学教授 Kang Hyung-goo 称这一上限是“国家的敌意收购”，而韩国工业联合会则警告说，对现有企业实施这一限制将侵犯根据先前规则建立的财产和管理权。"
+    },
+    {
+     "k": "p",
+     "en": "A later policy paper from the think tank MRI argued the cap could weaken the neutrality of listing reviews and make it harder for smaller exchanges to raise capital, potentially locking in the current market structure.",
+     "zh": "智库 MRI 后来发表的一份政策文件认为，这一上限可能会削弱上市审查的中立性，并使规模较小的交易所更难筹集资金，从而可能锁定当前的市场结构。"
+    },
+    {
+     "k": "p",
+     "en": "On stablecoins, the bill limited issuance to consortia in which banks collectively hold more than a 50% stake, though a technology firm could still be the largest single shareholder. The Bank of Korea has insisted on this requirement since early discussions of the bill, citing concerns over monetary stability. Issuers would also need at least 5 billion won ($3.7 million) in capital and full reserves.",
+     "zh": "在稳定币方面，该法案限制向银行共同持有 50% 以上股份的财团发行稳定币，但科技公司仍可能是最大的单一股东。自该法案早期讨论以来，韩国央行一直坚持这一要求，理由是对货币稳定的担忧。发行人还需要至少 50 亿韩元（370 万美元）的资本和全额储备。"
+    },
+    {
+     "k": "p",
+     "en": "This proposed requirement also drew sustained opposition from lawmakers and industry groups. Democratic Party lawmaker Ahn Do-geol questioned whether the bank-centered structure can truly deliver innovation, noting that there has not been a global precedent that forced banks to hold a majority stake.",
+     "zh": "这一提议的要求也引起了立法者和行业团体的持续反对。民主党议员安道杰质疑以银行为中心的结构是否能够真正带来创新，并指出全球范围内还没有迫使银行持有多数股权的先例。"
+    },
+    {
+     "k": "p",
+     "en": "The Korea Blockchain Industry Promotion Association has called on lawmakers to scrap the bank equity requirement, arguing that issuers should be judged on the ability to redeem tokens and manage reserves.",
+     "zh": "韩国区块链产业促进协会呼吁立法者取消银行股权要求，认为应该根据赎回代币和管理储备的能力来评判发行人。"
+    },
+    {
+     "k": "p",
+     "en": "Some industry participants have also said the structure would leave fintech and technology firms as little more than subcontractors to banks, and that any token produced under it would look more like a new kind of bank deposit than a competitive stablecoin.",
+     "zh": "一些行业参与者还表示，这种结构将使金融科技和科技公司只不过是银行的分包商，并且在这种结构下生产的任何代币看起来都更像是一种新型银行存款，而不是有竞争力的稳定币。"
+    },
+    {
+     "k": "quote",
+     "en": "“Disagreements over exchange ownership restrictions and stablecoin issuer eligibility have slowed progress,” Jung told The Block. \"The priority should be passing the Digital Asset Basic Act and establishing a stablecoin framework that balances financial stability with private-sector innovation.\"",
+     "zh": "“关于交易所所有权限制和稳定币发行人资格的分歧减缓了进展，”Jung 告诉 The Block。 “当务之急应该是通过《数字资产基本法案》并建立一个平衡金融稳定与私营部门创新的稳定币框架。”"
+    },
+    {
+     "k": "h",
+     "en": "2027 unlikely, analyst says",
+     "zh": "分析师称 2027 年不太可能"
+    },
+    {
+     "k": "p",
+     "en": "Stella Yeom, licensed U.S. attorney and research analyst at Tiger Research, said the draft is also unfinished.",
+     "zh": "老虎研究公司 (Tiger Research) 的美国执业律师兼研究分析师斯特拉·杨 (Stella Yeom) 表示，草案尚未完成。"
+    },
+    {
+     "k": "quote",
+     "en": "\"It leaves out payments and remittance, and it hands the hardest questions to the enforcement decree, such as who can own an issuer,” Yeom said. \"111 of its 140 articles delegate to subordinate rules, with 361 delegations to presidential decree. That risks violating the Constitution’s ban on blanket delegation.\"",
+     "zh": "Yeom 表示：“它忽略了付款和汇款，并将最棘手的问题交给了执行令，例如谁可以拥有发行人。” “其 140 条条款中的 111 条授权为从属规则，其中 361 条授权为总统令。这可能会违反宪法关于全面授权的禁令。”"
+    },
+    {
+     "k": "p",
+     "en": "Yeom added that the proposed ownership cap on exchanges forces shareholders to sell down, raising questions pursuant to Article 23 of the country's constitution — the right to own property.",
+     "zh": "Yeom 补充说，拟议的交易所所有权上限迫使股东减持股票，这引发了根据该国宪法第 23 条（拥有财产的权利）的问题。"
+    },
+    {
+     "k": "quote",
+     "en": "\"Forcing a sale is the harshest option,\" Yeom said. \"If limiting voting rights or vetting major shareholders could achieve the same goal, the cap is harder to justify.\"",
+     "zh": "“强制出售是最严厉的选择，”廉说。 “如果限制投票权或审查大股东可以达到同样的目标，那么上限就更难以证明其合理性。”"
+    },
+    {
+     "k": "p",
+     "en": "The Tiger Research analyst compared the Digital Asset Basic Act to the U.S. GENIUS Act, where she said the latter spells out much more in the statute itself, including on non-bank issuers with bank-level anti-money laundering duties. A lot of the South Korean bill is still a \"press-release\" promise, Yeom stated.",
+     "zh": "Tiger Research 分析师将《数字资产基本法案》与美国《天才法案》进行了比较，她表示，后者在法规本身中规定了更多内容，包括对非银行发行人承担银行级反洗钱职责。廉表示，韩国法案的很多内容仍然是“新闻稿”承诺。"
+    },
+    {
+     "k": "p",
+     "en": "Looking ahead to 2027, Yeom is \"cautiously pessimistic\" about the timeline but constructive on the overall direction.",
+     "zh": "展望 2027 年，Yeom 对时间表持“谨慎悲观”态度，但对总体方向持建设性态度。"
+    },
+    {
+     "k": "p",
+     "en": "Competing bills, ongoing disagreements between banks and regulators over who can issue stablecoins, and a one-year grace period after promulgation all point to delays, the analyst said. Heavy reliance on delegated rulemaking and the ownership-cap issue also mean the text will likely require substantial revisions to pass — or risk legal challenges afterward.",
+     "zh": "这位分析师表示，相互竞争的法案、银行和监管机构之间关于谁可以发行稳定币的持续分歧以及颁布后一年的宽限期都表明了延迟。对授权规则制定和所有权上限问题的严重依赖也意味着该文本可能需要进行大量修改才能通过，否则可能会面临法律挑战。"
+    },
+    {
+     "k": "quote",
+     "en": "\"I don't expect it to be working in practice in 2027,\" Yeom said, adding that at most, the law will pass and progress will be limited to institutional and B2B pilot projects rather than retail rollout.",
+     "zh": "Yeom 表示：“我预计它不会在 2027 年付诸实践。”他补充说，该法律最多会通过，进展将仅限于机构和 B2B 试点项目，而不是零售推广。"
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a3aed71914",
+   "topic": "tech",
+   "url": "https://shellzine.net/chongqing-on-cyberpunk-35mm/",
+   "source": "shellzine.net",
+   "image": "https://shellzine.net/wp-content/uploads/2027/01/chongqing_street_1.jpg",
+   "lang": "en",
+   "score": 1.972,
+   "status": "full",
+   "title_en": "Chongqing on Cyberpunk 35mm",
+   "title_zh": "赛博朋克35mm上的重庆",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "11.1K",
+     "zh": "11.1K"
+    },
+    {
+     "k": "p",
+     "en": "By: XEONIQ[ Instagram | Tumblr ]",
+     "zh": "作者：XEONIQ[Instagram |豆瓣]"
+    },
+    {
+     "k": "p",
+     "en": "Formerly in the Sichuan province of China, Chongqing has become its own administrated municipality with a population of over 30 million people. As China’s hub for motorcycle and laptop production, it has become a tourist mecca thanks to concentrated marketing efforts on social media. I visited the city recently and brought with me my Canon T90 35mm camera, a couple Tokina AT-X zoom lenses and several rolls of Cyberpunk 800T. You can read a review of that film here on SHELLZINE. I was initially put off by the superficial veneer of tourism, but as the week went on, I found many genuinely interesting places and authentic experiences are available in Chongqing for a visitor, if you’re willing to explore beyond the hyped attractions. I’ve added a few thoughts beneath each shot below.",
+     "zh": "重庆原属中国四川省，现已成为自己的直辖市，人口超过 3000 万。作为中国的摩托车和笔记本电脑生产中心，由于社交媒体上的集中营销努力，它已成为旅游圣地。我最近访问了这座城市，并带来了我的佳能 T90 35mm 相机、几个图丽 AT-X 变焦镜头和几卷 Cyber​​punk 800T。您可以在 SHELLZINE 上阅读该电影的评论。最初，我对旅游的肤浅外表感到望而却步，但随着时间的推移，我发现，如果你愿意探索大肆宣传的景点之外的地方，重庆还有许多真正有趣的地方和真实的体验可供游客体验。我在下面的每个镜头下面添加了一些想法。"
+    },
+    {
+     "k": "p",
+     "en": "Click a thumbnail to jump to the full-size photograph and commentary.",
+     "zh": "单击缩略图可跳至全尺寸照片和评论。"
+    },
+    {
+     "k": "quote",
+     "en": "View from the 70th floor of one of Chongqing’s numerous hotels that have been developed to capitalise on the growing tourism trade. The smog was significant for most of the week I stayed in the city; a result of the Sichuan basin, high humidity and geography trapping nearby industrial production and traffic emissions over an otherwise picturesque location framed by the Yangtze (长江) and Jialing (嘉陵江) rivers.",
+     "zh": "从重庆众多酒店之一的 70 层俯瞰，这些酒店都是为了利用不断增长的旅游业而开发的。我在这座城市待了一周的大部分时间里，雾霾都很严重。由于四川盆地的原因，高湿度和地理位置限制了附近的工业生产和交通排放，而长江和嘉陵江周围风景如画。"
+    },
+    {
+     "k": "quote",
+     "en": "The surrounding mountains are home to temples and small towns. The haze gave the landscape an eerie quality, like something out of a Thomas Ligotti short story.",
+     "zh": "周围的山脉是寺庙和小镇的所在地。薄雾给这片风景带来了一种怪异的感觉，就像托马斯·利戈蒂短篇小说中的情节一样。"
+    },
+    {
+     "k": "quote",
+     "en": "When the air clears, blue skies return and the city’s modern architecture can be better appreciated. Not to be outdone by other Chinese cities, Chongqing does have its own expressively designed opera house, the Chongqing Grand Theatre, pictured on the right.",
+     "zh": "当空气晴朗时，蓝天就会回归，人们可以更好地欣赏这座城市的现代建筑。与中国其他城市相比，重庆确实拥有自己设计精美的歌剧院——重庆大剧院，如右图所示。"
+    },
+    {
+     "k": "quote",
+     "en": "Long exposures at night are not the cleanest using a 800 speed film but Cyberpunk’s 35mm stock does provide a surreal colourcast glow thanks to the Tungsten balancing and remjet stripping.",
+     "zh": "使用 800 速胶片在夜间长时间曝光并不是最清晰的效果，但由于钨丝平衡和 remjet 剥离，赛博朋克的 35mm 胶片确实提供了超现实的色偏辉光。"
+    },
+    {
+     "k": "quote",
+     "en": "Using soft vintage zoom lenses on film creates a more expressive, if less accurate, tableau of a city.",
+     "zh": "在电影中使用柔和的老式变焦镜头可以创造出更具表现力（尽管不太准确）的城市画面。"
+    },
+    {
+     "k": "quote",
+     "en": "Abandoned cement housing structures in one of the surrounding hills across the river were not something I expected or associated with Chongqing before arriving.",
+     "zh": "在到达重庆之前，我并没有想到河对岸周围一座山上废弃的水泥房屋结构，也没有将其与重庆联系起来。"
+    },
+    {
+     "k": "quote",
+     "en": "The city has a novel public solution to homeless cats where they are captured, sterilised and placed in a large outdoor managed park with a café where people may pay a small fee to enter, which covers the costs of feeding and caring for the animals. A majority of the cats are also available for adoption. I would like to see other Chinese cities implement this solution. Details: Firefly Harbour Cat Theme Park ( 萤火虫港湾猫猫主题乐园) Nanbin Road, Nan’an District, Chongqing, China (重庆市南岸区南滨路金辉融侨城江云渡西北侧约80米).",
+     "zh": "该市为无家可归的猫提供了一种新颖的公共解决方案，将它们捕获、绝育并安置在一个大型户外管理公园内，公园内有一家咖啡馆，人们可以支付少量费用进入公园，其中包括喂养和照顾动物的费用。大多数猫也可供收养。我希望看到中国其他城市实施这个解决方案。详细信息：萤火虫港湾猫猫主题公园（萤火虫港湾猫猫主题乐园）中国重庆市南岸区南滨路金辉融侨城江云渡西北侧约80米。"
+    },
+    {
+     "k": "quote",
+     "en": "The cable car was always full, day and night when I came across it.",
+     "zh": "当我遇到缆车时，无论白天还是晚上，缆车总是满员。"
+    },
+    {
+     "k": "quote",
+     "en": "Like Kuala Lumpur, Chongqing has a monorail system that provides a more efficient use of land than road-based public transport. The 80’s kid in me cannot help but love the aesthetics of monorails as a symbol of retro-futuristic metropolitan development.",
+     "zh": "与吉隆坡一样，重庆也拥有单轨系统，比公路公共交通更能有效地利用土地。作为 80 后的孩子，我情不自禁地喜欢单轨列车的美学，将其视为复古未来主义大都市发展的象征。"
+    },
+    {
+     "k": "quote",
+     "en": "A number of traditional Chinese structures and temples remain standing for public visitation amidst the countless modern high rises and skyscrapers that have come to dominate Chongqing’s skyline. The juxtaposition of historical and cultural tradition with modern technological progress has always been a key cyberpunk aesthetic theme to me.",
+     "zh": "在无数的现代高层建筑和摩天大楼占据重庆天际线的同时，许多中国传统建筑和寺庙仍然矗立着供公众参观。对我来说，历史文化传统与现代技术进步的并置一直是赛博朋克美学的一个关键主题。"
+    },
+    {
+     "k": "quote",
+     "en": "Another shot from Chongqing’s outdoor homeless cat park; well worth visiting if you are an animal lover and your entry fee helps contribute to the running of the place.",
+     "zh": "另一张来自重庆户外流浪猫公园的照片；如果您是动物爱好者，并且您的入场费有助于该地方的运营，那么这里非常值得一游。"
+    },
+    {
+     "k": "quote",
+     "en": "On a city walk I was surprised to come across St Joseph’s Cathedral (若瑟堂) in the middle of the city nestled between residential buildings. While it might be more efficient to use an online guide of attractions, I’ve always preferred to explore on foot and find things as I encounter them. While some churches I have visited in China are merely kept as historical structures for non-religious visitation, this one had a practicing choir and appeared to hold Catholic services and Mass.",
+     "zh": "在城市散步时，我惊讶地发现了位于市中心住宅楼之间的圣约瑟夫大教堂（若瑟堂）。虽然使用在线景点指南可能更有效，但我一直更喜欢步行探索并在遇到事物时找到它们。虽然我在中国参观过的一些教堂只是作为非宗教参观的历史建筑而保存下来，但这座教堂有一个练习唱诗班，并且似乎在举行天主教仪式和弥撒。"
+    },
+    {
+     "k": "quote",
+     "en": "I came upon this interesting multi-floor techno-organic garden installation in a shopping mall. The centre was otherwise equivalent to any modern Chinese retail mall, but the integration of nature at such scale beyond potted plants is a welcome design trend.",
+     "zh": "我在购物中心发现了这个有趣的多层科技有机花园装置。该中心在其他方面相当于任何现代中国零售商场，但在盆栽植物之外如此大规模地融入自然是一种受欢迎的设计趋势。"
+    },
+    {
+     "k": "p",
+     "en": "If you liked the images in this set, you can see more of my photography on Instagram and Tumblr.",
+     "zh": "如果您喜欢这组照片，您可以在 Instagram 和 Tumblr 上看到我的更多摄影作品。"
+    },
+    {
+     "k": "p",
+     "en": "Additional photo sets by XEONIQ on SHELLZINE:",
+     "zh": "SHELLZINE 上 XEONIQ 的其他照片集："
+    },
+    {
+     "k": "ul",
+     "en": [
+      "Guizhou, China: Night and Day in Guiyang and Puding",
+      "Kuala Lumpur: A Jungle City on Three 35mm Film Stocks",
+      "A Twilight Swelter: Singapore After Dark"
+     ],
+     "zh": [
+      "中国贵州：贵阳和普定的日夜",
+      "吉隆坡：三张 35 毫米胶卷的丛林城市",
+      "黄昏闷热：天黑后的新加坡"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "5ffcdbc4e9",
+   "topic": "tech",
+   "url": "https://standardebooks.org/blog/public-domain-day-2027",
+   "source": "standardebooks.org",
+   "image": "https://standardebooks.org/images/old-library@2x.jpg",
+   "lang": "en",
+   "score": 1.935,
+   "status": "full",
+   "title_en": "Public Domain Day 2027 in Literature",
+   "title_zh": "2027 年文学公共领域日",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Read 17 of the best books entering the public domain in 2027",
+     "zh": "阅读 2027 年进入公共领域的 17 本最佳书籍"
+    },
+    {
+     "k": "p",
+     "en": "Happy Public Domain Day!",
+     "zh": "公共领域日快乐！"
+    },
+    {
+     "k": "p",
+     "en": "Around the world, people celebrate Public Domain Day on January 1, the day in which copyright expires on some older works and they enter the public domain in many different countries.",
+     "zh": "在世界各地，人们在 1 月 1 日庆祝公共领域日，这一天，一些旧作品的版权到期，并在许多不同的国家/地区进入公共领域。"
+    },
+    {
+     "k": "p",
+     "en": "When the U.S. Constitution was drafted it was envisioned that copyright terms would be limited in order to “promote the Progress of Science and useful Arts,” initially up to twenty-eight years.",
+     "zh": "美国宪法起草时设想对版权期限进行限制，以“促进科学和实用艺术的进步”，最初最长为二十八年。"
+    },
+    {
+     "k": "p",
+     "en": "Ever since then, powerful corporations have repeatedly extended the length of copyright terms to promote their profit and not society’s progress. Thanks to their tireless lobbying, work only enters the public domain in the U.S. ninety-five years after publication, keeping our cultural heritage locked away from us for nearly a hundred years.",
+     "zh": "从那时起，强大的公司一再延长版权期限以促进其利润而不是社会进步。由于他们孜孜不倦的游说，作品在出版九十五年后才进入美国的公共领域，使我们的文化遗产与我们隔绝了近一百年。"
+    },
+    {
+     "k": "p",
+     "en": "2019 was first year in almost a century in which a significant amount of art and literature once again entered the U.S. public domain, free for anyone in the U.S. to read, use, share, remix, build upon, and enjoy. Ever since then, January 1 has been celebrated as Public Domain Day. At Standard Ebooks, we’ve prepared some of the year’s biggest literary hits for you to read this January 1.",
+     "zh": "2019 年是近一个世纪以来大量艺术和文学再次进入美国公共领域的第一年，可供美国任何人免费阅读、使用、分享、重新混合、借鉴和享受。从那时起，1 月 1 日就被定为公共领域日。在 Standard Ebooks，我们准备了今年 1 月 1 日最热门的一些文学作品供您阅读。"
+    },
+    {
+     "k": "p",
+     "en": "On January 1, 2027, books published in 1931 enter the U.S. public domain.",
+     "zh": "2027 年 1 月 1 日，1931 年出版的书籍进入美国公共领域。"
+    },
+    {
+     "k": "p",
+     "en": "This includes famous books by Virginia Woolf and William Faulkner, along with Pearl S. Buck’s Pulitzer-winning The Good Earth, plus the novel considered by many to be Dashiell Hammett’s finest, along with a mystery written jointly by the top mystery writers of the era including Agatha Christie, Dorothy L. Sayers, G. K. Chesterton, and Ronald A. Knox. We also see books by Erich Maria Remarque, Arthur Ransome, Willa Cather, and Dorothy M. Richardson enter the U.S. public domain, becoming free for anyone in the U.S. to read, use, and re-use.",
+     "zh": "其中包括弗吉尼亚·伍尔夫和威廉·福克纳的名著，以及赛珍珠获得普利策奖的《大地》，以及被许多人认为是达希尔·哈米特最好的小说，以及由阿加莎·克里斯蒂、多萝西·L·塞耶斯、G·K·切斯特顿和罗纳德·A·诺克斯等当时顶尖悬疑小说作家联合撰写的悬疑小说。我们还看到埃里希·玛丽亚·雷马克 (Erich Maria Remarque)、阿瑟·兰索姆 (Arthur Ra​​nsome)、威拉·凯瑟 (Willa Cather) 和多萝西·理查森 (Dorothy M. Richardson) 的书籍进入美国公共领域，可供美国任何人免费阅读、使用和重复使用。"
+    },
+    {
+     "k": "p",
+     "en": "Our long-time friends at the Public Domain Review have written about some other things that enter the public domain this year, too, and so have our friends at the Internet Archive.",
+     "zh": "我们在《公共领域评论》的长期朋友也写了一些今年进入公共领域的其他内容，我们在互联网档案馆的朋友也是如此。"
+    },
+    {
+     "k": "p",
+     "en": "These past few months at Standard Ebooks, our volunteers have been working hard to prepare a selection of the books published in 1931 in advance of Public Domain Day. We’re excited to finally be able to share these 17 new free ebooks with you!",
+     "zh": "在过去的几个月里，标准电子书中心的志愿者一直在努力在公共领域日之前准备 1931 年出版的精选书籍。我们很高兴终于能够与您分享这 17 本新的免费电子书！"
+    },
+    {
+     "k": "ul",
+     "en": [
+      "№ 16 in the BBC’s 100 Greatest British Novels (2015) set. № 55 in the Guardian’s 100 Best Novels of All Time (2026) set. Critics and scholars regard The Waves as the culmination of Virginia Woolf’s experimental stream-of-consciousness style, perhaps made most famous by Mrs. Dalloway. In it we follow six characters from childhood to adulthood as their consiciousnesses seem to weave together. Many of them were inspired by writers Woolf personally knew, like E. M. Forster, T. S. Eliot, and Lytton Strachey.",
+      "When her drunken date wrecks his car on a remote country road, the daughter of a powerful judge is stranded overnight at a decaying mansion controlled by violent bootleggers, plunging her into a waking nightmare. Sanctuary was Faulkner’s breakthrough novel, achieving both commercial and critical success. Its sordid subject matter and gritty and explicit sex and violence cemented Faulkner’s reputation as a master of the Southern Gothic.",
+      "Pearl S. Buck’s landmark novel tells the story of how a young farmer and a former slave begin married life and go on to build a successful family together in China at the turn of the twentieth century. The novel was hugely popular, and the sympathetic characters helped introduce Americans to China, a country then still largely a mystery to the general American public.",
+      "Part of the Haycraft-Queen Cornerstones set. № 31 in the Crime Writers’ Association Top 100 Crime Novels of All Time set. № 93 in the Mystery Writers of America Top 100 Mysteries of All Time set. Considered by many to be Hammett’s finest novel (alongside The Maltese Falcon), The Glass Key follows the devoted fixer of a crooked politician who uncovers the murder of a senator’s son. These two novels earned Hammett wide praise from aficionados across generations for his pioneering use of realism in detective fiction.",
+      "Erich Maria Remarque’s sequel to his landmark novel All Quiet on the Western Front follows German soldiers returning from the trenches and trying to re-integrate into civilian life. Local Germans have a romanticized view of the war that doesn’t match the reality of the horror of the trenches. Can a soldier ever escape their bloody past?",
+      "№ 13 in the James Tait Black Memorial Fiction Prize Winners series. № 13 in the Hawthornden Prize Winners series. Kate O’Brien’s multiple-award-winning saga follows a family of middle-class forage merchants as they struggle against the pressure of societal expectations in Victorian Ireland. Can a family learn to be happy in the sometimes narrow roles society imposes, while keeping up with the fast technological changes brought on by the industrial revolution?",
+      "A séance in a sleepy village alerts of a murder. When Inspector Narracott goes to investigate, he butts heads with amateur sleuth Emily Trefusis, kicking off an adventure that touches all of the inhabitants of Sittaford and the mysteries they’re hiding.",
+      "Euclide Auclair and his young daughter Cecile are French colonists in Quebec at the end of the 17th century. The story traces a year in the lives of this father and daughter as they weave into and out of the orbits of historical figures like Louis de Buade de Frontenac, François de Laval, and Jean-Baptiste de La Croix de Chevrières de Saint-Vallier, all while struggling to build a new life in the harsh wilderness of the New World.",
+      "The tenth entry in Richardson’s epic Pilgrimage series, Dawn’s Left Hand sees the series protagonist, Miriam, return home. She meets a socialist with whom she has an affair—whose character is based on H. G. Wells—and a young woman with whom she develops an impassioned relationship. Like the rest of the series, the novel is a vignette in a larger life, written in a stream-of-consciousness style.",
+      "An extremely abrasive artist is found dead after a night of merrymaking with colleagues. Lord Peter Wimsey suspects foul play—but with so many suspects, who could possibly be the murderer?",
+      "The Earl of Droitwich is engaged to the rich and beautiful Violet by arrangement. While visiting his country home, his childhood nurse Bella comes to visit with her son Syd, a barber, and manicurist Polly. Bella soon reveals a family secret that comedically upends the family’s entire class system.",
+      "The Floating Admiral is remarkable for being the first chain-written novel by the Detection Club, in which its members, including Agatha Christie, Dorothy L. Sayers, Ronald A. Knox, Freeman Wills Crofts, G. K. Chesterton, and more, collaborated to write one chapter each until the mystery is solved. In it, Admiral Penistone is found floating down the river, in a boat owned by the vicar, stabbed through the heart. Can Inspector Rudge find his killer?",
+      "David and Charles are free spirits who live in nature. When one day they meet a struggling French immigrant and the young woman under his care, they embark on an adventure to free her from a life chained to a bitter and paranoid man. Raynolds’ first novel explores the different forms of passion that can exist between men and women across various stages in life, how survival in the wild depends on adaptability and past experiences, and how tragedy and good fortune can both bring together and separate people in unexpected ways.",
+      "Outsiders have arrived in Tarzan’s domain: An international cabal from Russia, America, and Arabia have gathered in Africa with the goal of plunging the West back into a worldwide war. When Tarzan discovers their dangerous aims, he and his friends must use cunning, strength, and more than a few well-aimed arrows to thwart them and save the lives of millions.",
+      "Amateur sleuth Nancy Drew’s friends George Fayne and Bess Marvin invite her to spend the summer at a ranch in Arizona. While there, they enjoy horseback riding and hikes in the mountain, but find themselves drawn to a young girl who appears to be mistreated by her guardian. Where did she come from—and was she kidnapped?",
+      "The Hardy boys and their friends are enjoying themselves at a party at Chet Morton’s farm when Joe Hardy suddenly disappears without a trace. Eager to keep everyone calm, the guests decide it was a practical joke, but Frank Hardy isn’t so sure. Has someone from their past come back for revenge, or is this a new foe who has finally outwitted the famous amateur sleuths?"
+     ],
+     "zh": [
+      "BBC 100 部最伟大的英国小说（2015 年）集中第 16 名。 《卫报》有史以来 100 部最佳小说（2026 年）集第 55 号。评论家和学者认为《海浪》是弗吉尼亚·伍尔夫实验性意识流风格的巅峰之作，也许达洛维夫人最为出名。在其中，我们跟随六个角色从童年到成年，他们的意识似乎交织在一起。其中许多作品的灵感来自伍尔夫本人认识的作家，如 E. M. 福斯特、T. S. 艾略特和利顿·斯特雷奇。",
+      "当她醉酒的约会对象在一条偏僻的乡村道路上撞毁了他的汽车时，一位有权有势的法官的女儿整夜被困在暴力走私者控制的一座破旧的豪宅里，让她陷入了一场清醒的噩梦。 《庇护所》是福克纳的突破性小说，取得了商业和评论界的成功。它肮脏的题材以及坚韧而露骨的性和暴力巩固了福克纳作为南方哥特式大师的声誉。",
+      "赛珍珠这部具有里程碑意义的小说讲述了二十世纪初的中国，一位年轻的农民和一位前奴隶如何开始婚姻生活并共同建立一个成功家庭的故事。这本小说非常受欢迎，书中富有同情心的人物帮助美国人了解了当时的中国，这个国家对美国公众来说仍然是一个谜。",
+      "Haycraft-Queen 基石套装的一部分。在犯罪作家协会有史以来 100 部最佳犯罪小说中排名第 31 名。美国悬疑小说作家评选的史上百大悬疑小说中的第 93 名。 《玻璃钥匙》被许多人认为是哈米特最好的小说（与《马耳他之鹰》并列），讲述了一名不诚实的政客的忠诚侦探揭露了一名参议员儿子被谋杀的故事。这两部小说因哈米特在侦探小说中开创性地运用现实主义而赢得了几代书迷的广泛赞誉。",
+      "埃里希·玛丽亚·雷马克的里程碑式小说《西线无战事》的续集讲述了德国士兵从战壕返回并试图重新融入平民生活的故事。当地的德国人对战争抱有一种浪漫化的看法，这与战壕的恐怖现实并不相符。士兵能否摆脱血腥的过去？",
+      "詹姆斯·泰特·布莱克纪念小说奖得主系列第 13 期。霍桑登奖获奖者系列第 13 期。凯特·奥布莱恩这部屡获殊荣的传奇故事讲述了维多利亚时代爱尔兰一个中产阶级饲料商人家庭与社会期望压力作斗争的故事。一个家庭能否学会在社会强加的有时狭窄的角色中感到幸福，同时跟上工业革命带来的快速技术变革？",
+      "一个沉睡的村庄里举行的降神会引发了一起谋杀案的警报。当纳拉科特督察前去调查时，他与业余侦探艾米丽·特雷弗西斯发生冲突，开启了一场涉及西塔福德所有居民以及他们隐藏的谜团的冒险。",
+      "欧几里德·奥克莱尔 (Euclide Auclair) 和他的小女儿塞西尔 (Cecile) 是 17 世纪末魁北克的法国殖民者。故事讲述了这对父女一年的生活，他们在路易·德·布阿德·德·弗龙特纳克、弗朗索瓦·德·拉瓦尔和让-巴蒂斯特·德·拉·克鲁瓦·德·切夫里埃·德·圣瓦利埃等历史人物的轨道上穿梭，同时努力在新世界的严酷荒野中建立新生活。",
+      "《黎明的左手》是理查森史诗般的朝圣系列的第十部作品，系列主角米里亚姆回家了。她遇到了一位与她有外遇的社会主义者（其角色以赫伯特·乔治·威尔斯为原型），以及一位年轻女子，并与她建立了热情的关系。与该系列的其他作品一样，这部小说是更大生活中的一个小插曲，以意识流风格写成。",
+      "一位极度粗鲁的艺术家在与同事狂欢一夜后被发现死亡。彼得·温西勋爵怀疑有谋杀行为——但嫌疑人如此之多，谁可能是凶手呢？",
+      "德罗伊特维奇伯爵经安排与富有而美丽的维奥莱特订婚。在拜访他的乡间别墅时，他的童年护士贝拉带着她的理发师儿子西德和美甲师波莉来看望他。贝拉很快揭露了一个家庭秘密，喜剧性地颠覆了家庭的整个阶级体系。",
+      "《漂浮的海军上将》之所以引人注目，是因为它是侦查俱乐部的第一部连环小说，其中包括阿加莎·克里斯蒂、多萝西·L·塞耶斯、罗纳德·A·诺克斯、弗里曼·威尔斯·克罗夫茨、G·K·切斯特顿等成员合作写了一章，直到谜团被解开。影片中，佩尼斯通上将被发现乘坐牧师拥有的一艘船顺流而下，心脏被刺穿。拉奇探长能找到凶手吗？",
+      "大卫和查尔斯是生活在大自然中的自由精神。当有一天，他们遇到了一位苦苦挣扎的法国移民和他照顾的年轻女子时，他们踏上了一场冒险，将她从被一个痛苦和偏执的男人束缚的生活中解救出来。雷诺兹的第一部小说探讨了人生不同阶段的男女之间可能存在的不同形式的激情，野外生存如何取决于适应性和过去的经历，以及悲剧和好运如何以意想不到的方式将人们聚集在一起或分开。",
+      "局外人已经抵达泰山的领地：来自俄罗斯、美国和阿拉伯的国际阴谋集团聚集在非洲，其目标是让西方重新陷入世界范围的战争。当泰山发现他们的危险目标时，他和他的朋友们必须使用狡猾、力量和不仅仅是几支瞄准良好的箭来挫败他们并拯救数百万人的生命。",
+      "业余侦探南希·德鲁的朋友乔治·费恩和贝丝·马文邀请她去亚利桑那州的一个牧场度过夏天。在那里，他们喜欢骑马和在山上徒步旅行，但发现自己被一个似乎受到监护人虐待的年轻女孩所吸引。她从哪里来——她是被绑架的吗？",
+      "哈迪男孩和他们的朋友正在切特·莫顿农场的聚会上尽情享受，这时乔·哈迪突然消失得无影无踪。为了让大家保持冷静，客人们认为这是一个恶作剧，但弗兰克·哈迪不太确定。是他们过去的某个人回来复仇，还是这是一个新的敌人，最终智胜了著名的业余侦探？"
+     ]
+    }
+   ],
+   "kind": "long"
+  },
+  {
+   "id": "a35d395bb3",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-1322205516-scaled.jpg",
+   "lang": "en",
+   "score": 1.932,
+   "status": "full",
+   "title_en": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+   "title_zh": "2026 年加密货币风险投资如何变化以及流动性基金在熊市中如何交易",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Before we get into the recap, a big thank you to everyone who read The Funding newsletter this year and to all the investors, founders, and analysts who took the time to speak with me. I spoke with more than 75 sources across the 25 editions we published in 2026. I’ve learned a lot from these conversations and look forward to continuing them in 2027.",
+     "zh": "在我们进行回顾之前，非常感谢今年阅读《融资通讯》的所有人，以及所有花时间与我交谈的投资者、创始人和分析师。我在 2026 年出版的 25 个版本中与超过 75 个消息来源进行了交谈。我从这些对话中学到了很多东西，并期待在 2027 年继续进行这些对话。"
+    },
+    {
+     "k": "p",
+     "en": "Crypto venture funding was down about 40% in 2026 from the previous year, and there were 62% fewer deals, The Block's data shows. Startups raised more than $12 billion across over 480 deals, down from about $20 billion across around 1,260 deals in 2025.",
+     "zh": "The Block 的数据显示，2026 年加密货币风险投资比上一年减少了约 40%，交易数量减少了 62%。初创公司在 480 多笔交易中筹集了超过 120 亿美元，低于 2025 年约 1,260 笔交易中的约 200 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Here are six trends that stood out across crypto VC, liquid funds and the broader crypto capital markets in 2026.",
+     "zh": "以下是 2026 年加密货币风险投资、流动基金和更广泛的加密资本市场的六大趋势。"
+    },
+    {
+     "k": "h",
+     "en": "1. Crypto VCs became pickier and looked at other sectors",
+     "zh": "1. 加密货币风投变得更加挑剔并关注其他领域"
+    },
+    {
+     "k": "p",
+     "en": "It was still hard for early-stage crypto startups to raise money in 2026. VCs were putting more money into companies that had already built products and were making money. Big rounds for Kalshi and Polymarket helped keep total funding up despite fewer deals.",
+     "zh": "到 2026 年，早期的加密货币初创公司仍然很难筹集资金。风险投资公司正在向已经开发出产品并正在赚钱的公司投入更多资金。尽管交易数量减少，但 Kalshi 和 Polymarket 的大轮融资帮助保持了融资总额的增长。"
+    },
+    {
+     "k": "p",
+     "en": "\"AI ate the oxygen — both the talent and the LP [limited partner] attention,\" Robot Ventures partner Anirudh Pai said in April, in an edition on why crypto fundraising, especially at early stages, was still slow.",
+     "zh": "Robot Ventures 合伙人 Anirudh Pai 在 4 月份的一篇文章中表示：“人工智能吞噬了氧气——包括人才和 LP [有限合伙人] 的注意力。”"
+    },
+    {
+     "k": "p",
+     "en": "Some VC firms also started looking beyond crypto. Paradigm raised $1.2 billion for crypto, AI and robotics investments. Haun Ventures raised $1 billion to back crypto startups and \"new frontier\" finance bets, including AI and alternative assets. In October, a16z Crypto renamed itself a16z Frontier and opened its new fund to other sectors.",
+     "zh": "一些风险投资公司也开始将目光投向加密货币以外的领域。 Paradigm 筹集了 12 亿美元用于加密货币、人工智能和机器人技术投资。 Haun Ventures 筹集了 10 亿美元来支持加密初创公司和“新前沿”金融投资，包括人工智能和另类资产。 10 月，a16z Crypto 更名为 a16z Frontier，并向其他领域开放了新基金。"
+    },
+    {
+     "k": "p",
+     "en": "Valuations also varied widely. In November, we looked at how shares of many 2021-era crypto unicorns were trading at large discounts in secondary markets. \"A 2021 round is worth about 40 cents on the dollar today,\" said SecondLane co-founder and CEO Omar-Shakeeb Zahir.",
+     "zh": "估值也差异很大。 11 月，我们研究了许多 2021 年加密独角兽的股票在二级市场上以大幅折扣交易的情况。 SecondLane 联合创始人兼首席执行官 Omar-Shakeeb Zahir 表示：“2021 年的一轮融资目前价值约为 40 美分。”"
+    },
+    {
+     "k": "p",
+     "en": "But some of the biggest crypto companies were raising money at their highest valuations yet. \"At the very top, valuations are now above the 2021-22 peak,\" said Adlee Heshmat, senior financial analyst at Architect Partners.",
+     "zh": "但一些最大的加密货币公司正在以迄今为止最高的估值筹集资金。 Architect Partners 高级金融分析师阿德利·赫什马特 (Adlee Heshmat) 表示：“在最顶层，估值现已高于 2021-22 年峰值。”"
+    },
+    {
+     "k": "h",
+     "en": "2. Directional funds struggled; market-neutral funds did better",
+     "zh": "2、定向资金举步维艰；市场中性基金表现更好"
+    },
+    {
+     "k": "p",
+     "en": "The year started badly for crypto liquid funds. \"I don't think anyone really thought that this much capitulation would happen this quickly,\" Zaheer Ebtikar, founder of the now-closed hedge fund Split Capital, said after bitcoin's sudden 20% crash in February.",
+     "zh": "对于加密货币流动资金来说，今年开局不佳。现已关闭的对冲基金 Split Capital 的创始人 Zaheer Ebtikar 在 2 月份比特币突然暴跌 20% 后表示：“我认为没有人真正想到如此多的投降会这么快发生。”"
+    },
+    {
+     "k": "p",
+     "en": "Market-neutral funds gained 2.15% in the first five months of the year, compared with a 5.4% loss for directional funds, according to Crypto Insights Group (CIG) data shared in May. L1D co-founder Ray Hindi described the market as \"healthy for a very few [funds] and very tough for most.\"",
+     "zh": "根据 Crypto Insights Group (CIG) 5 月份分享的数据，市场中性基金在今年前 5 个月上涨了 2.15%，而定向基金则下跌了 5.4%。 L1D 联合创始人 Ray Hindi 将市场描述为“对极少数（基金）而言是健康的，但对大多数而言却非常艰难”。"
+    },
+    {
+     "k": "p",
+     "en": "Questions over whether bitcoin had bottomed and whether the bear market was over ran through the middle of the year. In October, Andy Martinez, founder and CEO of CIG, said the median fundamental fund was still in the red for the year.",
+     "zh": "关于比特币是否已经触底以及熊市是否已经结束的疑问贯穿了年中。 10 月份，CIG 创始人兼首席执行官安迪·马丁内斯 (Andy Martinez) 表示，今年基本面基金中位数仍处于亏损状态。"
+    },
+    {
+     "k": "p",
+     "en": "Market-neutral funds continued to do better during December's quantum-related sell-off. Bitcoin fell more than 20% in the first week of December, but none of the market-neutral fund managers who shared their returns with CIG reported a loss that week, Martinez said.",
+     "zh": "在 12 月份与量子相关的抛售期间，市场中性基金继续表现更好。马丁内斯表示，比特币在 12 月第一周下跌了 20% 以上，但与 CIG 分享收益的市场中性基金经理都没有报告该周出现亏损。"
+    },
+    {
+     "k": "h",
+     "en": "3. Investors questioned the value of tokens",
+     "zh": "3、投资者质疑代币价值"
+    },
+    {
+     "k": "p",
+     "en": "A recurring question this year was what value tokens offered to their holders. Crypto protocols spent more than $1.4 billion on token buybacks in 2025, according to CoinGecko data. But \"token buybacks create way less demand than there is selling pressure,\" Generative Ventures co-founder Lex Sokolin said in January.",
+     "zh": "今年反复出现的一个问题是代币为其持有者提供了什么价值。根据 CoinGecko 的数据，到 2025 年，加密协议在代币回购上的支出将超过 14 亿美元。但 Generative Ventures 联合创始人莱克斯·索科林 (Lex Sokolin) 一月份表示，“代币回购产生的需求远小于抛售压力”。"
+    },
+    {
+     "k": "p",
+     "en": "Some crypto teams were also rethinking whether they needed a token. \"It's been clear for a while now that the DAO model is antithetical to how the best businesses are built,\" Dragonfly general partner Rob Hadick said in March, as some projects considered moving from tokens to equity.",
+     "zh": "一些加密货币团队也在重新考虑他们是否需要代币。 Dragonfly 普通合伙人 Rob Hadick 在 3 月份表示，“很明显，DAO 模式与如何构建最佳企业是对立的”，当时一些项目正在考虑从代币转向股权。"
+    },
+    {
+     "k": "p",
+     "en": "Investors were offering locked tokens at big discounts in the secondary market, though \"~90% discounts are not the market-wide norm,\" SecondLane's Zahir said in April.",
+     "zh": "SecondLane 的 Zahir 在 4 月份表示，投资者在二级市场上以大幅折扣出售锁定代币，尽管“约 90% 的折扣并不是整个市场的常态”。"
+    },
+    {
+     "k": "p",
+     "en": "Decentralized social media projects also had a hard time attracting users outside crypto. In January, after Neynar acquired Farcaster and Lens passed stewardship of its consumer products to Mask Network, Animoca Brands chief business officer Alan Lau said \"the first wave is at an end.\"",
+     "zh": "去中心化的社交媒体项目也很难吸引加密货币之外的用户。今年 1 月，在内纳尔 (Neynar) 收购 Farcaster、Lens 将其消费产品的管理权移交给 Mask Network 后，Animoca Brands 首席商务官 Alan Lau 表示，“第一波浪潮已经结束”。"
+    },
+    {
+     "k": "h",
+     "en": "4. Traditional finance and crypto moved closer",
+     "zh": "4. 传统金融与加密货币走得更近"
+    },
+    {
+     "k": "p",
+     "en": "BlackRock bought Uniswap's UNI token as it made its tokenized Treasury fund BUIDL available for trading via UniswapX. Citadel Securities bought LayerZero's ZRO token, and Apollo entered into a cooperation agreement allowing it to acquire up to 90 million MORPHO tokens over four years. All three firms had plans to use the protocols they were investing in, said CoinFund CEO Jake Brukhman, who called the moves \"vendor alignment, not portfolio allocation.\"",
+     "zh": "贝莱德购买了 Uniswap 的 UNI 代币，因为其代币化国库基金 BUIDL 可通过 UniswapX 进行交易。 Citadel 证券购买了 LayerZero 的 ZRO 代币，Apollo 签订了一项合作协议，允许其在四年内收购最多 9000 万个 MORPHO 代币。 CoinFund 首席执行官 Jake Brukhman 表示，这三家公司都计划使用他们所投资的协议，他称这些举措是“供应商调整，而不是投资组合分配”。"
+    },
+    {
+     "k": "p",
+     "en": "NYSE parent ICE invested in OKX, with the two companies planning to explore working together on data and clearing. S&P Global also expanded its work in onchain data and ratings. \"We're not chasing token prices; we're following the plumbing,\" said Cameron Drinkwater, S&P Global's enterprise DeFi lead.",
+     "zh": "纽约证券交易所母公司 ICE 投资了 OKX，两家公司计划探索在数据和清算方面的合作。 S&P Global 还扩大了链上数据和评级方面的工作。标准普尔全球企业 DeFi 负责人卡梅伦·德林克沃特 (Cameron Drinkwater) 表示：“我们不是在追逐代币价格；我们是在追踪管道。”"
+    },
+    {
+     "k": "p",
+     "en": "Notably, Japan's SBI Holdings was the only investor in DeFi vault curator Gauntlet's $125 million Series C round in July. \"SBI is not buying exposure to crypto, it is buying the plumbing of the next financial system,\" Areta's head of Asia Pacific Joseph Goh said.",
+     "zh": "值得注意的是，日本 SBI Holdings 是 DeFi 金库管理者 Gauntlet 7 月份 1.25 亿美元 C 轮融资的唯一投资者。 Areta 亚太区负责人 Joseph Goh 表示：“SBI 并不是在购买加密货币，而是在购买下一个金融体系的管道。”"
+    },
+    {
+     "k": "p",
+     "en": "Another question was whether DeFi vault curators could be considered fund managers. It partly depends on who decides where the money deposited in a vault goes. \"A passive yield farm and a discretionary hedge fund can sit behind the same interface,\" said Ryan Rodenbaugh, co-founder and CEO of vaults.fyi.",
+     "zh": "另一个问题是 DeFi 金库管理者是否可以被视为基金经理。这在一定程度上取决于谁决定存放在金库中的钱的去向。 Vaults.fyi 联合创始人兼首席执行官 Ryan Rodenbaugh 表示：“被动收益农场和全权对冲基金可以位于同一界面后面。”"
+    },
+    {
+     "k": "p",
+     "en": "Crypto companies themselves also became large investors. Tether CEO Paolo Ardoino told The Block in November that the company had invested roughly $3 billion in more than 140 companies and that those investments were worth over $20 billion.",
+     "zh": "加密货币公司本身也成为了大投资者。 Tether 首席执行官 Paolo Ardoino 去年 11 月向 The Block 表示，该公司已向 140 多家公司投资了约 30 亿美元，这些投资价值超过 200 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Crypto traders could also bet on companies before their public listings. Ahead of SpaceX's IPO, Arca chief investment officer Jeff Dorman said pre-IPO perpetual futures resembled \"sentiment markets more than fundamental valuation markets.\"",
+     "zh": "加密货币交易者还可以在公司公开上市之前对其进行押注。在 SpaceX 首次公开募股之前，Arca 首席投资官 Jeff Dorman 表示，首次公开募股前的永续期货更类似于“情绪市场，而不是基本面估值市场”。"
+    },
+    {
+     "k": "h",
+     "en": "5. Crypto treasury companies faced growing scrutiny",
+     "zh": "5. 加密货币资金公司面临越来越严格的审查"
+    },
+    {
+     "k": "p",
+     "en": "Digital asset treasury companies, or DATs, went from being one of crypto's hottest trades to facing growing scrutiny. After the summer rally, the question for DATs was whether they could pay their expenses without selling tokens or issuing more shares. \"The market has yet to see DATs transition into true operating entities,\" Renzo Labs founder Lucas Kozinski said in September.",
+     "zh": "数字资产财务公司（DAT）从加密货币最热门的交易之一变成了面临越来越严格的审查。夏季反弹之后，DAT 面临的问题是，他们是否可以在不出售代币或发行更多股票的情况下支付费用。 Renzo Labs 创始人 Lucas Kozinski 在 9 月份表示：“市场尚未看到 DAT 转变为真正的运营实体。”"
+    },
+    {
+     "k": "p",
+     "en": "In October, most of the investors I spoke with said they saw DATs more as funds than as operating companies. That distinction also mattered for their inclusion in stock indexes. Under new rules for non-operating companies, MSCI dropped Strategy and Metaplanet from its indexes at the close of Nov. 30.",
+     "zh": "10 月份，我采访过的大多数投资者表示，他们更多地将 DAT 视为基金，而不是运营公司。这种区别对于它们被纳入股票指数也很重要。根据针对非经营性公司的新规则，MSCI 于 11 月 30 日收盘时将 Strategy 和 Metaplanet 从其指数中剔除。"
+    },
+    {
+     "k": "h",
+     "en": "6. Hacks and quantum fears became a concern for funds",
+     "zh": "6. 黑客和量子恐惧成为资金担忧"
+    },
+    {
+     "k": "p",
+     "en": "The DeFi hacks in April showed how funds could lose money from falling token prices and a drop in the value of their collateral. After the record Binance hack of about $6.3 billion in October, investors were asking fund managers how much money they had on exchanges and what would happen to it if an exchange failed, Martinez said.",
+     "zh": "4 月份的 DeFi 黑客事件表明，基金可能会因代币价格下跌和抵押品价值下降而蒙受损失。马丁内斯表示，在 10 月份币安遭受创纪录的约 63 亿美元黑客攻击后，投资者开始询问基金经理他们在交易所有多少钱，以及如果交易所失败会发生什么。"
+    },
+    {
+     "k": "p",
+     "en": "In December, U.S. called for a faster shift to post-quantum cryptography. Bitcoin fell nearly 30% in the three days following the first advisory.",
+     "zh": "12 月，美国呼吁更快地转向后量子密码学。在第一次咨询发布后的三天内，比特币下跌了近 30%。"
+    },
+    {
+     "k": "p",
+     "en": "Some fund managers were more worried about getting the Bitcoin community to agree on an upgrade. For instance, should older coins be frozen if they haven't been moved to new addresses? \"A contentious fork is the real tail risk,\" said Sanat Rao, head of DeFi at 21Shares.",
+     "zh": "一些基金经理更担心如何让比特币社区就升级达成一致。例如，如果旧代币尚未转移到新地址，是否应该冻结它们？ 21Shares 的 DeFi 主管 Sanat Rao 表示：“有争议的分叉才是真正的尾部风险。”"
+    },
+    {
+     "k": "p",
+     "en": "More on these topics and others in the new year. Subscribe to The Funding for free here.",
+     "zh": "新的一年里会有更多关于这些主题和其他主题的内容。在此免费订阅《The Funding》。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "747a8f6167",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/gettyimages-2304300103-594x594-1.jpg",
+   "lang": "en",
+   "score": 1.88,
+   "status": "full",
+   "title_en": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+   "title_zh": "新的一年，沃伦、沃特斯和布朗掌权后，新国会准备粉碎加密货币派对",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "The arrival of more than 100 new lawmakers in the new year is poised to reshape Congress’s approach to digital assets and prediction markets, ushering in an era of heightened oversight and scrutiny after two years of a more industry-friendly environment.",
+     "zh": "新的一年，100 多名新立法者的到来将重塑国会对数字资产和预测市场的态度，在经历了两年更加有利于行业的环境后，迎来一个加强监督和审查的时代。"
+    },
+    {
+     "k": "p",
+     "en": "Following a \"blue tsunami\" during the November elections, Democrats took both the House and Senate and will set the agenda, with an expected focus on federal agencies' rulemaking, and a potential push for legislation from taxes to addressing President Donald Trump's crypto interests.",
+     "zh": "继 11 月选举期间的“蓝色海啸”之后，民主党拿下了众议院和参议院，并将制定议程，预计重点关注联邦机构的规则制定，并可能推动从税收到解决唐纳德·特朗普总统的加密货币利益等立法。"
+    },
+    {
+     "k": "p",
+     "en": "The shift comes after two years in a Republican-controlled Congress under Trump, where the party was viewed as being favorable to the crypto industry. In 2025, the Guiding and Establishing National Innovation for U.S. Stablecoins, or GENIUS, which created a federal regulatory framework for stablecoins, was passed into law.",
+     "zh": "这一转变是在特朗普领导下的共和党控制的国会两年后发生的，该党被认为对加密货币行业有利。 2025 年，《美国稳定币指导和建立国家创新法案》（GENIUS）获得通过，该法案为稳定币创建了联邦监管框架。"
+    },
+    {
+     "k": "p",
+     "en": "But momentum slowed when it came to passing a broader cryptocurrency bill called the Clarity Act. The bill would have regulated digital assets for the first time comprehensively at the federal level. Despite passing the House, the legislation became bogged down in the Senate, facing multiple hurdles, including a clash between banks and crypto firms over the treatment of stablecoin rewards. Ultimately, Trump's extensive crypto interests emerged as another major obstacle — and the final straw.",
+     "zh": "但当通过一项更广泛的加密货币法案（称为《清晰法案》）时，势头放缓。该法案将首次在联邦层面全面监管数字资产。尽管在众议院获得通过，但该法案在参议院陷入了困境，面临多重障碍，包括银行和加密货币公司之间在稳定币奖励待遇方面发生冲突。最终，特朗普对加密货币的广泛兴趣成为另一个主要障碍，也是最后一根稻草。"
+    },
+    {
+     "k": "p",
+     "en": "Those interests are likely to remain a sticking point in 2027. The president's ties to the crypto industry have raised concerns among lawmakers on Capitol Hill for years. His son, Donald Trump Jr., co-founded World Liberty Financial in late 2024, and the president has since disclosed hundreds of millions of dollars in income from the company in his financial filings, fueling concerns about potential conflicts of interest.",
+     "zh": "这些利益可能仍然是 2027 年的症结所在。总统与加密货币行业的关系多年来一直引起国会山立法者的担忧。他的儿子小唐纳德·特朗普 (Donald Trump Jr.) 于 2024 年底与他人共同创立了世界自由金融公司 (World Liberty Financial)，此后总统在其财务文件中披露了该公司数亿美元的收入，引发了人们对潜在利益冲突的担忧。"
+    },
+    {
+     "k": "p",
+     "en": "Some Democrats see a path forward for the Clarity Act in the new year. At a Punchbowl News event in early December, Reps. Steven Horsford, D-Nev., and Josh Gottheimer, D-NJ, voiced their optimism for a path forward. But ethics concerns will need to be addressed first, Gottheimer said.",
+     "zh": "一些民主党人看到了新的一年《清晰法案》的前进方向。在 12 月初的 Punchbowl News 活动中，内华达州民主党众议员史蒂文·霍斯福德 (Steven Horsford) 和新泽西州民主党众议员乔什·戈特海默 (Josh Gottheimer) 表达了他们对前进道路的乐观态度。但戈特海默表示，首先需要解决道德问题。"
+    },
+    {
+     "k": "p",
+     "en": "At an event later that month, Rep. Shomari Figures, D-Ala., said ethics needs to be at the top of Democrats' legislative list before addressing other crypto legislation.",
+     "zh": "在该月晚些时候的一次活动中，阿拉巴马州民主党众议员 Shomari Figures 表示，在解决其他加密立法之前，道德需要成为民主党立法清单的首要任务。"
+    },
+    {
+     "k": "p",
+     "en": "\"I think just candidly on the Democratic side before we can be able to move the ball forward in a piecemeal sort of fashion to, for lack of better words, the ethics piece is going to have to be at the top of it…\" Figures said at the Blockchain Association Policy Summit.",
+     "zh": "“我坦率地认为，在民主党方面，我们能够以零敲碎打的方式推动事情向前发展，因为缺乏更好的语言，道德问题必须成为首要任务……”数字在区块链协会政策峰会上表示。"
+    },
+    {
+     "k": "p",
+     "en": "Rep. Richie Torres, D-NY, said the Clarity Act could have passed if it had \"remained a technical piece of legislation,\" citing growing bipartisan support for regulating cryptocurrencies.",
+     "zh": "纽约州民主党众议员里奇·托雷斯 (Richie Torres) 表示，如果《澄清法案》“仍然是一项技术性立法”，它本可以通过，理由是两党对监管加密货币的支持越来越多。"
+    },
+    {
+     "k": "p",
+     "en": "\"But once Donald Trump chose to issue his own cryptocurrency, it poisoned the atmosphere,\" Torres said at the same event. \"It politicized the issue of crypto, and Donald Trump is the most polarizing figure in American politics, and anything that is associated with him is inevitably politicized.\"",
+     "zh": "“但是一旦唐纳德·特朗普选择发行自己的加密货币，就会毒化气氛，”托雷斯在同一活动中表示。 “它将加密货币问题政治化，而唐纳德·特朗普是美国政治中最两极分化的人物，任何与他有关的事情都不可避免地被政治化。”"
+    },
+    {
+     "k": "p",
+     "en": "Solana Policy Institute CEO Miller Whitehouse-Levine expects ethics to be a focus for lawmakers not only on crypto but also on prediction markets.",
+     "zh": "Solana 政策研究所首席执行官米勒·怀特豪斯·莱文 (Miller Whitehouse-Levine) 预计，道德不仅将成为立法者关注的焦点，不仅是加密货币，而且是预测市场。"
+    },
+    {
+     "k": "p",
+     "en": "Lawmakers have already taken steps to restrict their own trading on prediction markets, amid a broader push to prohibit members of Congress, the president, vice president and Supreme Court justices from trading stocks.",
+     "zh": "立法者已经采取措施限制自己在预测市场上的交易，并更广泛地推动禁止国会议员、总统、副总统和最高法院法官交易股票。"
+    },
+    {
+     "k": "p",
+     "en": "Concerns about insider trading on prediction markets have also intensified following instances of an active-duty military officer placing bets ahead of former Venezuelan President Nicolás Maduro's capture and later bets made by a White House teleprompter operator on what President Trump would say in his speeches.",
+     "zh": "一名现役军官在委内瑞拉前总统尼古拉斯·马杜罗被捕之前进行下注，随后一名白宫提词器操作员对特朗普总统在演讲中的讲话进行了下注，这也加剧了对预测市场内幕交易的担忧。"
+    },
+    {
+     "k": "p",
+     "en": "Tax legislation could also progress in the new year, Whitehouse-Levine said. In September, the House Ways and Means Committee advanced the Digital Asset Tax Certainty Act — a bill that would establish clear federal tax rules for cryptocurrencies.",
+     "zh": "怀特豪斯-莱文表示，税收立法也可能在新的一年取得进展。 9 月，众议院筹款委员会提出了《数字资产税收确定法案》，该法案将为加密货币制定明确的联邦税收规则。"
+    },
+    {
+     "k": "p",
+     "en": "\"They've [tax committees] been chugging along without much fanfare this Congress, and have a pretty solid foundation for legislative action,\" Whitehouse-Levine said in an interview with The Block.",
+     "zh": "怀特豪斯-莱文在接受 The Block 采访时表示：“本届国会，他们（税务委员会）一直在低调行事，并为立法行动奠定了相当坚实的基础。”"
+    },
+    {
+     "k": "h",
+     "en": "In charge",
+     "zh": "负责"
+    },
+    {
+     "k": "p",
+     "en": "Ultimately, however, chairs of key congressional committees will decide what bills are brought up and come up for a vote. Incoming Democratic leaders are expected to place a greater emphasis on oversight.",
+     "zh": "然而，最终，国会主要委员会的主席将决定提出哪些法案并进行投票。预计即将上任的民主党领导人将更加重视监督。"
+    },
+    {
+     "k": "p",
+     "en": "Sen. Elizabeth Warren will lead the Senate Banking Committee, where she has promised to scrutinize prediction markets and the Trump family's burgeoning crypto businesses. Rep. Maxine Waters is set to lead the House Financial Services Committee, retaking her post there, a position from which she has also taken a skeptical view of the crypto industry and has called for stronger regulatory oversight.",
+     "zh": "参议员伊丽莎白·沃伦将领导参议院银行委员会，她承诺将审查预测市场和特朗普家族蓬勃发展的加密业务。众议员玛克辛·沃特斯 (Maxine Waters) 将重新担任众议院金融服务委员会主席，在这个职位上，她也对加密行业持怀疑态度，并呼吁加强监管。"
+    },
+    {
+     "k": "p",
+     "en": "Previously as chair of the House Financial Services Committee, Waters worked on stablecoin legislation with former Republican House Financial Services Committee Chair Patrick McHenry. In the latest Congress, Waters opposed the GENIUS Act stablecoin legislation that eventually passed into law, in part because she said there were not enough consumer protections and had concerns about big tech companies entering the banking industry.",
+     "zh": "沃特斯此前担任众议院金融服务委员会主席，曾与前共和党众议院金融服务委员会主席帕特里克·麦克亨利一起研究稳定币立法。在最近一届国会上，沃特斯反对最终通过的《天才法案》稳定币立法，部分原因是她表示，消费者保护措施不够，并且对大型科技公司进入银行业感到担忧。"
+    },
+    {
+     "k": "p",
+     "en": "Water and her staff have a lot of experience with crypto legislation, Whitehouse-Levine said.",
+     "zh": "怀特豪斯-莱文说，沃特和她的员工在加密立法方面拥有丰富的经验。"
+    },
+    {
+     "k": "p",
+     "en": "\"She and her staff have a wealth of experience that makes them a natural fit to be writing crypto legislation,\" Whitehouse-Levine said. \"And I think what we'll be watching is how she'll balance her range of priorities that include crypto legislation next Congress.\"",
+     "zh": "怀特豪斯-莱文说：“她和她的员工拥有丰富的经验，这使他们非常适合起草加密立法。” “我认为我们将关注的是她将如何平衡她的一系列优先事项，其中包括下届国会的加密立法。”"
+    },
+    {
+     "k": "p",
+     "en": "Sen. Sherrod Brown, whose most recent reelection campaign drew millions of dollars in spending from the crypto industry in an effort to prevent his return to office, is also making a comeback.",
+     "zh": "参议员谢罗德·布朗(Sherrod Brown)最近的连任竞选活动从加密行业吸引了数百万美元的支出，以阻止他重返办公室，他也卷土重来。"
+    },
+    {
+     "k": "p",
+     "en": "Brown, a former chair of the Senate Banking Committee, is now expected to lead the Senate Agriculture Committee, which has jurisdiction over aspects of the crypto industry and prediction markets.",
+     "zh": "布朗曾担任参议院银行委员会主席，现在预计将领导参议院农业委员会，该委员会对加密行业和预测市场的各个方面拥有管辖权。"
+    },
+    {
+     "k": "p",
+     "en": "After Brown was elected to chair the Senate Agriculture Committee, he was asked by The Washington Sun about what his spot means for the crypto industry. \"Well, we'll see,\" Brown told them. \"They didn't want me.\"",
+     "zh": "布朗当选参议院农业委员会主席后，《华盛顿太阳报》向他询问他的职位对加密行业意味着什么。 “好吧，我们拭目以待，”布朗告诉他们。 “他们不想要我。”"
+    },
+    {
+     "k": "h",
+     "en": "Incoming subpoenas",
+     "zh": "传入传票"
+    },
+    {
+     "k": "p",
+     "en": "Federal agency actions from the Securities and Exchange Commission and Commodity Futures Trading Commission have also drawn growing scrutiny in recent months and are likely to come under the microscope in the new Congress.",
+     "zh": "近几个月来，美国证券交易委员会和商品期货交易委员会的联邦机构行动也受到越来越多的审查，并可能在新一届国会受到密切关注。"
+    },
+    {
+     "k": "p",
+     "en": "In November, a group of lawmakers including Warren, sent a letter to the SEC demanding that it take down its crypto rulemaking governing how crypto projects can raise capital and how tokenized securities can be traded. In a second letter, the senators asked the SEC to withdraw its innovation exemption, a long-anticipated five-year regulatory sandbox to bring capital markets on chain through the trading of tokenized stocks.",
+     "zh": "去年 11 月，包括 Warren 在内的一组立法者致信 SEC，要求其撤销有关加密货币项目如何筹集资金以及代币化证券如何交易的加密规则制定。在第二封信中，参议员们要求美国证券交易委员会撤销其创新豁免，这是一个期待已久的五年监管沙盒，旨在通过代币化股票交易将资本市场带入链上。"
+    },
+    {
+     "k": "p",
+     "en": "The CFTC's freshly finalized rule establishing a framework for determining whether certain bets on prediction markets are contrary to the public interest and further cementing its oversight over prediction markets is likely to be challenged in Congress as well. The move further escalated tensions over whether the federal government or states should have oversight over the billion-dollar industry.",
+     "zh": "CFTC 刚刚敲定的规则建立了一个框架，用于确定预测市场上的某些押注是否违反公共利益，并进一步巩固其对预测市场的监督，这也可能会在国会受到挑战。此举进一步加剧了关于联邦政府还是各州是否应该对这个价值数十亿美元的行业进行监督的紧张局势。"
+    },
+    {
+     "k": "p",
+     "en": "Following the rule's release, Rep. Dina Titus, D-Nev., introduced a resolution to overturn the rule using the Congressional Review Act — a law that gives Congress the ability to overturn federal agencies' rules. Any such resolution would need the president's signature.",
+     "zh": "该规则发布后，内华达州民主党众议员迪娜·提特斯 (Dina Titus) 提出了一项决议，利用《国会审查法案》推翻该规则，该法案赋予国会推翻联邦机构规则的能力。任何此类决议都需要总统的签署。"
+    },
+    {
+     "k": "p",
+     "en": "\"If it walks and talks like sports betting, it is sports betting,\" Titus said in a statement. \"I am deeply concerned by the CFTC’s regulation giving prediction markets free rein to offer sports-related event contracts.\"",
+     "zh": "泰特斯在一份声明中表示：“如果它走路和说话都像体育博彩，那么它就是体育博彩。” “我对 CFTC 允许预测市场自由提供体育相关赛事合同的规定深感担忧。”"
+    },
+    {
+     "k": "p",
+     "en": "Brown, Warren and Waters could bring subpoenas in the new year against agency chairs like SEC Chair Paul Atkins and CFTC Chair Michael Selig.",
+     "zh": "布朗、沃伦和沃特斯可能会在新的一年对美国证券交易委员会主席保罗·阿特金斯和美国商品期货交易委员会主席迈克尔·塞利格等机构主席发出传票。"
+    },
+    {
+     "k": "p",
+     "en": "Agency chairs are likely to be asked about market integrity and enforcement issues, said Yesha Yadav, law professor and associate dean at Vanderbilt University.",
+     "zh": "范德比尔特大学法学教授兼副院长 Yesha Yadav 表示，机构主席可能会被问及市场诚信和执法问题。"
+    },
+    {
+     "k": "p",
+     "en": "\"So one can well imagine that agency heads will be asked to speak on that,\" Yadav told The Block. \"One could well see investigations as well at both the Senate and the House level just to kind of look into, various sort of aspects of prediction market insider trading or allegations of insider trading and so forth.\"",
+     "zh": "亚达夫告诉《The Block》：“所以人们可以想象，机构负责人将被要求就此发表讲话。” “人们很可能会看到参议院和众议院层面的调查，只是为了调查预测市场内幕交易或内幕交易指控等的各个方面。”"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "0f36f1904f",
+   "topic": "crypto",
+   "url": "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911",
+   "source": "The Block",
+   "image": "https://www.tbstat.com/cdn-cgi/image/width=1600,height=900,fit=cover,format=jpeg,quality=80/wp/uploads/2026/12/GettyImages-2302253451-scaled.jpg",
+   "lang": "en",
+   "score": 1.805,
+   "status": "full",
+   "title_en": "Prediction market mania: Where do they go from here?",
+   "title_zh": "预测市场狂热：他们将何去何从？",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "Prediction markets recorded $601.38 billion in trading volume across Kalshi and Polymarket's U.S. and international platforms from January through November, according to The Block's data dashboard. Kalshi accounted for $463.82 billion, with Polymarket's two platforms contributing $137.56 billion.",
+     "zh": "根据 The Block 的数据仪表板，从 1 月到 11 月，预测市场在 Kalshi 和 Polymarket 的美国和国际平台上记录了 6013.8 亿美元的交易量。 Kalshi 贡献了 4638.2 亿美元，其中 Polymarket 的两个平台贡献了 1375.6 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "In November alone, Kalshi saw $124.57 billion in volume. Polymarket's U.S. platform recorded $17.07 billion, alongside $4.83 billion on its international platform. The combined November total was $146.47 billion.",
+     "zh": "仅 11 月份，Kalshi 的交易额就达到 1,245.7 亿美元。 Polymarket 的美国平台销售额为 170.7 亿美元，国际平台销售额为 48.3 亿美元。 11 月份的合计总额为 1,464.7 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "December was already at $64.6 billion by the latest mid-month check. That compares with $7.83 billion across the three platforms for all of December 2025. That month's figure is incomplete, but the difference gives a sense of how quickly trading has grown.",
+     "zh": "根据最新的月中检查，12 月份的金额已经达到 646 亿美元。相比之下，2025 年 12 月三个平台的交易额为 78.3 亿美元。该月的数字并不完整，但差异可以看出交易增长的速度。"
+    },
+    {
+     "k": "p",
+     "en": "Investors are pouring money too. Kalshi confirmed $2 billion in fundraising across two rounds in 2026, including a $1 billion Series F in May at a $22 billion valuation, followed by another $1 billion round in October that valued the company at $40 billion.",
+     "zh": "投资者也纷纷投入资金。 Kalshi 确认 2026 年将分两轮融资 20 亿美元，其中包括 5 月份的 10 亿美元 F 轮融资，估值为 220 亿美元，随后 10 月份又一轮 10 亿美元融资，公司估值为 400 亿美元。"
+    },
+    {
+     "k": "p",
+     "en": "Intercontinental Exchange, the parent company of the New York Stock Exchange, invested another $600 million in Polymarket in a round that completed a broader $2 billion commitment that began in 2025. A separate reported $1 billion fundraising round led by 1789 Capital had not closed as of early December, amid investor concerns about competition and regulation.",
+     "zh": "纽约证券交易所的母公司洲际交易所在一轮融资中向 Polymarket 又投资了 6 亿美元，完成了从 2025 年开始的更广泛的 20 亿美元承诺。据报道，由于投资者对竞争和监管的担忧，由 1789 Capital 牵头的另一轮 10 亿美元融资截至 12 月初尚未结束。"
+    },
+    {
+     "k": "p",
+     "en": "The money has helped build a market that now reaches well beyond political wagers. But much of the industry's growth has come from sports contracts, putting its largest operators in the crosshairs of state gambling authorities.",
+     "zh": "这笔钱帮助建立了一个现在远远超出政治赌注的市场。但该行业的增长大部分来自体育合同，使其最大的运营商成为州赌博当局的瞄准目标。"
+    },
+    {
+     "k": "h",
+     "en": "A regulatory tussle with potential consequences",
+     "zh": "具有潜在后果的监管斗争"
+    },
+    {
+     "k": "p",
+     "en": "Kalshi has argued that its products are federally regulated derivatives under the Commodity Exchange Act and the jurisdiction of the Commodity Futures Trading Commission. State authorities have countered that sports contracts amount to gambling and require state licensing.",
+     "zh": "Kalshi 辩称，其产品是联邦监管的衍生品，受《商品交易法》和商品期货交易委员会管辖。州当局反驳说，体育合同相当于赌博，需要获得国家许可。"
+    },
+    {
+     "k": "p",
+     "en": "California Attorney General Rob Bonta sued Kalshi in December, alleging that the company was operating an illegal sports betting business. The state is seeking an injunction, consumer restitution, and penalties of $2,500 per violation.",
+     "zh": "加州总检察长罗布·邦塔 (Rob Bonta) 去年 12 月起诉卡尔希，指控该公司经营非法体育博彩业务。该州正在寻求禁令、消费者赔偿以及每次违规 2,500 美元的罚款。"
+    },
+    {
+     "k": "p",
+     "en": "Elsewhere, New York has also sued the company, while Arizona authorities have brought misdemeanor charges against Kalshi entities. Other disputes and restrictions have emerged in Nevada, Michigan, Louisiana, and Washington.",
+     "zh": "在其他地方，纽约也起诉了该公司，而亚利桑那州当局则对 Kalshi 实体提出了轻罪指控。内华达州、密歇根州、路易斯安那州和华盛顿州也出现了其他争议和限制。"
+    },
+    {
+     "k": "p",
+     "en": "The courts have not delivered a uniform answer, yet the outcome matters to the business because sports have brought prediction markets a large pool of customers who might otherwise be less inclined to trade on elections, economic data, or financial markets.",
+     "zh": "法院尚未给出统一的答案，但结果对企业很重要，因为体育为预测市场带来了大量客户，否则这些客户可能不太愿意在选举、经济数据或金融市场上进行交易。"
+    },
+    {
+     "k": "p",
+     "en": "\"The core advantage that prediction markets have had over traditional sportsbooks in the U.S. is accessibility,\" Ivo Crnkovic-Rubsamen, co-founder of Solana-based prediction market Pascal, told The Block. \"Prediction markets have been able to offer their product in more states, to more people. If they lose this advantage, it would be a seismic shift for their businesses.\"",
+     "zh": "Solana 预测市场 Pascal 联合创始人 Ivo Crnkovic-Rubsamen 向 The Block 表示：“与美国传统体育博彩相比，预测市场的核心优势在于可访问性。” “预测市场已经能够在更多的州向更多的人提供他们的产品。如果他们失去这一优势，这对他们的业务来说将是一个巨大的转变。”"
+    },
+    {
+     "k": "p",
+     "en": "Hugo Renaudin, CEO of Ulys, said losing sports contracts would hurt operators' customer acquisition and trading volumes, but would not undermine the case for markets tied to interest rates, inflation, and corporate earnings.",
+     "zh": "Ulys首席执行官雨果·雷诺丁(Hugo Renaudin)表示，失去体育合同将损害运营商的客户获取和交易量，但不会损害与利率、通胀和企业盈利相关的市场。"
+    },
+    {
+     "k": "p",
+     "en": "\"It hurts the sports business in the U.S., not the model,\" Renaudin told The Block. \"If states get control of sports contracts, operators lose their best acquisition channel and some volume moves to sportsbooks.\"",
+     "zh": "“这伤害的是美国的体育产业，而不是模式，”雷诺丁告诉 The Block。 “如果各州获得体育合同的控制权，运营商就会失去最佳的收购渠道，部分交易量会转移到体育博彩上。”"
+    },
+    {
+     "k": "p",
+     "en": "Meanwhile, the CFTC is considering rules for prediction markets, including how it determines whether contracts serve the public interest. The agency's approach could help clarify which products exchanges can list, but the legal battles between federal and state authorities are already shaping where operators can do business.",
+     "zh": "与此同时，美国商品期货交易委员会正在考虑预测市场的规则，包括如何确定合约是否服务于公共利益。该机构的方法可能有助于明确交易所可以列出哪些产品，但联邦和州当局之间的法律斗争已经决定了运营商可以开展业务的地点。"
+    },
+    {
+     "k": "h",
+     "en": "Beyond sports betting",
+     "zh": "超越体育博彩"
+    },
+    {
+     "k": "p",
+     "en": "Kelly Ye, head of research at trading technology firm Talos, sees a potential institutional use in markets that capture information not readily reflected in conventional financial instruments. Prediction markets also trade continuously, including weekends, giving participants a way to respond to developments outside the trading hours of many traditional markets.",
+     "zh": "交易技术公司 Talos 的研究主管凯莉·叶 (Kelly Ye) 认为，市场中潜在的机构用途是捕获传统金融工具中不易反映的信息。预测市场还持续交易，包括周末，为参与者提供了一种方式来应对许多传统市场交易时间之外的事态发展。"
+    },
+    {
+     "k": "p",
+     "en": "Fed funds futures, for example, trade 23 hours a day, five days a week. Prediction markets operate around the clock.",
+     "zh": "例如，联邦基金期货每周交易 5 天，每天 23 小时。预测市场全天候运作。"
+    },
+    {
+     "k": "p",
+     "en": "\"Prediction markets are becoming a standalone asset class, a feature within existing platforms and a piece of financial-market infrastructure, all at once,\" Ye told The Block.",
+     "zh": "“预测市场正在同时成为一种独立的资产类别、现有平台的一项功能和金融市场基础设施的一部分，”叶告诉 The Block。"
+    },
+    {
+     "k": "p",
+     "en": "Renaudin is more cautious about how quickly that transition will happen. Sports contracts may bring users to a platform, but he said markets tied to inflation, interest rates, and company earnings will need to develop into liquid products before they can draw sustained institutional interest.",
+     "zh": "雷诺丁对于这种转变发生的速度更加谨慎。体育合同可能会将用户带到一个平台，但他表示，与通货膨胀、利率和公司盈利相关的市场需要发展成为流动产品，然后才能吸引持续的机构兴趣。"
+    },
+    {
+     "k": "p",
+     "en": "That remains a problem. Ye said most prediction market trades are below $100, and many contracts outside major sports and political events have relatively little activity. Thin order books make prices easier to move and can prevent larger investors from trading at the size they need, she added.",
+     "zh": "这仍然是一个问题。叶说，大多数预测市场交易价格都低于 100 美元，而且主要体育和政治事件之外的许多合约的活动相对较少。她补充说，薄的订单簿使价格更容易波动，并可能阻止大投资者按照他们需要的规模进行交易。"
+    },
+    {
+     "k": "p",
+     "en": "Ye also pointed to Talos research on U.S. midterm election contracts, where Kalshi priced one Senate question through 38 contracts. The odds differed by as much as 9.7 percentage points, with much of the variation occurring in thinner markets.",
+     "zh": "叶还提到了 Talos 对美国中期选举合同的研究，其中 Kalshi 通过 38 份合同对参议院的一个问题进行了定价。赔率相差高达 9.7 个百分点，其中大部分差异发生在规模较小的市场。"
+    },
+    {
+     "k": "p",
+     "en": "\"Finding an opportunity is the easy part; executing it is the hard part,\" Ye said.",
+     "zh": "“发现机会是容易的部分，执行机会是困难的部分，”叶说。"
+    },
+    {
+     "k": "h",
+     "en": "The integrity problem",
+     "zh": "诚信问题"
+    },
+    {
+     "k": "p",
+     "en": "The potential for insider trading is not limited to corporate executives with access to confidential financial results. Someone involved in a sporting event, political campaign, or government announcement may have information that other traders do not.",
+     "zh": "内幕交易的可能性不仅限于能够获取机密财务结果的企业高管。参与体育赛事、政治活动或政府公告的人可能掌握其他交易者不掌握的信息。"
+    },
+    {
+     "k": "p",
+     "en": "\"On a stock there's a defined list of insiders,\" Renaudin said. \"On an event contract almost anyone can be one: a referee, a staffer, someone who saw a draft press release.\"",
+     "zh": "“股票上有一份明确的内部人士名单，”雷诺丁说。 “在赛事合同中，几乎任何人都可以成为其中之一：裁判、工作人员、看过新闻稿草稿的人。”"
+    },
+    {
+     "k": "p",
+     "en": "The concern has reached lawmakers. A provision in the Senate version of the fiscal 2027 National Defense Authorization Act would prohibit certain military and intelligence personnel from using material nonpublic information to trade on prediction markets. It specifically covers contracts tied to sports, military actions, and elections.",
+     "zh": "立法者们对此表示担忧。参议院版本的 2027 财年国防授权法案中的一项条款将禁止某些军事和情报人员使用重大非公开信息在预测市场上进行交易。它特别涵盖与体育、军事行动和选举有关的合同。"
+    },
+    {
+     "k": "p",
+     "en": "Former CFTC Commissioner Brian Quintenz has argued that insider trading may be easier to identify in prediction markets because a trader's connection to an event can be more direct. But identifying suspicious activity is not the same as deciding which participants should be barred from trading or how an exchange should investigate a disputed contract.",
+     "zh": "前美国商品期货交易委员会 (CFTC) 专员布莱恩·昆滕茨 (Brian Quintenz) 认为，在预测市场中内幕交易可能更容易识别，因为交易者与事件的联系可能更直接。但识别可疑活动并不等同于决定哪些参与者应被禁止进行交易或交易所应如何调查有争议的合约。"
+    },
+    {
+     "k": "p",
+     "en": "Renaudin expects a compliance market to develop around the exchanges, similar to the blockchain analytics companies that monitor cryptocurrency transactions. Such providers could help platforms identify suspicious accounts and trading patterns, although they would not resolve every question about access to nonpublic information.",
+     "zh": "雷诺丁预计，合规市场将围绕交易所发展，类似于监控加密货币交易的区块链分析公司。此类提供商可以帮助平台识别可疑账户和交易模式，尽管它们无法解决有关访问非公开信息的所有问题。"
+    },
+    {
+     "k": "h",
+     "en": "What comes next for prediction markets in 2027",
+     "zh": "2027 年预测市场接下来会发生什么"
+    },
+    {
+     "k": "p",
+     "en": "Bernstein analysts forecast that annual prediction market volume could reach $10 trillion by 2035. That forecast assumes the industry can broaden its appeal, attract institutional traders, and support much larger positions.",
+     "zh": "Bernstein 分析师预测，到 2035 年，年度预测市场规模可能达到 10 万亿美元。该预测假设该行业可以扩大其吸引力、吸引机构交易者并支持更大的头寸。"
+    },
+    {
+     "k": "p",
+     "en": "Some startups are already testing products beyond simple yes-or-no wagers. Solana-based prediction market Proto raised $5 million in December to develop leveraged contracts tied to numerical outcomes, including metrics such as Nvidia's data center revenue and SpaceX's Starlink revenue. The company is targeting a different kind of trade, where users take a position on how high or low a figure will be rather than choosing between two outcomes.",
+     "zh": "一些初创公司已经在测试产品，而不仅仅是简单的是或否的赌注。基于 Solana 的预测市场 Proto 在 12 月筹集了 500 万美元，用于开发与数字结果相关的杠杆合约，包括 Nvidia 的数据中心收入和 SpaceX 的 Starlink 收入等指标。该公司瞄准的是一种不同类型的交易，用户对数字的高低持立场，而不是在两种结果之间进行选择。"
+    },
+    {
+     "k": "p",
+     "en": "Distribution could also move beyond dedicated prediction market apps. Renaudin expects brokerages, wallets, and other trading platforms to incorporate event contracts, while some standalone operators may become acquisition targets amid fierce competition.",
+     "zh": "分发也可以超越专门的预测市场应用程序。 Renaudin 预计经纪商、钱包和其他交易平台将纳入事件合约，而一些独立运营商可能会在激烈的竞争中成为收购目标。"
+    },
+    {
+     "k": "p",
+     "en": "He also expects AI agents to become more active traders, monitoring news and placing orders across multiple markets on behalf of users.",
+     "zh": "他还预计人工智能代理将成为更加活跃的交易者，监控新闻并代表用户在多个市场下订单。"
+    },
+    {
+     "k": "p",
+     "en": "\"Today these markets are people clicking on phones. In 2027, a growing share of orders will come from agents acting for users: reading the news, pricing the event, and placing the trade in seconds,\" Renaudin said.",
+     "zh": "Renaudin 表示：“如今，人们通过手机点击这些市场。到 2027 年，越来越多的订单将来自为用户代理的代理：阅读新闻、为活动定价并在几秒钟内完成交易。”"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "1fdbdad862",
+   "topic": "tech",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "source": "Ars Technica",
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1287697251-1152x648.jpg",
+   "lang": "en",
+   "score": 1.772,
+   "status": "full",
+   "title_en": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "title_zh": "奇异的量子涡旋可以用肥皂泡来建模",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "In quantum fluids, huge numbers of particles share a single quantum state and behave as one, which allows them to flow without any friction. Most of these fluids exist only at temperatures close to absolute zero, and the waves that form in them usually span mere micrometers. In a new Science Advances study from Beijing, Tsinghua University researchers Yu Zhao and Haitao Xu recreated similar waves in something a bit more mundane: a film of water and dish soap running between two nylon wires.",
+     "zh": "在量子流体中，大量粒子共享单一量子态并表现得像一个，这使得它们能够在没有任何摩擦的情况下流动。大多数这些流体仅存在于接近绝对零的温度下，并且在其中形成的波通常跨度只有微米。在北京的一项新的《科学进展》研究中，清华大学研究人员赵宇和徐海涛在更普通的东西中重现了类似的波浪：在两根尼龙线之间流动的水和洗洁精的薄膜。"
+    },
+    {
+     "k": "p",
+     "en": "It turned out the ripples in the soap have the same distinctive shape observed in quantum fluids because, for small waves, both obey nearly the same math. The study authors suggest a relatively inexpensive tabletop experiment could tell physicists what to look for in systems that are much harder to study.",
+     "zh": "事实证明，肥皂中的波纹具有与量子流体中观察到的相同的独特形状，因为对于小波来说，两者都遵循几乎相同的数学原理。研究作者认为，相对便宜的桌面实验可以告诉物理学家在更难研究的系统中寻找什么。"
+    },
+    {
+     "k": "h",
+     "en": "A quantum wake",
+     "zh": "量子唤醒"
+    },
+    {
+     "k": "p",
+     "en": "The pattern an object leaves as it moves through a fluid depends on how fast waves of different lengths travel in that fluid. In air, all sound waves move at the same speed. When a jet flies faster than that, the waves pile up behind it into a neat cone, which we experience as a sonic boom. In deep water, long waves travel faster than short ones, and that gives boats their feathery, V-shaped wakes.",
+     "zh": "物体在流体中移动时留下的图案取决于不同长度的波在该流体中传播的速度。在空气中，所有声波以相同的速度移动。当喷气式飞机的飞行速度超过这个速度时，波浪会在其后面堆积成一个整齐的圆锥体，这就是我们所经历的音爆。在深水中，长波比短波传播得更快，这给船只带来了羽毛状的 V 形尾流。"
+    },
+    {
+     "k": "p",
+     "en": "Quantum fluids, on the other hand, mix two kinds of behavior. In a quantum fluid like a Bose-Einstein condensate (a gas cooled until its atoms settle into a single quantum state), long waves act like sound and all travel at one speed. Short waves in the same medium do the opposite of waves in deep water: the shorter they are, the faster they go.",
+     "zh": "另一方面，量子流体混合了两种行为。在像玻色-爱因斯坦凝聚体（一种气体冷却直至其原子进入单一量子态）这样的量子流体中，长波的行为就像声音一样，并且都以同一速度传播。相同介质中的短波与深水中的波相反：它们越短，传播得越快。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "4f8a60e641",
+   "topic": "bio",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215075917.htm",
+   "source": "ScienceDaily",
+   "image": "https://www.sciencedaily.com/images/1920/woman-drinking-bad-tasting-coffee.webp",
+   "lang": "en",
+   "score": 1.166,
+   "status": "full",
+   "title_en": "Why the world’s best coffee could taste worse in the future",
+   "title_zh": "为什么世界上最好的咖啡将来味道可能会更差",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Date:",
+      "January 1, 2027",
+      "Source:",
+      "Frontiers",
+      "Summary:",
+      "Climate change could make coffee less flavorful, with rising nighttime temperatures and drought stress threatening the quality and market value of specialty beans. However, certain Ethiopian coffee varieties appear surprisingly resilient, offering hope for growers and coffee lovers alike.",
+      "Share:"
+     ],
+     "zh": [
+      "日期：",
+      "2027 年 1 月 1 日",
+      "来源：",
+      "前沿",
+      "摘要：",
+      "气候变化可能会降低咖啡的味道，夜间气温上升和干旱压力会威胁到特种咖啡豆的质量和市场价值。然而，某些埃塞俄比亚咖啡品种却表现出惊人的韧性，为种植者和咖啡爱好者带来了希望。",
+      "分享："
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Climate change could soon affect one of the most familiar pleasures of everyday life: the taste of a morning cup of coffee. Climate scientists generally agree that keeping human-caused global warming within 1.5°C is no longer feasible, at least in the short term. As temperatures rise, the consequences could reach into unexpected areas of daily life, including the quality of coffee, according to research published in Frontiers in Plant Science.",
+     "zh": "气候变化可能很快就会影响日常生活中最熟悉的乐趣之一：早上喝咖啡的味道。气候科学家普遍认为，将人为造成的全球变暖控制在 1.5°C 以内不再可行，至少在短期内是这样。根据《植物科学前沿》发表的研究，随着气温升高，其后果可能会影响到日常生活中意想不到的领域，包括咖啡的质量。"
+    },
+    {
+     "k": "p",
+     "en": "\"Here we projected coffee quality over the next 30 years under a 'low-end' (warming by 2°C) and 'high-end' (by 4°C) climate scenario for the Antigua region of Guatemala. We showed that quality declined under both,\" said first author Dr. Emily Pappo, a postdoctoral fellow at the Smithsonian's National Zoo and Conservation Biology Institute, who conducted the research while at the University of Florida in Gainesville. \"Specialty coffee prices depend on sensory quality, so our models predict average prices would fall by more than 15% under the high-end scenario.\"",
+     "zh": "“在这里，我们预测了危地马拉安提瓜地区未来 30 年在‘低端’（升温 2°C）和‘高端’（升温 4°C）气候情景下的咖啡质量。我们发现，在这两种气候情景下，咖啡质量都会下降，”第一作者 Emily Pappo 博士说，她是史密森尼国家动物园和保护生物学研究所的博士后研究员，在佛罗里达大学盖恩斯维尔分校进行了这项研究。 “精品咖啡的价格取决于感官质量，因此我们的模型预测，在高端情景下，平均价格将下降 15% 以上。”"
+    },
+    {
+     "k": "p",
+     "en": "What Makes Specialty Coffee So Valuable?",
+     "zh": "是什么让精品咖啡如此有价值？"
+    },
+    {
+     "k": "p",
+     "en": "Unlike many agricultural products, coffee derives much of its market value from its sensory qualities, including its flavor and aroma, rather than simply how much farmers produce. Pappo and her colleagues chose coffee to explore how climate change could affect crops whose economic value depends heavily on quality. Throughout the coffee supply chain, certified specialists known as 'Q arabica graders' evaluate these characteristics. Pappo is herself a certified grader and previously worked as a coffee roaster and green coffee buyer before pursuing a career in research.",
+     "zh": "与许多农产品不同，咖啡的大部分市场价值来自其感官品质，包括其风味和香气，而不仅仅是农民生产的数量。帕波和她的同事选择咖啡来探索气候变化如何影响经济价值在很大程度上取决于质量的农作物。在整个咖啡供应链中，被称为“Q 阿拉比卡分级师”的认证专家会评估这些特征。 Pappo 本人是一名经过认证的分级师，在从事研究工作之前，她曾担任过咖啡烘焙师和生咖啡采购员。"
+    },
+    {
+     "k": "p",
+     "en": "The researchers examined coffee quality records collected between 2015 and 2021 from 17 farms near Antigua in Guatemala's central mountains. Coffee production supports approximately 125,000 farmers across more than 3,000 farms in the region. Its rich volcanic soils and favorable local climate create ideal growing conditions, allowing Antigua coffee to command prices that are, on average, 88% higher than those in other parts of Guatemala.",
+     "zh": "研究人员检查了 2015 年至 2021 年间从危地马拉中部山区安提瓜岛附近 17 个农场收集的咖啡质量记录。咖啡生产为该地区 3,000 多个农场的约 125,000 名农民提供支持。其肥沃的火山土壤和有利的当地气候创造了理想的生长条件，使安提瓜咖啡的价格平均比危地马拉其他地区高出 88%。"
+    },
+    {
+     "k": "p",
+     "en": "The participating farms cultivated three categories of coffee varieties: 'Bourbon-Typica', 'Ethiopian landrace', and 'introgressed'. The latter refers to varieties with some genetic ancestry from arabica coffee plants crossed with another coffee species, C. canephora.",
+     "zh": "参与的农场种植了三类咖啡品种：“Bourbon-Typica”、“埃塞俄比亚地方品种”和“基因渗入”。后者是指具有阿拉比卡咖啡树与另一种咖啡树种 C. canephora 杂交的某些遗传祖先的品种。"
+    },
+    {
+     "k": "p",
+     "en": "To ensure consistent results, coffee cherries from the farms underwent identical processing at a single mill. A team of Q arabica graders then assessed the sensory characteristics of the coffee using a 100-point scoring system. The researchers estimated the market value associated with each score using the 'Specialty Coffee Transaction Guide', a database containing historical coffee prices from Mexico and Central America.",
+     "zh": "为了确保一致的结果，来自农场的咖啡果在同一工厂进行了相同的加工。随后，Q 阿拉比卡分级师团队使用 100 分评分系统评估咖啡的感官特征。研究人员使用“精品咖啡交易指南”估算了与每个分数相关的市场价值，该指南是一个包含墨西哥和中美洲历史咖啡价格的数据库。"
+    },
+    {
+     "k": "p",
+     "en": "Warmer Nights and Drought Threaten Coffee Quality",
+     "zh": "温暖的夜晚和干旱威胁着咖啡的质量"
+    },
+    {
+     "k": "p",
+     "en": "Because historical daily weather measurements were unavailable for the individual farms, the team reconstructed monthly climate conditions from 2015 through 2021 using the TerraClimate global climate dataset. The estimates accounted for each farm's elevation, latitude, and longitude and included temperature extremes, precipitation, water loss through evaporation and plant transpiration, and the severity of summer droughts.",
+     "zh": "由于各个农场无法获得历史每日天气测量数据，因此该团队使用 TerraClimate 全球气候数据集重建了 2015 年至 2021 年的每月气候条件。这些估计考虑了每个农场的海拔、纬度和经度，包括极端温度、降水、蒸发和植物蒸腾造成的水损失，以及夏季干旱的严重程度。"
+    },
+    {
+     "k": "p",
+     "en": "The researchers then built a statistical model to determine how annual changes in weather conditions corresponded with changes in coffee quality at each farm. Importantly, the model accounted for the different stages of coffee plant development throughout the year.",
+     "zh": "然后，研究人员建立了一个统计模型，以确定每年天气条件的变化如何与每个农场的咖啡质量变化相对应。重要的是，该模型考虑了咖啡树全年发育的不同阶段。"
+    },
+    {
+     "k": "p",
+     "en": "In Antigua, coffee plants form flower buds between April and May, undergo pollination from May to June, and develop berries from June through November. Harvesting takes place from November through April.",
+     "zh": "在安提瓜岛，咖啡树在四月至五月之间形成花蕾，五月至六月进行授粉，并在六月至十一月期间结出浆果。收获期为十一月至四月。"
+    },
+    {
+     "k": "p",
+     "en": "\"Our analyses showed that coffee quality was most sensitive to rising nighttime temperatures and drought stress. But timing of stress events was also critical, as the same conditions could help or hurt quality depending on the stage of fruit development. That means climate change could threaten coffee quality not only by making growing regions hotter or drier, but by shifting when stress hits,\" said Pappo.",
+     "zh": "“我们的分析表明，咖啡质量对夜间气温上升和干旱胁迫最为敏感。但胁迫事件发生的时间也至关重要，因为根据水果发育的阶段，相同的条件可能会提高或损害质量。这意味着气候变化不仅会导致种植地区变得更热或更干燥，而且会在胁迫来袭时发生变化，从而威胁咖啡质量，”Pappo 说。"
+    },
+    {
+     "k": "p",
+     "en": "A Warming Climate Could Erode Coffee's Flavor and Value",
+     "zh": "气候变暖可能会削弱咖啡的风味和价值"
+    },
+    {
+     "k": "p",
+     "en": "The historical records already revealed a decline in coffee quality across the participating farms. Between 2015 and 2021, the average sensory score fell from 85.1 to 84.2. Based on historical market data, this relatively small change in quality corresponded to a 13.6% reduction in estimated coffee prices, from $2.50 to $2.16 per pound.",
+     "zh": "历史记录已经显示参与农场的咖啡质量下降。 2015年至2021年间，平均感官得分从85.1下降至84.2。根据历史市场数据，这种相对较小的质量变化导致咖啡预估价格下降 13.6%，从每磅 2.50 美元降至 2.16 美元。"
+    },
+    {
+     "k": "p",
+     "en": "To investigate what might happen in the coming decades, the team applied its model to each farm and category of coffee variety under two future climate scenarios. One assumed global temperatures would reach 2°C above preindustrial levels, while the other assumed warming of 4°C.",
+     "zh": "为了调查未来几十年可能发生的情况，该团队将其模型应用于两种未来气候情景下的每个农场和咖啡品种类别。一种假设全球气温将比工业化前水平高出 2°C，另一种假设升温 4°C。"
+    },
+    {
+     "k": "p",
+     "en": "The model projected average coffee quality scores of 85.0 and 83.6 under the +2°C and +4°C scenarios, respectively. The associated estimated market price fell to $2.40 per pound (−3.6%) under the +2°C scenario and $2.10 per pound (−15.6%) under the +4°C scenario.",
+     "zh": "该模型预测在 +2°C 和 +4°C 情景下的平均咖啡品质分数分别为 85.0 和 83.6。在 +2°C 情景下，相关的估计市场价格跌至每磅 2.40 美元（-3.6%），在 +4°C 情景下跌至每磅 2.10 美元（-15.6%）。"
+    },
+    {
+     "k": "p",
+     "en": "\"Under both high-end and low-end forecasted climate change scenarios, coffee is likely to experience a significant decrease in quality and associated quality-based price premiums,\" concluded the authors.",
+     "zh": "作者总结道：“在高端和低端预测的气候变化情景下，咖啡的质量和相关的基于质量的价格溢价可能会大幅下降。”"
+    },
+    {
+     "k": "p",
+     "en": "Could Climate Resilient Coffee Varieties Offer a Solution?",
+     "zh": "气候适应型咖啡品种能否提供解决方案？"
+    },
+    {
+     "k": "p",
+     "en": "The researchers cautioned that studies examining the agricultural consequences of climate change may underestimate the financial risks facing coffee producers if they concentrate solely on crop yields. Even when farmers maintain production levels, a decline in flavor and other desirable sensory characteristics could significantly reduce the value of their harvests.",
+     "zh": "研究人员警告说，如果咖啡生产商只关注作物产量，那么研究气候变化对农业造成的影响可能会低估咖啡生产商面临的财务风险。即使农民维持生产水平，风味和其他理想感官特性的下降也可能会显着降低其收成的价值。"
+    },
+    {
+     "k": "p",
+     "en": "However, specialty coffee growers may have several ways to protect their incomes and preserve the quality of their beans as growing conditions change.",
+     "zh": "然而，随着生长条件的变化，精品咖啡种植者可能有多种方法来保护他们的收入并保持咖啡豆的质量。"
+    },
+    {
+     "k": "p",
+     "en": "\"They have two main levers: protecting cup quality through harvest and post-harvest processing, or capturing economic value beyond the sensory quality alone, for example through direct relationships with buyers, origin designations, and certifications. In our study, Ethiopian landrace cultivars like Gesha kept their high quality, so cultivar choice could also be an important buffer,\" Pappo recommended.",
+     "zh": "“他们有两个主要杠杆：通过收获和收获后加工来保护杯装质量，或者获取超越感官质量的经济价值，例如通过与买家的直接关系、原产地名称和认证。在我们的研究中，像Gesha这样的埃塞俄比亚地方品种保持了高品质，因此品种选择也可能是一个重要的缓冲，”Pappo建议。"
+    },
+    {
+     "k": "p",
+     "en": "Story Source:",
+     "zh": "故事来源："
+    },
+    {
+     "k": "p",
+     "en": "Materials provided by Frontiers. Note: Content may be edited for style and length.",
+     "zh": "材料由前沿提供。注意：内容可能会根据样式和长度进行编辑。"
+    },
+    {
+     "k": "p",
+     "en": "Journal Reference:",
+     "zh": "期刊参考："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Emily Pappo, Melania Walleska Herrera Moreira, Luis Pedro Zelaya Zamora, S. Luke Flory, Chris H. Wilson. Climate change may reduce coffee quality and economic value. Frontiers in Plant Science, 2026; 17 DOI: 10.3389/fpls.2026.1994800"
+     ],
+     "zh": [
+      "艾米丽·帕波、梅拉尼娅·瓦莱斯卡·埃雷拉·莫雷拉、路易斯·佩德罗·塞拉亚·萨莫拉、S·卢克·弗洛里、克里斯·H·威尔逊。气候变化可能会降低咖啡质量和经济价值。植物科学前沿，2026； 17 DOI：10.3389/fpls.2026.1994800"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Cite This Page:",
+     "zh": "引用此页："
+    },
+    {
+     "k": "p",
+     "en": "ScienceDaily. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2026/12/261215075917.htm",
+     "zh": "科学日报。 2027 年 1 月 1 日检索自 www.sciencedaily.com/releases/2026/12/261215075917.htm"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "67a1fd49f8",
+   "topic": "bio",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm",
+   "source": "ScienceDaily",
+   "image": "https://www.sciencedaily.com/images/1920/astrophysics-dark-matter-particle-mystery.webp",
+   "lang": "en",
+   "score": 1.16,
+   "status": "full",
+   "title_en": "CERN may have just uncovered the hidden structure of empty space",
+   "title_zh": "欧洲核子研究中心可能刚刚发现了真空的隐藏结构",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Date:",
+      "January 1, 2027",
+      "Source:",
+      "University of Bonn",
+      "Summary:",
+      "Scientists at CERN’s Large Hadron Collider may have uncovered the first evidence of a mysterious phenomenon predicted by physicists nearly 50 years ago. Researchers analyzing proton collisions discovered an unexpected surplus of events in which particles scattered remarkably evenly in all directions, a potential signature of elusive processes known as QCD instantons. If confirmed, the discovery would demonstrate that seemingly empty space possesses a complex underlying structure capable of influencing particle collisions.",
+      "Share:"
+     ],
+     "zh": [
+      "日期：",
+      "2027 年 1 月 1 日",
+      "来源：",
+      "波恩大学",
+      "摘要：",
+      "欧洲核子研究组织大型强子对撞机的科学家们可能已经发现了物理学家近 50 年前预测的神秘现象的第一个证据。分析质子碰撞的研究人员发现了意想不到的过量事件，其中粒子在各个方向上非常均匀地散射，这是被称为 QCD 瞬子的难以捉摸的过程的潜在特征。如果得到证实，这一发现将证明看似空旷的空间拥有一个复杂的底层结构，能够影响粒子碰撞。",
+      "分享："
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Researchers at CERN have detected an unexpected abundance of unusual proton collisions that could point to a quantum phenomenon predicted nearly half a century ago. The findings are consistent with the Standard Model of particle physics and may offer a glimpse into the hidden structure of empty space.",
+     "zh": "欧洲核子研究中心的研究人员发现了意想不到的大量不寻常的质子碰撞，这可能指向近半个世纪前预测的量子现象。这些发现与粒子物理学的标准模型一致，可以让我们一睹真空空间的隐藏结构。"
+    },
+    {
+     "k": "p",
+     "en": "Physicists from the University of Bonn, working alongside colleagues from Oxford and Prague, played a central role in analyzing particle collisions at CERN's Large Hadron Collider. The ATLAS Collaboration discovered that proton collisions producing a particular arrangement of particles occurred more frequently than anticipated.",
+     "zh": "波恩大学的物理学家与牛津大学和布拉格大学的同事合作，在欧洲核子研究中心大型强子对撞机的粒子碰撞分析中发挥了核心作用。 ATLAS 合作组织发现，产生特定粒子排列的质子碰撞发生的频率比预期的要高。"
+    },
+    {
+     "k": "p",
+     "en": "The excess may be evidence of QCD instanton processes, a phenomenon predicted by the Standard Model of particle physics but never directly observed. If confirmed, the findings would demonstrate that the underlying structure of empty space can influence particle collisions in measurable ways. The discovery could also provide researchers with new tools for investigating why matter is more abundant than antimatter in the universe.",
+     "zh": "过量可能是 QCD 瞬子过程的证据，这是粒子物理标准模型预测但从未直接观察到的现象。如果得到证实，这些发现将证明真空的基础结构可以以可测量的方式影响粒子碰撞。这一发现还可以为研究人员提供新的工具来研究为什么宇宙中物质比反物质更丰富。"
+    },
+    {
+     "k": "p",
+     "en": "The research team has made its findings available as a preprint on arXiv.",
+     "zh": "研究团队已将其研究结果作为预印本发布在 arXiv 上。"
+    },
+    {
+     "k": "p",
+     "en": "Testing a 50-Year-Old Quantum Prediction",
+     "zh": "测试 50 年前的量子预测"
+    },
+    {
+     "k": "p",
+     "en": "Quantum chromodynamics (QCD) is the theory that explains the powerful force binding quarks together within protons and neutrons. Even in the absence of particles, the field responsible for this force possesses an underlying structure that can be imagined as twisting around itself in different configurations.",
+     "zh": "量子色动力学（QCD）是解释质子和中子内夸克结合在一起的强大力的理论。即使在没有粒子的情况下，负责这种力的场也拥有一个基本结构，可以想象为以不同的配置围绕自身扭曲。"
+    },
+    {
+     "k": "p",
+     "en": "A quantum phenomenon called tunneling allows the field to transition between these configurations. Such transitions are known as QCD instanton processes, and conventional methods used to calculate particle collisions struggle to account for them.",
+     "zh": "一种称为隧道效应的量子现象允许场在这些配置之间转变。这种转变被称为 QCD 瞬子过程，用于计算粒子碰撞的传统方法很难解释它们。"
+    },
+    {
+     "k": "p",
+     "en": "\"The Standard Model has predicted these transitions for about 50 years,\" says Matthias Schott, Professor of Experimental Particle Physics, spokesperson for the University of Bonn's Transdisciplinary Research Area (TRA) \"Matter,\" and member of its \"Color meets Flavor\" Cluster of Excellence. \"If we could detect a QCD instanton process, meaning one of these transitions between states, in a particle collision, we could begin to measure the topological structure of empty space. That would allow us to test a longstanding theoretical prediction in the laboratory.\"",
+     "zh": "“标准模型已经预测了这些转变约 50 年，”实验粒子物理学教授、波恩大学跨学科研究领域 (TRA)“物质”发言人、“色彩与风味”卓越集群成员马蒂亚斯·肖特 (Matthias Schott) 说道。 “如果我们能够在粒子碰撞中检测到 QCD 瞬子过程，即状态之间的转变之一，我们就可以开始测量真空的拓扑结构。这将使我们能够在实验室中测试长期存在的理论预测。”"
+    },
+    {
+     "k": "p",
+     "en": "Mysterious Particle Patterns at CERN",
+     "zh": "欧洲核子研究中心的神秘粒子模式"
+    },
+    {
+     "k": "p",
+     "en": "According to theoretical predictions, collisions involving instantons should generate numerous particles with relatively low energies that scatter almost evenly in every direction. However, conventional proton collisions can produce remarkably similar results, making the proposed phenomenon particularly challenging to detect.",
+     "zh": "根据理论预测，涉及瞬子的碰撞应该会产生大量能量相对较低的粒子，这些粒子几乎均匀地向各个方向散射。然而，传统的质子碰撞可以产生非常相似的结果，使得所提出的现象特别难以检测。"
+    },
+    {
+     "k": "p",
+     "en": "\"That makes it difficult to identify these collisions unambiguously as a signal of QCD instantons,\" explains Matthias Schott.",
+     "zh": "“这使得很难将这些碰撞明确地识别为 QCD 瞬子信号，”马蒂亚斯肖特解释道。"
+    },
+    {
+     "k": "p",
+     "en": "For its first investigation of QCD instantons at the Large Hadron Collider, the ATLAS Collaboration turned to artificial intelligence. Researchers trained a neural network to identify the characteristic features of conventional proton collisions by examining the tracks left behind by electrically charged particles as they traveled through the detector. This approach was designed to help distinguish ordinary collision events from those potentially involving QCD instantons.",
+     "zh": "为了在大型强子对撞机上首次研究 QCD 瞬子，ATLAS 合作组织转向了人工智能。研究人员训练了一个神经网络，通过检查带电粒子穿过探测器时留下的轨迹来识别传统质子碰撞的特征。这种方法旨在帮助区分普通碰撞事件和可能涉及 QCD 瞬子的碰撞事件。"
+    },
+    {
+     "k": "p",
+     "en": "The researchers discovered a significant excess of collisions in which the resulting particles spread out especially evenly. One possible explanation for this unexpected pattern is the presence of QCD instanton processes.",
+     "zh": "研究人员发现，碰撞次数明显过多，产生的粒子分布得特别均匀。对于这种意外模式的一种可能解释是 QCD 瞬子过程的存在。"
+    },
+    {
+     "k": "p",
+     "en": "Searching for Confirmation of an Elusive Quantum Effect",
+     "zh": "寻找难以捉摸的量子效应的证实"
+    },
+    {
+     "k": "p",
+     "en": "\"For me, this could be one of the most exciting discoveries still ahead of us at the LHC. If the hint is confirmed, it would show that the topology predicted by the Standard Model really does play a role in nature,\" says Ynyr Harris, a Humboldt Research Fellow in the Bonn research group. \"The challenge now is to find out whether the same explanation holds for other types of collisions and with different analysis methods. Only then can we be sure we're interpreting our data correctly.\"",
+     "zh": "“对我来说，这可能是大型强子对撞机中最令人兴奋的发现之一。如果这一暗示得到证实，那就表明标准模型预测的拓扑结构确实在自然界中发挥着作用，”波恩研究小组的洪堡研究员 Ynyr Harris 说。 “现在的挑战是找出相同的解释是否适用于其他类型的碰撞和不同的分析方法。只有这样我们才能确保我们正确地解释了我们的数据。”"
+    },
+    {
+     "k": "p",
+     "en": "To determine whether the excess genuinely originates from QCD instantons, the researchers intend to broaden their investigation to include additional types of particle collisions. Among these are events in which one or both protons remain intact after the interaction.",
+     "zh": "为了确定过量是否真正源自 QCD 瞬子，研究人员打算扩大他们的研究范围，以包括其他类型的粒子碰撞。其中包括一个或两个质子在相互作用后保持完整的事件。"
+    },
+    {
+     "k": "p",
+     "en": "Why Does the Universe Contain More Matter Than Antimatter?",
+     "zh": "为什么宇宙包含的物质多于反物质？"
+    },
+    {
+     "k": "p",
+     "en": "Confirming the existence of QCD instanton processes could provide a new avenue for investigating one of the most profound unresolved mysteries in cosmology: why matter dominates over antimatter in the universe.",
+     "zh": "确认 QCD 瞬子过程的存在可以为研究宇宙学中最深远的未解之谜之一提供新途径：为什么物质在宇宙中比反物质占主导地位。"
+    },
+    {
+     "k": "p",
+     "en": "Although QCD instantons do not themselves alter the relative abundance of matter and antimatter, the Standard Model predicts other processes that operate in a similar way and can change the balance between particles and their antiparticles. These processes involve particles such as protons and neutrons, as well as electrons and neutrinos.",
+     "zh": "尽管 QCD 瞬子本身不会改变物质和反物质的相对丰度，但标准模型预测了以类似方式运行的其他过程，并且可以改变粒子及其反粒子之间的平衡。这些过程涉及质子和中子以及电子和中微子等粒子。"
+    },
+    {
+     "k": "p",
+     "en": "Experimental confirmation of QCD instantons could therefore give physicists new opportunities to investigate fundamental processes that may have helped shape the universe.",
+     "zh": "因此，QCD 瞬子的实验证实可以为物理学家提供新的机会来研究可能有助于塑造宇宙的基本过程。"
+    },
+    {
+     "k": "p",
+     "en": "\"To understand why there is matter in the universe today, we need to understand how processes in the early universe could have shifted the balance between matter and antimatter,\" says Alan Barr, Professor of Particle Physics at the University of Oxford. \"Observing QCD instantons would let us study in the laboratory the kind of field topology that makes such processes possible.\"",
+     "zh": "牛津大学粒子物理学教授艾伦·巴尔说：“为了理解当今宇宙中为何存在物质，我们需要了解早期宇宙的过程如何改变物质与反物质之间的平衡。” “观察 QCD 瞬子将使我们能够在实验室中研究使此类过程成为可能的场拓扑类型。”"
+    },
+    {
+     "k": "p",
+     "en": "Story Source:",
+     "zh": "故事来源："
+    },
+    {
+     "k": "p",
+     "en": "Materials provided by University of Bonn. Note: Content may be edited for style and length.",
+     "zh": "材料由波恩大学提供。注意：内容可能会根据样式和长度进行编辑。"
+    },
+    {
+     "k": "p",
+     "en": "Journal Reference:",
+     "zh": "期刊参考："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "ATLAS Collaboration. Search for the low-mass isotropic signature of QCD instantons in pp collisions at s√=13 TeV using the ATLAS detector. arXiv, 17 Nov 2026 DOI: 10.48550/arXiv.2611.22092"
+     ],
+     "zh": [
+      "阿特拉斯合作。使用 ATLAS 探测器搜索 s√=13 TeV pp 碰撞中 QCD 瞬子的低质量各向同性特征。 arXiv，2026 年 11 月 17 日 DOI：10.48550/arXiv.2611.22092"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Cite This Page:",
+     "zh": "引用此页："
+    },
+    {
+     "k": "p",
+     "en": "ScienceDaily. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2026/12/261215010435.htm",
+     "zh": "科学日报。 2027 年 1 月 1 日检索自 www.sciencedaily.com/releases/2026/12/261215010435.htm"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "ee544ee98e",
+   "topic": "bio",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261222040400.htm",
+   "source": "ScienceDaily",
+   "image": "https://www.sciencedaily.com/images/1920/human-brain-activity-neuron-close-up.webp",
+   "lang": "en",
+   "score": 1.147,
+   "status": "full",
+   "title_en": "For the first time, scientists pinpoint two types of brain cells linked to depression",
+   "title_zh": "科学家首次查明与抑郁症相关的两种脑细胞",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Date:",
+      "January 1, 2027",
+      "Source:",
+      "McGill University",
+      "Summary:",
+      "Scientists have identified two types of brain cells with altered gene activity in people with depression, revealing disruptions in systems that regulate mood, stress, and inflammation. The breakthrough could open the door to an entirely new approach to treating the disorder.",
+      "Share:"
+     ],
+     "zh": [
+      "日期：",
+      "2027 年 1 月 1 日",
+      "来源：",
+      "麦吉尔大学",
+      "摘要：",
+      "科学家们在抑郁症患者身上发现了两种基因活动发生改变的脑细胞，揭示了调节情绪、压力和炎症的系统受到破坏。这一突破可能为治疗这种疾病的全新方法打开大门。",
+      "分享："
+     ]
+    },
+    {
+     "k": "p",
+     "en": "For the first time, scientists have pinpointed two specific types of brain cells that show distinct changes in people with depression. The discovery offers new insight into the biological mechanisms behind the disorder and could help researchers develop more targeted treatments.",
+     "zh": "科学家首次确定了两种特定类型的脑细胞，它们在抑郁症患者中表现出明显的变化。这一发现为了解这种疾病背后的生物学机制提供了新的见解，并可以帮助研究人员开发更有针对性的治疗方法。"
+    },
+    {
+     "k": "p",
+     "en": "The research, led by scientists at McGill University and the Douglas Institute and published in Nature Genetics, provides a more detailed understanding of depression, one of the world's leading causes of disability, affecting more than 264 million people.",
+     "zh": "这项研究由麦吉尔大学和道格拉斯研究所的科学家领导，发表在《自然遗传学》杂志上，提供了对抑郁症的更详细的了解，抑郁症是世界上导致残疾的主要原因之一，影响着超过 2.64 亿人。"
+    },
+    {
+     "k": "p",
+     "en": "\"This is the first time we've been able to identify what specific brain cell types are affected in depression by mapping gene activity together with mechanisms that regulate the DNA code,\" said senior author Dr. Gustavo Turecki, a professor at McGill, clinician-scientist at the Douglas Institute and Canada Research Chair in Major Depressive Disorder and Suicide. \"It gives us a much clearer picture of where disruptions are happening, and which cells are involved.\"",
+     "zh": "“这是我们第一次能够通过绘制基因活动与调节 DNA 密码的机制来确定哪些特定脑细胞类型受到抑​​郁症的影响，”资深作者、麦吉尔大学教授、道格拉斯研究所临床医生兼科学家、加拿大重度抑郁症和自杀研究主席 Gustavo Turecki 博士说。 “它让我们更清楚地了解破坏发生的位置以及涉及哪些细胞。”"
+    },
+    {
+     "k": "p",
+     "en": "A Rare Brain Bank Reveals Hidden Cellular Changes",
+     "zh": "罕见的脑库揭示了隐藏的细胞变化"
+    },
+    {
+     "k": "p",
+     "en": "The discovery was made possible by the Douglas-Bell Canada Brain Bank, one of a handful of facilities worldwide that preserve donated brain tissue from people who lived with psychiatric disorders.",
+     "zh": "这一发现是由道格拉斯-贝尔加拿大脑库实现的，该库是全球少数保存精神疾病患者捐赠的脑组织的机构之一。"
+    },
+    {
+     "k": "p",
+     "en": "The scientists examined brain tissue collected after death from 59 individuals who had depression and 41 who did not. Using advanced genomic techniques, they analyzed DNA and RNA across thousands of individual brain cells to determine which cells showed changes in gene activity and which DNA sequences might help explain those changes.",
+     "zh": "科学家们检查了 59 名抑郁症患者和 41 名未患抑郁症患者死后收集的脑组织。他们利用先进的基因组技术，分析了数千个脑细胞的 DNA 和 RNA，以确定哪些细胞显示出基因活性的变化，以及哪些 DNA 序列可能有助于解释这些变化。"
+    },
+    {
+     "k": "p",
+     "en": "Rather than simply examining which genes were active across brain tissue as a whole, this approach allowed researchers to identify differences within specific cell populations.",
+     "zh": "这种方法不是简单地检查整个脑组织中哪些基因活跃，而是使研究人员能够识别特定细胞群内的差异。"
+    },
+    {
+     "k": "p",
+     "en": "Two Types of Brain Cells Emerge as Key Players",
+     "zh": "两种类型的脑细胞成为关键参与者"
+    },
+    {
+     "k": "p",
+     "en": "The analysis revealed significant differences in gene activity in two distinct cell types. The first was a particular group of excitatory neurons involved in regulating mood and responses to stress. Excitatory neurons transmit signals that increase the likelihood of other neurons becoming active, helping information travel through brain circuits.",
+     "zh": "分析揭示了两种不同细胞类型中基因活性的显着差异。第一个是一组特殊的兴奋性神经元，参与调节情绪和对压力的反应。兴奋性神经元传递信号，增加其他神经元变得活跃的可能性，帮助信息在大脑回路中传播。"
+    },
+    {
+     "k": "p",
+     "en": "The second was a specific subtype of microglia, the brain's resident immune cells. These cells help protect the brain, remove cellular debris, and regulate inflammation.",
+     "zh": "第二种是小胶质细胞的特定亚型，即大脑常驻的免疫细胞。这些细胞有助于保护大脑、清除细胞碎片并调节炎症。"
+    },
+    {
+     "k": "p",
+     "en": "In people with depression, numerous genes in both cell types showed altered activity compared with those in people without the disorder. These differences suggest that depression may involve disruptions in both the brain's signaling networks and its immune system.",
+     "zh": "与未患抑郁症的人相比，抑郁症患者的两种细胞类型中的许多基因都表现出活性改变。这些差异表明抑郁症可能涉及大脑信号网络及其免疫系统的破坏。"
+    },
+    {
+     "k": "p",
+     "en": "New Possibilities for Depression Treatment",
+     "zh": "抑郁症治疗的新可能性"
+    },
+    {
+     "k": "p",
+     "en": "By identifying the specific brain cells affected in depression, the researchers have gained a clearer understanding of the disorder's biological foundations. Their findings also challenge persistent misconceptions that depression is purely emotional or psychological.",
+     "zh": "通过识别受抑郁症影响的特定脑细胞，研究人员对这种疾病的生物学基础有了更清晰的了解。他们的发现还挑战了人们一直以来的误解，即抑郁症纯粹是情绪或心理问题。"
+    },
+    {
+     "k": "p",
+     "en": "\"This research reinforces what neuroscience has been telling us for years,\" Turecki said. \"Depression isn't just emotional; it reflects real, measurable changes in the brain.\"",
+     "zh": "“这项研究强化了神经科学多年来告诉我们的东西，”图雷基说。 “抑郁不仅仅是情绪上的；它反映了大脑中真实的、可测量的变化。”"
+    },
+    {
+     "k": "p",
+     "en": "The researchers now plan to investigate how these cellular changes influence brain function and whether treatments designed to target the affected cells could offer more effective ways to manage depression.",
+     "zh": "研究人员现在计划研究这些细胞变化如何影响大脑功能，以及针对受影响细胞的治疗是否可以提供更有效的方法来控制抑郁症。"
+    },
+    {
+     "k": "p",
+     "en": "About the Study",
+     "zh": "关于研究"
+    },
+    {
+     "k": "p",
+     "en": "\"Single-nucleus chromatin accessibility profiling identifies cell types and functional variants contributing to major depression\" by Anjali Chawla and Gustavo Turecki et al., was published in Nature Genetics.",
+     "zh": "Anjali Chawla 和 Gustavo Turecki 等人的“单核染色质可及性分析可识别导致重度抑郁症的细胞类型和功能变异”，发表在《自然遗传学》上。"
+    },
+    {
+     "k": "p",
+     "en": "The research received funding from the Canadian Institutes of Health Research, Brain Canada Foundation, Fonds de recherche du Québec - Santé, and the Healthy Brains, Healthy Lives initiative at McGill University.",
+     "zh": "该研究获得了加拿大健康研究所、加拿大大脑基金会、魁北克研究基金会 - Santé 和麦吉尔大学健康大脑、健康生活倡议的资助。"
+    },
+    {
+     "k": "p",
+     "en": "Story Source:",
+     "zh": "故事来源："
+    },
+    {
+     "k": "p",
+     "en": "Materials provided by McGill University. Note: Content may be edited for style and length.",
+     "zh": "材料由麦吉尔大学提供。注意：内容可能会根据样式和长度进行编辑。"
+    },
+    {
+     "k": "p",
+     "en": "Journal Reference:",
+     "zh": "期刊参考："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Anjali Chawla, Doruk Cakmakci, Laura M. Fiori, Wenmin Zang, Malosree Maitra, Jennie Yang, Dariusz Żurawek, Gabriella Frosi, Reza Rahimian, Haruka Mitsuhashi, Maria Antonietta Davoli, Ryan Denniston, Gary Gang Chen, Volodymyr Yerko, Deborah Mash, Kiran Girdhar, Schahram Akbarian, Naguib Mechawar, Matthew Suderman, Yue Li, Corina Nagy, Gustavo Turecki. Single-nucleus chromatin accessibility profiling identifies cell types and functional variants contributing to major depression. Nature Genetics, 2025; 57 (8): 1890 DOI: 10.1038/s41588-025-02249-4"
+     ],
+     "zh": [
+      "Anjali Chawla、Doruk Cakmakci、Laura M. Fiori、Wenmin Zang、Malosree Maitra、Jennie Yang、Dariusz Żurawek、Gabriella Frosi、Reza Rahimian、Haruka Mitsuhashi、Maria Antonietta Davoli、Ryan Denniston、Gary Gang Chen、Volodymyr Yerko、Deborah Mash、Kiran Girdhar、Schahram Akbarian、Naguib梅卡瓦、马修·苏德曼、李悦、科琳娜·纳吉、古斯塔沃·图雷茨基。单核染色质可及性分析可识别导致重度抑郁症的细胞类型和功能变异。自然遗传学，2025； 57 (8): 1890 DOI: 10.1038/s41588-025-02249-4"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Cite This Page:",
+     "zh": "引用此页："
+    },
+    {
+     "k": "p",
+     "en": "ScienceDaily. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2026/12/261222040400.htm",
+     "zh": "科学日报。 2027 年 1 月 1 日检索自 www.sciencedaily.com/releases/2026/12/261222040400.htm"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "a3c4d5794f",
+   "topic": "bio",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261215010430.htm",
+   "source": "ScienceDaily",
+   "image": "https://www.sciencedaily.com/images/1920/dust-in-cassiopeia-a.webp",
+   "lang": "en",
+   "score": 0.837,
+   "status": "full",
+   "title_en": "NASA’s Webb reveals what happened inside a star just hours before it exploded",
+   "title_zh": "美国宇航局的韦伯揭示了恒星爆炸前几小时内部发生的事情",
+   "blocks": [
+    {
+     "k": "ul",
+     "en": [
+      "Date:",
+      "December 31, 2026",
+      "Source:",
+      "NASA Webb Mission Team",
+      "Summary:",
+      "NASA’s James Webb Space Telescope has uncovered evidence that a massive star underwent a dramatic internal transformation possibly just hours before exploding. Chemical fingerprints hidden in its scattered remains are allowing astronomers to reconstruct the star’s final moments centuries after its destruction.",
+      "Share:"
+     ],
+     "zh": [
+      "日期：",
+      "2026 年 12 月 31 日",
+      "来源：",
+      "美国宇航局韦伯任务小组",
+      "摘要：",
+      "美国宇航局的詹姆斯·韦伯太空望远镜发现了证据，表明一颗大质量恒星可能在爆炸前几个小时经历了戏剧性的内部转变。隐藏在其分散残骸中的化学指纹使天文学家能够重建这颗恒星在毁灭几个世纪后的最后时刻。",
+      "分享："
+     ]
+    },
+    {
+     "k": "p",
+     "en": "NASA's James Webb Space Telescope has captured a spectacular new view of the famous supernova remnant Cassiopeia A (Cas A). These sprawling clouds of gas and dust are left behind when massive stars explode, supplying the raw materials from which future generations of stars and planets will form.",
+     "zh": "美国国家航空航天局 (NASA) 的詹姆斯·韦伯太空望远镜捕捉到了著名的超新星遗迹仙后座 A (Cas A) 的壮观新景象。当大质量恒星爆炸时，会留下这些蔓延的气体和尘埃云，为未来几代恒星和行星的形成提供原材料。"
+    },
+    {
+     "k": "p",
+     "en": "Webb's high-resolution observations in mid-infrared light are allowing astronomers to reconstruct the internal structure and evolutionary history of the star that produced Cas A. The findings suggest that the star experienced a dramatic transformation deep within its interior, possibly just hours before it exploded. The research was published in The Astrophysical Journal Letters.",
+     "zh": "韦伯在中红外光下的高分辨率观测使天文学家能够重建产生 Cas A 的恒星的内部结构和演化历史。研究结果表明，这颗恒星在其内部深处经历了一场戏剧性的转变，可能就在它爆炸前几个小时。该研究发表在《天体物理学杂志快报》上。"
+    },
+    {
+     "k": "p",
+     "en": "How Massive Stars Evolve Before Exploding",
+     "zh": "大质量恒星爆炸前如何演化"
+    },
+    {
+     "k": "p",
+     "en": "Stars form within enormous molecular clouds composed primarily of hydrogen gas and cosmic dust. As gravity pulls this material together, its temperature rises, giving birth to young stellar objects known as protostars. Continued gravitational compression eventually creates conditions hot and dense enough for hydrogen nuclei to fuse into helium, marking the emergence of fully developed stars like our Sun.",
+     "zh": "恒星是在主要由氢气和宇宙尘埃组成的巨大分子云中形成的。当重力将这种物质拉到一起时，其温度就会升高，从而产生被称为原恒星的年轻恒星物体。持续的引力压缩最终创造了足够热和致密的条件，使氢核能够融合成氦，标志着像太阳这样完全发育的恒星的出现。"
+    },
+    {
+     "k": "p",
+     "en": "When a star exhausts the hydrogen in its core, the core shrinks and grows hotter, eventually allowing helium to fuse into heavier elements. In massive stars like the one that produced Cas A, this cycle continues, generating progressively heavier elements in the core (eventually stopping at iron), while fusion involving lighter elements takes place in the surrounding layers.",
+     "zh": "当恒星耗尽其核心中的氢时，核心会收缩并变得更热，最终使氦融合成更重的元素。在像产生 Cas A 的恒星这样的大质量恒星中，这一循环继续进行，在核心中逐渐产生较重的元素（最终停止于铁），而涉及较轻元素的聚变发生在周围的层中。"
+    },
+    {
+     "k": "p",
+     "en": "The resulting multiple shells preserve clues to the star's evolutionary history. A supernova explosion hurls these elements into space, where some condense into tiny dust grains that can accumulate into much larger clumps. By analyzing and mapping the chemical makeup of individual dust clumps comparable in size to our solar system, astronomers using Webb uncovered evidence of a shell merger, in which previously distinct layers inside the star mixed before it exploded.",
+     "zh": "由此产生的多个壳保留了恒星演化历史的线索。超新星爆炸将这些元素抛入太空，其中一些元素凝结成微小的尘埃颗粒，这些尘埃颗粒可以积聚成更大的团块。通过分析和绘制与太阳系大小相当的单个尘埃团的化学组成，天文学家利用韦伯发现了壳层合并的证据，其中恒星内部先前不同的层在爆炸前混合在一起。"
+    },
+    {
+     "k": "p",
+     "en": "\"Material within these shells churns and circulates, which can cause the shells to merge shortly before the supernova explosion,\" said Tea Temim, lead author of the study and research scientist from Columbia University in New York. \"So, for example, the oxygen- and carbon-burning shells in a star merge together and change the structure of the star significantly. And that would then change the chemical abundances that you would see after a supernova explosion in the ejecta of a supernova remnant.\"",
+     "zh": "该研究的主要作者、纽约哥伦比亚大学的研究科学家 Tea Temim 表示：“这些壳内的物质会搅拌和循环，这可能会导致这些壳在超新星爆炸前不久合并。” “因此，例如，恒星中的氧燃烧层和碳燃烧层合并在一起，并显着改变恒星的结构。这将改变超新星爆炸后超新星遗迹喷射物中的化学丰度。”"
+    },
+    {
+     "k": "p",
+     "en": "Cosmic Dust Reveals a Star's Hidden History",
+     "zh": "宇宙尘埃揭示恒星隐藏的历史"
+    },
+    {
+     "k": "p",
+     "en": "To determine which areas of Cas A warranted closer examination, the research team turned to earlier data collected by NASA's now-retired Spitzer Space Telescope. While Spitzer lacked the resolution needed to distinguish the region's finer features during its observation, its findings helped researchers select three promising targets for Webb's more detailed investigation.",
+     "zh": "为了确定 Cas A 的哪些区域值得仔细检查，研究小组转向了 NASA 现已退役的斯皮策太空望远镜收集的早期数据。虽然斯皮策在观测过程中缺乏区分该区域更精细特征所需的分辨率，但其发现帮助研究人员为韦伯进行更详细的调查选择了三个有希望的目标。"
+    },
+    {
+     "k": "p",
+     "en": "Two of these targets lay within Cas A's reverse-shocked region, where a shock wave traveling inward encounters material expelled outward by the stellar explosion. Webb revealed striking differences in the composition of the two regions. One contained predominantly silica dust, while carbon dust was the main component of the other.",
+     "zh": "其中两个目标位于 Cas A 的反向激波区域内，向内传播的冲击波会遇到恒星爆炸向外喷射的物质。韦伯揭示了这两个地区的构成的显着差异。一种主要含有硅尘，而另一种的主要成分是碳尘。"
+    },
+    {
+     "k": "p",
+     "en": "The third target was a distinctive feature known as the \"Green Monster,\" which Webb had previously discovered. Researchers found that this structure contains large amounts of complex magnesium silicates. Its origins also differ from those of the other two regions. Rather than consisting of debris expelled during the explosion, the Green Monster formed from material released by the star before it went supernova.",
+     "zh": "第三个目标是韦伯之前发现的一个被称为“绿色怪物”的独特特征。研究人员发现，这种结构含有大量复杂的硅酸镁。它的起源也与其他两个地区不同。绿色怪物不是由爆炸期间排出的碎片组成，而是由恒星在超新星爆发之前释放的物质形成。"
+    },
+    {
+     "k": "p",
+     "en": "Reconstructing a Dying Star's Final Hours",
+     "zh": "重建垂死恒星的最后时刻"
+    },
+    {
+     "k": "p",
+     "en": "Drawing on previous X-ray observations from NASA's Chandra X-ray Observatory and the JAXA-led XRISM, researchers used Webb to create a detailed map of dust composition throughout Cas A. The combined observations provide important evidence that the merging of the star's internal shells was already taking place shortly before the catastrophic explosion.",
+     "zh": "借鉴 NASA 钱德拉 X 射线天文台和 JAXA 领导的 XRISM 之前的 X 射线观测结果，研究人员利用 Webb 绘制了整个 Cas A 尘埃成分的详细地图。综合观测结果提供了重要证据，表明在灾难性爆炸前不久，恒星内壳的合并已经发生。"
+    },
+    {
+     "k": "p",
+     "en": "\"With Webb, the vast improvement in being able to resolve at the individual clump level helps us do more sophisticated dust chemistry,\" said Dan Milisavljevic, associate professor and co-author of the study from Purdue University in West Lafayette, Indiana. \"As a result, we can tie the explosion back to the makeup of the progenitor star hundreds of years afterward. It's telling us about what was happening, we think, in the hours leading up to core collapse. Understanding this process is essential to explaining which elements the supernova explosion will release into the galaxy and how those elements enrich future generations of stars and planets.\"",
+     "zh": "印第安纳州西拉斐特市普渡大学的副教授兼该研究的合著者丹·米利萨夫耶维奇 (Dan Milisavljevic) 表示：“有了韦伯，在单个团簇水平上解析能力的巨大进步有助于我们进行更复杂的尘埃化学研究。” “因此，我们可以将这次爆炸与数百年后的祖星的构成联系起来。我们认为，它告诉我们在核心塌陷前的几个小时内发生了什么。了解这个过程对于解释超新星爆炸将释放哪些元素到银河系以及这些元素如何丰富未来几代恒星和行星至关重要。”"
+    },
+    {
+     "k": "p",
+     "en": "Webb's dust map also shows that the chemical fingerprints of the shell merger are widespread throughout the supernova remnant. Beyond shedding light on the final moments of the star that created Cas A, the findings offer astronomers a new technique for reconstructing the internal structure of other long-dead stars by examining the dust left behind after their explosions.",
+     "zh": "韦伯的尘埃图还表明，壳层合并的化学指纹在整个超新星遗迹中广泛存在。除了揭示产生Cas A的恒星的最后时刻之外，这些发现还为天文学家提供了一种新技术，通过检查爆炸后留下的尘埃来重建其他早已死亡的恒星的内部结构。"
+    },
+    {
+     "k": "p",
+     "en": "Story Source:",
+     "zh": "故事来源："
+    },
+    {
+     "k": "p",
+     "en": "Materials provided by NASA Webb Mission Team. Note: Content may be edited for style and length.",
+     "zh": "材料由 NASA 韦伯任务团队提供。注意：内容可能会根据样式和长度进行编辑。"
+    },
+    {
+     "k": "p",
+     "en": "Journal Reference:",
+     "zh": "期刊参考："
+    },
+    {
+     "k": "ol",
+     "en": [
+      "Tea Temim, Richard G. Arendt, Dan Milisavljevic, Danielle Dickinson, J. Martin Laming, Ilse De Looze, Christopher Fryer, Mikako Matsuura, Salvatore Orlando, Patrick Slane, Nathan Smith, Jeonghee Rho, William P. Blair, Ori D. Fox, Claes Fransson, Hans-Thomas Janka, Florian Kirchschlager, Paul P. Plucinsky, Felix D. Priestley, John C. Raymond, Armin Rest, Jacco Vink, Noah Zimmer. JWST Resolves Dust Emission from Individual Ejecta Clumps in Cassiopeia A: Dominant Grain Compositions Point to a Shell Merger in the Progenitor. The Astrophysical Journal Letters, 2026; 1012 (2): L26 DOI: 10.3847/2041-8213/aea901"
+     ],
+     "zh": [
+      "Tea Temim、理查德·G·阿伦特、丹·米利萨夫列维奇、丹妮尔·狄金森、J·马丁·拉明、伊尔莎·德·卢兹、克里斯托弗·弗莱尔、松浦美佳子、萨尔瓦托·奥兰多、帕特里克·斯莱恩、内森·史密斯、Jeonghee Rho、威廉·P·布莱尔、奥里·D·福克斯、克拉斯·弗兰森、汉斯·托马斯·扬卡、弗洛里安·基希施拉格、保罗·P·普鲁辛斯基、菲利克斯·D·普里斯特利、约翰·C·雷蒙德、阿明·雷斯特、雅科·温克、诺亚·齐默。 JWST 解决了仙后座 A 中单个喷射物团块的粉尘排放问题：主要颗粒成分表明祖先中存在壳合并。天体物理学杂志快报，2026 年； 1012 (2)：L26 DOI：10.3847/2041-8213/aea901"
+     ]
+    },
+    {
+     "k": "p",
+     "en": "Cite This Page:",
+     "zh": "引用此页："
+    },
+    {
+     "k": "p",
+     "en": "ScienceDaily. Retrieved January 1, 2027 from www.sciencedaily.com/releases/2026/12/261215010430.htm",
+     "zh": "科学日报。 2027 年 1 月 1 日检索自 www.sciencedaily.com/releases/2026/12/261215010430.htm"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "cf0de15890",
+   "topic": "ai",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "source": "news.ycombinator.com",
+   "image": null,
+   "lang": "en",
+   "score": 2.867,
+   "status": "excerpt",
+   "title_en": "Tell HN: Travis CI shutting down by July 2027",
+   "title_zh": "告诉 HN：Travis CI 将在 2027 年 7 月之前关闭",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 2027. Your service continues as normal until then.",
+     "zh": "我已经使用 Travis CI 一段时间了。昨天我收到这样的通知： 亲爱的顾客， 首先感谢您多年来一直以来的支持。 Travis CI 团队非常珍惜与我们的开发人员社区合作并提供创新 CI/CD 解决方案的机会。竞争格局发生了巨大变化，我们做出了停止 Travis CI 在线 CI/CD 平台的艰难决定。 Travis CI 在线平台将在 2027 年 6 月 30 日之后不再可用。在此之前，您的服务将继续正常进行。"
+    }
+   ],
+   "kind": "short"
+  },
+  {
+   "id": "73250d03df",
+   "topic": "tech",
+   "url": "https://ooopsie.dev/",
+   "source": "ooopsie.dev",
+   "image": "https://ooopsie.dev/preview.png",
+   "lang": "en",
+   "score": 1.889,
+   "status": "excerpt",
+   "title_en": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+   "title_zh": "Show HN：OoOpsie – 无序管道模拟器和交互式浏览器",
+   "blocks": [
+    {
+     "k": "p",
+     "en": "A visualiser for all the cool things that CPUs do, and a large selection of different types of CPUs to experiment with. The culmination of my \"retirement plan\" except I was able to do it before I retired... AI Disclaimer: site was written with heavy AI assistance ( has more details)",
+     "zh": "一个可视化工具，展示 CPU 所做的所有很酷的事情，并提供大量不同类型的 CPU 可供实验。我的“退休计划”的顶峰，除了我能够在退休之前做到这一点......人工智能免责声明：网站是在人工智能的大力帮助下编写的（有更多细节）"
+    }
+   ],
+   "kind": "short"
+  }
+ ]
+}
